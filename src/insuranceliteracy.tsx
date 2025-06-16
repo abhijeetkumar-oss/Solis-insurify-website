@@ -5,7 +5,6 @@ import Header from './header';
 import LitImg from './assets/images/literacy.jpg';
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
-const [isMenuOpen, setIsMenuOpen] = useState(false);
 const [activeTab, setActiveTab] = useState('workshops');
 const [currentMonth, setCurrentMonth] = useState(new Date().getMonth());
 const [currentYear, setCurrentYear] = useState(new Date().getFullYear());

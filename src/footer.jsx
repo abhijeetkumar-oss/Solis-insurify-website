@@ -58,9 +58,14 @@ const Footer = () => {
                 <i className="fas fa-map-marker-alt mt-1 mr-3 text-[#F26422]"></i>
                 <span className="text-left text-gray-400">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
               </li>
+               <li className="flex items-center">
+                <i className="fas fa-user mr-3 text-[#F26422]"></i>
+                <span className="text-gray-400 mr-1">Principal Officer Name: Rahul </span>
+                
+              </li>
               <li className="flex items-center">
                 <i className="fas fa-phone-alt mr-3 text-[#F26422]"></i>
-                <span className="text-gray-400">+91 8523006900</span>
+                <span className="text-gray-400">+919988890470</span>
               </li>
               <li className="flex items-center">
                 <i className="fas fa-envelope mr-3 text-[#F26422]"></i>

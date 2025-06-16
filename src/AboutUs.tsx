@@ -216,7 +216,7 @@ return (
                   </div>
                   <div>
                     <h3 className="text-left font-bold text-gray-800 mb-1">Foundation</h3>
-                    <p className="text-gray-600">Established with a vision to revolutionize insurance accessibility in India</p>
+                    <p className=" text-justify text-gray-600">Established with a vision to revolutionize insurance accessibility in India</p>
                   </div>
                 </div>
                 <div className="flex gap-4">
@@ -225,7 +225,7 @@ return (
                   </div>
                   <div>
                     <h3 className="text-left font-bold text-gray-800 mb-1">Digital Transformation</h3>
-                    <p className="text-gray-600">Launched our digital platform for seamless insurance solutions</p>
+                    <p className=" text-justify text-gray-600">Launched our digital platform for seamless insurance solutions</p>
                   </div>
                 </div>
                 <div className="flex gap-4">
@@ -234,7 +234,7 @@ return (
                   </div>
                   <div>
                     <h3 className="text-left font-bold text-gray-800 mb-1">Present Day</h3>
-                    <p className="text-gray-600">Leading insurance broker with nationwide presence and digital innovation</p>
+                    <p className="text-justify text-gray-600">Leading insurance broker with nationwide presence and digital innovation</p>
                   </div>
                 </div>
               </div>

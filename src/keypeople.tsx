@@ -1,6 +1,6 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
-import React, { useState } from 'react';
+import React from 'react';
 import Header from './header';
 import Footer from './footer';
 import Sir from './assets/images/sirimg.jpg';
@@ -8,7 +8,7 @@ import Rahul from './assets/images/rahul.jpg';
 import KeyImg from './assets/images/key.jpg';
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
 
   return (
     <div className="min-h-screen bg-white">

@@ -3,7 +3,8 @@
 import React from 'react';
 import Header from './header';
 import Footer from './footer';
-import AdImg from './assets/images/advisory.jpeg';
+import AdImg from './assets/images/advisory.jpg';
+import Rahul from './assets/images/rahul.jpg';
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
 const services = [
@@ -93,6 +94,40 @@ title: 'Risk Management Services',
 description: 'Identifying potential risks and providing strategies to mitigate them.',
 icon: 'fas fa-shield-alt'
 }
+];
+
+const teamData = [
+  {
+    name: "Rajiv Sharma",
+    role: "Chief Executive Officer",
+    description: "With over 25 years of experience in the insurance industry, Rajiv leads our company with vision and integrity.",
+    image: "https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait",
+  },
+  {
+    name: "Priya Patel",
+    role: "Chief Operations Officer",
+    description: "Priya ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
+    image: Rahul,
+  },
+  {
+    name: "Vikram Mehta",
+    role: "Chief Financial Officer",
+    description: "Vikram oversees our financial strategies, ensuring we deliver value to both clients and stakeholders.",
+    image: Rahul,
+  },
+  {
+    name: "Anita Rao",
+    role: "Chief Marketing Officer",
+    description: "Anita drives brand strategy and growth through creative and data-driven marketing initiatives.",
+    image: Rahul,
+  },
+  {
+    name: "Karan Sethi",
+    role: "Chief Technology Officer",
+    description: "Karan leads our tech strategy, building scalable, secure systems to support innovation.",
+    image: Rahul,
+  },
+
 ];
   return (
     <div className="min-h-screen bg-white">
@@ -311,114 +346,35 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
               <p className="text-gray-600 max-w-2xl mx-auto">Our team of experienced insurance professionals is dedicated to providing you with the best advice and solutions.</p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-                <div className="h-64 overflow-hidden">
-                  <img 
-                    src="https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520middle-aged%2520businessman%2520with%2520a%2520friendly%2520smile%252C%2520wearing%2520a%2520navy%2520blue%2520suit%2520and%2520tie.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520professionalism%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor1&orientation=portrait" 
-                    alt="Michael Thompson" 
-                    className="w-full h-full object-cover object-top"
-                  />
-                </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-800 mb-1">Michael Thompson</h3>
-                  <p className="text-[#F26422] font-medium mb-4">Senior Insurance Advisor</p>
-                  <p className="text-gray-600 mb-4">Over 15 years of experience in personal and business insurance consulting, specializing in comprehensive risk management strategies.</p>
-                  <div className="text-center space-x-3">
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-envelope"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-phone"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
-              
-              <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-                <div className="h-64 overflow-hidden">
-                  <img 
-                    src="https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait" 
-                    alt="Jennifer Martinez" 
-                    className="w-full h-full object-cover object-top"
-                  />
-                </div>
-                
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-800 mb-1">Jennifer Martinez</h3>
-                  <p className="text-[#F26422] font-medium mb-4">Corporate Insurance Specialist</p>
-                  <p className="text-gray-600 mb-4">Specialized in developing tailored insurance solutions for businesses of all sizes, with expertise in liability and property coverage.</p>
-                  <div className="text-center space-x-3">
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-envelope"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-phone"></i>
-                    </a>
-                  </div>
-                </div>
-                
-              </div>
-              <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-                <div className="h-64 overflow-hidden">
-                  <img 
-                    src="https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait" 
-                    alt="Jennifer Martinez" 
-                    className="w-full h-full object-cover object-top"
-                  />
-                </div>
-                
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-800 mb-1">Jennifer Martinez</h3>
-                  <p className="text-[#F26422] font-medium mb-4">Corporate Insurance Specialist</p>
-                  <p className="text-gray-600 mb-4">Specialized in developing tailored insurance solutions for businesses of all sizes, with expertise in liability and property coverage.</p>
-                  <div className="text-center space-x-3">
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-envelope"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-phone"></i>
-                    </a>
-                  </div>
-                </div>
-                
-              </div>
-              
-              <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-                <div className="h-64 overflow-hidden">
-                  <img 
-                    src="https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520young%2520professional%2520man%2520with%2520a%2520confident%2520expression%252C%2520wearing%2520business%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor3&orientation=portrait" 
-                    alt="David Wilson" 
-                    className="w-full h-full object-cover object-top"
-                  />
-                </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-800 mb-1">David Wilson</h3>
-                  <p className="text-[#F26422] font-medium mb-4">Risk Management Advisor</p>
-                  <p className="text-gray-600 mb-4">Expert in identifying and mitigating potential risks for both individuals and businesses, with a focus on comprehensive protection strategies.</p>
-                  <div className="text-center space-x-3">
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-envelope"></i>
-                    </a>
-                    <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300 cursor-pointer">
-                      <i className="fas fa-phone"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      {teamData.map((member, index) => (
+        <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+          <div className="h-64 overflow-hidden">
+            <img
+              src={member.image}
+              alt={member.name}
+              className="w-full h-full object-cover object-top"
+            />
+          </div>
+          <div className="p-4 text-center">
+            <h3 className="text-lg font-bold text-gray-800">{member.name}</h3>
+            <p className="text-[#F26422] font-medium mb-2">{member.role}</p>
+            <p className="text-sm text-gray-600 mb-3">{member.description}</p>
+            <div className="flex justify-center space-x-3">
+              <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
+                <i className="fab fa-linkedin-in"></i>
+              </a>
+              <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
+                <i className="fab fa-twitter"></i>
+              </a>
+              <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
+                <i className="fas fa-envelope"></i>
+              </a>
             </div>
+          </div>
+        </div>
+      ))}
+    </div>
           </div>
         </section>
         

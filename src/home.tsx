@@ -39,17 +39,31 @@ const servicesDataa = [
   { icon: Lifeicon, title: 'Shop insurance' },
   { icon: Health, title: 'Jewelery shop Insurance' },
   { icon: Groupicon, title: 'Marine Insurance' },
-  { icon: Motoicon, title: 'Home Secure' },
+  { icon: Motoicon, title: 'Home Secure Insurance' },
   { icon: Personalicon, title: 'Agriculture Insurance' },
   { icon: Nonicon, title: 'Credit Insurance' },
-    { icon: Lifeicon, title: 'Cyber Risk Insurance' },
+  { icon: Lifeicon, title: 'Cyber Risk Insurance' },
   { icon: Health, title: 'Cattle Insurance Policy' },
   { icon: Groupicon, title: 'Agriculture Pump set Policy' },
   { icon: Motoicon, title: 'Leg tunnel work' },
   { icon: Personalicon, title: 'Workman Compensation' },
   { icon: Nonicon, title: 'Errors and Omissions' },
   { icon: Health, title: 'Public Liability Insurance' },
-  { icon: Groupicon, title: 'Boilers and Machinery Insurance' },
+  { icon: Groupicon, title: 'Boilers and Machinery ' },
+  { icon: Motoicon, title: 'Art Insurance' },
+  { icon: Personalicon, title: 'Crop Insurance Policy' },
+  { icon: Groupicon, title: 'Marine Insurance' },
+  { icon: Motoicon, title: 'Home Secure Insurance' },
+  { icon: Personalicon, title: 'Agriculture Insurance' },
+  { icon: Nonicon, title: 'Credit Insurance' },
+  { icon: Lifeicon, title: 'Cyber Risk Insurance' },
+  { icon: Health, title: 'Cattle Insurance Policy' },
+  { icon: Groupicon, title: 'Agriculture Pump set Policy' },
+  { icon: Motoicon, title: 'Leg tunnel work' },
+  { icon: Personalicon, title: 'Workman Compensation' },
+  { icon: Nonicon, title: 'Errors and Omissions' },
+  { icon: Health, title: 'Public Liability Insurance' },
+  { icon: Groupicon, title: 'Boilers and Machinery ' },
   { icon: Motoicon, title: 'Art Insurance' },
   { icon: Personalicon, title: 'Crop Insurance Policy' },
 ];
@@ -67,7 +81,7 @@ const servicesDataa = [
         pagination={{ clickable: true }}
         className="relative"
       >
-        {['/bannertwo.jpg', '/bannerthree.jpg', '/banner.jpg'].map((img, i) => (
+        {['/banner.jpg', '/bannerthree.jpg', '/banner.jpg'].map((img, i) => (
           <SwiperSlide key={i}>
             <section
               className="relative pt-20 bg-gradient-to-r from-[#2D3691]/10 to-transparent overflow-hidden h-screen"
@@ -83,6 +97,8 @@ const servicesDataa = [
           </SwiperSlide>
         ))}
       </Swiper>
+
+      
     <style jsx global>{`
   .swiper-pagination-bullet {
     width: 12px;
@@ -136,7 +152,7 @@ const servicesDataa = [
           <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-lg p-8 border border-gray-100">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
               <div>
-                <label className="block text-gray-700 font-medium mb-2">Insurance Type</label>
+                <label className=" text-start block text-gray-700 font-medium mb-2">Insurance Type</label>
                 <div className="relative">
                   <button 
                     onClick={() => setIsDropdownOpen(!isDropdownOpen)}
@@ -162,16 +178,16 @@ const servicesDataa = [
               </div>
               
     
-                 <div>
+                 {/* <div>
                 <label className="block text-gray-700 font-medium mb-2">Name</label>
                 <input 
                   type="text" 
                   placeholder="Enter name" 
                   className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                 />
-              </div>
+              </div> */}
                  <div>
-                <label className="block text-gray-700 font-medium mb-2">Age</label>
+                <label className=" text-start block text-gray-700 font-medium mb-2">Age</label>
                 <input 
                   type="text" 
                   placeholder="Enter age" 
@@ -179,7 +195,7 @@ const servicesDataa = [
                 />
               </div>
                  <div>
-                <label className="block text-gray-700 font-medium mb-2">Phone Number</label>
+                <label className=" text-start block text-gray-700 font-medium mb-2">Phone Number</label>
                 <input 
                   type="text" 
                   placeholder="Enter Phone Number" 
@@ -281,22 +297,22 @@ const servicesDataa = [
           )}
           
           {activeInsuranceType === 'business' && (
-<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4">
+<div className="grid gap-6 grid-cols-[repeat(auto-fit,minmax(7rem,1fr))]">
   {servicesDataa.map((service, index) => (
     <div
       key={index}
-      className="h-40 w-full bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
+      className="h-28 w-full bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1 mx-auto"
     >
-      <div className="h-24 flex items-center justify-center bg-gray-100">
+      <div className="h-16 flex items-center justify-center bg-gray-100">
         <img
           src={service.icon}
           alt={service.title}
           className="w-12 h-12 object-cover object-top"
         />
       </div>
-      <div className="p-2">
-        <div className="items-center mb-2">
-          <h3 className="text-sm font-medium text-gray-800 text-center">{service.title}</h3>
+      <div className="p-1">
+        <div className="items-center mb-1">
+          <h3 className="text-xs font-medium text-gray-800 text-center">{service.title}</h3>
         </div>
       </div>
     </div>
