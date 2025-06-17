@@ -19,6 +19,8 @@ import { Helmet } from 'react-helmet';
 const NewApp: React.FC = () => {
   const [activeInsuranceType, setActiveInsuranceType] = useState('personal');
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [dob, setDob] = useState("");
+const [age, setAge] = useState("");
 //   const navigate = useNavigate();
 //   const handleAboutClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
 //     e.preventDefault();
@@ -26,6 +28,22 @@ const NewApp: React.FC = () => {
 //     // Add your navigation logic here
 //     console.log('About Us clicked');
 //   };
+const handleDobChange = (e) => {
+  const value = e.target.value;
+  setDob(value);
+  if (value) {
+    const today = new Date();
+    const birthDate = new Date(value);
+    let calculatedAge = today.getFullYear() - birthDate.getFullYear();
+    const m = today.getMonth() - birthDate.getMonth();
+    if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
+      calculatedAge--;
+    }
+    setAge(calculatedAge);
+  } else {
+    setAge("");
+  }
+};
 const servicesData = [
   { icon: Lifeicon, title: 'Life Insurance' },
   { icon: Health, title: 'Health Insurance' },
@@ -81,7 +99,7 @@ const servicesDataa = [
         pagination={{ clickable: true }}
         className="relative"
       >
-        {['/banner.jpg', '/bannerthree.jpg', '/banner.jpg'].map((img, i) => (
+        {['/bannertwo.jpg', '/bannerthree.jpg', '/banner.jpg'].map((img, i) => (
           <SwiperSlide key={i}>
             <section
               className="relative pt-20 bg-gradient-to-r from-[#2D3691]/10 to-transparent overflow-hidden h-screen"
@@ -99,20 +117,6 @@ const servicesDataa = [
       </Swiper>
 
       
-    <style jsx global>{`
-  .swiper-pagination-bullet {
-    width: 12px;
-    height: 12px;
-    background-color: rgba(0, 0, 0, 0.3);
-    border: 1px solid #fff !important;
-    opacity: 1;
-  }
-
-  .swiper-pagination-bullet-active {
-    background-color: #F26422 !important;
-    border: 1px solid #fff !important;
-  }
-`}</style>
 
 
 
@@ -165,12 +169,12 @@ const servicesDataa = [
                   {isDropdownOpen && (
                     <div className="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg">
                       <ul>
-                        <li className="px-4 py-2 hover:bg-gray-100 cursor-pointer">Health Insurance</li>
-                        <li className="px-4 py-2 hover:bg-gray-100 cursor-pointer">Life Insurance</li>
-                        <li className="px-4 py-2 hover:bg-gray-100 cursor-pointer">Auto Insurance</li>
-                        <li className="px-4 py-2 hover:bg-gray-100 cursor-pointer">Home Insurance</li>
-                        <li className="px-4 py-2 hover:bg-gray-100 cursor-pointer">Business Insurance</li>
-                         <li className="px-4 py-2 hover:bg-gray-100 cursor-pointer">Other Insurance</li>
+                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Health Insurance</li>
+                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Life Insurance</li>
+                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Auto Insurance</li>
+                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Home Insurance</li>
+                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Business Insurance</li>
+                         <li className="text-left text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Other Insurance</li>
                       </ul>
                     </div>
                   )}
@@ -186,14 +190,22 @@ const servicesDataa = [
                   className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                 />
               </div> */}
-                 <div>
-                <label className=" text-start block text-gray-700 font-medium mb-2">Age</label>
-                <input 
-                  type="text" 
-                  placeholder="Enter age" 
-                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-                />
-              </div>
+<div>
+  <label className="text-start block text-gray-700 font-medium mb-2">Date of Birth</label>
+  <div className="relative">
+    <input
+      type="date"
+      value={dob}
+      onChange={handleDobChange}
+      className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 pr-20 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+    />
+    {dob && (
+      <span className="absolute right-4 top-1/2 -translate-y-1/2 text-sm text-gray-600 pointer-events-none bg-orange-100 border border-orange-400 rounded-md px-2 py-1">
+        Age: {age}
+      </span>
+    )}
+  </div>
+</div>
                  <div>
                 <label className=" text-start block text-gray-700 font-medium mb-2">Phone Number</label>
                 <input 
@@ -267,34 +279,31 @@ const servicesDataa = [
   </div> */}
 </div>
 
-        
-          {activeInsuranceType === 'personal' && (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12">
-  {servicesData.map((service, index) => (
-    <div
-      key={index}
-      className="h-56 bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
-    >
-      <div className="h-44 overflow-hidden flex items-center justify-center bg-gray-100">
-        <img
-          src={service.icon}
-          alt={service.title}
-          className="w-32 h-32 object-cover object-top"
-        />
-      </div>
-      <div className="p-2">
-        <div className="items-center mb-3">
-          <h3 className="text-md font-medium text-gray-800 text-center">{service.title}</h3>
+    {activeInsuranceType === 'personal' && (
+  <div className="px-2 sm:px-4 md:px-8 lg:px-16">
+    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+      {servicesData.map((service, index) => (
+        <div
+          key={index}
+          className="h-56 bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
+        >
+          <div className="h-44 overflow-hidden flex items-center justify-center bg-gray-100">
+            <img
+              src={service.icon}
+              alt={service.title}
+              className="w-32 h-32 object-cover object-top"
+            />
+          </div>
+          <div className="p-2">
+            <div className="items-center mb-3">
+              <h3 className="text-md font-medium text-gray-800 text-center">{service.title}</h3>
+            </div>
+          </div>
         </div>
-        <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center justify-center cursor-pointer whitespace-nowrap">
-          Learn More <i className="fas fa-arrow-right ml-2"></i>
-        </button>
-      </div>
+      ))}
     </div>
-  ))}
-</div>
-
-          )}
+  </div>
+)}
           
           {activeInsuranceType === 'business' && (
 <div className="grid gap-6 grid-cols-[repeat(auto-fit,minmax(7rem,1fr))]">

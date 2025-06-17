@@ -60,7 +60,7 @@ const Footer = () => {
               </li>
                <li className="flex items-center">
                 <i className="fas fa-user mr-3 text-[#F26422]"></i>
-                <span className="text-gray-400 mr-1">Principal Officer Name: Rahul </span>
+                <span className="text-gray-400 mr-1">Principal Officer : Rahul </span>
                 
               </li>
               <li className="flex items-center">

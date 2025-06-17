@@ -148,7 +148,7 @@ const App: React.FC = () => {
             </div>
 
             {/* Advisor */}
-            <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg ">
+            {/* <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg ">
               <div className="flex flex-col lg:flex-row">
                <div className="lg:w-1/4 h-80 lg:h-auto overflow-hidden">
                   <img 
@@ -193,7 +193,7 @@ const App: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
           </section>
 
           {/* CTA Section */}
