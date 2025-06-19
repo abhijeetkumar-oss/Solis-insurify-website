@@ -44,7 +44,7 @@ const Header = () => {
         </div>
 
         {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center space-x-8">
+        <div className="font-sora hidden lg:flex items-center space-x-8">
           <nav>
             <ul className="flex space-x-6">
               {navLinks.map((link, index) => (
@@ -61,7 +61,7 @@ const Header = () => {
                       {link.name}
                     </NavLink>
                   ) : (
-                    <a href={link.path} className="text-gray-800 font-[16px]">
+                    <a href={link.path} className="font-opensans text-gray-800 font-[16px]">
                       {link.name}
                     </a>
                   )}

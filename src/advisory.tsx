@@ -96,39 +96,39 @@ icon: 'fas fa-shield-alt'
 }
 ];
 
-const teamData = [
-  {
-    name: "Rajiv Sharma",
-    role: "Chief Executive Officer",
-    description: "With over 25 years of experience in the insurance industry, Rajiv leads our company with vision and integrity.",
-    image: "https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait",
-  },
-  {
-    name: "Priya Patel",
-    role: "Chief Operations Officer",
-    description: "Priya ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
-    image: Rahul,
-  },
-  {
-    name: "Vikram Mehta",
-    role: "Chief Financial Officer",
-    description: "Vikram oversees our financial strategies, ensuring we deliver value to both clients and stakeholders.",
-    image: Rahul,
-  },
-  {
-    name: "Anita Rao",
-    role: "Chief Marketing Officer",
-    description: "Anita drives brand strategy and growth through creative and data-driven marketing initiatives.",
-    image: Rahul,
-  },
-  {
-    name: "Karan Sethi",
-    role: "Chief Technology Officer",
-    description: "Karan leads our tech strategy, building scalable, secure systems to support innovation.",
-    image: Rahul,
-  },
+// const teamData = [
+//   {
+//     name: "Rajiv Sharma",
+//     role: "Chief Executive Officer",
+//     description: "With over 25 years of experience in the insurance industry, Rajiv leads our company with vision and integrity.",
+//     image: "https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait",
+//   },
+//   {
+//     name: "Priya Patel",
+//     role: "Chief Operations Officer",
+//     description: "Priya ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
+//     image: Rahul,
+//   },
+//   {
+//     name: "Vikram Mehta",
+//     role: "Chief Financial Officer",
+//     description: "Vikram oversees our financial strategies, ensuring we deliver value to both clients and stakeholders.",
+//     image: Rahul,
+//   },
+//   {
+//     name: "Anita Rao",
+//     role: "Chief Marketing Officer",
+//     description: "Anita drives brand strategy and growth through creative and data-driven marketing initiatives.",
+//     image: Rahul,
+//   },
+//   {
+//     name: "Karan Sethi",
+//     role: "Chief Technology Officer",
+//     description: "Karan leads our tech strategy, building scalable, secure systems to support innovation.",
+//     image: Rahul,
+//   },
 
-];
+// ];
   return (
     <div className="min-h-screen bg-white">
       {/* Header */}
@@ -339,7 +339,7 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
         </section>
         
         {/* Meet Our Advisors */}
-        <section className="py-16 bg-white">
+        {/* <section className="py-16 bg-white">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Meet Our Expert Advisors</h2>
@@ -376,21 +376,21 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
       ))}
     </div>
           </div>
-        </section>
+        </section> */}
         
         {/* CTA Section */}
-        <section className="py-16 bg-[#2D3691]">
-          <div className="container mx-auto px-6">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl font-bold text-white mb-6">Ready to Get Expert Insurance Advice?</h2>
-              <p className="text-white/80 text-lg mb-8">Schedule a consultation with our insurance advisors today and take the first step toward securing your future with confidence.</p>
-              <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Schedule a Consultation</button>
-                <button className="bg-white text-[#2D3691] px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More About Our Services</button>
-              </div>
+          <section className="py-16 bg-white">
+        <div className="container mx-auto px-6">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
+            <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
+            <div className="flex flex-col sm:flex-row justify-center gap-4">
+              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
+              <button className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Consult with an Advisor</button>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
       </main>
 
      <Footer/>

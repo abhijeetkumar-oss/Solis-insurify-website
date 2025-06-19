@@ -167,7 +167,12 @@ return (
         <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
           <i className="fas fa-map-marked-alt text-3xl text-[#2D3691]"></i>
         </div>
-        <h3 className="text-xl font-bold text-gray-800 mb-4">National Campaigns</h3>
+       <div className="flex justify-center gap-4 mb-4">
+  <h3 className="text-xl font-bold text-gray-800">National Campaigns</h3>
+  <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
+    Coming Soon
+  </span>
+</div>
         <p className="text-gray-600">Focused initiatives targeting rural and semi-rural India to increase insurance awareness and accessibility.</p>
       </div>
 
@@ -175,7 +180,12 @@ return (
         <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
           <i className="fas fa-users text-3xl text-[#2D3691]"></i>
         </div>
-        <h3 className="text-xl font-bold text-gray-800 mb-4">Interactive Workshops</h3>
+         <div className="flex justify-center gap-4 mb-4">
+  <h3 className="text-xl font-bold text-gray-800">Intaractive Workshop</h3>
+  <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
+    Coming Soon
+  </span>
+</div>
         <p className="text-gray-600">Engaging seminars and workshops conducted in local communities to educate about insurance benefits.</p>
       </div>
 
@@ -183,7 +193,10 @@ return (
         <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
           <i className="fas fa-laptop text-3xl text-[#2D3691]"></i>
         </div>
-        <h3 className="text-xl font-bold text-gray-800 mb-4">Online Resources</h3>
+           <div className="flex justify-center gap-3 mb-4">
+  <h3 className="text-xl font-bold text-gray-800">Online Resources</h3>
+  <i className="fa-solid fa-video text-[#ff0000] mt-2"></i>
+</div>
         <p className="text-gray-600">Digital tools and educational materials that simplify complex insurance terms and conditions.</p>
       </div>
     </div>

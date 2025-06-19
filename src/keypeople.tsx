@@ -74,7 +74,7 @@ const App: React.FC = () => {
                     </p>
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold text-gray-800 mb-3">Key Skills & Expertise:</h3>
+                    <h3 className="text-lg font-bold text-[#2D3691] mb-3">Key Skills & Expertise:</h3>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
                       <li className="flex items-center text-gray-700">
                         <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
@@ -111,7 +111,7 @@ const App: React.FC = () => {
                 <div className="lg:text-left p-8 lg:w-2/3">
                   <div className="border-b border-gray-200 pb-4 mb-6">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Rahul Koul</h2>
-                    <p className="text-xl text-[#F26422] font-medium">CEO</p>
+                    <p className="text-xl text-[#F26422] font-medium">CEO & Principal Officer</p>
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
@@ -123,7 +123,7 @@ const App: React.FC = () => {
                     </p>
                   </div>
                   <div>
-                    <h3 className="text-lg font-bold text-gray-800 mb-3">Key Skills & Expertise:</h3>
+                    <h3 className="text-lg font-bold text-[#2D3691] mb-3">Key Skills & Expertise:</h3>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
                       <li className="flex items-center text-gray-700">
                         <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
@@ -197,15 +197,14 @@ const App: React.FC = () => {
           </section>
 
           {/* CTA Section */}
-           <section className="py-16 bg-[#2D3691] ">
-        <div className=" px-6">
+        <section className="py-16 bg-white">
+        <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-white mb-6">Connect With Our Leadership Team</h2>
-            <p className="text-white/80 text-lg mb-8"> Interested in learning more about how our experienced leadership team can help address your insurance needs? 
-                Reach out to schedule a consultation with one of our experts.</p>
+            <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
+            <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Contact Us</button>
-              <button className="bg-white text-[#2D3691] px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"> Learn About Our Solutions</button>
+              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
+              <button className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Consult with an Advisor</button>
             </div>
           </div>
         </div>
