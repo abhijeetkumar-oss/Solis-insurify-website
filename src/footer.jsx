@@ -89,7 +89,7 @@ const Footer = () => {
                 <span className="text-left">Solis Insurify Insurance Broking Services Pvt Ltd (f/k Invictus Insurance Broking Services Pvt Ltd)</span>
               </li>
               <li className="flex items-start">
-                <i className="fas fa-map-marker-alt mt-1 mr-3 text-[#FFFFFF]"></i>
+                <i className="fa-solid fa-id-card mt-1 mr-3 text-[#FFFFFF]"></i>
                 <span className="text-left ">IRDAI License No. 487,
                   CIN: U66000MH2013PTC249565
                   Composite Broker,
@@ -105,7 +105,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center">
                 <i className="fas fa-envelope mr-3 text-[#FFFFFF]"></i>
-                <span className="">solis@solisinsurify.in</span>
+                <span className="">rahulkoul@solisinsurify.in</span>
               </li>
               <li className="flex items-center">
                 <i className="fas fa-clock mr-3 text-[#FFFFFF]"></i>
@@ -127,11 +127,11 @@ const Footer = () => {
         </div>
         <div>
           <p className="text-white text-md">
-            Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions, limitations, please refer/read policy brochure carefully before concluding sale.
+            Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions, limitations, please refer/read policy brochure carefully before concluding sale's.
           </p>
         </div>
 
-        <div className="border-t border-white pt-12">
+        <div className="border-t border-[#4682B4] pt-12 mt-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="mb-4 md:mb-0">&copy; 2025  Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
             <div className="flex space-x-6">

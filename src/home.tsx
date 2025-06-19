@@ -16,6 +16,14 @@ import Health from './assets/images/health.png';
 import Partner from './component/ourpartner.tsx';
 import Footer from './footer';
 import { Helmet } from 'react-helmet';
+import Banner from './assets/images/bannerone.jpg';
+import Bannertwo from './assets/images/bannertwo.jpg';
+import Bannerthree from './assets/images/bannerthree.jpg';
+import Bannerfour from './assets/images/bannerfour.jpg';
+import Bannerfive from './assets/images/bannerfive.jpg';
+import InsuranceForm from './component/Insuranceform.tsx';
+
+
 // import { useNavigate } from 'react-router-dom';
 
 const NewApp: React.FC = () => {
@@ -89,6 +97,110 @@ const servicesDataa = [
   { icon: Motoicon, title: 'Contractor all risk insurance (CAR)' },
   { icon: Personalicon, title: 'Earthquake,Volcanic Insurance' },
 ];
+const slidesData = [
+  {
+    image: Banner,
+    heading: (
+      <>
+<span>
+  <span className="text-[#e05315]">STATIC ASSETS,</span><br/>
+  <span className="text-[#2D3691]">SMART SAFE.</span>
+</span>
+      </>
+    ),
+    subheading: "Protect your home, business, and valuables from unexpected loss.",
+    paraheading: (
+      <>
+        <span className="text-black">STARTING AT JUST </span>
+        <span className="text-[#2D3691]">₹50K/year*</span>
+      </>
+    ),
+    button1: "GET FREE QUOTE",
+    button2: "LEARN MORE",
+  },
+  {
+    image: Bannertwo,
+    heading: (
+      <>
+<span>
+  <span className="text-[#e05315]">LIFE COVERAGE,</span><br/>
+  <span className="text-[#2D3691]">LIFELONG CONFIDENCE.</span>
+</span>
+      </>
+    ),
+    subheading: "A plan that grows with your needs and safeguards your future.",
+    paraheading: (
+      <>
+        <span className="text-black">STARTING AT JUST </span>
+        <span className="text-[#2D3691]">₹475/month*</span>
+      </>
+    ),
+    button1: "GET FREE QUOTE",
+    button2: "LEARN MORE",
+  },
+    {
+    image: Bannerthree,
+    heading: (
+      <>
+<span>
+  <span className="text-[#e05315]">EVERYDAY PROTECTION,</span><br/>
+  <span className="text-[#2D3691]">EXTRAORDINARY CARE.</span>
+</span>
+      </>
+    ),
+    subheading: "Shield yourself against life’s sudden shocks.",
+    paraheading: (
+      <>
+        <span className="text-black">STARTS AT </span>
+        <span className="text-[#2D3691]">₹999/Year*</span>
+      </>
+    ),
+    button1: "GET FREE QUOTE",
+    button2: "LEARN MORE",
+  },
+    {
+    image: Bannerfour,
+    heading: (
+      <>
+<span>
+  <span className="text-[#e05315]">SMART TRAVEL BEGINS,</span><br/>
+  <span className="text-[#2D3691]">WITH SMARTER INSURANCE.</span>
+</span>
+      </>
+    ),
+    subheading: "Wherever you travel, your safety goes with you.",
+    paraheading: (
+      <>
+        <span className="text-black">PLANS FROM </span>
+        <span className="text-[#2D3691]">₹2499/International Trip*</span>
+      </>
+    ),
+    button1: "GET FREE QUOTE",
+    button2: "LEARN MORE",
+  },
+   {
+    image: Bannerfive,
+    heading: (
+      <>
+<span>
+  <span className="text-[#e05315]">RELIABLE COVER FOR</span><br/>
+  <span className="text-[#2D3691]">LIFE'S UNCERTAINTIES</span>
+</span>
+      </>
+    ),
+    subheading: "Medical emergencies are manageable, financially and emotionally.",
+    paraheading: (
+      <>
+        <span className="text-black">PREMIUMS FROM </span>
+        <span className="text-[#2D3691]">₹399/month*</span>
+      </>
+    ),
+    button1: "GET FREE QUOTE",
+    button2: "LEARN MORE",
+  },
+];
+
+
   return (
     <div className="min-h-screen bg-white">
       {/* Header */}
@@ -96,29 +208,46 @@ const servicesDataa = [
      <Helmet>
              <title>Insurance - solis</title>
            </Helmet>
-  <Swiper
-        modules={[Autoplay, Pagination]}
-        autoplay={{ delay: 5000, disableOnInteraction: false }}
-        loop={true}
-        pagination={{ clickable: true }}
-        className="relative"
+<Swiper
+  modules={[Autoplay, Pagination]}
+  autoplay={{ delay: 5000, disableOnInteraction: false }}
+  loop={true}
+  pagination={{ clickable: true }}
+  className="relative"
+>
+  {slidesData.map((slide, i) => (
+    <SwiperSlide key={i}>
+      <section
+        className="relative min-h-[70vh] md:h-screen flex items-center"
+        style={{
+          backgroundImage: `url('${slide.image}')`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
       >
-        {['/bannertwo.jpg', '/bannerthree.jpg', '/banner.jpg'].map((img, i) => (
-          <SwiperSlide key={i}>
-            <section
-              className="relative pt-20 bg-gradient-to-r from-[#2D3691]/10 to-transparent overflow-hidden h-screen"
-              style={{
-                backgroundImage: `url('${img}')`,
-                backgroundSize: 'cover',
-                backgroundPosition: 'center',
-               
-              }}
-            >
-              {/* Add any content here */}
-            </section>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-black/10"></div>
+
+        {/* Content */}
+        <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:max-w-3xl text-left">
+          <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4">
+            {slide.heading}
+          </h1>
+          <p className="text-sm sm:text-base md:text-lg lg:text-xl mb-4">{slide.subheading}</p>
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6">{slide.paraheading}</p>
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap">
+            <button className="bg-[#F26422] text-white px-4 sm:px-6 py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition">
+              {slide.button1}
+            </button>
+            <button className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold">
+              {slide.button2}
+            </button>
+          </div>
+        </div>
+      </section>
+    </SwiperSlide>
+  ))}
+</Swiper>
 
       
 
@@ -150,87 +279,7 @@ const servicesDataa = [
       </section>
 
       {/* Quick Plan Finder */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Find Your Perfect Insurance Plan</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">Answer a few simple questions to discover the insurance coverage that best fits your needs and budget.</p>
-          </div>
-          
-          <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-lg p-8 border border-gray-100">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-              <div>
-                <label className=" text-start block text-gray-700 font-medium mb-2">Insurance Type</label>
-                <div className="relative">
-                  <button 
-                    onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                    className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center"
-                  >
-                    <span>Select Insurance Type</span>
-                    <i className={`fas fa-chevron-${isDropdownOpen ? 'up' : 'down'} text-gray-500`}></i>
-                  </button>
-                  
-                  {isDropdownOpen && (
-                    <div className="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg">
-                      <ul>
-                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Health Insurance</li>
-                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Life Insurance</li>
-                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Auto Insurance</li>
-                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Home Insurance</li>
-                        <li className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Business Insurance</li>
-                         <li className="text-left text-left px-4 py-2 hover:bg-gray-100 cursor-pointer">Other Insurance</li>
-                      </ul>
-                    </div>
-                  )}
-                </div>
-              </div>
-              
-    
-                  <div>
-                <label className="text-start block text-gray-700 font-medium mb-2">Name</label>
-                <input 
-                  type="text" 
-                  placeholder="Enter name" 
-                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-                />
-              </div> 
-<div>
-  <label className="text-start block text-gray-700 font-medium mb-2">Date of Birth</label>
-  <div className="relative">
-    <input
-      type="date"
-      value={dob}
-      onChange={handleDobChange}
-      className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-    />
-  </div>
-</div>         <div>
-                <label className=" text-start block text-gray-700 font-medium mb-2">Phone Number</label>
-                <input 
-                  type="text" 
-                  placeholder="Enter Phone Number" 
-                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-                />
-              </div>
-              
-                <div>
-                <label className=" text-start block text-gray-700 font-medium mb-2">Email id</label>
-                <input 
-                  type="text" 
-                  placeholder="Enter Phone Number" 
-                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-                />
-              </div>
-            </div>
-            
-            <div className="text-center">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">
-                Find Plans <i className="fas fa-arrow-right ml-2"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+  <InsuranceForm/>
 
       {/* Insurance Products */}
       <section className="py-16 bg-gray-50">

@@ -60,6 +60,18 @@ const ContactSection: React.FC = () => {
                   </a>
                 ))}
               </div>
+               <div className="mt-12 rounded-lg overflow-hidden h-64">
+  <iframe
+  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3507.947598057497!2d77.0706411!3d28.450996!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xad043ba096cb40ed%3A0x6115e51659e47a1e!2sSolis%20Technology!5e0!3m2!1sen!2sin!4v1750338092794!5m2!1sen!2sin"
+  width="600"
+  height="450"
+  style={{ border: 0 }}
+  allowFullScreen
+  loading="lazy"
+  referrerPolicy="no-referrer-when-downgrade"
+  title="Google Map"
+/>
+  </div>
             </div>
 
             {/* Contact Form */}
