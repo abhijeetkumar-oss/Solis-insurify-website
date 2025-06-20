@@ -2,13 +2,18 @@ import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 
 import './App.css';
-import AboutUs from './AboutUs.tsx';
-import NewApp from './home.tsx';
-import Products from './products.tsx';
-import Insurance from './insuranceliteracy.tsx';
-import Advisory from './advisory.tsx';
-import Contact from './contact.tsx';
-import KeyPeople from './keypeople.tsx';
+import Layout from "./component/layout.tsx";
+import AboutUs from './pages/AboutUs.tsx';
+import NewApp from './pages/home.tsx';
+import Products from './pages/products.tsx';
+import Insurance from './pages/insuranceliteracy.tsx';
+import Advisory from './pages/advisory.tsx';
+import Contact from './pages/contact.tsx';
+import KeyPeople from './pages/keypeople.tsx';
+import Grievance from './pages/Grievance.tsx';
+import Homeinsurance from './pages/Homeinsurance.tsx';
+// ...
+
 
 // ScrollToTop component
 function ScrollToTop() {
@@ -26,13 +31,17 @@ function App() {
       <div className="App">
         {/* Route Configuration */}
         <Routes>
+           <Route element={<Layout />}>
           <Route path="/" element={<NewApp />} />
-          <Route path="/about" element={<AboutUs />} />
+          <Route path="/about-us" element={<AboutUs />} />
           <Route path="/products" element={<Products />} />
           <Route path="/insuranceliteracy" element={<Insurance />} />
           <Route path="/advisory" element={<Advisory />} />
           <Route path="/keypeople" element={<KeyPeople />} />
-          <Route path="/contactus" element={<Contact />} />
+          <Route path="/contact-us" element={<Contact />} />
+          <Route path="/grievance" element={<Grievance />} />
+          <Route path="/homeinsurance" element={<Homeinsurance />} />
+           </Route>
         </Routes>
       </div>
     </Router>

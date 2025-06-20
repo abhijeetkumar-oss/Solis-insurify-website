@@ -1,10 +1,11 @@
 import React from 'react';
-import CERimg from './assets/images/certificate.png';
-import Fooimg from './assets/images/footer.jpg';
+import { Link } from 'react-router-dom';
+import CERimg from '../assets/images/certificate.png';
+import Fooimg from '../assets/images/footer.jpg';
 
 const Footer = () => {
   return (
-    <footer className="bg-blue-800 text-white pt-16 pb-8">
+    <footer className="bg-[#2e3690] text-white pt-16 pb-8">
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
           <div>
@@ -34,7 +35,11 @@ const Footer = () => {
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Health Insurance</a></li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Life Insurance</a></li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Auto Insurance</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Home Insurance</a></li>
+              <li>
+              <Link to="/homeinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+Home Insurance
+  </Link>
+  </li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Business Insurance</a></li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Travel Insurance</a></li>
             </ul>
@@ -43,12 +48,37 @@ const Footer = () => {
           <div className="text-left">
             <h4 className="text-lg font-bold mb-6">Quick Links</h4>
             <ul className="space-y-3">
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">About Us</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Contact Us</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Insurance Literacy</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Advisory Services</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Key People</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Grievance Policy</a></li>
+              <li>
+              <Link to="/about-us" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    About Us
+  </Link>
+  </li>
+  
+             <li>
+             <Link to="/products" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+Product & Service
+  </Link>
+  </li>
+  <li>
+             <Link to="/insuranceliteracy" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Insurance Literacy
+  </Link>
+  </li>
+  <li>
+             <Link to="/advisory" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Advisory
+  </Link>
+  </li>
+             <li>
+             <Link to="/keypeople" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+   Key People
+  </Link>
+  </li>
+  <li>
+  <Link to="/grievance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Grievance Policy
+  </Link>
+</li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">FAQs</a></li>
             </ul>
           </div>

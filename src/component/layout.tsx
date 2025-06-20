@@ -1,21 +1,18 @@
-// // components/Layout.tsx
-// import React from 'react';
-// import Header from './header';
-// import Footer from './footer';
+import React from "react";
+import { Outlet } from "react-router-dom";
+import Header from "../component/header";
+import Footer from "../component/footer";
 
-// type LayoutProps = {
-//   children: React.ReactNode;
-// };
+const Layout = () => {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Header />
+      <main className="flex-grow">
+        <Outlet />
+      </main>
+      <Footer />
+    </div>
+  );
+};
 
-// const Layout = ({ children }: LayoutProps) => {
-//   return (
-//     <>
-//       <Header />
-//       <main className="pt-20 min-h-screen">{children}</main>
-//       <Footer />
-//     </>
-//   );
-// };
-// comment
-
-// export default Layout;
+export default Layout;

@@ -1,9 +1,7 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
 import React, { useState } from 'react';
-import Header from './header';
-import Footer from './footer';
-import ServiceImg from './assets/images/services.jpg';
+import ServiceImg from '../assets/images/services.jpg'; // Adjust the path as necessary
 import { Helmet } from 'react-helmet';
 
 const App: React.FC = () => {
@@ -11,8 +9,6 @@ const App: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Header */}
-    <Header/>
 <Helmet>
         <title>Product-Services - solis</title>
       </Helmet>
@@ -587,7 +583,6 @@ const App: React.FC = () => {
         </div>
       </section>
       <div>
-<Footer/>
 </div>
     </div>
   );

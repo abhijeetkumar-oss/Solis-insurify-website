@@ -41,7 +41,7 @@ const PartnersSection = () => (
       >
         {marqueePartners.map((logo, idx) => (
           <SwiperSlide key={idx}>
-            <div className="w-2/3 mx-auto border rounded-lg p-2 flex justify-center items-center bg-white hover:shadow-md transition">
+            <div className="w-2/3 mx-auto border rounded-lg p-2 flex justify-center items-center shadow-md ">
               <img
                 src={logo}
                 alt={`Partner ${idx + 1}`}

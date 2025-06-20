@@ -1,8 +1,6 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 import React, { useState } from 'react';
-import Footer from './footer';
-import Header from './header';
-import LitImg from './assets/images/literacy.jpg';
+import LitImg from '../assets/images/literacy.jpg';
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
 const [activeTab, setActiveTab] = useState('workshops');
@@ -123,17 +121,16 @@ setCurrentMonth(currentMonth + 1);
 return (
 <div className="min-h-screen bg-white">
 {/* Header */}
-<Header/>
 <Helmet>
         <title>Insurance-Literacy - solis</title>
       </Helmet>
 {/* Hero Section */}
-<section
-  className="relative overflow-hidden w-full mt-[80px]"
-  
->
-  <img src={LitImg} alt="Insurance Literacy" className="w-full h-[110px] sm:h-auto object-cover " />
-</section>
+  <section className="relative pt-20 overflow-hidden" style={{
+              backgroundImage: `url(${LitImg})`,
+             backgroundSize: 'cover',
+             backgroundPosition: 'bottom',
+             height: '400px'
+           }}></section>
 
 {/* Key Initiatives */}
 {/* Insurance Literacy Programs Section */}
@@ -575,8 +572,6 @@ Download PDF <i className="fas fa-download ml-2"></i>
 </div>
 </div>
 </section>
-<Footer/>
-
 </div>
 );
 };

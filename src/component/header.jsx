@@ -22,24 +22,25 @@ const Header = () => {
 
       const navLinks = [
   { name: "Home", path: "/" },
-  { name: "About Us", path: "/about" },
+  { name: "About Us", path: "/about-us" },
   { name: "Products & Services", path: "/products" },
   { name: "Insurance Literacy", path: "/insuranceliteracy" },
   { name: "Advisory Services", path: "/advisory" },
   { name: "Key People", path: "/keypeople" },
-  { name: "Contact Us", path: "/contactus" },
+  { name: "Contact Us", path: "/contact-us" },
 ];
   return (
   <header
-      className={`fixed top-0 left-0 right-0 bg-white shadow-md z-50 transition-opacity duration-300 ${
-        isScrolled ? "opacity-100" : "opacity-85"
-      }`}
-    >
+     className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
       <div className="container mx-auto px-6 flex justify-between items-center h-20">
         {/* Logo */}
         <div className="flex items-center">
           <Link to="/">
-          <img src="insurify.png" alt="SolisInsurify Logo" className="w-32" />
+        <img
+  src="insurify.png"
+  alt="SolisInsurify Logo"
+  className="w-24 sm:w-24 md:w-28 lg:w-32"
+/>
           </Link>
         </div>
 
@@ -87,14 +88,14 @@ const Header = () => {
 
       {/* Mobile Nav */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-white shadow-lg ">
+        <div className="lg:hidden bg-white shadow-lg">
           <nav className="container mx-auto px-6 py-4">
             <ul className="space-y-4">
               <li>
                 <Link to="/" className="text-gray-800 hover:text-[#F26422] font-[16px]">Home</Link>
               </li>
               <li>
-                <Link to="/about" className="text-gray-800 hover:text-[#F26422] font-[16px]">About Us</Link>
+                <Link to="/about-us" className="text-gray-800 hover:text-[#F26422] font-[16px]">About Us</Link>
               </li>
               <li>
                 <Link to="/products" className="text-gray-800 hover:text-[#F26422] font-[16px]">Products & Services</Link>
@@ -109,7 +110,7 @@ const Header = () => {
                 <Link to ="/keypeople" className="block text-gray-800 hover:text-[#F26422] ">Key People</Link>
               </li>
               <li>
-                <Link to="/contactus" className="block text-gray-800 hover:text-[#F26422] ">Contact Us</Link>
+                <Link to="/contact-us" className="block text-gray-800 hover:text-[#F26422] ">Contact Us</Link>
               </li>
               <li>
                 <button className="w-full bg-[#F26422] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300">

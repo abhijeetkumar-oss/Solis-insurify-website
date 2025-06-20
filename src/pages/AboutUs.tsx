@@ -1,9 +1,7 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 import React, { useState, useEffect } from 'react';
-import Header from './header';
-import Footer from './footer';
 import { Helmet } from 'react-helmet';
-import Rahul from './assets/images/rahul.jpg';
+import Rahul from '../assets/images/rahul.jpg'; // Assuming you have an image named rahul.jpg in the assets/images folder
 
 
 interface AnimatedCounterProps {
@@ -79,7 +77,7 @@ const teamData = [
 
 return (
 <div className="min-h-screen bg-white">
-  <Header/>
+
   <Helmet>
           <title>About-us - solis</title>
         </Helmet>
@@ -489,7 +487,6 @@ We work toward social good, focusing on underserved communities and insurance ed
         </div>
       </section>
 <div>
-<Footer/>
 </div>
 </div>
 

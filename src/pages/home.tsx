@@ -3,25 +3,25 @@
 import React, { useState } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination, Autoplay } from 'swiper/modules';
+import { Link } from "react-router-dom";
 import 'swiper/css';
 import 'swiper/css/pagination';
-import Header from './header';
-import Lifeicon from './assets/images/life.png';
-import Groupicon from './assets/images/group.png';
-import Personalicon from './assets/images/personal.png';
-import Motoicon from './assets/images/moto.png';
-import Nonicon from './assets/images/nonmoter.png';
-import PosImage from './assets/images/posimg.png';
-import Health from './assets/images/health.png';
-import Partner from './component/ourpartner.tsx';
-import Footer from './footer';
+
+import Lifeicon from '../assets/images/life.png';
+import Groupicon from '../assets/images/group.png';
+import Personalicon from '../assets/images/personal.png';
+import Motoicon from '../assets/images/moto.png';
+import Nonicon from '../assets/images/nonmoter.png';
+import PosImage from '../assets/images/posimg.png';
+import Health from '../assets/images/health.png';
+import Partner from '../component/ourpartner.tsx';
 import { Helmet } from 'react-helmet';
-import Banner from './assets/images/bannerone.jpg';
-import Bannertwo from './assets/images/bannertwo.jpg';
-import Bannerthree from './assets/images/bannerthree.jpg';
-import Bannerfour from './assets/images/bannerfour.jpg';
-import Bannerfive from './assets/images/bannerfive.jpg';
-import InsuranceForm from './component/Insuranceform.tsx';
+import Banner from '../assets/images/bannerone.jpg';
+import Bannertwo from '../assets/images/bannertwo.jpg';
+import Bannerthree from '../assets/images/bannerthree.jpg';
+import Bannerfour from '../assets/images/bannerfour.jpg';
+import Bannerfive from '../assets/images/bannerfive.jpg';
+import InsuranceForm from '../component/Insuranceform.tsx';
 
 
 // import { useNavigate } from 'react-router-dom';
@@ -116,7 +116,7 @@ const slidesData = [
       </>
     ),
     button1: "GET FREE QUOTE",
-    button2: "LEARN MORE",
+    button2: "CONTACT US",
   },
   {
     image: Bannertwo,
@@ -136,7 +136,7 @@ const slidesData = [
       </>
     ),
     button1: "GET FREE QUOTE",
-    button2: "LEARN MORE",
+    button2: "CONTACT US",
   },
     {
     image: Bannerthree,
@@ -156,7 +156,7 @@ const slidesData = [
       </>
     ),
     button1: "GET FREE QUOTE",
-    button2: "LEARN MORE",
+    button2: "CONTACT US",
   },
     {
     image: Bannerfour,
@@ -176,7 +176,7 @@ const slidesData = [
       </>
     ),
     button1: "GET FREE QUOTE",
-    button2: "LEARN MORE",
+    button2: "CONTACT US",
   },
    {
     image: Bannerfive,
@@ -196,15 +196,14 @@ const slidesData = [
       </>
     ),
     button1: "GET FREE QUOTE",
-    button2: "LEARN MORE",
+    button2: "CONTACT US",
   },
 ];
 
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Header */}
-     <Header/>
+     
      <Helmet>
              <title>Insurance - solis</title>
            </Helmet>
@@ -218,7 +217,7 @@ const slidesData = [
   {slidesData.map((slide, i) => (
     <SwiperSlide key={i}>
       <section
-        className="relative min-h-[70vh] md:h-screen flex items-center"
+        className="relative  md:h-screen flex items-center mt-20 lg:mt-0 md:mt-0"
         style={{
           backgroundImage: `url('${slide.image}')`,
           backgroundSize: "cover",
@@ -226,23 +225,32 @@ const slidesData = [
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-black/10"></div>
+       
 
         {/* Content */}
         <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:max-w-3xl text-left">
           <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4">
             {slide.heading}
           </h1>
-          <p className="text-sm sm:text-base md:text-lg lg:text-xl mb-4">{slide.subheading}</p>
+          <p className="border-b border-black inline-block mt-4 text-sm sm:text-base md:text-lg lg:text-xl mb-4">{slide.subheading}</p>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6">{slide.paraheading}</p>
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap">
-            <button className="bg-[#F26422] text-white px-4 sm:px-6 py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition">
-              {slide.button1}
-            </button>
-            <button className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold">
-              {slide.button2}
-            </button>
-          </div>
+<div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap">
+  <button className="bg-[#F26422] text-white px-4 sm:px-6 py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition">
+    {slide.button1}
+  </button>
+  {slide.button2 === "CONTACT US" ? (
+    <Link
+      to="/contact-us"
+      className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold flex items-center justify-center"
+    >
+      {slide.button2}
+    </Link>
+  ) : (
+    <button className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold">
+      {slide.button2}
+    </button>
+  )}
+</div>
         </div>
       </section>
     </SwiperSlide>
@@ -257,7 +265,7 @@ const slidesData = [
       {/* Trust Badges */}
       <section className="bg-gray-50 py-8 border-t border-b border-gray-200">
         <div className="container mx-auto px-6">
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+          <div className="flex flex-wrap items-center gap-8 md:gap-16 justify-start md:justify-center">
             <div className="flex items-center text-gray-600">
               <i className="fas fa-shield-alt text-3xl text-[#2D3691] mr-3"></i>
               <span className="font-medium">Trusted by 5000+ Clients</span>
@@ -355,7 +363,7 @@ const slidesData = [
 )}
           
           {activeInsuranceType === 'business' && (
-<div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-10 gap-6">
+<div className="container px-4 sm:px-6 md:px-8 lg:px-16 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-4 sm:gap-6 md:gap-8 lg:gap-10 xl:gap-12">
   {servicesDataa.map((service, index) => (
     <div
       key={index}
@@ -610,9 +618,6 @@ const slidesData = [
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-     <Footer />
     </div>
   );
 };

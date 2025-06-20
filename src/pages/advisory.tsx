@@ -1,10 +1,9 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
 import React from 'react';
-import Header from './header';
-import Footer from './footer';
-import AdImg from './assets/images/advisory.jpg';
-import Rahul from './assets/images/rahul.jpg';
+import Header from '../component/header';
+import Footer from '../component/footer';
+import AdImg from '../assets/images/advisory.jpg';
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
 const services = [
