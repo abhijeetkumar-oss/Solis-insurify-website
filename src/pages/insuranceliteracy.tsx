@@ -1,6 +1,15 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 import React, { useState } from 'react';
 import LitImg from '../assets/images/literacy.jpg';
+import Play from '../assets/images/play.gif';
+import shareIcon from '../assets/images/share.png';
+import viewIcon from '../assets/images/pdf.png';
+import PlayIcon from '../assets/images/play.png';
+import DatePicker from "react-datepicker";
+import "react-datepicker/dist/react-datepicker.css";
+
+
+import { CalendarDays } from "lucide-react";
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
 const [activeTab, setActiveTab] = useState('workshops');
@@ -70,6 +79,11 @@ type: 'virtual',
 description: 'Step-by-step guidance on navigating the insurance claims process efficiently.'
 }
 ];
+ const files = [
+    { title: "Term Insurance Guide" },
+    { title: "Health Insurance Update" },
+  ];
+   const [selectedDate, setSelectedDate] = useState(new Date());
 const filteredWorkshops = workshops.filter(workshop => {
 const typeMatch = selectedFilters.type === 'all' || workshop.type === selectedFilters.type;
 const locationMatch = selectedFilters.location === 'all' || workshop.location === selectedFilters.location;
@@ -165,7 +179,7 @@ return (
           <i className="fas fa-map-marked-alt text-3xl text-[#2D3691]"></i>
         </div>
        <div className="flex justify-center gap-4 mb-4">
-  <h3 className="text-xl font-bold text-gray-800">National Campaigns</h3>
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">National Campaigns</h3>
   <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
     Coming Soon
   </span>
@@ -178,7 +192,7 @@ return (
           <i className="fas fa-users text-3xl text-[#2D3691]"></i>
         </div>
          <div className="flex justify-center gap-4 mb-4">
-  <h3 className="text-xl font-bold text-gray-800">Intaractive Workshop</h3>
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Intaractive Workshop</h3>
   <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
     Coming Soon
   </span>
@@ -191,8 +205,12 @@ return (
           <i className="fas fa-laptop text-3xl text-[#2D3691]"></i>
         </div>
            <div className="flex justify-center gap-3 mb-4">
-  <h3 className="text-xl font-bold text-gray-800">Online Resources</h3>
-  <i className="fa-solid fa-video text-[#ff0000] mt-2"></i>
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Online Resources</h3>
+  <img
+  src={Play} // Replace with your preferred GIF URL
+  alt="Video Icon"
+  className="w-8 h-8 mt-0 inline-block"
+/>
 </div>
         <p className="text-gray-600">Digital tools and educational materials that simplify complex insurance terms and conditions.</p>
       </div>
@@ -366,6 +384,13 @@ className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab =
 >
 Downloadable Guides
 </button>
+
+<button
+onClick={() => setActiveTab('learn')}
+className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === 'learn' ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
+>
+Learn
+</button>
 <button
 onClick={() => setActiveTab('faq')}
 className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === 'faq' ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
@@ -376,7 +401,7 @@ FAQ
 </div>
 <div className="p-6">
 <div className="mb-6">
-<div className="relative">
+{/* <div className="relative">
 <input
 type="text"
 placeholder="Search resources..."
@@ -385,7 +410,7 @@ className="w-full bg-gray-50 border border-gray-300 rounded-lg pl-10 pr-4 py-3 f
 <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
 <i className="fas fa-search text-gray-400"></i>
 </div>
-</div>
+</div> */}
 </div>
 {activeTab === 'workshops' && (
 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -543,6 +568,44 @@ Download PDF <i className="fas fa-download ml-2"></i>
 </button>
 </div>
 </div>
+)}
+
+{activeTab === 'learn' && (
+ <div className="px-4 py-4 sm:px-6 md:px-10 lg:px-20 bg-white rounded-lg max-w-full">
+      <h2 className="text-base sm:text-lg font-semibold mb-4">Latest Updates</h2>
+
+      <div className="border rounded-md p-4 bg-gray-50">
+        {/* Header Row */}
+        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4">
+          <p className="text-sm font-semibold">New Product PDFs</p>
+          <div className="flex items-center gap-2 text-sm border px-3 py-1 rounded-md cursor-pointer">
+            <CalendarDays size={16} />
+            <DatePicker
+              selected={selectedDate}
+              onChange={(date: Date) => setSelectedDate(date)}
+              dateFormat="MMMM yyyy"
+              showMonthYearPicker
+              className="outline-none bg-transparent cursor-pointer text-sm"
+            />
+          </div>
+        </div>
+
+        {/* List of Files */}
+        {files.map((file, index) => (
+          <div
+            key={index}
+            className="flex flex-col sm:flex-row justify-between items-start sm:items-center bg-white hover:bg-gray-100 p-3 border-t first:border-t-0"
+          >
+            <span className="mb-2 sm:mb-0">{file.title}</span>
+            <div className="flex gap-4 text-red-600">
+              <img src={shareIcon} alt="Share" className="w-5 h-5 cursor-pointer" />
+      <img src={viewIcon} alt="View" className="w-5 h-5 cursor-pointer" />
+      <img src={PlayIcon} alt="Delete" className="w-5 h-5 cursor-pointer" />
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
 )}
 {activeTab === 'faq' && (
 <div className="space-y-4">

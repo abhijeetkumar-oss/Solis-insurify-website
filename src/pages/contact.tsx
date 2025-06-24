@@ -58,7 +58,8 @@ const ContactSection: React.FC = () => {
                 <div className="flex items-center">
                   <i className="fas fa-phone-alt text-[#F26422] mr-4"></i>
                   <div>
-                    <h4 className="font-medium text-gray-800 text-left">Phone</h4>
+                    <h4 className="font-medium text-gray-800 text-left">Phone Number
+                    </h4>
                     <p className="text-gray-600">+919988890470</p>
                   </div>
                 </div>
@@ -136,7 +137,7 @@ const ContactSection: React.FC = () => {
                   </div>
 
                   <div className="mb-4">
-                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Phone</label>
+                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Phone Number</label>
                     <input
                       name="phone"
                       type="tel"

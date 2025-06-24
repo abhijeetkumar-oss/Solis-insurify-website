@@ -5,6 +5,7 @@
 
 /* SwiperStyles.css */
  .swiper-pagination-bullet {
+    position: relative !important;
     width: 12px !important;
     height: 12px!important;
     background-color: rgba(0, 0, 0, 0.3);
@@ -14,5 +15,12 @@
 
   .swiper-pagination-bullet-active {
     background-color: #F26422 !important;
-    border: 1px solid #fff !important;
+    border: 1px solid #fff !important; 
   }
+ @media (max-width: 768px) {
+  .swiper-pagination {
+    position: relative !important;
+    margin-top: 20px;
+  }
+}
+

@@ -1,9 +1,8 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
 import React from 'react';
-import Header from '../component/header';
-import Footer from '../component/footer';
 import AdImg from '../assets/images/advisory.jpg';
+import { Link } from "react-router-dom";
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
 const services = [
@@ -77,19 +76,19 @@ const services = [
  const ducationalResources = [
 {
 id: 1,
-title:'Personal Insurance Consulting',
+title:'Personal Insurance ',
 description: 'Tailored advice for individuals and families, helping you select the best coverage.',
 icon: 'fas fa-building '
 },
 {
 id: 2,
-title: 'Corporate Insurance Consulting',
+title: 'Corporate Insurance ',
 description: 'Comprehensive solutions for businesses, ensuring all your employees and assets are protected..',
 icon: 'fas fa-shield-alt'
 },
 {
 id: 3,
-title: 'Risk Management Services',
+title: 'Risk Management ',
 description: 'Identifying potential risks and providing strategies to mitigate them.',
 icon: 'fas fa-shield-alt'
 }
@@ -130,8 +129,7 @@ icon: 'fas fa-shield-alt'
 // ];
   return (
     <div className="min-h-screen bg-white">
-      {/* Header */}
-    <Header/>
+
     <Helmet>
             <title>Advisory - solis</title>
           </Helmet>
@@ -173,7 +171,7 @@ icon: 'fas fa-shield-alt'
             <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mr-4 ">
               <i className={`fas ${resource.icon} text-[#2D3691] text-2xl`}></i>
             </div>
-            <h3 className="text-xl font-bold text-gray-800">{resource.title}</h3>
+            <h3 className="text-start text-lg font-bold text-gray-800">{resource.title}</h3>
           </div>
 <p className="text-left text-gray-600 mb-4">{resource.description}</p>
 <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
@@ -234,7 +232,7 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
                     <div className="w-10 h-10 bg-[#2D3691] rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <span className="text-white font-bold">2</span>
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-800">Risk Analysis & Development</h3>
+                    <h3 className="text-2xl font-bold text-gray-800 text-start">Risk Analysis Development</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-4">Our experts conduct a thorough analysis of your risk profile and develop a comprehensive strategy to address your insurance needs.</p>
                   <ul className="space-y-2">
@@ -276,17 +274,17 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
                     </div>
                     <h3 className="text-2xl font-bold text-gray-800"> Solutions & Implementation</h3>
                   </div>
-                  <p className="text-gray-600 mb-4">We present tailored insurance solutions and guide you through the implementation process, ensuring a seamless transition to your new coverage.</p>
+                  <p className="text-justify text-gray-600 mb-4">We present tailored insurance solutions and guide you through the implementation process, ensuring a seamless transition to your new coverage.</p>
                   <ul className="space-y-2">
                     <li className="flex items-start">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
                       <span className="text-gray-600">Presentation of customized insurance options</span>
                     </li>
-                    <li className="flex items-start">
+                    <li className="flex items-start text-left">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
                       <span className="text-gray-600">Clear explanation of coverage details and benefits</span>
                     </li>
-                    <li className="flex items-start">
+                    <li className="flex items-start text-left">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
                       <span className="text-gray-600">Assistance with application and implementation</span>
                     </li>
@@ -378,21 +376,24 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
         </section> */}
         
         {/* CTA Section */}
-          <section className="py-16 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
-            <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-              <button className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Consult with an Advisor</button>
+   <section className="py-16 bg-white">
+          <div className="container mx-auto px-6">
+            <div className="max-w-4xl mx-auto text-center">
+              <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
+              <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
+              <div className="flex flex-col sm:flex-row justify-center gap-4">
+                <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
+              <Link
+    to="/contact-us"
+    className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
+  >
+    Consult with an Advisor
+  </Link>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
       </main>
-
-     <Footer/>
     </div>
   );
 };

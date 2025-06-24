@@ -11,8 +11,8 @@ const App: React.FC = () => {
          <div className="container mx-auto px-4 py-12 max-w-6xl">
         {/* Title Section */}
         <div className="mb-10 text-center">
-          <h1 className="text-3xl font-bold  mb-2 text-[#2D3691]">Customer Grievance Redressal Policy</h1>
-          <div className="w-20 h-1 bg-[#F26422]  mx-auto mb-6"></div>
+          <h1 className="text-3xl font-bold  mb-5 text-[#2D3691]">Customer Grievance Redressal Policy</h1>
+          {/* <div className="w-20 h-1 bg-[#F26422]  mx-auto mb-6"></div> */}
           <p className="text-gray-600 max-w-7xl mx-auto">
             With Solis Insurify IMF Pvt. Ltd, we believe that transparent, efficient, and customer-oriented service is the key to a successful insurance experience. Our services, policies, and processes are designed to meet your needs, and we take complaints seriously and try to resolve them quickly.
           </p>
@@ -67,7 +67,7 @@ const App: React.FC = () => {
         </div>
 
         {/* How to Register a Grievance Section */}
-        <div className="mb-8">
+        <div className="mt-12">
           <h2 className="text-3xl font-bold text-[#2D3691]  mb-6 text-center">How to Register a Grievance</h2>
           <p className="text-gray-600 mb-8 text-center">You can raise your concern through any of the following channels:</p>
           
@@ -125,12 +125,12 @@ const App: React.FC = () => {
         </div>
 
         {/* Our Redressal Process Section */}
-        <div className="mb-12">
+        <div className="mt-12">
           <h2 className="text-3xl font-bold text-[#2D3691] mb-8 text-center">Our Redressal Process</h2>
           
           <div className="relative">
             {/* Timeline Line */}
-            <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-[#2D3691]  transform -translate-x-1/2"></div>
+            <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-[#F26422]  transform -translate-x-1/2"></div>
             
             {/* Step 1 */}
             <div className="flex flex-col md:flex-row items-center mb-12">
@@ -138,7 +138,7 @@ const App: React.FC = () => {
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">Acknowledgement</h3>
                 <p className="text-gray-600">We will acknowledge your complaint within 2 working days of receipt.</p>
               </div>
-              <div className="w-12 h-12 bg-[#2D3691]  rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">1</div>
+              <div className="w-12 h-12 bg-[#F26422]  rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">1</div>
               <div className="md:w-1/2 md:pl-12 md:text-left">
                 <div className="bg-white rounded-lg shadow-md p-6">
                   <i className="fas fa-envelope-open text-[#2D3691] text-2xl mb-4"></i>
@@ -155,7 +155,7 @@ const App: React.FC = () => {
                   <p className="text-gray-600">Our team will thoroughly investigate your concern and work towards finding the best resolution.</p>
                 </div>
               </div>
-              <div className="w-12 h-12 bg-[#4682B4] rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0 order-2 md:order-2">2</div>
+              <div className="w-12 h-12 bg-[#F26422]  rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0 order-2 md:order-2">2</div>
               <div className="md:w-1/2 md:pl-12 md:text-left order-3 md:order-3">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">Investigation & Resolution</h3>
                 <p className="text-gray-600">Your complaint will be reviewed and investigated thoroughly. We aim to resolve all complaints within 15 working days.</p>
@@ -168,7 +168,7 @@ const App: React.FC = () => {
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">Escalation (If Unsatisfied)</h3>
                 <p className="text-gray-600">If you're not satisfied with the initial resolution, you may escalate the matter to our Grievance Redressal Officer.</p>
               </div>
-              <div className="w-12 h-12 bg-[#4682B4] rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">3</div>
+              <div className="w-12 h-12 bg-[#F26422]  rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">3</div>
               <div className="md:w-1/2 md:pl-12 md:text-left">
                 <div className="bg-white rounded-lg shadow-md p-6">
                   <i className="fas fa-level-up-alt text-[#2D3691] text-2xl mb-4"></i>
@@ -180,7 +180,7 @@ const App: React.FC = () => {
         </div>
 
         {/* Escalation Details Section */}
-        <div className="bg-[#2D3691]  text-white rounded-lg shadow-lg p-8 mb-12">
+        <div className="bg-[#2D3691]  text-white rounded-lg shadow-lg p-8 mt-12">
              <h2 className="text-2xl font-bold mb-4 ">Grievance Redressal Officer</h2>
           <div className="flex flex-col md:flex-row items-center">
             <div className="md:w-1/2 mb-6 md:mb-0 text-left">
@@ -188,7 +188,7 @@ const App: React.FC = () => {
               <p className="mb-6">If you're not satisfied with our initial response, please contact our dedicated Grievance Redressal Officer who will personally review your case.</p>
               <div className="flex items-center mb-4">
                 <i className="fas fa-envelope mr-3 text-xl"></i>
-                <a href="mailto:grievanceofficer@solisinsurify.com" className="hover:underline">grievanceofficer@solisinsurify.com</a>
+                <a href="mailto:grievanceofficer@solisinsurify.com" className="hover:underline">grievance@solisinsurify.com</a>
               </div>
               <div className="flex items-center">
                 <i className="fas fa-phone-alt mr-3 text-xl"></i>
@@ -204,14 +204,14 @@ const App: React.FC = () => {
         </div>
 
         {/* Commitment Section */}
-        <div className="bg-white rounded-lg shadow-md p-8 text-center mb-12">
+        <div className="bg-white rounded-lg shadow-md p-8 text-center mt-12">
           <i className="fas fa-handshake text-[#2D3691] text-4xl mb-4"></i>
           <h2 className="text-2xl font-semibold text-gray-800 mb-4">Our Commitment to You</h2>
           <p className="text-gray-600 max-w-3xl mx-auto">
            Solis Insurify IMF Pvt. Ltd believes in customer trust & satisfaction are at the heart of our services. We continuously work to improve our processes and ensure your voice is heard and respected.
           </p>
         </div>
-        <div className="bg-white rounded-lg shadow-md p-8 text-center mb-12">
+        <div className="bg-white rounded-lg shadow-md p-8 text-center mt-12">
   <i className="fa-solid fa-users-line text-[#2D3691]  text-4xl mb-4"></i>
   <h2 className="text-2xl font-semibold text-gray-800 mb-4">Need Help?</h2>
   <p className="text-gray-600 max-w-3xl mx-auto">

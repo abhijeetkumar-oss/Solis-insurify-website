@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState,useRef } from "react";
 
 const insuranceTypes = [
   "Health Insurance",
@@ -13,9 +13,11 @@ const InsuranceForm = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const [selectedType, setSelectedType] = useState("");
   const [name, setName] = useState("");
+  const[lastname, setlastName] = useState("");
   const [dob, setDob] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
+   const dateInputRef = useRef<HTMLInputElement>(null);
 
   return (
     <section className="py-16 bg-white">
@@ -35,10 +37,10 @@ const InsuranceForm = () => {
               <div className="relative">
                 <button
                   onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center"
+                  className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center text-gray-400"
                 >
-                  <span>{selectedType || "Select Insurance Type"}</span>
-                  <i className={`fas fa-chevron-${isDropdownOpen ? "up" : "down"} text-gray-500`}></i>
+                  <span>{selectedType || "Select Insurance"}</span>
+                  <i className={`fas fa-chevron-${isDropdownOpen ? "up" : "down"} text-gray-300`}></i>
                 </button>
                 {isDropdownOpen && (
                   <div className="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg">
@@ -62,7 +64,7 @@ const InsuranceForm = () => {
             </div>
             {/* Name */}
             <div>
-              <label className="text-start block text-gray-700 font-medium mb-2">Name</label>
+              <label className="text-start block text-gray-700 font-medium mb-2">First Name</label>
               <input
                 type="text"
                 value={name}
@@ -71,16 +73,45 @@ const InsuranceForm = () => {
                 className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
               />
             </div>
-            {/* Date of Birth */}
-            <div>
-              <label className="text-start block text-gray-700 font-medium mb-2">Date of Birth</label>
+             <div>
+              <label className="text-start block text-gray-700 font-medium mb-2">Last Name</label>
               <input
-                type="date"
-                value={dob}
-                onChange={e => setDob(e.target.value)}
+                type="text"
+                value={lastname}
+                onChange={e => setlastName(e.target.value)}
+                placeholder="Enter last name"
                 className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
               />
             </div>
+            {/* Date of Birth */}
+               <div>
+      <label className="text-start block text-gray-700 font-medium mb-2">Date of Birth</label>
+      <div className="relative">
+        <input
+          type="text"
+          value={dob}
+          onChange={e => setDob(e.target.value)}
+          placeholder="Enter DOB"
+          className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 pr-10 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+          onFocus={() => dateInputRef.current && dateInputRef.current.showPicker && dateInputRef.current.showPicker()}
+          readOnly // Prevent keyboard on mobile, only use date picker
+        />
+        <span
+          className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 cursor-pointer"
+          onClick={() => dateInputRef.current && dateInputRef.current.showPicker && dateInputRef.current.showPicker()}
+        >
+          <i className="fas fa-calendar-alt"></i>
+        </span>
+        <input
+          ref={dateInputRef}
+          type="date"
+          value={dob}
+          onChange={e => setDob(e.target.value)}
+          className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
+          tabIndex={-1}
+        />
+      </div>
+      </div>
             {/* Phone Number */}
             <div>
               <label className="text-start block text-gray-700 font-medium mb-2">Phone Number</label>
@@ -104,15 +135,6 @@ const InsuranceForm = () => {
               />
             </div>
           </div>
-
-          {/* Show selected insurance type in the container */}
-          {selectedType && (
-            <div className="mb-4 text-center">
-              <span className="inline-block bg-[#2D3691]/10 text-[#2D3691] px-4 py-2 rounded-lg font-semibold">
-                Selected: {selectedType}
-              </span>
-            </div>
-          )}
 
           <div className="text-center">
             <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">

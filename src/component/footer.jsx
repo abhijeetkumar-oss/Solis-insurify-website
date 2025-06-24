@@ -4,6 +4,7 @@ import CERimg from '../assets/images/certificate.png';
 import Fooimg from '../assets/images/footer.jpg';
 
 const Footer = () => {
+  const year = new Date().getFullYear()
   return (
     <footer className="bg-[#2e3690] text-white pt-16 pb-8">
       <div className="container mx-auto px-6">
@@ -84,7 +85,7 @@ Product & Service
           </div>
 
           <div className="text-left">
-            <h4 className="text-lg font-bold mb-6">Contact Us</h4>
+            <h4 className="text-lg font-bold mb-6">Address</h4>
             <ul className="space-y-3">
               <li className="flex items-start">
                 <i className="fas fa-map-marker-alt mt-1 mr-3 text-[#FFFFFF]"></i>
@@ -120,10 +121,10 @@ Product & Service
               </li>
               <li className="flex items-start">
                 <i className="fa-solid fa-id-card mt-1 mr-3 text-[#FFFFFF]"></i>
-                <span className="text-left ">IRDAI License No. 487,
-                  CIN: U66000MH2013PTC249565
-                  Composite Broker,
-                  Valid upto : 02/04/2026 (Renewable)</span>
+                <span className="text-left ">IRDAI License No.-
+                  </span>
+                  <span className="text-left font-bold ">Applied For
+                  </span>
               </li>
               <li className="flex items-center">
                 <i className="fas fa-user mr-3 text-[#FFFFFF]"></i>
@@ -137,10 +138,7 @@ Product & Service
                 <i className="fas fa-envelope mr-3 text-[#FFFFFF]"></i>
                 <span className="">rahulkoul@solisinsurify.in</span>
               </li>
-              <li className="flex items-center">
-                <i className="fas fa-clock mr-3 text-[#FFFFFF]"></i>
-                <span className="">Mon-Fri: 10:00 AM - 6:30 PM</span>
-              </li>
+              
               <li>
                 <span className="font-bold ">
                   Secured by:&nbsp;
@@ -163,7 +161,7 @@ Product & Service
 
         <div className="border-t border-[#4682B4] pt-12 mt-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="mb-4 md:mb-0">&copy; 2025  Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
+            <p className="mb-4 md:mb-0">&copy; {year}  Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
             <div className="flex space-x-6">
               <a href="#" className="hover:text-[#F26422] transition-colors duration-300 text-sm cursor-pointer">Privacy Policy</a>
               <a href="#" className="hover:text-[#F26422] transition-colors duration-300 text-sm cursor-pointer">Terms of Service</a>

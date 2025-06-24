@@ -16,7 +16,7 @@ const marqueePartners = [...partners, ...partners, ...partners];
 
 const PartnersSection = () => (
   <section className="py-20 bg-white">
-    <div className="container mx-auto px-4">
+    <div className="container mx-auto ">
       <h2 className="text-3xl font-bold text-[#2D3691] mb-12 text-center">Our Partners</h2>
       <Swiper
         modules={[Autoplay, FreeMode]}
@@ -41,11 +41,11 @@ const PartnersSection = () => (
       >
         {marqueePartners.map((logo, idx) => (
           <SwiperSlide key={idx}>
-            <div className="w-2/3 mx-auto border rounded-lg p-2 flex justify-center items-center shadow-md ">
+            <div className="w-3/4 border mx-auto border rounded-lg p-4 flex justify-center items-center shadow-md ">
               <img
                 src={logo}
                 alt={`Partner ${idx + 1}`}
-                className="max-h-12 object-contain sm:max-h-12 md:max-h-24 lg:max-h-12 xl:max-h-24"
+                className="max-h-12 object-contain sm:max-h-12 md:max-h-24 lg:max-h-12 xl:max-h-24 "
               />
             </div>
           </SwiperSlide>

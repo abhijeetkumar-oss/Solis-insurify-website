@@ -1,6 +1,7 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
 import React, { useState } from 'react';
+import { Link } from "react-router-dom";
 import ServiceImg from '../assets/images/services.jpg'; // Adjust the path as necessary
 import { Helmet } from 'react-helmet';
 
@@ -119,7 +120,7 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Super Top-Up Plan</h3>
                     </div>
                     <p className="text-justify text-gray-600 mb-6">Offers extra coverage over and above your existing health insurance policy for major medical expenses. These plans activate once your base insurance coverage is exhausted, providing an additional safety net.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="space-y-3 mb-6 text-left">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
                         <span className="text-gray-700">High sum insured at affordable premiums</span>
@@ -226,7 +227,7 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Term Insurance</h3>
                     </div>
                     <p className="text-justify text-gray-600 mb-6">Offers affordable coverage to secure your family's financial future in case of an untimely demise. Term insurance provides high coverage at low premiums for a specified period.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="text-left space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
                         <span className="text-gray-700">High sum assured at affordable premiums</span>
@@ -260,7 +261,7 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Endowment Plans</h3>
                     </div>
                     <p className=" text-justify text-gray-600 mb-6">Combines insurance with savings to provide you with both protection and an opportunity to accumulate wealth. These plans help you meet your long-term financial goals while ensuring protection.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="text-left space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
                         <span className="text-gray-700">Guaranteed returns at maturity</span>
@@ -400,7 +401,7 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Fire Insurance</h3>
                     </div>
                     <p className=" text-justify text-gray-600 mb-6">Protects against damages caused by fire and related perils, covering your property and assets. Our fire insurance policies provide comprehensive protection for both residential and commercial properties.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="text-left space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
                         <span className="text-gray-700">Coverage for building structure and contents</span>
@@ -571,17 +572,22 @@ const App: React.FC = () => {
 
       {/* CTA Section */}
       <section className="py-16 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
-            <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-              <button className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Consult with an Advisor</button>
-            </div>
-          </div>
-        </div>
-      </section>
+             <div className="container mx-auto px-6">
+               <div className="max-w-4xl mx-auto text-center">
+                 <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
+                 <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
+                 <div className="flex flex-col sm:flex-row justify-center gap-4">
+                   <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
+                 <Link
+       to="/contact-us"
+       className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
+     >
+       Consult with an Advisor
+     </Link>
+                 </div>
+               </div>
+             </div>
+           </section>
       <div>
 </div>
     </div>

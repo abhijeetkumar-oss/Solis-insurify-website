@@ -22,38 +22,15 @@ import Bannerthree from '../assets/images/bannerthree.jpg';
 import Bannerfour from '../assets/images/bannerfour.jpg';
 import Bannerfive from '../assets/images/bannerfive.jpg';
 import InsuranceForm from '../component/Insuranceform.tsx';
+import GetForm from '../component/Getquate.tsx';
 
 
 // import { useNavigate } from 'react-router-dom';
 
 const NewApp: React.FC = () => {
   const [activeInsuranceType, setActiveInsuranceType] = useState('personal');
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-  const [dob, setDob] = useState("");
-const [age, setAge] = useState("");
-//   const navigate = useNavigate();
-//   const handleAboutClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-//     e.preventDefault();
-//     navigate('/about'); // Navigate to the About Us page
-//     // Add your navigation logic here
-//     console.log('About Us clicked');
-//   };
-const handleDobChange = (e) => {
-  const value = e.target.value;
-  setDob(value);
-  if (value) {
-    const today = new Date();
-    const birthDate = new Date(value);
-    let calculatedAge = today.getFullYear() - birthDate.getFullYear();
-    const m = today.getMonth() - birthDate.getMonth();
-    if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
-      calculatedAge--;
-    }
-    setAge(calculatedAge);
-  } else {
-    setAge("");
-  }
-};
+const [showInsuranceForm, setShowInsuranceForm] = useState(false);
+
 const servicesData = [
   { icon: Lifeicon, title: 'Life Insurance' },
   { icon: Health, title: 'Health Insurance' },
@@ -115,8 +92,8 @@ const slidesData = [
         <span className="text-[#2D3691]">₹50K/year*</span>
       </>
     ),
-    button1: "GET FREE QUOTE",
-    button2: "CONTACT US",
+ button1: "Get a Quoate",
+    button2: "Contact Us",
   },
   {
     image: Bannertwo,
@@ -135,8 +112,8 @@ const slidesData = [
         <span className="text-[#2D3691]">₹475/month*</span>
       </>
     ),
-    button1: "GET FREE QUOTE",
-    button2: "CONTACT US",
+    button1: "Get a Quoate",
+    button2: "Contact Us",
   },
     {
     image: Bannerthree,
@@ -155,8 +132,8 @@ const slidesData = [
         <span className="text-[#2D3691]">₹999/Year*</span>
       </>
     ),
-    button1: "GET FREE QUOTE",
-    button2: "CONTACT US",
+    button1: "Get a Quoate",
+    button2: "Contact Us",
   },
     {
     image: Bannerfour,
@@ -175,8 +152,8 @@ const slidesData = [
         <span className="text-[#2D3691]">₹2499/International Trip*</span>
       </>
     ),
-    button1: "GET FREE QUOTE",
-    button2: "CONTACT US",
+    button1: "Get a Quoate",
+    button2: "Contact Us",
   },
    {
     image: Bannerfive,
@@ -195,8 +172,8 @@ const slidesData = [
         <span className="text-[#2D3691]">₹399/month*</span>
       </>
     ),
-    button1: "GET FREE QUOTE",
-    button2: "CONTACT US",
+    button1: "Get a Quoate",
+    button2: "Contact Us",
   },
 ];
 
@@ -215,55 +192,75 @@ const slidesData = [
   className="relative"
 >
   {slidesData.map((slide, i) => (
-    <SwiperSlide key={i}>
+   <SwiperSlide key={i}>
       <section
-        className="relative  md:h-screen flex items-center mt-20 lg:mt-0 md:mt-0"
-        style={{
-          backgroundImage: `url('${slide.image}')`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
+        className={`
+          relative md:h-screen  flex items-center mt-20 md:mt-30 lg:mt-2 xl:mb-0 
+          ${i === 0 ? "md:bg-cover md:bg-center" : "bg-cover bg-center"}
+        `}
+        style={
+          window.innerWidth >= 768
+            ? { backgroundImage: `url('${slide.image}')`, backgroundSize: "cover", backgroundPosition: "center" }
+            : { backgroundImage: "none" }
+        }
       >
         {/* Overlay */}
-       
 
         {/* Content */}
-        <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:max-w-3xl text-left">
-          <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4">
+        <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:max-w-3xl text-center lg:text-left">
+          <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4 lg:mt-0 mt-10">
             {slide.heading}
           </h1>
           <p className="border-b border-black inline-block mt-4 text-sm sm:text-base md:text-lg lg:text-xl mb-4">{slide.subheading}</p>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6">{slide.paraheading}</p>
-<div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap">
-  <button className="bg-[#F26422] text-white px-4 sm:px-6 py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition">
-    {slide.button1}
-  </button>
-  {slide.button2 === "CONTACT US" ? (
-    <Link
-      to="/contact-us"
-      className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold flex items-center justify-center"
-    >
-      {slide.button2}
-    </Link>
-  ) : (
-    <button className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold">
-      {slide.button2}
-    </button>
-  )}
-</div>
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap">
+            <button
+              className="bg-[#F26422] text-white px-4 sm:px-6 py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition"
+              onClick={() => setShowInsuranceForm(true)}
+            >
+              {slide.button1}
+            </button>
+            {slide.button2?.toLowerCase() === "contact us" ? (
+              <Link
+                to="/contact-us"
+                className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold flex items-center justify-center"
+              >
+                {slide.button2}
+              </Link>
+            ) : (
+              <button className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold">
+                {slide.button2}
+              </button>
+            )}
+          </div>
         </div>
       </section>
     </SwiperSlide>
   ))}
 </Swiper>
 
-      
 
+{showInsuranceForm && (
+  <div className="fixed inset-0 z-50 flex items-center justify-center">
+    <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative shadow">
+      <button
+        className="absolute top-2 right-2 text-gray-400 hover:text-gray-700 text-xl sm:text-2xl"
+        onClick={() => setShowInsuranceForm(false)}
+        aria-label="Close"
+      >
+        &times;
+      </button>
+      <div className="text-xs sm:text-sm">
+        <GetForm />
+      </div>
+    </div>
+  </div>
+)}
 
 
 
       {/* Trust Badges */}
-      <section className="bg-gray-50 py-8 border-t border-b border-gray-200">
+      <section className="bg-gray-50 py-8 border-t border-b border-gray-200 ">
         <div className="container mx-auto px-6">
           <div className="flex flex-wrap items-center gap-8 md:gap-16 justify-start md:justify-center">
             <div className="flex items-center text-gray-600">
@@ -582,8 +579,8 @@ const slidesData = [
   <div className="container mx-auto px-6">
     <div className="max-w-3xl flex flex-col md:flex-row items-center  mx-auto">
       {/* Left Side: Text and Button */}
-      <div className="flex-1 text-left">
-       <h2 className="text-xl sm:text-3xl md:text-5xl font-bold text-[#F26422] mb-6">
+      <div className="flex-1 lg:text-left">
+       <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[#F26422] mb-6">
   Join India Largest
 </h2>
 <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[#2D3691] mb-6">
@@ -613,7 +610,12 @@ const slidesData = [
             <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-              <button className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Consult with an Advisor</button>
+            <Link
+  to="/contact-us"
+  className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
+>
+  Consult with an Advisor
+</Link>
             </div>
           </div>
         </div>
