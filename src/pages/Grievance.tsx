@@ -12,7 +12,7 @@ const App: React.FC = () => {
         {/* Title Section */}
         <div className="mb-10 text-center">
           <h1 className="text-3xl font-bold  mb-5 text-[#2D3691]">Customer Grievance Redressal Policy</h1>
-          {/* <div className="w-20 h-1 bg-[#F26422]  mx-auto mb-6"></div> */}
+          <div className="w-20 h-1 bg-[#F26422]  mx-auto mb-6"></div>
           <p className="text-gray-600 max-w-7xl mx-auto">
             With Solis Insurify IMF Pvt. Ltd, we believe that transparent, efficient, and customer-oriented service is the key to a successful insurance experience. Our services, policies, and processes are designed to meet your needs, and we take complaints seriously and try to resolve them quickly.
           </p>
@@ -22,7 +22,7 @@ const App: React.FC = () => {
         <div className="bg-white rounded-lg shadow-md p-8 mb-8">
           <h2 className="text-2xl font-semibold text-black  mb-4">Objective</h2>
           <p className="text-[#2D3691]  mb-4">Our grievance redressal policy is designed to:</p>
-          <ul className="space-y-2 text-gray-600 ml-6">
+          <ul className="text-left space-y-2 text-gray-600 ml-6">
             <li className="flex items-start">
               <i className="fas fa-check-circle text-[#2D3691]  mt-1 mr-2"></i>
               <span>Ensure prompt and fair resolution of customer complaints.</span>
@@ -46,7 +46,7 @@ const App: React.FC = () => {
         <div className="bg-blue-50 rounded-lg shadow-md p-8 mb-8">
           <h2 className="text-2xl font-semibold text-gray-800 mb-4">What is a Grievance?</h2>
           <p className="text-[#2D3691]  mb-4">A grievance is any kind of dissatisfaction or complaint that a customer may have regarding:</p>
-          <ul className="space-y-2 text-gray-600 ml-6">
+          <ul className="text-left space-y-2 text-gray-600 ml-6">
             <li className="flex items-start">
               <i className="fas fa-exclamation-circle text-[#2D3691]  mt-1 mr-2"></i>
               <span>Insurance advice or product information</span>
@@ -77,7 +77,7 @@ const App: React.FC = () => {
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <i className="fas fa-envelope text-[#2D3691]  text-2xl"></i>
               </div>
-              <h3 className="text-xl font-bold text-center mb-3">1. Email</h3>
+              <h3 className="text-xl font-bold text-center mb-3">Email</h3>
               <p className="text-gray-600 text-center mb-4">Send your complaint to:</p>
               <a href="mailto:grievance@solisinsurify.com" className="text-[#2D3691]  font-medium block text-center hover:underline">
                 grievance@solisinsurify.com
@@ -89,7 +89,7 @@ const App: React.FC = () => {
               <div className="w-16 h-16 bg-blue-100  rounded-full flex items-center justify-center mx-auto mb-4">
                 <i className="fas fa-phone-alt text-[#2D3691]  text-2xl"></i>
               </div>
-              <h3 className="text-xl font-semibold text-center mb-3">2. Phone</h3>
+              <h3 className="text-xl font-semibold text-center mb-3">Phone</h3>
               <p className="text-gray-600 text-center mb-2">Call our customer care:</p>
               <p className="text-[#2D3691]  font-medium text-center mb-2">1800-XXX-XXXX (Toll-Free)</p>
               <p className="text-gray-500 text-sm text-center">Timings: 10:00 AM – 6:30 PM<br/>(Monday to Saturday)</p>
@@ -100,7 +100,7 @@ const App: React.FC = () => {
               <div className="w-16 h-16 bg-blue-100  rounded-full flex items-center justify-center mx-auto mb-4">
                 <i className="fas fa-desktop text-[#2D3691]  text-2xl"></i>
               </div>
-              <h3 className="text-xl font-semibold text-center mb-3">3. Online Form</h3>
+              <h3 className="text-xl font-semibold text-center mb-3">Online Form</h3>
               <p className="text-gray-600 text-center mb-4">Visit our website and fill the form:</p>
               <a href="https://www.solisinsurify.com/grievance" target="_blank" rel="noopener noreferrer" className="text-[#2D3691]  font-medium block text-center hover:underline">
                 www.solisinsurify.com/grievance
@@ -112,13 +112,13 @@ const App: React.FC = () => {
               <div className="w-16 h-16 bg-blue-100  rounded-full flex items-center justify-center mx-auto mb-4">
                 <i className="fas fa-envelope-open-text text-[#2D3691] text-2xl"></i>
               </div>
-              <h3 className="text-xl font-semibold text-center mb-3">4. Postal Mail</h3>
+              <h3 className="text-xl font-semibold text-center mb-3">Postal Mail</h3>
               <p className="text-gray-600 text-center mb-4">Address your complaint to:</p>
               <address className="text-gray-600 text-center not-italic">
                 <strong>Grievance Redressal Officer</strong><br/>
                 Solis Insurify IMF Pvt. Ltd<br/>
-                [Your Office Address]<br/>
-                [City, State, PIN]
+                [Ground Floor, Plot No 127, Sector 44,]<br/>
+                [Gurugram, Haryana,122003]
               </address>
             </div>
           </div>

@@ -4,7 +4,7 @@ import React from 'react';
 import Sir from '../assets/images/sirimg.jpg';
 import Rahul from '../assets/images/rahul.jpg';
 import KeyImg from '../assets/images/key.jpg';
-import { Link } from "react-router-dom";
+import CTA from '../component/Cta.tsx';
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
 
@@ -46,15 +46,15 @@ const App: React.FC = () => {
           <section className="max-w-7xl mx-auto px-4 space-y-16 pb-16">
             {/* Director */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
-              <div className="flex flex-col lg:flex-row">
-                <div className="lg:w-1/4 h-80 lg:h-auto overflow-hidden">
+              <div className="flex flex-col md:flex-row lg:flex-row">
+                <div className="lg:w-1/4 md:w-1/2 h-96 lg:h-auto overflow-hidden">
                   <img 
-                    src={Sir} 
+                    src={Sir}
                     alt="Sachin Manchanda" 
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
-                <div className="lg:text-left p-8 lg:w-2/3">
+                <div className="lg:text-left p-8 md:w-2/3 lg:w-2/3">
                   <div className="border-b border-gray-200 pb-4 mb-6">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Sachin Manchanda</h2>
                     <p className="text-xl text-[#F26422] font-medium">Chairman</p>
@@ -97,15 +97,15 @@ const App: React.FC = () => {
 
             {/* CEO */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
-              <div className="flex flex-col lg:flex-row">
-                <div className="lg:w-1/4 h-80 lg:h-auto overflow-hidden">
+              <div className="flex  flex-col md:flex-row lg:flex-row">
+                <div className="lg:w-1/4 h-96 lg:h-auto overflow-hidden">
                   <img 
                     src={Rahul}
                     alt="Rahul Koul" 
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
-                <div className="lg:text-left p-8 lg:w-2/3">
+                <div className="lg:text-left p-8 md:w-2/3 lg:w-2/3">
                   <div className="border-b border-gray-200 pb-4 mb-6">
                     <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Rahul Koul</h2>
                     <p className="text-xl text-[#F26422] font-medium">CEO & Principal Officer</p>
@@ -194,23 +194,7 @@ const App: React.FC = () => {
           </section>
 
           {/* CTA Section */}
-   <section className="py-16 bg-white">
-          <div className="container mx-auto px-6">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
-              <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
-              <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-              <Link
-    to="/contact-us"
-    className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
-  >
-    Consult with an Advisor
-  </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+  <CTA/>
         </div>
       </main>
     </div>

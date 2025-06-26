@@ -32,7 +32,7 @@ const Header = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
-      <div className="container mx-auto px-6 flex justify-between items-center h-20">
+      <div className=" mx-auto px-6 flex justify-between items-center h-20">
         {/* Logo */}
         <div className="flex items-center">
           <Link to="/">
@@ -45,7 +45,7 @@ const Header = () => {
         </div>
 
         {/* Desktop Nav */}
-        <div className="font-sora hidden lg:flex items-center space-x-8">
+        <div className="font-sora hidden lg:flex items-center space-x-2 whitespace-nowrap">
           <nav>
             <ul className="flex space-x-6">
               {navLinks.map((link, index) => (

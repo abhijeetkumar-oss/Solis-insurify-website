@@ -40,7 +40,7 @@ function App() {
           <Route path="/keypeople" element={<KeyPeople />} />
           <Route path="/contact-us" element={<Contact />} />
           <Route path="/grievance" element={<Grievance />} />
-          <Route path="/homeinsurance" element={<Homeinsurance />} />
+           <Route path="/homeinsurance" element={<Homeinsurance />} />
            </Route>
         </Routes>
       </div>

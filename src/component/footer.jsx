@@ -6,25 +6,25 @@ import Fooimg from '../assets/images/footer.jpg';
 const Footer = () => {
   const year = new Date().getFullYear()
   return (
-    <footer className="bg-[#2e3690] text-white pt-16 pb-8">
+    <footer className="bg-[#2e3690] text-white lg:pt-16 pt-8 pb-8">
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
           <div>
-            <img src="footerlogo.png" alt="SolisInsurify Logo" className="w-32" />
+            <img src="footerlogo.png" alt="SolisInsurify Logo" className="w-32 mb-2 lg:mb-0" />
             <p className="text-left  mb-6 text-start">
               Your trusted partner for comprehensive insurance solutions. We're committed to protecting what matters most to you.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="hover:text-[#F26422]  transition-colors duration-300 cursor-pointer">
+              <a href="https://www.facebook.com/profile.php?id=61575472327942" className="hover:text-[#F26422]  transition-colors duration-300 cursor-pointer">
                 <i className="fab fa-facebook-f text-lg"></i>
               </a>
-              <a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+              <a href="https://twitter.com/SolisInsurify" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
                 <i className="fab fa-twitter text-lg"></i>
               </a>
-              <a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+              <a href="https://www.linkedin.com/company/solis-insurify?trk=public_profile_topcard-current-company" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
                 <i className="fab fa-linkedin-in text-lg"></i>
               </a>
-              <a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+              <a href="https://www.instagram.com/solisinsurify/" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
                 <i className="fab fa-instagram text-lg"></i>
               </a>
             </div>
@@ -37,9 +37,11 @@ const Footer = () => {
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Life Insurance</a></li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Auto Insurance</a></li>
               <li>
-              <Link to="/homeinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
-Home Insurance
+            <li>
+  <Link to="/homeinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Home Insurance
   </Link>
+</li> 
   </li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Business Insurance</a></li>
               <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Travel Insurance</a></li>
@@ -93,11 +95,17 @@ Product & Service
               </li>
               <li className="flex items-center">
                 <i className="fas fa-phone-alt mr-3 text-[#FFFFFF]"></i>
-                <span className="">+91 99888-90470</span>
+  <a href="tel:+919988890470" className="hover:underline text-white">
+    +91 99888-90470
+  </a>
               </li>
               <li className="flex items-center">
                 <i className="fas fa-envelope mr-3 text-[#FFFFFF]"></i>
-                <span className="">solis@solisinsurify.in</span>
+               <span>
+  <a href="mailto:solis@solisinsurify.in" className="hover:underline text-white">
+    solis@solisinsurify.in
+  </a>
+</span>
               </li>
               <li className="flex items-center">
                 <i className="fas fa-clock mr-3 text-[#FFFFFF]"></i>
@@ -117,7 +125,7 @@ Product & Service
             <ul className="space-y-3">
               <li className="flex items-start">
                 <i className="fas fa-map-marker-alt mt-1 mr-3 text-[#FFFFFF]"></i>
-                <span className="text-left">Solis Insurify Insurance Broking Services Pvt Ltd (f/k Invictus Insurance Broking Services Pvt Ltd)</span>
+                <span className="text-left">Solis Insurify Insurance Broking Services Pvt Ltd</span>
               </li>
               <li className="flex items-start">
                 <i className="fa-solid fa-id-card mt-1 mr-3 text-[#FFFFFF]"></i>
@@ -132,11 +140,19 @@ Product & Service
               </li>
               <li className="flex items-center">
                 <i className="fas fa-phone-alt mr-3 text-[#FFFFFF]"></i>
-                <span className="">+91 99888-90470</span>
+               <span className="">
+                 <a href="tel:+919988890470" className="hover:underline text-white">
+                   +91 99888-90470
+                 </a>
+               </span>
               </li>
               <li className="flex items-center">
                 <i className="fas fa-envelope mr-3 text-[#FFFFFF]"></i>
-                <span className="">rahulkoul@solisinsurify.in</span>
+                <span className="">
+                  <a href="mailto:rahulkoul@solisinsurify.in" className="hover:underline text-white">
+                    rahulkoul@solisinsurify.in
+                  </a>
+                </span>
               </li>
               
               <li>

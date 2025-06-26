@@ -2,8 +2,8 @@
 
 import React from 'react';
 import AdImg from '../assets/images/advisory.jpg';
-import { Link } from "react-router-dom";
 import { Helmet } from 'react-helmet';
+import CTA from '../component/Cta.tsx';
 const App: React.FC = () => {
 const services = [
   {
@@ -90,7 +90,7 @@ icon: 'fas fa-shield-alt'
 id: 3,
 title: 'Risk Management ',
 description: 'Identifying potential risks and providing strategies to mitigate them.',
-icon: 'fas fa-shield-alt'
+icon: 'fas fa-home'
 }
 ];
 
@@ -212,15 +212,15 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
                   <ul className="space-y-2">
                     <li className="flex items-start">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
-                      <span className="text-gray-600">In-depth discussion of your current situation</span>
+                      <span className="text-left text-gray-600">In-depth discussion of your current situation</span>
                     </li>
                     <li className="flex items-start">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
-                      <span className="text-gray-600">Identification of key risk areas</span>
+                      <span className="text-left text-gray-600">Identification of key risk areas</span>
                     </li>
                     <li className="flex items-start">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
-                      <span className="text-gray-600">Assessment of existing insurance coverage</span>
+                      <span className=" text-left text-gray-600">Assessment of existing insurance coverage</span>
                     </li>
                   </ul>
                 </div>
@@ -278,15 +278,15 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
                   <ul className="space-y-2">
                     <li className="flex items-start">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
-                      <span className="text-gray-600">Presentation of customized insurance options</span>
+                      <span className="text-left text-gray-600">Presentation of customized insurance options</span>
                     </li>
                     <li className="flex items-start text-left">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
-                      <span className="text-gray-600">Clear explanation of coverage details and benefits</span>
+                      <span className="text-left text-gray-600">Clear explanation of coverage details and benefits</span>
                     </li>
                     <li className="flex items-start text-left">
                       <i className="fas fa-check-circle text-[#F26422] mt-1 mr-3"></i>
-                      <span className="text-gray-600">Assistance with application and implementation</span>
+                      <span className="text-left text-gray-600">Assistance with application and implementation</span>
                     </li>
                   </ul>
                 </div>
@@ -303,7 +303,7 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
               <p className="text-gray-600 max-w-2xl mx-auto">Our advisory team specializes in various insurance domains to provide comprehensive guidance for all your needs.</p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 xl:px-8 gap-8">
       {services.map((service, index) => (
         <div
           key={index}
@@ -335,64 +335,10 @@ Learn More <i className="fas fa-arrow-right ml-2"></i>
           </div>
         </section>
         
-        {/* Meet Our Advisors */}
-        {/* <section className="py-16 bg-white">
-          <div className="container mx-auto px-6">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Meet Our Expert Advisors</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">Our team of experienced insurance professionals is dedicated to providing you with the best advice and solutions.</p>
-            </div>
-            
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
-      {teamData.map((member, index) => (
-        <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-          <div className="h-64 overflow-hidden">
-            <img
-              src={member.image}
-              alt={member.name}
-              className="w-full h-full object-cover object-top"
-            />
-          </div>
-          <div className="p-4 text-center">
-            <h3 className="text-lg font-bold text-gray-800">{member.name}</h3>
-            <p className="text-[#F26422] font-medium mb-2">{member.role}</p>
-            <p className="text-sm text-gray-600 mb-3">{member.description}</p>
-            <div className="flex justify-center space-x-3">
-              <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
-                <i className="fab fa-linkedin-in"></i>
-              </a>
-              <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
-                <i className="fab fa-twitter"></i>
-              </a>
-              <a href="#" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
-                <i className="fas fa-envelope"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      ))}
-    </div>
-          </div>
-        </section> */}
+       
         
         {/* CTA Section */}
-   <section className="py-16 bg-white">
-          <div className="container mx-auto px-6">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
-              <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
-              <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-              <Link
-    to="/contact-us"
-    className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
-  >
-    Consult with an Advisor
-  </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+  <CTA/>
       </main>
     </div>
   );

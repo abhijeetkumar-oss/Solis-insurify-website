@@ -23,6 +23,36 @@ import Bannerfour from '../assets/images/bannerfour.jpg';
 import Bannerfive from '../assets/images/bannerfive.jpg';
 import InsuranceForm from '../component/Insuranceform.tsx';
 import GetForm from '../component/Getquate.tsx';
+import CTA from '../component/Cta.tsx';
+import Agri from '../assets/images/agri.png';
+import Shop from '../assets/images/shop.png';
+import Jew from '../assets/images/jew.png';
+import Boiler from '../assets/images/boiler.png';
+import Credit from '../assets/images/credit.png';
+import Coverage from '../assets/images/coverage.png';
+import Marine from '../assets/images/marine.png';
+import Pump from '../assets/images/pump.png';
+import Cattle from '../assets/images/cattle.png';
+import Plant from '../assets/images/plant.png';
+import Contractor from '../assets/images/contrator.png';
+import Crop from '../assets/images/crop.png';
+import Cyber from '../assets/images/cyber.png';
+import Delay from '../assets/images/delay.png';
+import Earth from '../assets/images/earth.png';
+import Eraction from '../assets/images/erection.png';
+import Omi from '../assets/images/errors.png';
+import Farmer from '../assets/images/farmer.png';
+import Fidelity from '../assets/images/fidelity.png';
+import Leg from '../assets/images/leg.png';
+import Multi from '../assets/images/multimedia.png';
+import Mutual from '../assets/images/mutual.png';
+import Public from '../assets/images/public.png';
+import STFI from '../assets/images/stfi.png';
+import Work from '../assets/images/work.png';
+import Homesecure from '../assets/images/homesecure.png';
+import Business from '../assets/images/business.png';
+import Poly from '../assets/images/political.png';
+import Travel from '../assets/images/travel.png';
 
 
 // import { useNavigate } from 'react-router-dom';
@@ -38,41 +68,40 @@ const servicesData = [
   { icon: Motoicon, title: 'Motor Insurance' },
   { icon: Personalicon, title: 'Personal Insurance' },
   { icon: Nonicon, title: 'Non-motor Insurance' },
+  { icon: Travel, title: 'Travel Insurance' },
 
 
 ];
 
 const servicesDataa = [
-  { icon: Lifeicon, title: 'Shop Insurance' },
-  { icon: Health, title: 'Jewelry Shop Insurance' },
-  { icon: Groupicon, title: 'Marine Insurance' },
-  { icon: Motoicon, title: 'Home Secure Insurance' },
-  { icon: Personalicon, title: 'Agriculture Insurance' },
-  { icon: Nonicon, title: 'Credit Insurance' },
-  { icon: Lifeicon, title: 'Cyber Risk Insurance' },
-  { icon: Health, title: 'Cattle Insurance Policy' },
-  { icon: Groupicon, title: 'Agriculture Pump set Policy' },
-  { icon: Motoicon, title: 'Leg tunnel work' },
-  { icon: Personalicon, title: 'Workman Compensation' },
-  { icon: Nonicon, title: 'Errors and Omissions' },
-  { icon: Health, title: 'Public Liability Insurance' },
-  { icon: Groupicon, title: 'Boilers and Machinery ' },
-  { icon: Motoicon, title: 'Art Insurance' },
-  { icon: Personalicon, title: 'Crop Insurance Policy' },
-  { icon: Groupicon, title: 'STFI Insurance' },
-  { icon: Motoicon, title: 'Farmer Package Insurance' },
-  { icon: Personalicon, title: 'Fidelity Insurance' },
-  { icon: Nonicon, title: 'Kidnap/Ransom & extortion policy' },
-  { icon: Lifeicon, title: 'Plant Glass Insurance' },
-  { icon: Health, title: 'Delay in startup Insurance Policy' },
-  { icon: Groupicon, title: 'Multimedia liability Policy' },
-  { icon: Motoicon, title: 'Contractor all risk Insurance' },
-  { icon: Personalicon, title: 'Workman Compensation' },
-  { icon: Nonicon, title: 'Mutual fund Insurance' },
-  { icon: Health, title: 'Professional Indemnity' },
-  { icon: Groupicon, title: 'Election all risk ' },
-  { icon: Motoicon, title: 'Contractor all risk insurance (CAR)' },
-  { icon: Personalicon, title: 'Earthquake,Volcanic Insurance' },
+  { icon: Shop, title: 'Shop Insurance' },
+  { icon: Jew, title: 'Jewelry Shop Insurance' },
+   { icon: Coverage, title: 'Coverage for Valuable' },
+  { icon: Marine, title: 'Marine Insurance' },
+  { icon: Homesecure, title: 'Home Secure Insurance' },
+  { icon: Agri, title: 'Agriculture Insurance' },
+  { icon: Credit, title: 'Credit Insurance' },
+  { icon: Cyber, title: 'Cyber Risk Insurance' },
+  { icon: Cattle, title: 'Cattle Insurance Policy' },
+  { icon: Pump, title: 'Agriculture Pump set Policy' },
+  { icon: Leg, title: 'Leg tunnel work' },
+  { icon: Work, title: 'Workman Compensation' },
+  { icon: Omi, title: 'Errors and Omissions' },
+  { icon: Public, title: 'Public Liability Insurance' },
+  { icon: Boiler, title: 'Boilers and Machinery ' },
+  { icon: Business, title: 'Business Surksha Policy' },
+  { icon: Crop, title: 'Crop Insurance Policy' },
+  { icon: STFI, title: 'STFI Insurance' },
+  { icon: Farmer, title: 'Farmer Package Insurance' },
+  { icon: Fidelity, title: 'Fidelity Insurance' },
+  { icon: Plant, title: 'Plant Glass Insurance' },
+  { icon: Delay, title: 'Delay in startup Insurance Policy' },
+  { icon: Multi, title: 'Multimedia liability Policy' },
+  { icon: Contractor, title: 'Contractor all risk Insurance' },
+  { icon: Poly, title: 'Political Insurance Policy' },
+
+  { icon: Eraction, title: 'Erection all risk ' },
+  { icon: Earth, title: 'Earthquake,Volcanic Insurance' },
 ];
 const slidesData = [
   {
@@ -81,11 +110,11 @@ const slidesData = [
       <>
 <span>
   <span className="text-[#e05315]">STATIC ASSETS,</span><br/>
-  <span className="text-[#2D3691]">SMART SAFE.</span>
+  <span className="text-[#2D3691]">SMARTLY SAFE.</span>
 </span>
       </>
     ),
-    subheading: "Protect your home, business, and valuables from unexpected loss.",
+    subheading: "Protect your home, business and valuables from unexpected loss.",
     paraheading: (
       <>
         <span className="text-black">STARTING AT JUST </span>
@@ -125,11 +154,11 @@ const slidesData = [
 </span>
       </>
     ),
-    subheading: "Shield yourself against life’s sudden shocks.",
+    subheading: "Shield yourself against life’s sudden shocks and setbacks.",
     paraheading: (
       <>
         <span className="text-black">STARTS AT </span>
-        <span className="text-[#2D3691]">₹999/Year*</span>
+        <span className="text-[#2D3691]">₹999/year*</span>
       </>
     ),
     button1: "Get a Quoate",
@@ -145,7 +174,7 @@ const slidesData = [
 </span>
       </>
     ),
-    subheading: "Wherever you travel, your safety goes with you.",
+    subheading: "Wherever you travel, your safety, comfort and coverage go with you.",
     paraheading: (
       <>
         <span className="text-black">PLANS FROM </span>
@@ -186,7 +215,7 @@ const slidesData = [
            </Helmet>
 <Swiper
   modules={[Autoplay, Pagination]}
-  autoplay={{ delay: 5000, disableOnInteraction: false }}
+  autoplay={{ delay: 8000, disableOnInteraction: false }}
   loop={true}
   pagination={{ clickable: true }}
   className="relative"
@@ -195,11 +224,11 @@ const slidesData = [
    <SwiperSlide key={i}>
       <section
         className={`
-          relative md:h-screen  flex items-center mt-20 md:mt-30 lg:mt-2 xl:mb-0 
+          relative md:h-100 lg:h-screen flex items-center mt-20 md:mb-12 md:text-center mx-auto md:mt-20 lg:mt-2 xl:mb-0 
           ${i === 0 ? "md:bg-cover md:bg-center" : "bg-cover bg-center"}
         `}
         style={
-          window.innerWidth >= 768
+          window.innerWidth >= 900
             ? { backgroundImage: `url('${slide.image}')`, backgroundSize: "cover", backgroundPosition: "center" }
             : { backgroundImage: "none" }
         }
@@ -207,7 +236,7 @@ const slidesData = [
         {/* Overlay */}
 
         {/* Content */}
-        <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:max-w-3xl text-center lg:text-left">
+        <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:max-w-3xl text-center md:text-center lg:text-left">
           <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4 lg:mt-0 mt-10">
             {slide.heading}
           </h1>
@@ -215,7 +244,7 @@ const slidesData = [
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6">{slide.paraheading}</p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap">
             <button
-              className="bg-[#F26422] text-white px-4 sm:px-6 py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition"
+              className="bg-[#F26422] text-white px-4 sm:px-6 py-3 lg:py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition"
               onClick={() => setShowInsuranceForm(true)}
             >
               {slide.button1}
@@ -223,7 +252,7 @@ const slidesData = [
             {slide.button2?.toLowerCase() === "contact us" ? (
               <Link
                 to="/contact-us"
-                className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-2 rounded-md text-sm font-semibold flex items-center justify-center"
+                className="border border-[#F26422] text-[#F26422] px-4 sm:px-6 py-3 lg:py-2 rounded-md text-sm font-semibold flex items-center justify-center"
               >
                 {slide.button2}
               </Link>
@@ -332,8 +361,8 @@ const slidesData = [
 </div>
 
     {activeInsuranceType === 'personal' && (
-  <div className="px-2 sm:px-4 md:px-8 lg:px-16">
-  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+ <div className="px-2 sm:px-4 md:px-8 lg:px-28">
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
     {servicesData.map((service, index) => (
       <div
         key={index}
@@ -348,15 +377,16 @@ const slidesData = [
         </div>
         <div className="p-4">
           <div className="items-center mb-3">
-  <h3 className="text-sm font-medium text-gray-800 text-center whitespace-nowrap">
-    {service.title}
-  </h3>
-</div>
+            <h3 className="text-sm md:text-[12px] md:text-center font-medium text-gray-800 text-center whitespace-nowrap">
+              {service.title}
+            </h3>
+          </div>
         </div>
       </div>
     ))}
   </div>
 </div>
+
 )}
           
           {activeInsuranceType === 'business' && (
@@ -366,13 +396,13 @@ const slidesData = [
       key={index}
       className="h-28 w-full bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1 mx-auto"
     >
-      <div className="h-16 flex items-center justify-center bg-gray-100">
-        <img
-          src={service.icon}
-          alt={service.title}
-          className="w-12 h-12 object-cover object-top"
-        />
-      </div>
+     <div className="h-16 flex items-center justify-center bg-gray-100">
+  <img
+    src={service.icon}
+    alt={service.title}
+    className="w-12 h-12 object-contain object-top bg-white rounded-full"
+  />
+</div>
       <div className="p-1">
         <div className="items-center mb-1">
           <h3 className="text-xs font-medium text-gray-800 text-center">{service.title}</h3>
@@ -397,7 +427,7 @@ const slidesData = [
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center">
+            <div className="bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-hand-holding-heart text-3xl"></i>
               </div>
@@ -405,7 +435,7 @@ const slidesData = [
               <p className="text-gray-600">We put your needs first, providing personalized service and solutions tailored to your specific requirements.</p>
             </div>
             
-            <div className="text-center">
+            <div className="bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-search-dollar text-3xl"></i>
               </div>
@@ -413,7 +443,7 @@ const slidesData = [
               <p className="text-gray-600">We work with multiple insurers to ensure you get the best coverage at the most competitive prices available.</p>
             </div>
             
-            <div className="text-center">
+            <div className=" bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-headset text-3xl"></i>
               </div>
@@ -421,7 +451,7 @@ const slidesData = [
               <p className="text-gray-600">Our team of experts is always available to provide guidance and assistance whenever you need it.</p>
             </div>
             
-            <div className="text-center">
+            <div className="bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-file-signature text-3xl"></i>
               </div>
@@ -469,11 +499,11 @@ const slidesData = [
     <i className="fas fa-star"></i>
     <i className="fas fa-star-half-alt"></i>
   </div>
-                <p className="lg:text-start text-gray-600 text-lg italic mb-6">
+                <p className="md:text-left lg:text-start text-gray-600 text-lg italic mb-6">
                   "I purchased life insurance through Insurify and was impressed by how quick and transparent the entire process was. Their team answered all my queries patiently. I highly recommend it!"
                 </p>
-                <h4 className="lg:text-start text-xl font-bold text-gray-800"> — Ramesh Verma, Mumbai</h4>
-                <p className="lg:text-start text-gray-500">Chartered Accountant</p>
+                <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-800"> — Ramesh Verma, Mumbai</h4>
+                <p className=" md:text-left lg:text-start text-gray-500">Chartered Accountant</p>
               </div>
             </div>
           </div>
@@ -498,11 +528,11 @@ const slidesData = [
     <i className="fas fa-star"></i>
     <i className="fas fa-star-half-alt"></i>
   </div>
-                <p className=" lg:text-start text-gray-600 text-lg italic mb-6">
+                <p className=" md:text-left lg:text-start text-gray-600 text-lg italic mb-6">
                   "When I was hospitalised unexpectedly, Insurify’s health insurance claim process was smooth and hassle-free. They settled the claim faster than expected."
                 </p>
-                <h4 className=" lg:text-start text-xl font-bold text-gray-800"> — Shruti Rao, Bengaluru</h4>
-                <p className="lg:text-start text-gray-500">Logistics Business Owner</p>
+                <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-800"> — Shruti Rao, Bengaluru</h4>
+                <p className="md:text-left lg:text-start text-gray-500">Logistics Business Owner</p>
               </div>
             </div>
           </div>
@@ -530,11 +560,11 @@ const slidesData = [
   </div>
 
 
-                <p className=" lg:text-start text-gray-600 text-lg italic mb-6">
+                <p className="md:text-left lg:text-start text-gray-600 text-lg italic mb-6">
                   "I bought a travel insurance plan just before my Europe trip. One missed flight later, I was grateful I had it — they covered the expenses quickly."
                 </p>
-                <h4 className=" lg:text-start text-xl font-bold text-gray-800"> — Rahul Kapoor, Delhi</h4>
-                <p className=" lg:text-start text-gray-500">Corporate Legal Advisor</p>
+                <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-800"> — Rahul Kapoor, Delhi</h4>
+                <p className=" md:text-left lg:text-start text-gray-500">Corporate Legal Advisor</p>
               </div>
             </div>
           </div>
@@ -560,11 +590,11 @@ const slidesData = [
   </div>
 
 
-                <p className=" lg:text-start text-gray-600 text-lg italic mb-6">
+                <p className=" md:text-left lg:text-start text-gray-600 text-lg italic mb-6">
                   "After my accident, Insurify’s PA insurance helped me cover my medical bills and recovery time without financial strain. Grateful for their prompt service."
                 </p>
-                <h4 className=" lg:text-start text-xl font-bold text-gray-800">  — Neha Joshi, Pune</h4>
-                <p className=" lg:text-start text-gray-500">Physiotherapist</p>
+                <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-800">  — Neha Joshi, Pune</h4>
+                <p className="md:text-left lg:text-start text-gray-500">Physiotherapist</p>
               </div>
             </div>
           </div>
@@ -603,23 +633,7 @@ const slidesData = [
     </div>
   </div>
 </section>
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
-            <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-            <Link
-  to="/contact-us"
-  className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
->
-  Consult with an Advisor
-</Link>
-            </div>
-          </div>
-        </div>
-      </section>
+     <CTA/>
     </div>
   );
 };

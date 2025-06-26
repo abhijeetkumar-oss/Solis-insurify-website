@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from "react-router-dom";
 import { Helmet } from 'react-helmet';
 import Rahul from '../assets/images/rahul.jpg'; // Assuming you have an image named rahul.jpg in the assets/images folder
-
+import CTA from '../component/Cta.tsx';
 
 interface AnimatedCounterProps {
   end: number;
@@ -176,32 +176,26 @@ return (
               <p className="text-lg text-gray-700 leading-relaxed">
                 At Solis Insurify IMF Pvt. Ltd., we believe in offering financial security to individuals, families, and businesses through trusted insurance solutions. Founded with a commitment to helping you protect what matters most, we are dedicated to serving clients with integrity, transparency, and an unwavering focus on their needs.
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-  <div className="bg-gray-50 p-6 rounded-xl">
-    <div className="flex items-center mb-2">
-      {/* Icon on the left */}
-      <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
-        <i className="fas fa-shield-alt text-[#2D3691] text-xl"></i>
-      </div>
-      {/* Heading on the right */}
-      <h3 className="font-bold text-gray-800 text-lg ml-4">Trusted Protection</h3>
-    </div>
-    {/* Paragraph below */}
-    <p className=" text-left text-gray-600">Safe guarding what matters most to you</p>
-  </div>
-  <div className="bg-gray-50 p-6 rounded-xl">
-    <div className="flex items-center mb-2">
-      {/* Icon on the left */}
-      <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
-        <i className="fas fa-users text-[#2D3691] text-xl"></i>
-      </div>
-      {/* Heading on the right */}
-      <h3 className="font-bold text-gray-800 text-lg ml-4">Client First</h3>
-    </div>
-    {/* Paragraph below */}
-    <p className="text-left text-gray-600">Your needs drive our solutions</p>
-  </div>
-</div>
+  <div className="space-y-6">
+                <div className="bg-gray-50 p-6 rounded-xl">
+                  <div className="flex items-center gap-4 mb-4">
+                    <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
+                      <i className="fas fa-shield-alt  text-[#2D3691] text-xl"></i>
+                    </div>
+                    <h3 className="font-bold text-gray-800">Trusted Protection</h3>
+                  </div>
+                  <p className="text-left text-gray-600">Safe guarding what matters most to you.</p>
+                </div>
+                <div className="bg-gray-50 p-6 rounded-xl">
+                  <div className="flex items-center gap-4 mb-4">
+                    <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
+                      <i className="fas fa-users text-[#2D3691] text-xl"></i>
+                    </div>
+                    <h3 className="font-bold text-gray-800">Client First</h3>
+                  </div>
+                  <p className="text-left text-gray-600">Your needs drive our solutions.</p>
+                </div>
+              </div>
             </div>
           )}
 
@@ -256,7 +250,7 @@ return (
       <div className="bg-gray-50 p-6 rounded-xl">
         <div className="flex items-center gap-4 mb-4">
           <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
-            <i className="fas fa-bullseye text-[#2D3691] text-xl"></i>
+            <i className="fas fa-eye text-[#2D3691] text-xl"></i>
           </div>
           <h3 className="font-bold text-gray-800">Future-Focused</h3>
         </div>
@@ -277,7 +271,7 @@ return (
       <div className="bg-gray-50 p-6 rounded-xl">
         <div className="flex items-center gap-4 mb-4">
           <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
-            <i className="fas fa-bullseye text-[#2D3691] text-xl"></i>
+            <i className="fas fa-shield-alt text-[#2D3691] text-xl"></i>
           </div>
           <h3 className="font-bold text-gray-800">Empowering Protection</h3>
         </div>
@@ -418,23 +412,7 @@ We work toward social good, focusing on underserved communities and insurance ed
 </section>
 
 {/* CTA Section */}
-  <section className="py-16 bg-white">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-black mb-6">Ready to Simplify Your Insurance Search?</h2>
-            <p className="text-black/80 text-lg mb-8">Get in touch with our insurance experts today and discover how we can help protect what matters most to you.</p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Free Quote</button>
-            <Link
-  to="/contact-us"
-  className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
->
-  Consult with an Advisor
-</Link>
-            </div>
-          </div>
-        </div>
-      </section>
+ <CTA/>
 <div>
 </div>
 </div>

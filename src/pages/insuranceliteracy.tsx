@@ -7,8 +7,6 @@ import viewIcon from '../assets/images/pdf.png';
 import PlayIcon from '../assets/images/play.png';
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
-
-
 import { CalendarDays } from "lucide-react";
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
@@ -179,7 +177,7 @@ return (
           <i className="fas fa-map-marked-alt text-3xl text-[#2D3691]"></i>
         </div>
        <div className="flex justify-center gap-4 mb-4">
-  <h3 className="text-md lg:text-xl font-bold text-gray-800">National Campaigns</h3>
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Campaigns</h3>
   <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
     Coming Soon
   </span>
@@ -192,7 +190,7 @@ return (
           <i className="fas fa-users text-3xl text-[#2D3691]"></i>
         </div>
          <div className="flex justify-center gap-4 mb-4">
-  <h3 className="text-md lg:text-xl font-bold text-gray-800">Intaractive Workshop</h3>
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Workshops</h3>
   <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
     Coming Soon
   </span>
@@ -226,31 +224,27 @@ return (
 <p className="  text-gray-600 max-w-2xl mx-auto">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
 </div>
 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-{educationalResources.map(resource => (
-<div key={resource.id} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-<div className="p-6">
-  {/* Icon and Title in a row */}
-  <div className="flex items-center mb-4">
-    {/* Icon */}
-    <div className="w-16 h-16 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
-      <i className={`fas ${resource.icon} text-2xl text-[#2D3691]`}></i>
+  {educationalResources.map(resource => (
+    <div
+      key={resource.id}
+      className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
+    >
+      <div className="p-6 flex flex-col items-center text-center">
+        {/* Icon */}
+        <div className="w-16 h-16 rounded-full bg-[#2D3691]/10 flex items-center justify-center mb-4">
+          <i className={`fas ${resource.icon} text-2xl text-[#2D3691]`}></i>
+        </div>
+        {/* Title */}
+        <h3 className="text-xl font-bold text-gray-800 mb-2">{resource.title}</h3>
+        {/* Description */}
+        <p className="text-gray-600 mb-4">{resource.description}</p>
+        {/* Learn More Button */}
+        {/* <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap mx-auto">
+          Learn More <i className="fas fa-arrow-right ml-2"></i>
+        </button> */}
+      </div>
     </div>
-    
-    {/* Title */}
-    <h3 className="text-xl font-bold text-gray-800 ml-4">{resource.title}</h3>
-  </div>
-
-  {/* Description */}
-  <p className="text-left text-gray-600 mb-4">{resource.description}</p>
-
-  {/* Learn More Button */}
-  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-    Learn More <i className="fas fa-arrow-right ml-2"></i>
-  </button>
-</div>
-
-</div>
-))}
+  ))}
 </div>
 </div>
 </section>
@@ -267,17 +261,17 @@ return (
 <div className="flex justify-between items-center mb-6">
 <div className="flex items-center">
 <button onClick={handlePrevMonth} className="text-gray-500 hover:text-gray-700 cursor-pointer">
-<i className="fas fa-chevron-left text-lg"></i>
+<i className="fas fa-chevron-left text-sm lg:text-lg"></i>
 </button>
 <h3 className="text-xl font-bold text-gray-800 mx-4">{months[currentMonth]} {currentYear}</h3>
 <button onClick={handleNextMonth} className="text-gray-500 hover:text-gray-700 cursor-pointer">
-<i className="fas fa-chevron-right text-lg"></i>
+<i className="fas fa-chevron-right text-sm lg:text-lg"></i>
 </button>
 </div>
 <div className="flex space-x-4">
 <div className="relative">
 <select
-className="appearance-none bg-gray-50 border border-gray-300 text-gray-700 py-2 px-4 pr-8 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+className="appearance-none bg-gray-50  border border-gray-300 text-gray-700 py-2 py-2 px-3 lg:py-2 lg:px-4 pr-6 lg:pr-8  rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
 value={selectedFilters.type}
 onChange={(e) => setSelectedFilters({...selectedFilters, type: e.target.value})}
 >
@@ -291,11 +285,11 @@ onChange={(e) => setSelectedFilters({...selectedFilters, type: e.target.value})}
 </div>
 <div className="relative">
 <select
-className="appearance-none bg-gray-50 border border-gray-300 text-gray-700 py-2 px-4 pr-8 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+className="appearance-none bg-gray-50 border border-gray-300 text-gray-700 py-2 px-3 lg:py-2 lg:px-4 pr-6 lg:pr-8 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
 value={selectedFilters.location}
 onChange={(e) => setSelectedFilters({...selectedFilters, location: e.target.value})}
 >
-<option value="all">All Locations</option>
+<option value="all">Locations</option>
 <option value="Mumbai">Mumbai</option>
 <option value="Delhi">Delhi</option>
 <option value="Bangalore">Bangalore</option>
