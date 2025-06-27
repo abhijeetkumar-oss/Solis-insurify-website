@@ -71,7 +71,7 @@ const Header = () => {
             </ul>
           </nav>
           <button
-            className="bg-[#F26422] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
+            className="bg-[#F26422] text-white px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
             onClick={() => setShowInsuranceForm(true)}
           >
             Get a Quote

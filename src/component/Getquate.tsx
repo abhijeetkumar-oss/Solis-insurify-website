@@ -71,7 +71,7 @@ const GetForm = () => {
 
  
   return (
-    <form className="relative max-w-xl mx-auto rounded-xl p-4 sm:p-6 bg-transparent" onSubmit={handleSubmit}>
+    <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-2 bg-transparent" onSubmit={handleSubmit}>
       <h2 className="text-sm lg:text-xl font-bold text-[#2D3691] mb-4 sm:mb-6 text-center">
         Fill in the form to get your insurance information.
       </h2>

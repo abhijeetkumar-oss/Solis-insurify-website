@@ -3,12 +3,26 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, FreeMode } from 'swiper/modules';
 import 'swiper/css';
 
-import relianceLogo from '../assets/images/reliance.png';
-import IciLogo from '../assets/images/icici.png';
+import Star from '../assets/images/ourpartner/star.png';
+import Icici from '../assets/images/ourpartner/icici.png';
+import Aditya from '../assets/images/ourpartner/aditya.png';
+import Bajaj from '../assets/images/ourpartner/bajaj.png';
+import Care from '../assets/images/ourpartner/carehealth.png';
+import Hdfc from '../assets/images/ourpartner/hdfc.png';
+import Icicipro from '../assets/images/ourpartner/icicipro.png';
+import Iffco from '../assets/images/ourpartner/iffco.png';
+import India from '../assets/images/ourpartner/india.png';
+import Life from '../assets/images/ourpartner/life.png';
+import Mani from '../assets/images/ourpartner/manipal.png';
+import Max from '../assets/images/ourpartner/max.png';
+import New from '../assets/images/ourpartner/newindia.png';
+import Niva from '../assets/images/ourpartner/niva.png';
+import Orintal from '../assets/images/ourpartner/orintal.png';
+import Rel from '../assets/images/ourpartner/reliance.png';
+import Uni from '../assets/images/ourpartner/united.png';
 
 const partners = [
-  relianceLogo, IciLogo, relianceLogo, relianceLogo,
-  IciLogo, relianceLogo, IciLogo, relianceLogo
+  Icici, Aditya, Star, Bajaj, Care,Hdfc, Icicipro, Iffco, India, Life, Mani, Max, New, Niva, Rel, Uni, Orintal
 ];
 
 // Duplicate the array for seamless looping
@@ -23,7 +37,7 @@ const PartnersSection = () => (
         spaceBetween={0}
         slidesPerView={2}
         loop={true}
-        speed={4000}
+        speed={1000}
         autoplay={{
           delay: 0,
           disableOnInteraction: false,
@@ -41,11 +55,12 @@ const PartnersSection = () => (
       >
         {marqueePartners.map((logo, idx) => (
           <SwiperSlide key={idx}>
-            <div className="w-5/6 border mx-auto border rounded-lg p-4 flex justify-center items-center shadow-md ">
+            <div className="w-5/6  border mx-auto shadow-md rounded-lg p-4 flex justify-center items-center shadow-md">
               <img
                 src={logo}
                 alt={`Partner ${idx + 1}`}
-                className="max-h-12 object-contain sm:max-h-12 md:max-h-24 lg:max-h-12 xl:max-h-24 "
+                className="object-contain"
+                style={{ width: '100px', height: '70px' }}
               />
             </div>
           </SwiperSlide>

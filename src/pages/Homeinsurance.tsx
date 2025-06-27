@@ -266,7 +266,7 @@ const plans = [
                   <i className={`fas ${activeAccordion === index ? 'fa-chevron-up' : 'fa-chevron-down'} text-gray-500`}></i>
                 </button>
                 {activeAccordion === index && (
-                  <div className="mt-3 text-gray-600">
+                  <div className="mt-3 text-gray-600 text-left">
                     <p>{faq.answer}</p>
                   </div>
                 )}

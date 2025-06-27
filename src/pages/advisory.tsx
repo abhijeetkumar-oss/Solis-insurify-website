@@ -8,7 +8,7 @@ const App: React.FC = () => {
 const services = [
   {
     icon: "fa-heartbeat",
-    title: "Health & Life Insurance",
+    title: "Health & Life Plan",
     description:
       "Expert guidance on selecting the right health and life insurance policies to protect you and your loved ones.",
     points: [

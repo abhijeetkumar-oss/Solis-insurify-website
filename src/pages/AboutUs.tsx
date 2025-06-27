@@ -44,12 +44,6 @@ const App: React.FC = () => {
   // 1. Define your team data
 const teamData = [
   {
-    name: "Rajiv Sharma",
-    role: "Chief Executive Officer",
-    description: "With over 25 years of experience in the insurance industry, Rajiv leads our company with vision and integrity.",
-    image: "https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait",
-  },
-  {
     name: "Priya Patel",
     role: "Chief Operations Officer",
     description: "Priya ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
@@ -297,18 +291,18 @@ return (
         </div>
       </div>
 
-      <div className="lg:w-1/3 mt-24 w-full">
-        <div className="relative">
-          <div className="absolute -inset-4  rounded-xl transform rotate-3"></div>
-          <div className="relative rounded-xl overflow-hidden shadow-lg">
-            <img
-              src="https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20interior%20with%20diverse%20team%20of%20insurance%20professionals%20collaborating%20in%20an%20open%20workspace.%20Contemporary%20design%20with%20glass%20walls%2C%20natural%20lighting%2C%20and%20subtle%20blue%20accents%20matching%20company%20branding.%20The%20scene%20shows%20digital%20displays%20and%20interactive%20technology%20integration%2C%20representing%20innovation%20in%20insurance%20solutions.&width=600&height=700&seq=aboutus2&orientation=portrait"
-              alt="Solis Insurify Team"
-              className="w-full h-96 object-cover object-top"
-            />
-          </div>
-        </div>
-      </div>
+      <div className="lg:w-1/3 mt-24 md:mt-2 w-full ">
+  <div className="relative">
+    <div className="absolute -inset-4 rounded-xl transform rotate-3"></div>
+    <div className="relative rounded-xl overflow-hidden shadow-lg">
+      <img
+        src="https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20interior%20with%20diverse%20team%20of%20insurance%20professionals%20collaborating%20in%20an%20open%20workspace.%20Contemporary%20design%20with%20glass%20walls%2C%20natural%20lighting%2C%20and%20subtle%20blue%20accents%20matching%20company%20branding.%20The%20scene%20shows%20digital%20displays%20and%20interactive%20technology%20integration%2C%20representing%20innovation%20in%20insurance%20solutions.&width=600&height=700&seq=aboutus2&orientation=portrait"
+        alt="Solis Insurify Team"
+        className="w-full h-72 md:h-[420px] lg:h-auto  md:w-full lg:object-cover object-top"
+      />
+    </div>
+  </div>
+</div>
     </div>
   </div>
 </section>
@@ -379,7 +373,7 @@ We work toward social good, focusing on underserved communities and insurance ed
     </div>
 
     {/* Grid layout for cards */}
-    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-6 lg:w-2/3 mx-auto">
       {teamData.map((member, index) => (
         <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
           <div className="h-64 overflow-hidden">

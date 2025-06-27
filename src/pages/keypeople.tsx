@@ -46,8 +46,8 @@ const App: React.FC = () => {
           <section className="max-w-7xl mx-auto px-4 space-y-16 pb-16">
             {/* Director */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
-              <div className="flex flex-col md:flex-row lg:flex-row">
-                <div className="lg:w-1/4 md:w-1/2 h-96 lg:h-auto overflow-hidden">
+              <div className="flex flex-col md:flex-row lg:flex-row text-left">
+                <div className="lg:w-1/4 md:w-1/2 h-auto lg:h-auto overflow-hidden">
                   <img 
                     src={Sir}
                     alt="Sachin Manchanda" 
@@ -97,8 +97,8 @@ const App: React.FC = () => {
 
             {/* CEO */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
-              <div className="flex  flex-col md:flex-row lg:flex-row">
-                <div className="lg:w-1/4 h-96 lg:h-auto overflow-hidden">
+              <div className="flex flex-col md:flex-row lg:flex-row text-left">
+                <div className="lg:w-1/4 md:w-1/2 h-auto lg:h-auto overflow-hidden">
                   <img 
                     src={Rahul}
                     alt="Rahul Koul" 
@@ -121,7 +121,7 @@ const App: React.FC = () => {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-[#2D3691] mb-3">Key Skills & Expertise:</h3>
-                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 ">
                       <li className="flex items-center text-gray-700">
                         <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
                         Strategic Alliances
