@@ -1,11 +1,15 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 import React, { useState } from 'react';
-import Footer from './footer';
-import Header from './header';
-import LitImg from './assets/images/literacy.jpg';
+import LitImg from '../assets/images/literacy.jpg';
+import Play from '../assets/images/play.gif';
+import shareIcon from '../assets/images/share.png';
+import viewIcon from '../assets/images/pdf.png';
+import PlayIcon from '../assets/images/play.png';
+import DatePicker from "react-datepicker";
+import "react-datepicker/dist/react-datepicker.css";
+import { CalendarDays } from "lucide-react";
 import { Helmet } from 'react-helmet';
 const App: React.FC = () => {
-const [isMenuOpen, setIsMenuOpen] = useState(false);
 const [activeTab, setActiveTab] = useState('workshops');
 const [currentMonth, setCurrentMonth] = useState(new Date().getMonth());
 const [currentYear, setCurrentYear] = useState(new Date().getFullYear());
@@ -73,6 +77,11 @@ type: 'virtual',
 description: 'Step-by-step guidance on navigating the insurance claims process efficiently.'
 }
 ];
+ const files = [
+    { title: "Term Insurance Guide" },
+    { title: "Health Insurance Update" },
+  ];
+   const [selectedDate, setSelectedDate] = useState(new Date());
 const filteredWorkshops = workshops.filter(workshop => {
 const typeMatch = selectedFilters.type === 'all' || workshop.type === selectedFilters.type;
 const locationMatch = selectedFilters.location === 'all' || workshop.location === selectedFilters.location;
@@ -124,17 +133,16 @@ setCurrentMonth(currentMonth + 1);
 return (
 <div className="min-h-screen bg-white">
 {/* Header */}
-<Header/>
 <Helmet>
         <title>Insurance-Literacy - solis</title>
       </Helmet>
 {/* Hero Section */}
-<section
-  className="relative overflow-hidden w-full mt-[80px]"
-  
->
-  <img src={LitImg} alt="Insurance Literacy" className="w-full h-[110px] sm:h-auto object-cover " />
-</section>
+  <section className="relative pt-20 overflow-hidden" style={{
+              backgroundImage: `url(${LitImg})`,
+             backgroundSize: 'cover',
+             backgroundPosition: 'bottom',
+             height: '400px'
+           }}></section>
 
 {/* Key Initiatives */}
 {/* Insurance Literacy Programs Section */}
@@ -168,7 +176,12 @@ return (
         <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
           <i className="fas fa-map-marked-alt text-3xl text-[#2D3691]"></i>
         </div>
-        <h3 className="text-xl font-bold text-gray-800 mb-4">National Campaigns</h3>
+       <div className="flex justify-center gap-4 mb-4">
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Campaigns</h3>
+  <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
+    Coming Soon
+  </span>
+</div>
         <p className="text-gray-600">Focused initiatives targeting rural and semi-rural India to increase insurance awareness and accessibility.</p>
       </div>
 
@@ -176,7 +189,12 @@ return (
         <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
           <i className="fas fa-users text-3xl text-[#2D3691]"></i>
         </div>
-        <h3 className="text-xl font-bold text-gray-800 mb-4">Interactive Workshops</h3>
+         <div className="flex justify-center gap-4 mb-4">
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Workshops</h3>
+  <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
+    Coming Soon
+  </span>
+</div>
         <p className="text-gray-600">Engaging seminars and workshops conducted in local communities to educate about insurance benefits.</p>
       </div>
 
@@ -184,7 +202,14 @@ return (
         <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
           <i className="fas fa-laptop text-3xl text-[#2D3691]"></i>
         </div>
-        <h3 className="text-xl font-bold text-gray-800 mb-4">Online Resources</h3>
+           <div className="flex justify-center gap-3 mb-4">
+  <h3 className="text-md lg:text-xl font-bold text-gray-800">Online Resources</h3>
+  <img
+  src={Play} // Replace with your preferred GIF URL
+  alt="Video Icon"
+  className="w-8 h-8 mt-0 inline-block"
+/>
+</div>
         <p className="text-gray-600">Digital tools and educational materials that simplify complex insurance terms and conditions.</p>
       </div>
     </div>
@@ -199,31 +224,27 @@ return (
 <p className="  text-gray-600 max-w-2xl mx-auto">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
 </div>
 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-{educationalResources.map(resource => (
-<div key={resource.id} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-<div className="p-6">
-  {/* Icon and Title in a row */}
-  <div className="flex items-center mb-4">
-    {/* Icon */}
-    <div className="w-16 h-16 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
-      <i className={`fas ${resource.icon} text-2xl text-[#2D3691]`}></i>
+  {educationalResources.map(resource => (
+    <div
+      key={resource.id}
+      className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
+    >
+      <div className="p-6 flex flex-col items-center text-center">
+        {/* Icon */}
+        <div className="w-16 h-16 rounded-full bg-[#2D3691]/10 flex items-center justify-center mb-4">
+          <i className={`fas ${resource.icon} text-2xl text-[#2D3691]`}></i>
+        </div>
+        {/* Title */}
+        <h3 className="text-xl font-bold text-gray-800 mb-2">{resource.title}</h3>
+        {/* Description */}
+        <p className="text-gray-600 mb-4">{resource.description}</p>
+        {/* Learn More Button */}
+        {/* <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap mx-auto">
+          Learn More <i className="fas fa-arrow-right ml-2"></i>
+        </button> */}
+      </div>
     </div>
-    
-    {/* Title */}
-    <h3 className="text-xl font-bold text-gray-800 ml-4">{resource.title}</h3>
-  </div>
-
-  {/* Description */}
-  <p className="text-left text-gray-600 mb-4">{resource.description}</p>
-
-  {/* Learn More Button */}
-  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-    Learn More <i className="fas fa-arrow-right ml-2"></i>
-  </button>
-</div>
-
-</div>
-))}
+  ))}
 </div>
 </div>
 </section>
@@ -240,17 +261,17 @@ return (
 <div className="flex justify-between items-center mb-6">
 <div className="flex items-center">
 <button onClick={handlePrevMonth} className="text-gray-500 hover:text-gray-700 cursor-pointer">
-<i className="fas fa-chevron-left text-lg"></i>
+<i className="fas fa-chevron-left text-sm lg:text-lg"></i>
 </button>
 <h3 className="text-xl font-bold text-gray-800 mx-4">{months[currentMonth]} {currentYear}</h3>
 <button onClick={handleNextMonth} className="text-gray-500 hover:text-gray-700 cursor-pointer">
-<i className="fas fa-chevron-right text-lg"></i>
+<i className="fas fa-chevron-right text-sm lg:text-lg"></i>
 </button>
 </div>
 <div className="flex space-x-4">
 <div className="relative">
 <select
-className="appearance-none bg-gray-50 border border-gray-300 text-gray-700 py-2 px-4 pr-8 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+className="appearance-none bg-gray-50  border border-gray-300 text-gray-700 py-2 py-2 px-3 lg:py-2 lg:px-4 pr-6 lg:pr-8  rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
 value={selectedFilters.type}
 onChange={(e) => setSelectedFilters({...selectedFilters, type: e.target.value})}
 >
@@ -264,11 +285,11 @@ onChange={(e) => setSelectedFilters({...selectedFilters, type: e.target.value})}
 </div>
 <div className="relative">
 <select
-className="appearance-none bg-gray-50 border border-gray-300 text-gray-700 py-2 px-4 pr-8 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+className="appearance-none bg-gray-50 border border-gray-300 text-gray-700 py-2 px-3 lg:py-2 lg:px-4 pr-6 lg:pr-8 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
 value={selectedFilters.location}
 onChange={(e) => setSelectedFilters({...selectedFilters, location: e.target.value})}
 >
-<option value="all">All Locations</option>
+<option value="all">Locations</option>
 <option value="Mumbai">Mumbai</option>
 <option value="Delhi">Delhi</option>
 <option value="Bangalore">Bangalore</option>
@@ -357,6 +378,13 @@ className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab =
 >
 Downloadable Guides
 </button>
+
+<button
+onClick={() => setActiveTab('learn')}
+className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === 'learn' ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
+>
+Learn
+</button>
 <button
 onClick={() => setActiveTab('faq')}
 className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === 'faq' ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
@@ -367,7 +395,7 @@ FAQ
 </div>
 <div className="p-6">
 <div className="mb-6">
-<div className="relative">
+{/* <div className="relative">
 <input
 type="text"
 placeholder="Search resources..."
@@ -376,7 +404,7 @@ className="w-full bg-gray-50 border border-gray-300 rounded-lg pl-10 pr-4 py-3 f
 <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
 <i className="fas fa-search text-gray-400"></i>
 </div>
-</div>
+</div> */}
 </div>
 {activeTab === 'workshops' && (
 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -535,6 +563,44 @@ Download PDF <i className="fas fa-download ml-2"></i>
 </div>
 </div>
 )}
+
+{activeTab === 'learn' && (
+ <div className="px-4 py-4 sm:px-6 md:px-10 lg:px-20 bg-white rounded-lg max-w-full">
+      <h2 className="text-base sm:text-lg font-semibold mb-4">Latest Updates</h2>
+
+      <div className="border rounded-md p-4 bg-gray-50">
+        {/* Header Row */}
+        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4">
+          <p className="text-sm font-semibold">New Product PDFs</p>
+          <div className="flex items-center gap-2 text-sm border px-3 py-1 rounded-md cursor-pointer">
+            <CalendarDays size={16} />
+            <DatePicker
+              selected={selectedDate}
+              onChange={(date: Date) => setSelectedDate(date)}
+              dateFormat="MMMM yyyy"
+              showMonthYearPicker
+              className="outline-none bg-transparent cursor-pointer text-sm"
+            />
+          </div>
+        </div>
+
+        {/* List of Files */}
+        {files.map((file, index) => (
+          <div
+            key={index}
+            className="flex flex-col sm:flex-row justify-between items-start sm:items-center bg-white hover:bg-gray-100 p-3 border-t first:border-t-0"
+          >
+            <span className="mb-2 sm:mb-0">{file.title}</span>
+            <div className="flex gap-4 text-red-600">
+              <img src={shareIcon} alt="Share" className="w-5 h-5 cursor-pointer" />
+      <img src={viewIcon} alt="View" className="w-5 h-5 cursor-pointer" />
+      <img src={PlayIcon} alt="Delete" className="w-5 h-5 cursor-pointer" />
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+)}
 {activeTab === 'faq' && (
 <div className="space-y-4">
 <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
@@ -563,8 +629,6 @@ Download PDF <i className="fas fa-download ml-2"></i>
 </div>
 </div>
 </section>
-<Footer/>
-
 </div>
 );
 };

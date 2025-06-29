@@ -1,18 +1,18 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
 import React, { useState } from 'react';
-import Header from './header';
-import Footer from './footer';
-import ServiceImg from './assets/images/services.jpg';
+import ServiceImg from '../assets/images/services.jpg'; // Adjust the path as necessary
 import { Helmet } from 'react-helmet';
-
+import CTA from '../component/Cta.tsx';
+import Term from '../assets/images/term.jpg'; // Adjust the path as necessary
+import Endowment from '../assets/images/endoment.jpg';
+import Unit from '../assets/images/unit.jpg';
+import Child from '../assets/images/child.jpg';
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState('health');
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Header */}
-    <Header/>
 <Helmet>
         <title>Product-Services - solis</title>
       </Helmet>
@@ -73,9 +73,9 @@ const App: React.FC = () => {
 
           {/* Health Insurance Products */}
           {activeTab === 'health' && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 xl:grid-cols-2 gap-8">
               <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-                <div className="flex flex-col md:flex-row">
+                <div className="flex flex-col md:flex-row lg:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
                       src="https://readdy.ai/api/search-image?query=Professional%2520image%2520of%2520a%2520modern%2520hospital%2520or%2520healthcare%2520facility%2520with%2520medical%2520professionals%2520in%2520a%2520clean%2520environment.%2520The%2520image%2520represents%2520mediclaim%2520policy%2520coverage%2520for%2520hospitalization.%2520Clean%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones%2520consistent%2520with%2520healthcare%2520and%2520insurance%2520theme.%2520High-quality%2520professional%2520photography.&width=500&height=600&seq=mediclaim&orientation=portrait" 
@@ -92,15 +92,15 @@ const App: React.FC = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Cashless treatment at network hospitals</span>
+                        <span className="text-left text-gray-700">Cashless treatment at network hospitals</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for pre-existing diseases</span>
+                        <span className="text-left text-gray-700">Coverage for pre-existing diseases</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">No medical check-up up to a certain age</span>
+                        <span className="text-left text-gray-700">No medical check-up up to a certain age</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -123,7 +123,7 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Super Top-Up Plan</h3>
                     </div>
                     <p className="text-justify text-gray-600 mb-6">Offers extra coverage over and above your existing health insurance policy for major medical expenses. These plans activate once your base insurance coverage is exhausted, providing an additional safety net.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="space-y-3 mb-6 text-left">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
                         <span className="text-gray-700">High sum insured at affordable premiums</span>
@@ -141,7 +141,7 @@ const App: React.FC = () => {
                   </div>
                 </div>
               </div>
-
+{/* 
               <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
@@ -174,9 +174,9 @@ const App: React.FC = () => {
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
                   </div>
                 </div>
-              </div>
+              </div> */}
 
-              <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+              {/* <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
@@ -208,18 +208,18 @@ const App: React.FC = () => {
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
                   </div>
                 </div>
-              </div>
+              </div> */}
             </div>
           )}
 
           {/* Life Insurance Products */}
           {activeTab === 'life' && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 xl:grid-cols-2 gap-8">
               <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=Professional%2520image%2520of%2520a%2520family%2520looking%2520secure%2520and%2520protected%252C%2520representing%2520term%2520life%2520insurance.%2520The%2520scene%2520conveys%2520financial%2520security%2520and%2520family%2520protection.%2520Clean%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones%2520consistent%2520with%2520life%2520insurance%2520theme.%2520High-quality%2520professional%2520photography%2520showing%2520peace%2520of%2520mind.&width=500&height=600&seq=term&orientation=portrait" 
+                      src={Term} 
                       alt="Term Insurance" 
                       className="w-full h-full object-cover object-top"
                     />
@@ -230,10 +230,10 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Term Insurance</h3>
                     </div>
                     <p className="text-justify text-gray-600 mb-6">Offers affordable coverage to secure your family's financial future in case of an untimely demise. Term insurance provides high coverage at low premiums for a specified period.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="text-left space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">High sum assured at affordable premiums</span>
+                        <span className="text-left text-gray-700">High sum assured at affordable premiums</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
@@ -253,7 +253,7 @@ const App: React.FC = () => {
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=Professional%2520image%2520showing%2520financial%2520growth%2520and%2520security%252C%2520representing%2520endowment%2520insurance%2520plans.%2520The%2520scene%2520depicts%2520savings%2520and%2520investment%2520growth%2520combined%2520with%2520protection.%2520Clean%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones%2520consistent%2520with%2520financial%2520planning%2520and%2520insurance%2520theme.%2520High-quality%2520professional%2520photography.&width=500&height=600&seq=endowment&orientation=portrait" 
+                      src={Endowment} 
                       alt="Endowment Plans" 
                       className="w-full h-full object-cover object-top"
                     />
@@ -264,7 +264,7 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Endowment Plans</h3>
                     </div>
                     <p className=" text-justify text-gray-600 mb-6">Combines insurance with savings to provide you with both protection and an opportunity to accumulate wealth. These plans help you meet your long-term financial goals while ensuring protection.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="text-left space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
                         <span className="text-gray-700">Guaranteed returns at maturity</span>
@@ -287,7 +287,7 @@ const App: React.FC = () => {
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=Professional%2520image%2520showing%2520investment%2520growth%2520and%2520financial%2520planning%252C%2520representing%2520Unit%2520Linked%2520Insurance%2520Plans.%2520The%2520scene%2520depicts%2520market-linked%2520investments%2520with%2520insurance%2520protection.%2520Clean%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones%2520consistent%2520with%2520investment%2520and%2520insurance%2520theme.%2520High-quality%2520professional%2520photography.&width=500&height=600&seq=ulip&orientation=portrait" 
+                      src={Unit} 
                       alt="Unit Linked Insurance Plans" 
                       className="w-full h-full object-cover object-top"
                     />
@@ -301,15 +301,48 @@ const App: React.FC = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Market-linked returns potential</span>
+                        <span className="text-left text-gray-700">Market-linked returns potential</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Flexibility to switch between funds</span>
+                        <span className=" text-left text-gray-700">Flexibility to switch between funds</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Partial withdrawal options</span>
+                        <span className="text-left text-gray-700">Partial withdrawal options</span>
+                      </div>
+                    </div>
+                    <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                  </div>
+                </div>
+              </div>
+               <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+                <div className="flex flex-col md:flex-row">
+                  <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
+                    <img
+                      src={Child}
+                      alt="Child Insurance Plans"
+                      className="w-full h-full object-cover object-top"
+                    />
+                  </div>
+                  <div className="md:w-3/5 p-6 md:p-8">
+                    <div className="flex items-center mb-4">
+                      <i className="fas fa-child text-[#F26422] text-2xl mr-3"></i>
+                      <h3 className="text-2xl font-bold text-gray-800">Child Insurance Plans</h3>
+                    </div>
+                    <p className=" text-justify text-gray-600 mb-6">Offers a dual benefit of life coverage along with an investment opportunity, allowing wealth-building for your future. ULIPs provide the flexibility to choose your investment strategy.</p>
+                    <div className="space-y-3 mb-6">
+                      <div className="flex items-start">
+                        <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                        <span className="text-left text-gray-700">Market-linked returns potential</span>
+                      </div>
+                      <div className="flex items-start">
+                        <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                        <span className="text-left text-gray-700">Flexibility to switch between funds</span>
+                      </div>
+                      <div className="flex items-start">
+                        <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                        <span className="text-left text-gray-700">Partial withdrawal options</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -335,15 +368,15 @@ const App: React.FC = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Regular income post retirement</span>
+                        <span className="text-left text-gray-700">Regular income post retirement</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Vesting age flexibility</span>
+                        <span className="text-left text-gray-700">Vesting age flexibility</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Option to receive lump sum or annuity</span>
+                        <span className="text-left text-gray-700">Option to receive lump sum or annuity</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -355,7 +388,7 @@ const App: React.FC = () => {
 
           {/* Other Insurance Products */}
           {activeTab === 'other' && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 xl:grid-cols-2 gap-8">
               <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
@@ -371,18 +404,18 @@ const App: React.FC = () => {
                       <h3 className="text-2xl font-bold text-gray-800">Fire Insurance</h3>
                     </div>
                     <p className=" text-justify text-gray-600 mb-6">Protects against damages caused by fire and related perils, covering your property and assets. Our fire insurance policies provide comprehensive protection for both residential and commercial properties.</p>
-                    <div className="space-y-3 mb-6">
+                    <div className="text-left space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for building structure and contents</span>
+                        <span className="text-left text-gray-700">Coverage for building structure and contents</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Protection against allied perils</span>
+                        <span className="text-left text-gray-700">Protection against allied perils</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Add-on covers for additional protection</span>
+                        <span className="text-left text-gray-700">Add-on covers for additional protection</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -408,15 +441,15 @@ const App: React.FC = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for theft and housebreaking</span>
+                        <span className="text-left text-gray-700">Coverage for theft and housebreaking</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Protection for valuables and assets</span>
+                        <span className="text-left text-gray-700">Protection for valuables and assets</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for damage during theft</span>
+                        <span className="text-left text-gray-700">Coverage for damage during theft</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -442,15 +475,15 @@ const App: React.FC = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for goods in transit</span>
+                        <span className="text-left text-gray-700">Coverage for goods in transit</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Protection against natural calamities</span>
+                        <span className="text-left text-gray-700">Protection against natural calamities</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for all modes of transport</span>
+                        <span className="text-left text-gray-700">Coverage for all modes of transport</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -476,15 +509,15 @@ const App: React.FC = () => {
                     <div className="space-y-3 mb-6">
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Protection against legal expenses</span>
+                        <span className="text-left text-gray-700">Protection against legal expenses</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Coverage for third-party damages</span>
+                        <span className="text-left text-gray-700">Coverage for third-party damages</span>
                       </div>
                       <div className="flex items-start">
                         <i className="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
-                        <span className="text-gray-700">Professional indemnity options</span>
+                        <span className="text-left text-gray-700">Professional indemnity options</span>
                       </div>
                     </div>
                     <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
@@ -541,20 +574,8 @@ const App: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-[#2D3691]">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-white mb-6">Ready to Get Started?</h2>
-            <p className="text-white/80 text-lg mb-8">Contact our insurance experts today to find the perfect coverage solution for your needs.</p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <button className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Get a Quote</button>
-              <button className="bg-white text-[#2D3691] px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Contact an Advisor</button>
-            </div>
-          </div>
-        </div>
-      </section>
+      <CTA/>
       <div>
-<Footer/>
 </div>
     </div>
   );
