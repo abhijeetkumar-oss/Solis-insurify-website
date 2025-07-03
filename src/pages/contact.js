@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Helmet } from 'react-helmet';
 import axios from "axios";
 
-const ContactSection: React.FC = () => {
+const ContactSection = () => {
   const [formData, setFormData] = useState({
     name: "",
     lastName: "",
@@ -12,15 +12,15 @@ const ContactSection: React.FC = () => {
     message: "",
   });
 
-  const [errors, setErrors] = useState<{ [key: string]: string }>({});
+  const [errors, setErrors] = useState({});
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
   // Validation function
   const validate = () => {
-    const newErrors: { [key: string]: string } = {};
+    const newErrors = {};
     if (!formData.name.trim()) newErrors.name = "First name is required";
     if (!formData.lastName.trim()) newErrors.lastName = "Last name is required";
     if (!formData.email.trim()) newErrors.email = "Email is required";
@@ -32,7 +32,7 @@ const ContactSection: React.FC = () => {
     return newErrors;
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     const validationErrors = validate();
     setErrors(validationErrors);

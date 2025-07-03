@@ -1,0 +1,69 @@
+import React, { useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+
+import './App.css';
+import Layout from "./component/layout.js";
+import AboutUs from './pages/AboutUs';
+import NewApp from './pages/home';
+import Products from './pages/products';
+import Insurance from './pages/insuranceliteracy';
+import Advisory from './pages/advisory';
+import Contact from './pages/contact';
+import KeyPeople from './pages/keypeople';
+import Grievance from './pages/Grievance';
+import Homeinsurance from './pages/Homeinsurance';
+import CalculatorPage from './component/CalculatorPage.js';
+
+import BusinessInsuranceDetail from './Businesspage/Businessdetails.js';
+// ...
+
+
+// ScrollToTop component
+function ScrollToTop() {
+  const location = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname]);
+  return null;
+}
+
+function App() {
+  return (
+    <Router>
+      <ScrollToTop />
+      <div className="App">
+        {/* Route Configuration */}
+        <Routes>
+           <Route element={<Layout />}>
+          <Route path="/" element={<NewApp />} />
+          <Route path="/about-us" element={<AboutUs />} />
+          <Route path="/products" element={<Products />} />
+          <Route path="/insuranceliteracy" element={<Insurance />} />
+          <Route path="/advisory" element={<Advisory />} />
+          <Route path="/keypeople" element={<KeyPeople />} />
+          <Route path="/contact-us" element={<Contact />} />
+          <Route path="/grievance" element={<Grievance />} />
+           <Route path="/homeinsurance" element={<Homeinsurance />} />
+    <Route path="/business-insurance/:id" element={<BusinessInsuranceDetail />} />
+     <Route path="/calculator/:type" element={<CalculatorPage />} />
+           </Route>
+        </Routes>
+      </div>
+      <a
+        href="https://wa.me/919999999999" // Replace with your WhatsApp number
+        className="fixed bottom-6 right-6 z-50"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp"
+      >
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+          alt="WhatsApp"
+          className="w-14 h-14 rounded-full shadow-lg border-2 border-white hover:scale-110 transition-transform duration-200"
+        />
+      </a>
+    </Router>
+  );
+}
+
+export default App;

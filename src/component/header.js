@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import GetForm from '../component/Getquate.tsx';
+import GetForm from './Getquate';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -45,7 +45,7 @@ const Header = () => {
         </div>
 
         {/* Desktop Nav */}
-        <div className="font-sora hidden lg:flex items-center space-x-2 whitespace-nowrap">
+        <div className="font-sora hidden lg:flex items-center space-x-5 whitespace-nowrap">
           <nav>
             <ul className="flex space-x-6">
               {navLinks.map((link, index) => (

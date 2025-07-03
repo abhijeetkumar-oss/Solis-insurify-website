@@ -1,5 +1,5 @@
 import React, { useState, useRef } from "react";
-import Toaster from "../component/Toaster.tsx";
+import Toaster from "./Toaster";
 
 const insuranceTypes = [
   "Health Insurance",
@@ -18,8 +18,8 @@ const InsuranceForm = () => {
   const [dob, setDob] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
-  const [toaster, setToaster] = useState<{ message: string; type: "success" | "error" } | null>(null);
-  const dateInputRef = useRef<HTMLInputElement>(null);
+  const [toaster, setToaster] = useState(null);
+  const dateInputRef = useRef(null);
 
   // Validation function
   const validate = () => {
@@ -32,7 +32,7 @@ const InsuranceForm = () => {
     return "";
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     const error = validate();
     if (error) {
@@ -84,7 +84,7 @@ const InsuranceForm = () => {
                         {insuranceTypes.map((type) => (
                           <li
                             key={type}
-                            className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer"
+                            className="text-gray-900 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer"
                             onClick={() => {
                               setSelectedType(type);
                               setIsDropdownOpen(false);

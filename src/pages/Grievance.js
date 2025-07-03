@@ -2,13 +2,14 @@
 
 import React from 'react';
 import { Helmet } from 'react-helmet';
-const App: React.FC = () => {
+
+const Grievance = () => {
   return (
     <div className="min-h-screen bg-gray-50 pt-16">
-         <Helmet>
-                  <title>grievance - solis</title>
-                </Helmet>
-         <div className="container mx-auto px-4 py-12 max-w-6xl">
+      <Helmet>
+        <title>grievance - solis</title>
+      </Helmet>
+      <div className="container mx-auto px-4 py-12 max-w-6xl">
         {/* Title Section */}
         <div className="mb-10 text-center">
           <h1 className="text-3xl font-bold  mb-5 text-[#2D3691]">Customer Grievance Redressal Policy</h1>
@@ -181,10 +182,9 @@ const App: React.FC = () => {
 
         {/* Escalation Details Section */}
         <div className="bg-[#2D3691]  text-white rounded-lg shadow-lg p-8 mt-12">
-             <h2 className="text-2xl font-bold mb-4 ">Grievance Redressal Officer</h2>
+          <h2 className="text-2xl font-bold mb-4 ">Grievance Redressal Officer</h2>
           <div className="flex flex-col md:flex-row items-center">
             <div className="md:w-1/2 mb-6 md:mb-0 text-left">
-             
               <p className="mb-6">If you're not satisfied with our initial response, please contact our dedicated Grievance Redressal Officer who will personally review your case.</p>
               <div className="flex items-center mb-4">
                 <i className="fas fa-envelope mr-3 text-xl"></i>
@@ -208,27 +208,26 @@ const App: React.FC = () => {
           <i className="fas fa-handshake text-[#2D3691] text-4xl mb-4"></i>
           <h2 className="text-2xl font-semibold text-gray-800 mb-4">Our Commitment to You</h2>
           <p className="text-gray-600 max-w-3xl mx-auto">
-           Solis Insurify IMF Pvt. Ltd believes in customer trust & satisfaction are at the heart of our services. We continuously work to improve our processes and ensure your voice is heard and respected.
+            Solis Insurify IMF Pvt. Ltd believes in customer trust & satisfaction are at the heart of our services. We continuously work to improve our processes and ensure your voice is heard and respected.
           </p>
         </div>
         <div className="bg-white rounded-lg shadow-md p-8 text-center mt-12">
-  <i className="fa-solid fa-users-line text-[#2D3691]  text-4xl mb-4"></i>
-  <h2 className="text-2xl font-semibold text-gray-800 mb-4">Need Help?</h2>
-  <p className="text-gray-600 max-w-3xl mx-auto">
-    For any support or queries, reach out to us at{" "}
-    <a
-      href="mailto:support@solisinsurify.com"
-      className="text-[#2D3691] hover:underline font-medium"
-    >
-      support@solisinsurify.com
-    </a>
-    .<br />
-    We’re here to serve you better — always.
-  </p>
-</div>
+          <i className="fa-solid fa-users-line text-[#2D3691]  text-4xl mb-4"></i>
+          <h2 className="text-2xl font-semibold text-gray-800 mb-4">Need Help?</h2>
+          <p className="text-gray-600 max-w-3xl mx-auto">
+            For any support or queries, reach out to us at{" "}
+            <a
+              href="mailto:support@solisinsurify.com"
+              className="text-[#2D3691] hover:underline font-medium"
+            >
+              support@solisinsurify.com
+            </a>
+            .<br />
+            We’re here to serve you better — always.
+          </p>
+        </div>
       </div>
     </div>
   );
 };
-
-export default App;
+export default Grievance;

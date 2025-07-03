@@ -6,22 +6,22 @@ import { Pagination, Autoplay } from 'swiper/modules';
 import { Link } from "react-router-dom";
 import 'swiper/css';
 import 'swiper/css/pagination';
-import Insurancetab from '../component/Insurance/MainInsurancetab.tsx';
+import Insurancetab from '../component/Insurance/MainInsurancetab';
 import PosImage from '../assets/images/posimg.png';
-import Partner from '../component/ourpartner.tsx';
+import Partner from '../component/ourpartner';
 import { Helmet } from 'react-helmet';
 import Banner from '../assets/images/bannerone.jpg';
 import Bannertwo from '../assets/images/bannertwo.jpg';
 import Bannerthree from '../assets/images/bannerthree.jpg';
 import Bannerfour from '../assets/images/bannerfour.jpg';
 import Bannerfive from '../assets/images/bannerfive.jpg';
-import InsuranceForm from '../component/Insuranceform.tsx';
-import GetForm from '../component/Getquate.tsx';
-import CTA from '../component/Cta.tsx';
+import InsuranceForm from '../component/Insuranceform';
+import GetForm from '../component/Getquate.js';
+import CTA from '../component/Cta.js';
 
 // import { useNavigate } from 'react-router-dom';
 
-const NewApp: React.FC = () => {
+const NewApp = () => {
 const [showInsuranceForm, setShowInsuranceForm] = useState(false);
 const slidesData = [
   {
@@ -251,7 +251,7 @@ const slidesData = [
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="bg-white rounded-xl shadow-md p-6 text-center">
+            <div className="border bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-hand-holding-heart text-3xl"></i>
               </div>
@@ -259,7 +259,7 @@ const slidesData = [
               <p className="text-gray-600">We put your needs first, providing personalized service and solutions tailored to your specific requirements.</p>
             </div>
             
-            <div className="bg-white rounded-xl shadow-md p-6 text-center">
+            <div className="border bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-search-dollar text-3xl"></i>
               </div>
@@ -267,7 +267,7 @@ const slidesData = [
               <p className="text-gray-600">We work with multiple insurers to ensure you get the best coverage at the most competitive prices available.</p>
             </div>
             
-            <div className=" bg-white rounded-xl shadow-md p-6 text-center">
+            <div className="border  bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-headset text-3xl"></i>
               </div>
@@ -275,7 +275,7 @@ const slidesData = [
               <p className="text-gray-600">Our team of experts is always available to provide guidance and assistance whenever you need it.</p>
             </div>
             
-            <div className="bg-white rounded-xl shadow-md p-6 text-center">
+            <div className="border bg-white rounded-xl shadow-md p-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
                 <i className="fas fa-file-signature text-3xl"></i>
               </div>

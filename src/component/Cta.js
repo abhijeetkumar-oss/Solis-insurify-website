@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import GetForm from "../component/Getquate.tsx";
+import GetForm from "./Getquate";
 
-const CtaSection: React.FC = () => {
+const CtaSection = () => {
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
 
   return (

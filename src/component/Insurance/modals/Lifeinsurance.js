@@ -1,4 +1,3 @@
-// src/components/InsuranceSolutions/modals/LifeInsuranceModal.tsx
 import React from 'react';
 import Groupicon from '../../../assets/images/group.png';
 import Health from '../../../assets/images/health.png';
@@ -6,11 +5,6 @@ import Personalicon from '../../../assets/images/personal.png';
 import Motoicon from '../../../assets/images/moto.png';
 import Nonicon from '../../../assets/images/nonmoter.png';
 import Travel from '../../../assets/images/travel.png';
-
-interface Props {
-  onClose: () => void;
-}
-
 
 const moreInsuranceData = [
   { icon: Groupicon, title: 'Term Plan' },
@@ -21,7 +15,7 @@ const moreInsuranceData = [
   { icon: Travel, title: 'Guaranteed plan' },
 ];
 
-const LifeInsuranceModal: React.FC<Props> = ({ onClose }) => {
+const LifeInsuranceModal = ({ onClose }) => {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-40">
       <div className="bg-white rounded-lg p-4 w-full max-w-2xl relative">

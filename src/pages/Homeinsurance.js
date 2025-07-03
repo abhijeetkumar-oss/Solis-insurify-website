@@ -1,12 +1,14 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 
 import React, { useState } from 'react';
-import Partner from '../component/ourpartner.tsx';
+import Partner from '../component/ourpartner';
+import GetForm from '../component/Getquate.js';
 
-const App: React.FC = () => {
-  const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
-
-  const toggleAccordion = (index: number) => {
+  
+const App = () => {
+  const [activeAccordion, setActiveAccordion] = useState(null);
+  const [showInsuranceForm, setShowInsuranceForm] = useState(false);
+  const toggleAccordion = (index) => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
   
@@ -117,7 +119,28 @@ const plans = [
             <div className="md:w-1/2 text-white mb-8 md:mb-0">
               <h1 className="text-3xl md:text-4xl font-bold mb-4">Term Insurance Plans</h1>
               <p className="text-lg mb-6">Secure your family's future with our comprehensive term insurance plans</p>
-              <button className="bg-orange-500 text-white px-6 py-3 rounded-md hover:bg-orange-600 cursor-pointer !rounded-button whitespace-nowrap">Get a Quote</button>
+              <button
+            className="bg-[#F26422] text-white px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer"
+            onClick={() => setShowInsuranceForm(true)}
+          >
+            Get a Quote
+          </button>
+           {showInsuranceForm && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+            <button
+              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
+              onClick={() => setShowInsuranceForm(false)}
+              aria-label="Close"
+            >
+              &times;
+            </button>
+            <div className="text-xs sm:text-sm">
+              <GetForm />
+            </div>
+          </div>
+        </div>
+      )}
             </div>
             <div className="md:w-1/2 relative">
               <img 

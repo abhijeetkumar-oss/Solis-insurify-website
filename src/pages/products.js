@@ -3,12 +3,14 @@
 import React, { useState } from 'react';
 import ServiceImg from '../assets/images/services.jpg'; // Adjust the path as necessary
 import { Helmet } from 'react-helmet';
-import CTA from '../component/Cta.tsx';
+import CTA from '../component/Cta';
 import Term from '../assets/images/term.jpg'; // Adjust the path as necessary
 import Endowment from '../assets/images/endoment.jpg';
 import Unit from '../assets/images/unit.jpg';
 import Child from '../assets/images/child.jpg';
-const App: React.FC = () => {
+import Fire from '../assets/images/firei.png';
+import Burg from '../assets/images/burglary.png';
+const App = () => {
   const [activeTab, setActiveTab] = useState('health');
 
   return (
@@ -393,7 +395,7 @@ const App: React.FC = () => {
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=Professional%2520image%2520showing%2520fire%2520safety%2520and%2520property%2520protection%252C%2520representing%2520fire%2520insurance.%2520The%2520scene%2520depicts%2520a%2520secure%2520property%2520with%2520fire%2520safety%2520measures.%2520Clean%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones%2520consistent%2520with%2520property%2520protection%2520and%2520insurance%2520theme.%2520High-quality%2520professional%2520photography.&width=500&height=600&seq=fire&orientation=portrait" 
+                      src={Fire}
                       alt="Fire Insurance" 
                       className="w-full h-full object-cover object-top"
                     />
@@ -422,19 +424,18 @@ const App: React.FC = () => {
                   </div>
                 </div>
               </div>
-
-              <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+ <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">
                     <img 
-                      src="https://readdy.ai/api/search-image?query=Professional%2520image%2520showing%2520home%2520security%2520and%2520protection%2520against%2520theft%252C%2520representing%2520burglary%2520insurance.%2520The%2520scene%2520depicts%2520a%2520secure%2520home%2520with%2520security%2520measures.%2520Clean%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones%2520consistent%2520with%2520property%2520protection%2520and%2520insurance%2520theme.%2520High-quality%2520professional%2520photography.&width=500&height=600&seq=burglary&orientation=portrait" 
-                      alt="Burglary Insurance" 
+                      src={Burg} 
+                      alt="Marine Insurance" 
                       className="w-full h-full object-cover object-top"
                     />
                   </div>
                   <div className="md:w-3/5 p-6 md:p-8">
                     <div className="flex items-center mb-4">
-                      <i className="fas fa-lock text-[#F26422] text-2xl mr-3"></i>
+                      <i className="fas fa-ship text-[#F26422] text-2xl mr-3"></i>
                       <h3 className="text-2xl font-bold text-gray-800">Burglary Insurance</h3>
                     </div>
                     <p className="text-justify text-gray-600 mb-6">Safeguards against losses caused by theft or burglary, ensuring your belongings are covered. Our burglary insurance provides financial protection for your valuable possessions.</p>
@@ -456,7 +457,6 @@ const App: React.FC = () => {
                   </div>
                 </div>
               </div>
-
               <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-2/5 h-64 md:h-auto overflow-hidden">

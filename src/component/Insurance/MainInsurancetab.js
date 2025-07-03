@@ -1,12 +1,12 @@
-// src/components/InsuranceSolutions/InsuranceSolutions.tsx
 import React, { useState } from 'react';
-import LifeInsuranceModal from './modals/Lifeinsurance.tsx';
-import HealthInsuranceModal from './modals/Healthinsurance.tsx';
-import GroupInsuranceModal from './modals/GroupInsuranceModal';
-import TravelInsuranceModal from './modals/TravelInsuranceModal';
-import NonMotorInsuranceModal from './modals/NonMotorInsuranceModal';
-import BusinessInsurance from './BusinessTab/BusinessInsurance.tsx';
-
+import LifeInsuranceModal from './modals/Lifeinsurance';
+import HealthInsuranceModal from './modals/Healthinsurance';
+import GroupInsuranceModal from './modals/Groupinsurance';
+import MotorInsuranceModal from './modals/Motorinsurance';
+import NonMotorInsuranceModal from './modals/Nonmotor';
+import BusinessInsurance from './BusinessTab/BusinessInsurance';
+import PersonalInsuranceModal from './modals/Personal';
+import TravelInsuranceModal from './modals/Travel';
 import Lifeicon from '../../assets/images/life.png';
 import Groupicon from '../../assets/images/group.png';
 import Personalicon from '../../assets/images/personal.png';
@@ -14,8 +14,6 @@ import Motoicon from '../../assets/images/moto.png';
 import Nonicon from '../../assets/images/nonmoter.png';
 import Health from '../../assets/images/health.png';
 import Travel from '../../assets/images/travel.png';
-
-
 
 const servicesData = [
   { icon: Lifeicon, title: 'Life Insurance' },
@@ -27,12 +25,11 @@ const servicesData = [
   { icon: Travel, title: 'Travel Insurance' },
 ];
 
+const InsuranceSolutions = () => {
+  const [activeInsuranceType, setActiveInsuranceType] = useState('personal');
+  const [openModal, setOpenModal] = useState(null);
 
-const InsuranceSolutions: React.FC = () => {
-  const [activeInsuranceType, setActiveInsuranceType] = useState<'personal' | 'business'>('personal');
-  const [openModal, setOpenModal] = useState<string | null>(null);
-
-  const handleCardClick = (serviceTitle: string) => {
+  const handleCardClick = (serviceTitle) => {
     setOpenModal(serviceTitle);
   };
 
@@ -95,12 +92,17 @@ const InsuranceSolutions: React.FC = () => {
         )}
 
         {activeInsuranceType === 'business' && (
-          <BusinessInsurance/>
+          <BusinessInsurance />
         )}
 
         {/* Modals */}
         {openModal === 'Life Insurance' && <LifeInsuranceModal onClose={() => setOpenModal(null)} />}
         {openModal === 'Health Insurance' && <HealthInsuranceModal onClose={() => setOpenModal(null)} />}
+        {openModal === 'Group Insurance' && <GroupInsuranceModal onClose={() => setOpenModal(null)} />}
+        {openModal === 'Motor Insurance' && <MotorInsuranceModal onClose={() => setOpenModal(null)} />}
+        {openModal === 'Non-motor Insurance' && <NonMotorInsuranceModal onClose={() => setOpenModal(null)} />}
+        {openModal === 'Personal Insurance' && <PersonalInsuranceModal onClose={() => setOpenModal(null)} />}
+        {openModal === 'Travel Insurance' && <TravelInsuranceModal onClose={() => setOpenModal(null)} />}
       </div>
     </section>
   );

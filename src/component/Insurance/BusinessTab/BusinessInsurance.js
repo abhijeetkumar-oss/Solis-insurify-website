@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate,Link } from 'react-router-dom';
 import Shop from '../../../assets/images/shop.png';
 import Jew from '../../../assets/images/jew.png';
 import Coverage from '../../../assets/images/coverage.png';
@@ -26,53 +27,56 @@ import Contractor from '../../../assets/images/contrator.png';
 import Poly from '../../../assets/images/political.png';
 import Eraction from '../../../assets/images/erection.png';
 import Earth from '../../../assets/images/earth.png';
+import Mutual from '../../../assets/images/mutualfun.png';
+import Kidnap from '../../../assets/images/kidnap.png';
 
 const servicesDataa = [
-  { icon: Shop, title: 'Shop Insurance' },
-  { icon: Jew, title: 'Jewelry Shop Insurance' },
-  { icon: Coverage, title: 'Coverage for Valuable' },
-  { icon: Marine, title: 'Marine Insurance' },
-  { icon: Homesecure, title: 'Home Secure Insurance' },
-  { icon: Agri, title: 'Agriculture Insurance' },
-  { icon: Credit, title: 'Credit Insurance' },
-  { icon: Cyber, title: 'Cyber Risk Insurance' },
-  { icon: Cattle, title: 'Cattle Insurance Policy' },
-  { icon: Pump, title: 'Agriculture Pump set Policy' },
-  { icon: Leg, title: 'Leg tunnel work' },
-  { icon: Work, title: 'Workman Compensation' },
-  { icon: Omi, title: 'Errors and Omissions' },
-  { icon: Public, title: 'Public Liability Insurance' },
-  { icon: Boiler, title: 'Boilers and Machinery ' },
-  { icon: Business, title: 'Business Surksha Policy' },
-  { icon: Crop, title: 'Crop Insurance Policy' },
-  { icon: STFI, title: 'STFI Insurance' },
-  { icon: Farmer, title: 'Farmer Package Insurance' },
-  { icon: Fidelity, title: 'Fidelity Insurance' },
-  { icon: Plant, title: 'Plant Glass Insurance' },
-  { icon: Delay, title: 'Delay in startup Insurance Policy' },
-  { icon: Multi, title: 'Multimedia liability Policy' },
-  { icon: Contractor, title: 'Contractor all risk Insurance' },
-  { icon: Poly, title: 'Political Insurance Policy' },
-  { icon: Eraction, title: 'Erection all risk ' },
-  { icon: Earth, title: 'Earthquake,Volcanic Insurance' },
+  { id: 'shopinsurance', icon: Shop, title: 'Shop Insurance' },
+  { id: 'jewelryinsurance', icon: Jew, title: 'Jewelry Shop Insurance' },
+  { id: 'coverageforvaluable', icon: Coverage, title: 'Coverage for Valuable' },
+  { id: 'marineinsurance', icon: Marine, title: 'Marine Insurance' },
+  { id: 'homesecureinsurance', icon: Homesecure, title: 'Home Secure Insurance' },
+  { id: 'agricultureinsurance', icon: Agri, title: 'Agriculture Insurance' },
+  { id: 'creditinsurance', icon: Credit, title: 'Credit Insurance' },
+  { id: 'cyberinsurance', icon: Cyber, title: 'Cyber Risk Insurance' },
+  { id: 'cattleinsurance', icon: Cattle, title: 'Cattle Insurance Policy' },
+  { id: 'pumpinsurance', icon: Pump, title: 'Agriculture Pump set Policy' },
+  { id: 'legtunnelinsurance', icon: Leg, title: 'Leg tunnel work' },
+  { id: 'workmancompensation', icon: Work, title: 'Workman Compensation' },
+  { id: 'errorsandomissions', icon: Omi, title: 'Errors and Omissions' },
+  { id: 'publicliability', icon: Public, title: 'Public Liability Insurance' },
+  { id: 'boilersandmachinery', icon: Boiler, title: 'Boilers and Machinery ' },
+  { id: 'businesssurkshapolicy', icon: Business, title: 'Business Surksha Policy' },
+  { id: 'cropinsurancepolicy', icon: Crop, title: 'Crop Insurance Policy' },
+  { id: 'stfiinsurance', icon: STFI, title: 'STFI Insurance' },
+  { id: 'farmerpackageinsurance', icon: Farmer, title: 'Farmer Package Insurance' },
+  { id: 'fidelityinsurance', icon: Fidelity, title: 'Fidelity Insurance' },
+  { id: 'plantglassinsurance', icon: Plant, title: 'Plant Glass Insurance' },
+  { id: 'delayinstartupinsurancepolicy', icon: Delay, title: 'Delay in startup Insurance Policy' },
+  { id: 'multimedialiability', icon: Multi, title: 'Multimedia liability Policy' },
+  { id: 'contractorinsurance', icon: Contractor, title: 'Contractor all risk Insurance' },
+  { id: 'politicalinsurance', icon: Poly, title: 'Political Insurance Policy' },
+  { id: 'erectioninsurance', icon: Eraction, title: 'Erection all risk ' },
+  { id: 'earthquakeinsurance', icon: Earth, title: 'Earthquake,Volcanic Insurance' },
+  { id: 'mutualfundassets', icon: Mutual, title: 'Mutual fund asserts' },
+  { id: 'kidnapransom', icon: Kidnap, title: 'Kidnap/Ransom & extortion Policy' },
 ];
 
-const BusinessInsuranceComponent: React.FC = () => {
+const BusinessInsuranceComponent = () => {
   const [showAll, setShowAll] = useState(false);
+  const navigate = useNavigate();
 
-  // Calculate how many cards per row based on breakpoints (6 for xl, 5 for lg, 4 for md, 3 for sm, 2 for xs)
-  // We'll use 2 rows, so show 12 for xl, 10 for lg, 8 for md, 6 for sm, 4 for xs
-  // But for simplicity, show 12 for "two rows" (since xl is the max)
   const cardsPerRow = 6;
   const visibleCards = showAll ? servicesDataa.length : cardsPerRow * 2;
 
   return (
-    <div className="px-2 sm:px-4 md:px-8 lg:px-24">
+   <div className="px-2 sm:px-4 md:px-8 lg:px-24">
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
-        {servicesDataa.slice(0, visibleCards).map((service, index) => (
+        {servicesDataa.slice(0, visibleCards).map((service) => (
           <div
-            key={index}
+            key={service.id}
             className="cursor-pointer h-32 sm:h-36 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 flex flex-col items-center justify-center transition-all"
+            onClick={() => navigate(`/business-insurance/${service.id}`)}
           >
             <div className="flex flex-col items-center justify-center h-full w-full px-1 py-2">
               <img
@@ -85,6 +89,7 @@ const BusinessInsuranceComponent: React.FC = () => {
           </div>
         ))}
       </div>
+      {/* Add your list of links here */}
       <div className="flex justify-center mt-6">
         <button
           className="px-6 py-2 rounded-lg bg-[#F26422] text-white font-medium shadow transition"

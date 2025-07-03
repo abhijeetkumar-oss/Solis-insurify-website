@@ -19,11 +19,11 @@ const GetForm = () => {
   const [email, setEmail] = useState("");
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
-  const dateInputRef = useRef<HTMLInputElement>(null);
+  const dateInputRef = useRef(null);
 
   // Validation function
   const validate = () => {
-    const newErrors: any = {};
+    const newErrors = {};
     if (!name.trim()) newErrors.name = "First name is required";
     if (!lastname.trim()) newErrors.lastname = "Last name is required";
     if (!selectedType) newErrors.selectedType = "Insurance type is required";
@@ -60,7 +60,7 @@ const GetForm = () => {
     setSubmitting(false);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     const validationErrors = validate();
     setErrors(validationErrors);
@@ -69,7 +69,6 @@ const GetForm = () => {
     }
   };
 
- 
   return (
     <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-2 bg-transparent" onSubmit={handleSubmit}>
       <h2 className="text-sm lg:text-xl font-bold text-[#2D3691] mb-4 sm:mb-6 text-center">
@@ -122,7 +121,7 @@ const GetForm = () => {
                 {insuranceTypes.map(type => (
                   <li
                     key={type}
-                    className="text-left px-4 py-2 hover:bg-gray-100 cursor-pointer text-sm sm:text-base"
+                    className="text-gray-800 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer text-sm sm:text-base"
                     onClick={() => {
                       setSelectedType(type);
                       setIsDropdownOpen(false);

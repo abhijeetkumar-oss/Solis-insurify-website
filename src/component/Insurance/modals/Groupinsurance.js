@@ -1,26 +1,17 @@
-// src/components/InsuranceSolutions/modals/LifeInsuranceModal.tsx
 import React from 'react';
 import Groupicon from '../../../assets/images/group.png';
 import Health from '../../../assets/images/health.png';
 import Personalicon from '../../../assets/images/personal.png';
 import Motoicon from '../../../assets/images/moto.png';
-import Nonicon from '../../../assets/images/nonmoter.png';
-import Travel from '../../../assets/images/travel.png';
-
-interface Props {
-  onClose: () => void;
-}
 
 const moreInsuranceData = [
-  { icon: Groupicon, title: 'Group Insurance' },
-  { icon: Health, title: 'Health Insurance' },
-  { icon: Personalicon, title: 'Personal Insurance' },
-  { icon: Motoicon, title: 'Motor Insurance' },
-  { icon: Nonicon, title: 'Non-motor Insurance' },
-  { icon: Travel, title: 'Travel Insurance' },
+  { icon: Groupicon, title: 'Term life' },
+  { icon: Health, title: 'Health' },
+  { icon: Personalicon, title: 'Personal Accidental' },
+  { icon: Motoicon, title: 'Top-up health' },
 ];
 
-const LifeInsuranceModal: React.FC<Props> = ({ onClose }) => {
+const GroupInsuranceModal = ({ onClose }) => {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-40">
       <div className="bg-white rounded-lg p-6 w-full max-w-2xl relative">
@@ -44,4 +35,4 @@ const LifeInsuranceModal: React.FC<Props> = ({ onClose }) => {
   );
 };
 
-export default LifeInsuranceModal;
+export default GroupInsuranceModal;

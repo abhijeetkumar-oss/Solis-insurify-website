@@ -4,9 +4,9 @@ import React from 'react';
 import Sir from '../assets/images/sirimg.jpg';
 import Rahul from '../assets/images/rahul.jpg';
 import KeyImg from '../assets/images/key.jpg';
-import CTA from '../component/Cta.tsx';
+import CTA from '../component/Cta';
 import { Helmet } from 'react-helmet';
-const App: React.FC = () => {
+const App = () => {
 
 
   return (

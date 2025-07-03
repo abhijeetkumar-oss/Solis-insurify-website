@@ -3,8 +3,8 @@
 import React from 'react';
 import AdImg from '../assets/images/advisory.jpg';
 import { Helmet } from 'react-helmet';
-import CTA from '../component/Cta.tsx';
-const App: React.FC = () => {
+import CTA from '../component/Cta';
+const App = () => {
 const services = [
   {
     icon: "fa-heartbeat",
@@ -94,39 +94,7 @@ icon: 'fas fa-home'
 }
 ];
 
-// const teamData = [
-//   {
-//     name: "Rajiv Sharma",
-//     role: "Chief Executive Officer",
-//     description: "With over 25 years of experience in the insurance industry, Rajiv leads our company with vision and integrity.",
-//     image: "https://readdy.ai/api/search-image?query=Professional%2520headshot%2520portrait%2520of%2520a%2520confident%2520businesswoman%2520with%2520a%2520warm%2520smile%252C%2520wearing%2520professional%2520attire.%2520The%2520background%2520is%2520neutral%2520with%2520soft%2520lighting.%2520The%2520image%2520conveys%2520trust%252C%2520expertise%252C%2520and%2520approachability%252C%2520suitable%2520for%2520an%2520insurance%2520advisor%2520profile.%2520High-quality%2520corporate%2520photography%2520style.&width=400&height=500&seq=advisor2&orientation=portrait",
-//   },
-//   {
-//     name: "Priya Patel",
-//     role: "Chief Operations Officer",
-//     description: "Priya ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
-//     image: Rahul,
-//   },
-//   {
-//     name: "Vikram Mehta",
-//     role: "Chief Financial Officer",
-//     description: "Vikram oversees our financial strategies, ensuring we deliver value to both clients and stakeholders.",
-//     image: Rahul,
-//   },
-//   {
-//     name: "Anita Rao",
-//     role: "Chief Marketing Officer",
-//     description: "Anita drives brand strategy and growth through creative and data-driven marketing initiatives.",
-//     image: Rahul,
-//   },
-//   {
-//     name: "Karan Sethi",
-//     role: "Chief Technology Officer",
-//     description: "Karan leads our tech strategy, building scalable, secure systems to support innovation.",
-//     image: Rahul,
-//   },
 
-// ];
   return (
     <div className="min-h-screen bg-white">
 
