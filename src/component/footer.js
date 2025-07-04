@@ -33,18 +33,28 @@ const Footer = () => {
           <div className="text-left">
             <h4 className="text-lg font-bold mb-6">Insurance Products</h4>
             <ul className="space-y-3">
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Health Insurance</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Life Insurance</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Auto Insurance</a></li>
-              <li>
+               <li><Link to="/healthinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Health Insurance
+  </Link></li>
+              <li><Link to="/lifeinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Life Insurance
+  </Link></li>
+              <li><Link to="/businessinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Business Insurance
+  </Link></li>
+              <li><Link to="/autoinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Auto Insurance
+  </Link></li>
             <li>
   <Link to="/homeinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
     Home Insurance
   </Link>
 </li> 
-  </li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Business Insurance</a></li>
-              <li><a href="#" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Travel Insurance</a></li>
+  
+              <li><Link to="/businessinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">
+    Business Insurance
+  </Link></li>
+              <li><Link to="/travelinsurance" className="hover:text-[#F26422] transition-colors duration-300 cursor-pointer">Travel Insurance</Link></li>
             </ul>
           </div>
 

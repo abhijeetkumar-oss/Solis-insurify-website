@@ -11,13 +11,21 @@ import Advisory from './pages/advisory';
 import Contact from './pages/contact';
 import KeyPeople from './pages/keypeople';
 import Grievance from './pages/Grievance';
-import Homeinsurance from './pages/Homeinsurance';
+import Homeinsurance from './InsurancecatPage/Homeinsurance.js';
+import Businessinsurance from './InsurancecatPage/Businessinsurance.js';
+import Autoinsurance from './InsurancecatPage/Autoinsurance.js';
 import CalculatorPage from './component/CalculatorPage.js';
-
+import Healthinsurance from './InsurancecatPage/Healthinsurance.js';
+// import Lifeinsurance from './InsurancecatPage/LifeInsurancePage.js/LifeInsurance.js';
+import Travelinsurance from './InsurancecatPage/Travelinsurance.js';
+import Lifeinsurance from './InsurancecatPage/Lifeinsurance.js';
+import Groupinsurance from './InsurancecatPage/Groupinsurance.js';
+import NonMotorinsurance from './InsurancecatPage/Nonmotorinsurance.js';
+import Personalinsurance from './InsurancecatPage/Personalinsurance.js';
+import Motorinsurance from './InsurancecatPage/Motorinsurance.js';
 import BusinessInsuranceDetail from './Businesspage/Businessdetails.js';
-// ...
-
-
+import LifeInsuranceLanding from './InsurancecatPage/Lifeinsurance.js';
+import LifeInsuranceDetail from './InsurancecatPage/LifeInsurancePage.js/LifeInsurance.js';
 // ScrollToTop component
 function ScrollToTop() {
   const location = useLocation();
@@ -32,25 +40,36 @@ function App() {
     <Router>
       <ScrollToTop />
       <div className="App">
-        {/* Route Configuration */}
         <Routes>
-           <Route element={<Layout />}>
-          <Route path="/" element={<NewApp />} />
-          <Route path="/about-us" element={<AboutUs />} />
-          <Route path="/products" element={<Products />} />
-          <Route path="/insuranceliteracy" element={<Insurance />} />
-          <Route path="/advisory" element={<Advisory />} />
-          <Route path="/keypeople" element={<KeyPeople />} />
-          <Route path="/contact-us" element={<Contact />} />
-          <Route path="/grievance" element={<Grievance />} />
-           <Route path="/homeinsurance" element={<Homeinsurance />} />
-    <Route path="/business-insurance/:id" element={<BusinessInsuranceDetail />} />
-     <Route path="/calculator/:type" element={<CalculatorPage />} />
-           </Route>
+          <Route element={<Layout />}>
+            <Route path="/" element={<NewApp />} />
+            <Route path="/about-us" element={<AboutUs />} />
+            <Route path="/products" element={<Products />} />
+            <Route path="/insuranceliteracy" element={<Insurance />} />
+            <Route path="/advisory" element={<Advisory />} />
+            <Route path="/keypeople" element={<KeyPeople />} />
+            <Route path="/contact-us" element={<Contact />} />
+            <Route path="/grievance" element={<Grievance />} />
+            <Route path="/homeinsurance" element={<Homeinsurance />} />
+            <Route path="/businessinsurance" element={<Businessinsurance />} />
+            <Route path="/lifeinsurance" element={<Lifeinsurance />} />
+            <Route path="/autoinsurance" element={<Autoinsurance />} />
+            <Route path="/lifeinsurance" element={<Lifeinsurance />} />
+            <Route path="/healthinsurance" element={<Healthinsurance />} />
+            <Route path="/travelinsurance" element={<Travelinsurance />} />
+            <Route path="/groupinsurance" element={<Groupinsurance />} />
+            <Route path="/motorinsurance" element={<Motorinsurance />} />
+            <Route path="/nonmotorinsurance" element={<NonMotorinsurance />} />
+            <Route path="/personalinsurance" element={<Personalinsurance />} />
+            <Route path="/business-insurance/:id" element={<BusinessInsuranceDetail />} />
+            <Route path="/calculator/:type" element={<CalculatorPage />} />
+            <Route path="/lifeinsurance" element={<LifeInsuranceLanding />} />
+<Route path="/lifeinsurance/:id" element={<LifeInsuranceDetail />} />
+          </Route>
         </Routes>
       </div>
       <a
-        href="https://wa.me/919999999999" // Replace with your WhatsApp number
+        href="https://wa.me/919999999999"
         className="fixed bottom-6 right-6 z-50"
         target="_blank"
         rel="noopener noreferrer"

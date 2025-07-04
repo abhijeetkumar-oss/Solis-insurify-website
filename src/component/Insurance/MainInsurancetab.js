@@ -1,12 +1,6 @@
 import React, { useState } from 'react';
-import LifeInsuranceModal from './modals/Lifeinsurance';
-import HealthInsuranceModal from './modals/Healthinsurance';
-import GroupInsuranceModal from './modals/Groupinsurance';
-import MotorInsuranceModal from './modals/Motorinsurance';
-import NonMotorInsuranceModal from './modals/Nonmotor';
+import { useNavigate } from 'react-router-dom';
 import BusinessInsurance from './BusinessTab/BusinessInsurance';
-import PersonalInsuranceModal from './modals/Personal';
-import TravelInsuranceModal from './modals/Travel';
 import Lifeicon from '../../assets/images/life.png';
 import Groupicon from '../../assets/images/group.png';
 import Personalicon from '../../assets/images/personal.png';
@@ -16,21 +10,21 @@ import Health from '../../assets/images/health.png';
 import Travel from '../../assets/images/travel.png';
 
 const servicesData = [
-  { icon: Lifeicon, title: 'Life Insurance' },
-  { icon: Health, title: 'Health Insurance' },
-  { icon: Groupicon, title: 'Group Insurance' },
-  { icon: Motoicon, title: 'Motor Insurance' },
-  { icon: Personalicon, title: 'Personal Insurance' },
-  { icon: Nonicon, title: 'Non-motor Insurance' },
-  { icon: Travel, title: 'Travel Insurance' },
+  { icon: Lifeicon, title: 'Life Insurance', path: '/lifeinsurance' },
+  { icon: Health, title: 'Health Insurance', path: '/healthinsurance' },
+  { icon: Groupicon, title: 'Group Insurance', path: '/groupinsurance' },
+  { icon: Motoicon, title: 'Motor Insurance', path: '/motorinsurance' },
+  { icon: Personalicon, title: 'Personal Insurance', path: '/personalinsurance' },
+  { icon: Nonicon, title: 'Non-motor Insurance', path: '/nonmotorinsurance' },
+  { icon: Travel, title: 'Travel Insurance', path: '/travelinsurance' },
 ];
 
 const InsuranceSolutions = () => {
   const [activeInsuranceType, setActiveInsuranceType] = useState('personal');
-  const [openModal, setOpenModal] = useState(null);
+  const navigate = useNavigate();
 
-  const handleCardClick = (serviceTitle) => {
-    setOpenModal(serviceTitle);
+  const handleCardClick = (servicePath) => {
+    navigate(servicePath);
   };
 
   return (
@@ -76,7 +70,7 @@ const InsuranceSolutions = () => {
               {servicesData.map((service, index) => (
                 <div
                   key={index}
-                  onClick={() => handleCardClick(service.title)}
+                  onClick={() => handleCardClick(service.path)}
                   className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
@@ -95,14 +89,6 @@ const InsuranceSolutions = () => {
           <BusinessInsurance />
         )}
 
-        {/* Modals */}
-        {openModal === 'Life Insurance' && <LifeInsuranceModal onClose={() => setOpenModal(null)} />}
-        {openModal === 'Health Insurance' && <HealthInsuranceModal onClose={() => setOpenModal(null)} />}
-        {openModal === 'Group Insurance' && <GroupInsuranceModal onClose={() => setOpenModal(null)} />}
-        {openModal === 'Motor Insurance' && <MotorInsuranceModal onClose={() => setOpenModal(null)} />}
-        {openModal === 'Non-motor Insurance' && <NonMotorInsuranceModal onClose={() => setOpenModal(null)} />}
-        {openModal === 'Personal Insurance' && <PersonalInsuranceModal onClose={() => setOpenModal(null)} />}
-        {openModal === 'Travel Insurance' && <TravelInsuranceModal onClose={() => setOpenModal(null)} />}
       </div>
     </section>
   );

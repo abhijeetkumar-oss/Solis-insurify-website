@@ -45,7 +45,7 @@ const Header = () => {
         </div>
 
         {/* Desktop Nav */}
-        <div className="font-sora hidden lg:flex items-center space-x-5 whitespace-nowrap">
+        <div className="font-sora hidden lg:flex items-center lg:space-x-10 whitespace-nowrap">
           <nav>
             <ul className="flex space-x-6">
               {navLinks.map((link, index) => (
@@ -175,9 +175,9 @@ const Header = () => {
       {/* Modal for GetForm */}
       {showInsuranceForm && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+          <div className="bg-white rounded-lg p-3 sm:p-2 w-full max-w-md md:max-w-2xl relative">
             <button
-              className="absolute top-2 right-2 text-gray-400 hover:text-gray-700 text-xl sm:text-2xl"
+              className="absolute top-0 right-50 text-gray-400 hover:text-gray-700 text-2xl sm:text-2xl"
               onClick={() => setShowInsuranceForm(false)}
               aria-label="Close"
             >

@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import ServiceImg from '../assets/images/services.jpg'; // Adjust the path as necessary
 import { Helmet } from 'react-helmet';
 import CTA from '../component/Cta';
+import { Link } from 'react-router-dom';
 import Term from '../assets/images/term.jpg'; // Adjust the path as necessary
 import Endowment from '../assets/images/endoment.jpg';
 import Unit from '../assets/images/unit.jpg';
@@ -246,7 +247,11 @@ const App = () => {
                         <span className="text-gray-700">Tax benefits under Section 80C</span>
                       </div>
                     </div>
-                    <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                   <Link to="/lifeinsurance/terminsurance">
+  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">
+    Learn More
+  </button>
+</Link>
                   </div>
                 </div>
               </div>
@@ -314,7 +319,11 @@ const App = () => {
                         <span className="text-left text-gray-700">Partial withdrawal options</span>
                       </div>
                     </div>
-                    <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                    <Link to="/lifeinsurance/ulip">
+  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">
+    Learn More
+  </button>
+</Link>
                   </div>
                 </div>
               </div>
@@ -347,7 +356,11 @@ const App = () => {
                         <span className="text-left text-gray-700">Partial withdrawal options</span>
                       </div>
                     </div>
-                    <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                   <Link to="/lifeinsurance/child">
+  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">
+    Learn More
+  </button>
+</Link>
                   </div>
                 </div>
               </div>
@@ -381,7 +394,11 @@ const App = () => {
                         <span className="text-left text-gray-700">Option to receive lump sum or annuity</span>
                       </div>
                     </div>
-                    <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                   <Link to="/lifeinsurance/retirement">
+  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">
+    Learn More
+  </button>
+</Link>
                   </div>
                 </div>
               </div>

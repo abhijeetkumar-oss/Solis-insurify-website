@@ -30,8 +30,7 @@ const BusinessInsuranceDetail = () => {
         <link rel="canonical" href={`https://yourdomain.com/business/${id}`} />
         {/* Add more meta tags as needed */}
       </Helmet>
-      <h1>{service.title}</h1>
-      <p>{service.description}</p>
+     
       {/* Hero Section */}
       <section className="relative">
         <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">

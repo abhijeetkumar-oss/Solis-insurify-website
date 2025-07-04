@@ -70,7 +70,7 @@ const GetForm = () => {
   };
 
   return (
-    <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-2 bg-transparent" onSubmit={handleSubmit}>
+    <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-8 bg-transparent" onSubmit={handleSubmit}>
       <h2 className="text-sm lg:text-xl font-bold text-[#2D3691] mb-4 sm:mb-6 text-center">
         Fill in the form to get your insurance information.
       </h2>
@@ -83,7 +83,7 @@ const GetForm = () => {
             value={name}
             onChange={e => setName(e.target.value)}
             placeholder="First Name"
-            className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full border border-gray-300 rounded-lg px-3 sm:px-8 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.name && <div className="text-red-500 text-xs mt-1">{errors.name}</div>}
         </div>
