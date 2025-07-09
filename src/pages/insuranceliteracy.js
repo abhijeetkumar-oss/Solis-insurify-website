@@ -84,11 +84,13 @@ const App = () => {
       description: 'Step-by-step guidance on navigating the insurance claims process efficiently.'
     }
   ];
- 
 const files = [
   { title: "Term Insurance Guide", url: "/Term_Insurance_Guide.pdf" },
-  // more items...
+  { title: "Insurance Terms Glossary", url: "/Insurance_Terms_Glossary.pdf" },
+  { title: "Claims Process Handbook", url: "/Claims_Process_Handbook.pdf" },
+  { title: "Rural Insurance Guide", url: "/Rural_Insurance_Guide.pdf" },
 ];
+
 
   const [selectedDate, setSelectedDate] = useState(new Date());
   const filteredWorkshops = workshops.filter(workshop => {
@@ -148,12 +150,14 @@ const handleView = (file) => {
 // Download file
 const handleDownload = (file) => {
   const link = document.createElement("a");
-  link.href = file.url;
-  link.download = file.title + ".pdf";
+  link.href = `${process.env.PUBLIC_URL}${file.url}`;
+  link.setAttribute("download", file.title + ".pdf");
+  link.setAttribute("target", "_blank");
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
 };
+
 
   const handlePrevMonth = () => {
     if (currentMonth === 0) {
@@ -504,9 +508,9 @@ const handleDownload = (file) => {
                       <h4 className="text-lg font-bold text-gray-800">Complete Insurance Guide</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">A comprehensive guide covering all aspects of insurance planning for individuals and families.</p>
-                    <a
-  href="/Solis_Ultimate_Insurance_Guide_20000_Words.pdf"
-  download
+                  <a
+  href="/Term_Insurance_Guide.pdf"
+  download="Term_Insurance_Guide.pdf"
   target="_blank"
   rel="noopener noreferrer"
 >
@@ -514,6 +518,8 @@ const handleDownload = (file) => {
     Download PDF <i className="fas fa-download ml-2"></i>
   </button>
 </a>
+
+
 
                   </div>
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
@@ -523,7 +529,7 @@ const handleDownload = (file) => {
                     </div>
                     <p className="text-left text-gray-600 mb-4">An easy-to-understand glossary explaining common insurance terms and concepts.</p>
                     <a
-  href="\Insurance_Terms_Glossary.pdf"
+  href="/Insurance_Terms_Glossary.pdf"
   download
   target="_blank"
   rel="noopener noreferrer"
@@ -540,7 +546,7 @@ const handleDownload = (file) => {
                     </div>
                     <p className="text-left text-gray-600 mb-4">Step-by-step guide to navigating the insurance claims process efficiently.</p>
                                       <a
-  href="\Claims_Process_Handbook.pdf"
+  href="/Claims_Process_Handbook.pdf"
   download
   target="_blank"
   rel="noopener noreferrer"
@@ -557,7 +563,7 @@ const handleDownload = (file) => {
                     </div>
                     <p className="text-left text-gray-600 mb-4">Specialized guide for rural communities to understand insurance benefits and options.</p>
                                                        <a
-  href="\Rural_Insurance_Guide.pdf"
+  href="/Rural_Insurance_Guide.pdf"
   download
   target="_blank"
   rel="noopener noreferrer"
