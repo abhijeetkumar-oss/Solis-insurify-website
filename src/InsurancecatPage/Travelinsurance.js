@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import Partner from '../component/ourpartner';
 import GetForm from '../component/Getquate.js';
 import { Helmet } from 'react-helmet';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import Lifeicon from '../assets/images/life.png';
 import Groupicon from '../assets/images/group.png';
 import Personalicon from '../assets/images/personal.png';
@@ -14,7 +14,7 @@ import Health from '../assets/images/health.png';
 const TravelInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
-
+ const navigate = useNavigate();
   // Static content for the page
   const service = {
     title: "Travel Insurance",
@@ -49,26 +49,26 @@ const TravelInsuranceDetail = () => {
       }
     ],
     servicesData: [
-      { icon: Lifeicon, title: 'Domestic' },
-      { icon: Health, title: 'International Travel Insurance' },
-      { icon: Groupicon, title: 'Single Trip Travel Insurance Plan' },
-      { icon: Motoicon, title: 'Multi Trip Travel Insurance Plan' },
-      { icon: Personalicon, title: 'Student Travel Insurance Plan' },
-      { icon: Nonicon, title: 'Senior Citizen Travel Insurance Plan' },
-      { icon: Lifeicon, title: 'Family Travel Insurance Plan' },
-      { icon: Health, title: 'Business Travel Insurance Plan' },
-      { icon: Groupicon, title: 'Group Travel Insurance Plan' },
-      { icon: Motoicon, title: 'Pilgrimage Travel Insurance Plan' },
-      { icon: Personalicon, title: 'Adventure Travel Insurance Plan' },
-      { icon: Nonicon, title: 'Cruise Travel Insurance Plan' },
-      { icon: Lifeicon, title: 'Schengen Travel Insurance Plan' },
-      { icon: Health, title: 'Medical Travel Insurance Plan' },
-      { icon: Groupicon, title: 'Trip Cancellation Insurance Plan' },
-      { icon: Motoicon, title: 'Baggage Loss & Delay Cover'},
-      { icon: Personalicon, title: 'Flight Delay & Missed Connection Cover' },
-      { icon: Nonicon, title: 'Personal Liability During Travel' },
-      { icon: Lifeicon, title: 'Accidental Death & Repatriation Cover' },
-      { icon: Health, title: 'Travel Insurance for COVID-19' },
+       { id: "domestic", icon: Lifeicon, title: "Domestic" },
+  { id: "international", icon: Health, title: "International Travel Insurance" },
+  { id: "single-trip", icon: Groupicon, title: "Single Trip Travel Insurance Plan" },
+  { id: "multi-trip", icon: Motoicon, title: "Multi Trip Travel Insurance Plan" },
+  { id: "student", icon: Personalicon, title: "Student Travel Insurance Plan" },
+  { id: "senior-citizen", icon: Nonicon, title: "Senior Citizen Travel Insurance Plan" },
+  { id: "family", icon: Lifeicon, title: "Family Travel Insurance Plan" },
+  { id: "business", icon: Health, title: "Business Travel Insurance Plan" },
+  { id: "group", icon: Groupicon, title: "Group Travel Insurance Plan" },
+  { id: "pilgrimage", icon: Motoicon, title: "Pilgrimage Travel Insurance Plan" },
+  { id: "adventure", icon: Personalicon, title: "Adventure Travel Insurance Plan" },
+  { id: "cruise", icon: Nonicon, title: "Cruise Travel Insurance Plan" },
+  { id: "schengen", icon: Lifeicon, title: "Schengen Travel Insurance Plan" },
+  { id: "medical", icon: Health, title: "Medical Travel Insurance Plan" },
+  { id: "trip-cancellation", icon: Groupicon, title: "Trip Cancellation Insurance Plan" },
+  { id: "baggage-loss", icon: Motoicon, title: "Baggage Loss & Delay Cover" },
+  { id: "flight-delay", icon: Personalicon, title: "Flight Delay & Missed Connection Cover" },
+  { id: "liability", icon: Nonicon, title: "Personal Liability During Travel" },
+  { id: "accidental-death", icon: Lifeicon, title: "Accidental Death & Repatriation Cover" },
+  { id: "covid", icon: Health, title: "Travel Insurance for COVID-19" },
     ],
     faq: [
       { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
@@ -99,22 +99,20 @@ const TravelInsuranceDetail = () => {
       hours: "Monday to Friday, 9am to 6pm"
     }
   };
-
+ const handleCardClick = (id) => {
+  navigate(`/travelinsurance/${id}`);
+};
   const toggleAccordion = (index) => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
-  // Example handleCardClick (customize as needed)
-  const handleCardClick = (title) => {
-    alert(`Clicked on ${title}`);
-  };
 
   return (
     <div className="min-h-screen bg-gray-50">
       <Helmet>
         <title>{service.title} | Solis Insurance</title>
         <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/business/insurance" />
+        <link rel="canonical" href="https://yourdomain.com/business/travelinsurance" />
       </Helmet>
       {/* Breadcrumb */}
       <section className="relative">
@@ -240,7 +238,7 @@ const TravelInsuranceDetail = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">

@@ -2,19 +2,17 @@ import React, { useState } from 'react';
 import Partner from '../component/ourpartner';
 import GetForm from '../component/Getquate.js';
 import { Helmet } from 'react-helmet';
-import { Link } from 'react-router-dom';
-import Lifeicon from '../assets/images/life.png';
-import Groupicon from '../assets/images/group.png';
-import Personalicon from '../assets/images/personal.png';
-import Motoicon from '../assets/images/moto.png';
-import Nonicon from '../assets/images/nonmoter.png';
+import { Link, useNavigate } from 'react-router-dom';
+import Termlife from '../PlanIcon/termlife.png';
+import Personal from '../PlanIcon/personal.png';
+import Top from '../PlanIcon/top.png';
 import Health from '../assets/images/health.png';
 
 
 const GroupInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
-
+  const navigate = useNavigate();
   // Static content for the page
   const service = {
     title: "Group Insurance",
@@ -49,10 +47,10 @@ const GroupInsuranceDetail = () => {
       }
     ],
     servicesData: [
-      { icon: Lifeicon, title: 'Term Life' },
-      { icon: Health, title: 'Health ' },
-      { icon: Groupicon, title: 'Personal Accidental' },
-      { icon: Motoicon, title: 'Top-up Health' },
+       { icon: Termlife, title: 'Term Life' },
+  { icon: Health, title: 'Health' },
+  { icon: Personal, title: 'Personal Accidental' },
+  { icon: Top, title: 'Top-up Health' },
     
     ],
     faq: [
@@ -61,19 +59,19 @@ const GroupInsuranceDetail = () => {
     ],
     resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -89,11 +87,14 @@ const GroupInsuranceDetail = () => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
-  // Example handleCardClick (customize as needed)
-  const handleCardClick = (title) => {
-    alert(`Clicked on ${title}`);
-  };
-
+  // // Example handleCardClick (customize as needed)
+  // const handleCardClick = (title) => {
+  //   alert(`Clicked on ${title}`);
+  // };
+  
+ const handleCardClick = (id) => {
+  navigate(`/groupinsurance/${id}`);
+};
   return (
     <div className="min-h-screen bg-gray-50">
       <Helmet>
@@ -232,7 +233,7 @@ const GroupInsuranceDetail = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">

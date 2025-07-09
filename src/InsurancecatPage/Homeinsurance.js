@@ -226,7 +226,7 @@ const HomeInsuranceDetail = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">

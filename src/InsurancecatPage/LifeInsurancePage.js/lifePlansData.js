@@ -12,28 +12,99 @@ export const plansData = {
     icon: Term,
     description: 'Term insurance provides life cover for a specified period at affordable rates.',
     hero: {
-      title: "Protect Your Family's Future",
-      subtitle: "Affordable term insurance for peace of mind.",
+      title: "Secure Their Tomorrow, Today",
+      subtitle: "Affordable life cover that protects your family’s future with a tax-free lump sum.",
       button: { text: "Get Term Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
-     plans: [
-      {
-        icon: "fas fa-star", iconBg: "bg-blue-100", iconColor: "text-[#2D3691]",
-        title: "Starter Plan", tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹999", coverage: "₹1,00,00,000", premium: "₹999"
-      },
+plans: [
+  {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
     ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+   {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+   {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+  {
+    title: "Axis Max Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹999",
+    coverage: "₹1 cr",
+    premium: "₹999",
+    details: [
+      "Low-cost premium starting at ₹999",
+      "High claim settlement ratio",
+      "Option for riders like accidental cover",
+      "Return of premium option available",
+      "Online purchase in 5 minutes"
+    ]
+  }
+],
+
+
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "High Coverage", desc: "Large sum assured at low premium." },
-      { icon: "fas fa-user-shield", title: "Financial Security", desc: "Protects your family’s future." },
-      { icon: "fas fa-clock", title: "Flexible Tenure", desc: "Choose policy term as per your need." }
+      { icon: "fas fa-shield-alt", title: "Extensive Network", desc: "Access 10,000+ hospitals and clinics across India for quality care, anytime, anywhere." },
+      { icon: "fas fa-user-shield", title: "Preventive Care", desc: "Get 100% cover on check-ups, screenings & vaccines—because early detection saves lives." },
+      { icon: "fas fa-clock", title: "Digital Health", desc: "Stay in control 24/7 with virtual consultations and a smart health app." }
     ],
      faq: [
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
+      { question: "How does term insurance work?", answer: "Term insurance provides life cover for a fixed period (10, 20, or 30 years), offering a tax-free lump sum to your nominee if you pass away during the term. It has no maturity benefit unless you choose a return of premium option. With high coverage at low premiums and tax benefits under Sections 80C and 10(10D), it's a smart choice for financial protection at any life stage." },
+      { question: "How does a term plan secure your family's future?", answer: "A term insurance plan provides a lump sum payout to your family in case of your untimely death, replacing lost income and covering essential expenses. It helps repay loans, supports your children’s education, secures your spouse and parents financially, and acts as a safety net for emergencies. In short, it ensures your loved ones stay financially protected when you’re no longer around." },
        { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
       { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
        { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
@@ -95,19 +166,19 @@ export const plansData = {
     ],
       resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -149,19 +220,19 @@ export const plansData = {
     ],
       resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -203,19 +274,19 @@ export const plansData = {
     ],
       resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -257,19 +328,19 @@ export const plansData = {
     ],
      resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -311,19 +382,19 @@ export const plansData = {
     ],
      resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"

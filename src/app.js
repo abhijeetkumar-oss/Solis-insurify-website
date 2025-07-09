@@ -25,7 +25,18 @@ import Personalinsurance from './InsurancecatPage/Personalinsurance.js';
 import Motorinsurance from './InsurancecatPage/Motorinsurance.js';
 import BusinessInsuranceDetail from './Businesspage/Businessdetails.js';
 import LifeInsuranceLanding from './InsurancecatPage/Lifeinsurance.js';
+import GroupInsuranceLanding from './InsurancecatPage/Groupinsurance.js';
+import GroupInsuranceDetail from './InsurancecatPage/GroupInsurancePage.js/GroupInsurance.js';
+import HealthInsuranceLanding from './InsurancecatPage/Healthinsurance.js';
 import LifeInsuranceDetail from './InsurancecatPage/LifeInsurancePage.js/LifeInsurance.js';
+import HealthInsuranceDetail from './InsurancecatPage/HealthInsurancePage.js/HealthInsurance.js';
+import MotorInsuranceLanding from './InsurancecatPage/Motorinsurance.js';
+import MotorInsuranceDetail from './InsurancecatPage/MotorInsurancePage.js/MotorInsurance.js';
+import PersonalInsuranceLanding from './InsurancecatPage/Personalinsurance.js';
+import PersonalInsuranceDetail from './InsurancecatPage/PersonalInsurancePage.js/PersonalInsurance.js';
+import TravelInsuranceLanding from './InsurancecatPage/Travelinsurance.js';
+import TravelInsuranceDetail from './InsurancecatPage/TravelInsurancePage/TravelInsurance.js';
+
 // ScrollToTop component
 function ScrollToTop() {
   const location = useLocation();
@@ -64,13 +75,23 @@ function App() {
             <Route path="/business-insurance/:id" element={<BusinessInsuranceDetail />} />
             <Route path="/calculator/:type" element={<CalculatorPage />} />
             <Route path="/lifeinsurance" element={<LifeInsuranceLanding />} />
-<Route path="/lifeinsurance/:id" element={<LifeInsuranceDetail />} />
+            <Route path="/healthinsurance" element={<HealthInsuranceLanding />} />
+            <Route path="/groupinsurance" element={<GroupInsuranceLanding />} />
+            <Route path="/motorinsurance" element={<MotorInsuranceLanding />} />
+            <Route path="/lifeinsurance/:id" element={<LifeInsuranceDetail />} />
+              <Route path="/groupinsurance/:id" element={<GroupInsuranceDetail />} />
+            <Route path="/healthinsurance/:id" element={<HealthInsuranceDetail />} />
+            <Route path="/motorinsurance/:id" element={<MotorInsuranceDetail />} />
+              <Route path="/personalinsurance" element={<PersonalInsuranceLanding />} />
+               <Route path="/personalinsurance/:id" element={<PersonalInsuranceDetail />} />
+                  <Route path="/travelinsurance" element={<TravelInsuranceLanding />} />
+               <Route path="/travelinsurance/:id" element={<TravelInsuranceDetail />} />
           </Route>
         </Routes>
       </div>
       <a
         href="https://wa.me/919999999999"
-        className="fixed bottom-6 right-6 z-50"
+        className="fixed bottom-14 right-6 z-50"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"

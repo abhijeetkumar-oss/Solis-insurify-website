@@ -84,10 +84,12 @@ const App = () => {
       description: 'Step-by-step guidance on navigating the insurance claims process efficiently.'
     }
   ];
-  const files = [
-    { title: "Term Insurance Guide" },
-    { title: "Health Insurance Update" },
-  ];
+ 
+const files = [
+  { title: "Term Insurance Guide", url: "/Term_Insurance_Guide.pdf" },
+  // more items...
+];
+
   const [selectedDate, setSelectedDate] = useState(new Date());
   const filteredWorkshops = workshops.filter(workshop => {
     const typeMatch = selectedFilters.type === 'all' || workshop.type === selectedFilters.type;
@@ -112,7 +114,7 @@ const App = () => {
       id: 3,
       title: 'Insurance Glossary',
       description: 'A detailed glossary explaining common insurance terms and concepts in simple language.',
-      icon: 'fa-balance-scale'
+      icon: 'fas fa-info-circle'
     },
     {
       id: 4,
@@ -121,6 +123,37 @@ const App = () => {
       icon: 'fa-home'
     }
   ];
+//file downloading sharing//
+
+// Share file
+const handleShare = (file) => {
+  const fileUrl = window.location.origin + file.url;
+  if (navigator.share) {
+    navigator.share({
+      title: file.title,
+      text: "Check out this document",
+      url: fileUrl,
+    }).catch(console.error);
+  } else {
+    navigator.clipboard.writeText(fileUrl);
+    alert("Link copied to clipboard!");
+  }
+};
+
+// View file in new tab
+const handleView = (file) => {
+  window.open(file.url, "_blank");
+};
+
+// Download file
+const handleDownload = (file) => {
+  const link = document.createElement("a");
+  link.href = file.url;
+  link.download = file.title + ".pdf";
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+};
 
   const handlePrevMonth = () => {
     if (currentMonth === 0) {
@@ -471,9 +504,17 @@ const App = () => {
                       <h4 className="text-lg font-bold text-gray-800">Complete Insurance Guide</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">A comprehensive guide covering all aspects of insurance planning for individuals and families.</p>
-                    <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-                      Download PDF <i className="fas fa-download ml-2"></i>
-                    </button>
+                    <a
+  href="/Solis_Ultimate_Insurance_Guide_20000_Words.pdf"
+  download
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+    Download PDF <i className="fas fa-download ml-2"></i>
+  </button>
+</a>
+
                   </div>
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                     <div className="flex items-center mb-4">
@@ -481,9 +522,16 @@ const App = () => {
                       <h4 className="text-lg font-bold text-gray-800">Insurance Terms Glossary</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">An easy-to-understand glossary explaining common insurance terms and concepts.</p>
-                    <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-                      Download PDF <i className="fas fa-download ml-2"></i>
-                    </button>
+                    <a
+  href="\Insurance_Terms_Glossary.pdf"
+  download
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+    Download PDF <i className="fas fa-download ml-2"></i>
+  </button>
+</a>
                   </div>
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                     <div className="flex items-center mb-4">
@@ -491,9 +539,16 @@ const App = () => {
                       <h4 className="text-lg font-bold text-gray-800">Claims Process Handbook</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">Step-by-step guide to navigating the insurance claims process efficiently.</p>
-                    <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-                      Download PDF <i className="fas fa-download ml-2"></i>
-                    </button>
+                                      <a
+  href="\Claims_Process_Handbook.pdf"
+  download
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+    Download PDF <i className="fas fa-download ml-2"></i>
+  </button>
+</a>
                   </div>
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                     <div className="flex items-center mb-4">
@@ -501,9 +556,16 @@ const App = () => {
                       <h4 className="text-lg font-bold text-gray-800">Rural Insurance Guide</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">Specialized guide for rural communities to understand insurance benefits and options.</p>
-                    <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-                      Download PDF <i className="fas fa-download ml-2"></i>
-                    </button>
+                                                       <a
+  href="\Rural_Insurance_Guide.pdf"
+  download
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+    Download PDF <i className="fas fa-download ml-2"></i>
+  </button>
+</a>
                   </div>
                 </div>
               )}
@@ -534,9 +596,28 @@ const App = () => {
                       >
                         <span className="mb-2 sm:mb-0">{file.title}</span>
                         <div className="flex gap-4 text-red-600">
-                          <img src={shareIcon} alt="Share" className="w-5 h-5 cursor-pointer" />
-                          <img src={viewIcon} alt="View" className="w-5 h-5 cursor-pointer" />
-                          <img src={PlayIcon} alt="Delete" className="w-5 h-5 cursor-pointer" />
+                          <img
+    src={shareIcon}
+    alt="Share"
+    className="w-5 h-5 cursor-pointer"
+    onClick={() => handleShare(file)}
+  />
+
+  {/* View */}
+  <img
+    src={viewIcon}
+    alt="View"
+    className="w-5 h-5 cursor-pointer"
+    onClick={() => handleView(file)}
+  />
+
+  {/* Download (was PlayIcon in your code) */}
+  <img
+    src={PlayIcon}
+    alt="Download"
+    className="w-5 h-5 cursor-pointer"
+    onClick={() => handleDownload(file)}
+  />
                         </div>
                       </div>
                     ))}

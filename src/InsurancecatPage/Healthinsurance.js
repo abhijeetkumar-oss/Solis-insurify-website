@@ -2,19 +2,18 @@ import React, { useState } from 'react';
 import Partner from '../component/ourpartner';
 import GetForm from '../component/Getquate.js';
 import { Helmet } from 'react-helmet';
-import { Link } from 'react-router-dom';
-import Lifeicon from '../assets/images/life.png';
-import Groupicon from '../assets/images/group.png';
-import Personalicon from '../assets/images/personal.png';
-import Motoicon from '../assets/images/moto.png';
-import Nonicon from '../assets/images/nonmoter.png';
-import Health from '../assets/images/health.png';
+import { Link, useNavigate } from 'react-router-dom';
+import Port from '../PlanIcon/portbusi.png';
+import New from '../PlanIcon/newbusi.png';
 
 
-const HealthInsuranceDetail = () => {
+
+const HealthInsuranceLanding = () => {
   const [activeAccordion, setActiveAccordion] = useState(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
 
+  
+  const navigate = useNavigate();
   // Static content for the page
   const service = {
     title: "Health Insurance",
@@ -49,9 +48,9 @@ const HealthInsuranceDetail = () => {
       }
     ],
     servicesData: [
-      { icon: Lifeicon, title: 'Health(Port Business)' },
-      { icon: Health, title: 'Health (New Business )' },
-     
+      { icon: Port, title: 'Health (Port Business)' },
+      { icon: New, title: 'Health (New Business)' },
+
     ],
     faq: [
       { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
@@ -88,16 +87,21 @@ const HealthInsuranceDetail = () => {
   };
 
   // Example handleCardClick (customize as needed)
-  const handleCardClick = (title) => {
-    alert(`Clicked on ${title}`);
-  };
+  // const handleCardClick = (title) => {
+  //   alert(`Clicked on ${title}`);
+  // };
+  
+ const handleCardClick = (id) => {
+  navigate(`/healthinsurance/${id}`);
+};
+
 
   return (
     <div className="min-h-screen bg-gray-50">
       <Helmet>
         <title>{service.title} | Solis Insurance</title>
         <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/business/insurance" />
+        <link rel="canonical" href="https://yourdomain.com/healthinsurance" />
       </Helmet>
       {/* Breadcrumb */}
       <section className="relative">
@@ -223,7 +227,7 @@ const HealthInsuranceDetail = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">
@@ -277,4 +281,4 @@ const HealthInsuranceDetail = () => {
   );
 };
 
-export default HealthInsuranceDetail;
+export default HealthInsuranceLanding;

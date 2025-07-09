@@ -5,7 +5,7 @@ import Lifeicon from '../../assets/images/life.png';
 import Groupicon from '../../assets/images/group.png';
 import Personalicon from '../../assets/images/personal.png';
 import Motoicon from '../../assets/images/moto.png';
-import Nonicon from '../../assets/images/nonmoter.png';
+// import Nonicon from '../../assets/images/nonmoter.png';
 import Health from '../../assets/images/health.png';
 import Travel from '../../assets/images/travel.png';
 
@@ -14,8 +14,8 @@ const servicesData = [
   { icon: Health, title: 'Health Insurance', path: '/healthinsurance' },
   { icon: Groupicon, title: 'Group Insurance', path: '/groupinsurance' },
   { icon: Motoicon, title: 'Motor Insurance', path: '/motorinsurance' },
-  { icon: Personalicon, title: 'Personal Insurance', path: '/personalinsurance' },
-  { icon: Nonicon, title: 'Non-motor Insurance', path: '/nonmotorinsurance' },
+  { icon: Personalicon, title: 'Personal Accidental Insurance', path: '/personalinsurance' },
+  // { icon: Nonicon, title: 'Non-motor Insurance', path: '/nonmotorinsurance' },
   { icon: Travel, title: 'Travel Insurance', path: '/travelinsurance' },
 ];
 

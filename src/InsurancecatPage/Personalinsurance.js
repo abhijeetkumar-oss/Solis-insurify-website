@@ -2,18 +2,28 @@ import React, { useState } from 'react';
 import Partner from '../component/ourpartner';
 import GetForm from '../component/Getquate.js';
 import { Helmet } from 'react-helmet';
-import { Link } from 'react-router-dom';
-import Lifeicon from '../assets/images/life.png';
-import Groupicon from '../assets/images/group.png';
-import Personalicon from '../assets/images/personal.png';
-import Motoicon from '../assets/images/moto.png';
 import Nonicon from '../assets/images/nonmoter.png';
-import Health from '../assets/images/health.png';
-
-
+import Individual from '../PlanIcon/indi.png';
+import Senior from '../PlanIcon/senior.png';
+import Child from '../PlanIcon/children.png';
+import Pass from '../PlanIcon/pass.png';
+import Tem from '../PlanIcon/temporary.png';
+import Group from '../PlanIcon/groupinsu.png';
+import Advanture from '../PlanIcon/advensports.png';
+import Family from '../PlanIcon/family.png';
+import Employee from '../PlanIcon/employee.png';
+import Student from '../PlanIcon/student.png';
+import Travel from '../PlanIcon/travelinsu.png';
+import Cover from '../PlanIcon/deathcover.png';
+import Disability from '../PlanIcon/perdisability.png';
+import Partial from '../PlanIcon/parti.png';
+import { Link, useNavigate } from 'react-router-dom';
 const PersonalInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
+ const navigate = useNavigate();
+
+
 
   // Static content for the page
   const service = {
@@ -49,21 +59,21 @@ const PersonalInsuranceDetail = () => {
       }
     ],
     servicesData: [
-      { icon: Lifeicon, title: 'Individual Insurance' },
-      { icon: Health, title: 'Group Insurance' },
-      { icon: Groupicon, title: 'Family Insurance' },
-      { icon: Motoicon, title: 'Student Insurance' },
-      { icon: Personalicon, title: 'Employee Insurance' },
-      { icon: Nonicon, title: 'Driver & Conductor Policy' },
-      { icon: Lifeicon, title: 'Passenger Insurance' },
-      { icon: Health, title: 'Traffic/Travel Insurance' },
-      { icon: Groupicon, title: 'Accidental Death Cover' },
-      { icon: Motoicon, title: 'Permanent Disability Insurance' },
-      { icon: Personalicon, title: 'Permanent Partial Disability Insurance' },
-      { icon: Nonicon, title: 'Temporary Disability Insurance' },
-      { icon: Lifeicon, title: 'Children Policy' },
-      { icon: Health, title: 'Senior Citizen Insurance' },
-      { icon: Groupicon, title: 'Adventure Sports Insurance' },
+  { id: "individual", icon: Individual, title: 'Individual Insurance' },
+  { id: "group", icon: Group, title: 'Group Insurance' },
+  { id: "family", icon: Family, title: 'Family Insurance' },
+  { id: "student", icon: Student, title: 'Student Insurance' },
+  { id: "employee", icon: Employee, title: 'Employee Insurance' },
+  { id: "driver", icon: Nonicon, title: 'Driver & Conductor Policy' },
+  { id: "passenger", icon: Pass, title: 'Passenger Insurance' },
+  { id: "travel", icon: Travel, title: 'Traffic/Travel Insurance' },
+  { id: "accidental", icon: Cover, title: 'Accidental Death Cover' },
+  { id: "permanent-disability", icon: Disability, title: 'Permanent Disability Insurance' },
+  { id: "partial-disability", icon: Partial, title: 'Permanent Partial Disability Insurance' },
+  { id: "temporary-disability", icon: Tem, title: 'Temporary Disability Insurance' },
+  { id: "children", icon: Child, title: 'Children Policy' },
+  { id: "senior", icon: Senior, title: 'Senior Citizen Insurance' },
+  { id: "adventure", icon: Advanture, title: 'Adventure Sports Insurance' },
     ],
     faq: [
       { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
@@ -71,19 +81,19 @@ const PersonalInsuranceDetail = () => {
     ],
     resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://static.pbcdn.in/cdn/images/bu/term/1-crore-term-insurance-shield-desktop.png",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://static.pbcdn.in/cdn/images/bu/term/1-crore-term-insurance-shield-desktop.png",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://static.pbcdn.in/cdn/images/bu/term/1-crore-term-insurance-shield-desktop.png",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -94,14 +104,11 @@ const PersonalInsuranceDetail = () => {
       hours: "Monday to Friday, 9am to 6pm"
     }
   };
-
+ const handleCardClick = (id) => {
+  navigate(`/personalinsurance/${id}`);
+};
   const toggleAccordion = (index) => {
     setActiveAccordion(activeAccordion === index ? null : index);
-  };
-
-  // Example handleCardClick (customize as needed)
-  const handleCardClick = (title) => {
-    alert(`Clicked on ${title}`);
   };
 
   return (
@@ -109,7 +116,7 @@ const PersonalInsuranceDetail = () => {
       <Helmet>
         <title>{service.title} | Solis Insurance</title>
         <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/business/insurance" />
+        <link rel="canonical" href="https://yourdomain.com/personalinsurance" />
       </Helmet>
       {/* Breadcrumb */}
       <section className="relative">
@@ -184,23 +191,24 @@ const PersonalInsuranceDetail = () => {
             Choose from our range of flexible plans tailored to meet your specific needs
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-6 gap-8">
-              {service.servicesData.map((serviceItem, index) => (
-                <div
-                  key={index}
-                  onClick={() => handleCardClick(serviceItem.title)}
-                  className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
-                >
-                  <div className="h-32 flex items-center justify-center">
-                    <img src={serviceItem.icon} alt={serviceItem.title} className="w-24 h-24" />
-                  </div>
-                  <div className="p-2">
-                    <h3 className="text-sm text-center font-medium text-gray-800">{serviceItem.title}</h3>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-6 gap-8">
+    {service.servicesData.map((serviceItem, index) => (
+      <div
+        key={index}
+        onClick={() => handleCardClick(serviceItem.id)} // ← Pass ID instead of title
+        className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+      >
+        <div className="h-32 flex items-center justify-center">
+          <img src={serviceItem.icon} alt={serviceItem.title} className="w-24 h-24" />
+        </div>
+        <div className="p-2">
+          <h3 className="text-sm text-center font-medium text-gray-800">{serviceItem.title}</h3>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
+
         </div>
       </section>
 
@@ -235,7 +243,7 @@ const PersonalInsuranceDetail = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">

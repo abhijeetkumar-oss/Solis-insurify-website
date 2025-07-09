@@ -2,19 +2,17 @@ import React, { useState } from 'react';
 import Partner from '../component/ourpartner';
 import GetForm from '../component/Getquate.js';
 import { Helmet } from 'react-helmet';
-import { Link } from 'react-router-dom';
-import Lifeicon from '../assets/images/life.png';
-import Groupicon from '../assets/images/group.png';
-import Personalicon from '../assets/images/personal.png';
-import Motoicon from '../assets/images/moto.png';
-import Nonicon from '../assets/images/nonmoter.png';
-import Health from '../assets/images/health.png';
+import { Link, useNavigate } from 'react-router-dom';
+import Two from '../PlanIcon/twheeler.png';
+import Four from '../PlanIcon/fwheeler.png';
+import Comm from '../PlanIcon/commercial.png';
 
-
+  
 const MotorInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
-
+ const navigate = useNavigate();
+ 
   // Static content for the page
   const service = {
     title: "Motor Insurance",
@@ -49,9 +47,9 @@ const MotorInsuranceDetail = () => {
       }
     ],
     servicesData: [
-      { icon: Lifeicon, title: '2 Wheeler' },
-      { icon: Health, title: '4 Wheeler' },
-      { icon: Groupicon, title: 'Commercial' },
+      { icon: Two, title: '2 Wheeler' },
+      { icon: Four, title: '4 Wheeler' },
+      { icon: Comm, title: 'Commercial' },
     ],
     faq: [
       { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
@@ -85,13 +83,10 @@ const MotorInsuranceDetail = () => {
 
   const toggleAccordion = (index) => {
     setActiveAccordion(activeAccordion === index ? null : index);
-  };
-
-  // Example handleCardClick (customize as needed)
-  const handleCardClick = (title) => {
-    alert(`Clicked on ${title}`);
-  };
-
+  }
+ const handleCardClick = (id) => {
+  navigate(`/motorinsurance/${id}`);
+};
   return (
     <div className="min-h-screen bg-gray-50">
       <Helmet>
@@ -223,7 +218,7 @@ const MotorInsuranceDetail = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">
@@ -270,11 +265,9 @@ const MotorInsuranceDetail = () => {
           </div>
         </div>
       </section>
-
-      {/* Partners Section */}
       <Partner />
     </div>
   );
-};
+  };
 
 export default MotorInsuranceDetail;
