@@ -41,16 +41,6 @@ const App = () => {
          <div className="flex justify-center mb-12">
   <div className="inline-flex bg-gray-100 p-1 rounded-lg flex-wrap justify-center gap-2 sm:gap-0">
     <button
-      onClick={() => setActiveTab('health')}
-      className={`px-3 sm:px-6 py-2 sm:py-3 rounded-lg font-medium transition-colors duration-300 text-sm sm:text-base ${
-        activeTab === 'health'
-          ? 'bg-white shadow-md text-[#2D3691]'
-          : 'text-gray-600 hover:bg-gray-200'
-      } cursor-pointer whitespace-nowrap`}
-    >
-      Health Insurance
-    </button>
-    <button
       onClick={() => setActiveTab('life')}
       className={`px-3 sm:px-6 py-2 sm:py-3 rounded-lg font-medium transition-colors duration-300 text-sm sm:text-base ${
         activeTab === 'life'
@@ -59,6 +49,16 @@ const App = () => {
       } cursor-pointer whitespace-nowrap`}
     >
       Life Insurance
+    </button>
+    <button
+      onClick={() => setActiveTab('health')}
+      className={`px-3 sm:px-6 py-2 sm:py-3 rounded-lg font-medium transition-colors duration-300 text-sm sm:text-base ${
+        activeTab === 'health'
+          ? 'bg-white shadow-md text-[#2D3691]'
+          : 'text-gray-600 hover:bg-gray-200'
+      } cursor-pointer whitespace-nowrap`}
+    >
+      Health Insurance
     </button>
     <button
       onClick={() => setActiveTab('other')}

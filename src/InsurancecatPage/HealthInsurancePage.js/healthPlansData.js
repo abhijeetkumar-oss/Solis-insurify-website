@@ -11,16 +11,85 @@ export const plansDataa = {
       subtitle: "Affordable term insurance for peace of mind.",
       button: { text: "Get Term Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
-     plans: [
-      {
-        icon: "fas fa-star", iconBg: "bg-blue-100", iconColor: "text-[#2D3691]",
-        title: "Starter Plan", tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹999", coverage: "₹1,00,00,000", premium: "₹999"
-      },
+    plans: [
+  {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
     ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+   {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+   {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+  {
+    title: "Axis Max Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹999",
+    coverage: "₹1 cr",
+    premium: "₹999",
+    details: [
+      "Low-cost premium starting at ₹999",
+      "High claim settlement ratio",
+      "Option for riders like accidental cover",
+      "Return of premium option available",
+      "Online purchase in 5 minutes"
+    ]
+  }
+],
     keyBenefits: [
       { icon: "fas fa-shield-alt", title: "High Coverage", desc: "Large sum assured at low premium." },
       { icon: "fas fa-user-shield", title: "Financial Security", desc: "Protects your family’s future." },
@@ -65,16 +134,85 @@ export const plansDataa = {
       subtitle: "Investment + insurance in one plan.",
       button: { text: "Get ULIP Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
-     plans: [
-      {
-        icon: "fas fa-star", iconBg: "bg-blue-100", iconColor: "text-[#2D3691]",
-        title: "Starter Plan", tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹999", coverage: "₹1,00,00,000", premium: "₹999"
-      },
+   plans: [
+  {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
     ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+   {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+   {
+    title: "HDFC Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹6,000/year*",
+    coverage: "₹10 Lakhs-1 Cr",
+    details: [
+      "Guaranteed maturity benefits with flexible payouts",
+      "Premium waiver on death of parent",
+      "Tax benefits under Section 80C & 10(10D)",
+      "Investment + insurance combo plans",
+      "ULIP and Traditional plan options available"
+    ]
+  },
+  {
+    title: "Axis Max Life",
+    icon: "fas fa-star",
+    iconBg: "bg-blue-100",
+    iconColor: "text-[#2D3691]",
+    tags: [
+      { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
+      { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
+    ],
+    starting: "₹999",
+    coverage: "₹1 cr",
+    premium: "₹999",
+    details: [
+      "Low-cost premium starting at ₹999",
+      "High claim settlement ratio",
+      "Option for riders like accidental cover",
+      "Return of premium option available",
+      "Online purchase in 5 minutes"
+    ]
+  }
+],
     keyBenefits: [
       { icon: "fas fa-chart-line", title: "Market Linked Returns", desc: "Grow your money with market performance." },
       { icon: "fas fa-exchange-alt", title: "Switch Funds", desc: "Switch between equity and debt funds." },

@@ -124,67 +124,70 @@ const HealthInsuranceDetail = () => {
           <p className="text-gray-600 text-center mb-8">
             Choose from our range of flexible plans tailored to meet your specific needs
           </p>
-          <div className="text-left space-y-6">
-            {plan.plans.map((plan, idx) => (
-              <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="p-6 border-b">
-                  <div className="flex flex-col md:flex-row justify-between items-start md:items-center">
-                    <div className="flex items-center mb-4 md:mb-0">
-                      <div className={`w-16 h-16 ${plan.iconBg} rounded-full flex items-center justify-center mr-4`}>
-                        <i className={`${plan.icon} ${plan.iconColor} text-2xl`}></i>
-                      </div>
-                      <div>
-                        <h3 className="text-lg font-semibold">{plan.title}</h3>
-                        <div className="flex space-x-2 mt-1">
-                          {plan.tags.map((tag, i) => (
-                            <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
-                              {tag.text}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                    <div className="flex items-center">
-                      <p className="text-sm text-gray-500 mr-4">
-                        Starting at <span className="text-orange-500 font-bold">{plan.starting}</span>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div className="p-6 bg-gray-50">
-                  <div className="flex flex-col md:flex-row justify-between items-center">
-                    <div>
-                      <p className="text-gray-700 mb-1">
-                        <span className="font-medium">Coverage Amount:</span> {plan.coverage}
-                      </p>
-                      <p className="text-gray-700">
-                        <span className="font-medium">Premium:</span> {plan.premium}
-                      </p>
-                    </div>
-                    <div className="mt-4 md:mt-0 flex items-center">
-                      <div className="flex items-center mr-6">
-                        <span className="text-green-500 mr-1">
-                          <i className="fas fa-check-circle"></i>
-                        </span>
-                        <span className="text-sm">Tax Benefits</span>
-                      </div>
-                      <a
-                        href="https://wa.me/919999999999"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-block"
-                      >
-                        <button className="flex items-center gap-2 text-[#2D3691] bg-[#2D3691] text-white px-6 py-2 rounded-md hover:bg-blue-700 cursor-pointer !rounded-button whitespace-nowrap">
-                          <i className="fab fa-whatsapp text-xl"></i>
-                          Reach Us
-                        </button>
-                      </a>
-                    </div>
-                  </div>
-                </div>
+         <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 text-left">
+  {plan.plans.map((item, idx) => (
+    <div
+      key={idx}
+      className="bg-white rounded-lg shadow-md overflow-hidden flex flex-col"
+    >
+      {/* Header */}
+      <div className="p-6 border-b">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-center">
+          <div className="flex items-center mb-4 md:mb-0">
+            <div className={`w-16 h-16 ${item.iconBg} rounded-full flex items-center justify-center mr-4`}>
+              <i className={`${item.icon} ${item.iconColor} text-2xl`}></i>
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold">{item.title}</h3>
+              <div className="flex space-x-2 mt-1 flex-wrap">
+                {item.tags.map((tag, i) => (
+                  <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
+                    {tag.text}
+                  </span>
+                ))}
               </div>
-            ))}
+            </div>
           </div>
+          <div className="text-sm text-gray-500">
+            Starting at <span className="text-orange-500 font-bold">{item.starting}</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Body */}
+      <div className="p-6 bg-gray-50 flex flex-col flex-grow justify-between">
+        {/* Coverage */}
+        <div className="mb-4">
+          <p className="text-gray-700">
+            <span className="font-medium">Coverage Amount:</span> {item.coverage}
+          </p>
+        </div>
+
+        {/* Points */}
+        <div className="mb-6">
+          <ul className="list-disc pl-5 text-sm text-gray-700 space-y-1">
+            {item.details?.map((point, i) => (
+              <li key={i}>{point}</li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Reach Us button */}
+        <div className="mt-auto flex justify-center md:justify-end">
+          <a
+            href="https://wa.me/919999999999"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <button className="flex items-center gap-2 bg-[#2D3691] text-white px-4 py-2 rounded-md hover:bg-blue-700 text-sm w-full md:w-auto">
+              <i className="fab fa-whatsapp text-lg"></i> Reach Us
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+  ))}
+</div>
         </div>
       </section>
         {/* FAQ Section */}

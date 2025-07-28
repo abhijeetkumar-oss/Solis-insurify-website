@@ -22,22 +22,22 @@ const toggleAccordion = (index) => {
     title: "Life Insurance",
     description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
     hero: {
-      title: "Secure Your Life Future",
-      subtitle: "Get the best coverage for your life needs.",
+      title: "Confidence for Life’s Uncertainties",
+      subtitle: "Secure comprehensive coverage for your family with trusted life insurance plans.",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Wide protection for your assets and liabilities." },
-      { icon: "fas fa-briefcase", title: "Flexible Plans", desc: "Choose plans that fit your business size and sector." },
-      { icon: "fas fa-hand-holding-usd", title: "Affordable Premiums", desc: "Get the best value for your investment." }
+      { icon: "fas fa-shield-alt", title: "Financial Security", desc: "Ensures your family’s financial security in case of your absence." },
+      { icon: "fas fa-briefcase", title: "Wealth Creation", desc: "Helps build long-term savings through investment-linked plans." },
+      { icon: "fas fa-hand-holding-usd", title: "Tax Benefits", desc: "Offers tax benefits on premiums and payouts under Indian tax laws." }
     ],
     faq: [
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-       { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-       { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
+      { question: "What is life insurance?", answer: "Life insurance is a financial contract between you and an insurance company, where the insurer promises to pay a lump sum (called the death benefit) to your nominee in case of your untimely demise. In return, you pay regular premiums. It serves as a safety net, ensuring your family remains financially stable and protected even when you're no longer around." },
+      { question: "Why should I buy a life insurance policy?", answer: "Buying life insurance is a crucial step in securing your family’s financial future. It helps cover daily living expenses, repay debts, protect your children’s education and future, and even support retirement goals. Additionally, it offers tax benefits under Sections 80C and 10(10D), making it both a protective and tax-efficient financial tool." },
+       { question: "What are the types of life insurance plans available?", answer: "The main types of life insurance plans include Term Insurance (pure protection), ULIPs (investment + protection), Participating Plans (with bonuses), Child Plans (for future goals), Retirement Plans (for post-retirement income), and Guaranteed Plans (fixed returns). Each plan serves different financial needs and life stages, offering flexibility and choice." },
+      { question: "How does a life insurance policy work?", answer: "A life insurance policy works by offering coverage for a specified term or for life. You pay premiums regularly, and in case of your death during the policy period, the insurer pays a predetermined sum to your nominee. Some policies also provide maturity or investment benefits if you survive the term, depending on the plan type." },
+       { question: "What are the benefits of a life insurance policy?", answer: "Life insurance provides financial security for your family, helps with wealth creation (in selected plans), allows access to loans, offers tax benefits, and gives you peace of mind. It ensures your loved ones can maintain their lifestyle, fulfill important life goals, and stay protected during uncertain times." },
+      { question: "Why choose Solis Insurify to buy life insurance plans?", answer: "Solis Insurify makes buying life insurance simple, transparent, and hassle-free. We offer curated plans from trusted insurers, expert guidance, easy comparison tools, and end-to-end digital services—from application to claim support. With a focus on high claim settlement ratios and customer-first solutions, we ensure you get the right cover, the right way." },
     ],
   };
 
@@ -120,7 +120,7 @@ const toggleAccordion = (index) => {
         <div className="container w-full md:w-2/3 mx-auto px-4 lg:w-full">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Life Insurance Products</h2>
           <p className="text-gray-600 text-center mb-8">
-            Choose from our range of flexible plans tailored to meet your specific needs
+           Choose from a range of life insurance plans tailored to meet your protection, savings, and investment goals.
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">

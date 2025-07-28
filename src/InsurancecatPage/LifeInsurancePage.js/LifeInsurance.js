@@ -107,9 +107,11 @@ const LifeInsuranceDetail = () => {
       <section className="py-12 bg-gray-50">
         <div className="container w-full md:w-2/3 mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Plans</h2>
-          <p className="text-gray-600 text-center mb-8">
-            Choose from our range of flexible plans tailored to meet your specific needs
-          </p>
+          {plan?.subheading && (
+      <p className="text-gray-600 text-center mb-8">
+        {plan.subheading}
+      </p>
+    )}
 <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 text-left">
   {plan.plans.map((item, idx) => (
     <div
@@ -125,6 +127,7 @@ const LifeInsuranceDetail = () => {
             </div>
             <div>
               <h3 className="text-lg font-semibold">{item.title}</h3>
+              <p className="text-sm ">{item.subtitle}</p>
               <div className="flex space-x-2 mt-1 flex-wrap">
                 {item.tags.map((tag, i) => (
                   <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
@@ -174,13 +177,6 @@ const LifeInsuranceDetail = () => {
     </div>
   ))}
 </div>
-
-
-
-
-
-
-
         </div>
       </section>
 
@@ -200,7 +196,7 @@ const LifeInsuranceDetail = () => {
                   <i className={`fas ${activeAccordion === index ? 'fa-chevron-up' : 'fa-chevron-down'} text-gray-500`}></i>
                 </button>
                 {activeAccordion === index && (
-                  <div className="mt-3 text-gray-600">
+                  <div className="text-left mt-3 text-gray-600">
                     <p>{faq.answer}</p>
                   </div>
                 )}
