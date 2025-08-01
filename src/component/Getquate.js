@@ -15,6 +15,7 @@ const GetForm = () => {
   const [name, setName] = useState("");
   const [lastname, setlastName] = useState("");
   const [dob, setDob] = useState("");
+  const [pincode, setPincode] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
   const [errors, setErrors] = useState({});
@@ -28,6 +29,7 @@ const GetForm = () => {
     if (!lastname.trim()) newErrors.lastname = "Last name is required";
     if (!selectedType) newErrors.selectedType = "Insurance type is required";
     if (!dob.trim()) newErrors.dob = "Date of birth is required";
+    if (!pincode.trim()) newErrors.pincode = "PIN code is required";
     if (!phone.trim()) newErrors.phone = "Phone number is required";
     else if (!/^\d{10}$/.test(phone)) newErrors.phone = "Enter a valid 10-digit phone number";
     if (!email.trim()) newErrors.email = "Email is required";
@@ -77,30 +79,42 @@ const GetForm = () => {
 
       {/* First Name and Last Name */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-4 sm:mb-6">
-        <div>
+        <div className="flex flex-col items-start">
+          <label htmlFor="firstName" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+            First Name
+          </label>
           <input
+            id="firstName"
             type="text"
             value={name}
             onChange={e => setName(e.target.value)}
             placeholder="First Name"
-            className="w-full border border-gray-300 rounded-lg px-3 sm:px-8 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full text-left border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.name && <div className="text-red-500 text-xs mt-1">{errors.name}</div>}
         </div>
-        <div>
+        <div className="flex flex-col items-start">
+          <label htmlFor="lastName" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+            Last Name
+          </label>
           <input
+            id="lastName"
             type="text"
             value={lastname}
             onChange={e => setlastName(e.target.value)}
             placeholder="Last Name"
-            className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full text-left border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.lastname && <div className="text-red-500 text-xs mt-1">{errors.lastname}</div>}
         </div>
       </div>
 
+
       {/* Insurance Type */}
       <div className="mb-4 sm:mb-6">
+        <label htmlFor="firstName" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+          Select Insurance
+        </label>
         <div className="relative">
           <button
             onClick={e => {
@@ -138,7 +152,10 @@ const GetForm = () => {
       </div>
 
       {/* Date of Birth */}
-      <div className="mb-4 sm:mb-6 relative">
+      {/* <div className="mb-4 sm:mb-6 relative">
+        <label htmlFor="firstName" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+          Date of Birth
+        </label>
         <input
           type="text"
           value={dob}
@@ -165,10 +182,30 @@ const GetForm = () => {
           tabIndex={-1}
         />
         {errors.dob && <div className="text-red-500 text-xs mt-1">{errors.dob}</div>}
-      </div>
+      </div> */}
+
+       {/* PIN Code */}
+              <div className="mb-4 sm:mb-6">
+                <label htmlFor="pincode" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+                  PIN Code
+                </label>
+                <input
+                  id="pincode"
+                  type="text"
+                  value={pincode}
+                  onChange={e => setPincode(e.target.value)}
+                  placeholder="Enter PIN code"
+                   className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+        />
+                
+              </div>
+
 
       {/* Phone Number */}
       <div className="mb-4 sm:mb-6">
+        <label htmlFor="phonenumber" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+          Phone Number
+        </label>
         <input
           type="text"
           value={phone}
@@ -180,6 +217,9 @@ const GetForm = () => {
       </div>
       {/* Email */}
       <div className="mb-4 sm:mb-6">
+        <label htmlFor="firstName" className="block text-sm font-medium text-gray-700 mb-1 text-left">
+          Email
+        </label>
         <input
           type="email"
           value={email}

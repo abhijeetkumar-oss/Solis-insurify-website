@@ -1,6 +1,6 @@
 // The exported code uses Tailwind CSS. Install Tailwind CSS in your dev environment to ensure all styles work.
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom'; 
+import { useNavigate } from 'react-router-dom';
 import LitImg from '../assets/images/literacy.jpg';
 import Play from '../assets/images/play.gif';
 import shareIcon from '../assets/images/share.png';
@@ -84,12 +84,12 @@ const App = () => {
       description: 'Step-by-step guidance on navigating the insurance claims process efficiently.'
     }
   ];
-const files = [
-  { title: "Term Insurance Guide", url: "/Term_Insurance_Guide.pdf" },
-  { title: "Insurance Terms Glossary", url: "/Insurance_Terms_Glossary.pdf" },
-  { title: "Claims Process Handbook", url: "/Claims_Process_Handbook.pdf" },
-  { title: "Rural Insurance Guide", url: "/Rural_Insurance_Guide.pdf" },
-];
+  const files = [
+    { title: "Term Insurance Guide", url: "/Term_Insurance_Guide.pdf" },
+    { title: "Insurance Terms Glossary", url: "/Insurance_Terms_Glossary.pdf" },
+    { title: "Claims Process Handbook", url: "/Claims_Process_Handbook.pdf" },
+    { title: "Rural Insurance Guide", url: "/Rural_Insurance_Guide.pdf" },
+  ];
 
 
   const [selectedDate, setSelectedDate] = useState(new Date());
@@ -125,38 +125,38 @@ const files = [
       icon: 'fa-home'
     }
   ];
-//file downloading sharing//
+  //file downloading sharing//
 
-// Share file
-const handleShare = (file) => {
-  const fileUrl = window.location.origin + file.url;
-  if (navigator.share) {
-    navigator.share({
-      title: file.title,
-      text: "Check out this document",
-      url: fileUrl,
-    }).catch(console.error);
-  } else {
-    navigator.clipboard.writeText(fileUrl);
-    alert("Link copied to clipboard!");
-  }
-};
+  // Share file
+  const handleShare = (file) => {
+    const fileUrl = window.location.origin + file.url;
+    if (navigator.share) {
+      navigator.share({
+        title: file.title,
+        text: "Check out this document",
+        url: fileUrl,
+      }).catch(console.error);
+    } else {
+      navigator.clipboard.writeText(fileUrl);
+      alert("Link copied to clipboard!");
+    }
+  };
 
-// View file in new tab
-const handleView = (file) => {
-  window.open(file.url, "_blank");
-};
+  // View file in new tab
+  const handleView = (file) => {
+    window.open(file.url, "_blank");
+  };
 
-// Download file
-const handleDownload = (file) => {
-  const link = document.createElement("a");
-  link.href = `${process.env.PUBLIC_URL}${file.url}`;
-  link.setAttribute("download", file.title + ".pdf");
-  link.setAttribute("target", "_blank");
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-};
+  // Download file
+  const handleDownload = (file) => {
+    const link = document.createElement("a");
+    link.href = `${process.env.PUBLIC_URL}${file.url}`;
+    link.setAttribute("download", file.title + ".pdf");
+    link.setAttribute("target", "_blank");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 
 
   const handlePrevMonth = () => {
@@ -405,12 +405,12 @@ const handleDownload = (file) => {
                 >
                   Video Tutorials
                 </button>
-                <button
+                {/* <button
                   onClick={() => setActiveTab('calculators')}
                   className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === 'calculators' ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
                 >
                   Interactive Calculators
-                </button>
+                </button> */}
                 <button
                   onClick={() => setActiveTab('guides')}
                   className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === 'guides' ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
@@ -437,13 +437,19 @@ const handleDownload = (file) => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
                     <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                      <img
-                        src="https://readdy.ai/api/search-image?query=A%2520professional%2520video%2520tutorial%2520screenshot%2520showing%2520an%2520instructor%2520explaining%2520health%2520insurance%2520concepts%2520with%2520visual%2520aids%2520and%2520graphics.%2520The%2520scene%2520appears%2520educational%2520and%2520informative.%2520Clean%252C%2520minimalist%2520background%2520with%2520soft%2520blue%2520tones.%2520The%2520image%2520conveys%2520educational%2520content%2520about%2520insurance%2520in%2520a%2520professional%2520context.&width=600&height=338&seq=video1&orientation=landscape"
-                        alt="Health Insurance Basics"
-                        className="w-full h-full object-cover"
-                      />
+                     <div className="relative w-full pt-[56.25%] mb-4 rounded-lg overflow-hidden">
+  <iframe
+    src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
+    title="Health Insurance Basics"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowFullScreen
+    className="absolute top-0 left-0 w-full h-full"
+  ></iframe>
+</div>
+
                     </div>
                     <h4 className="text-lg font-bold text-gray-800 mb-2">Health Insurance Basics</h4>
+
                     <p className="text-gray-600 text-sm">Learn the fundamentals of health insurance and how to choose the right coverage for your needs.</p>
                   </div>
                   <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
@@ -481,25 +487,25 @@ const handleDownload = (file) => {
                   </div>
                 </div>
               )}
-           {activeTab === 'calculators' && (
-  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-    {calculatorsData.map((calc, idx) => (
-      <div key={idx} className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
-        <div className="flex items-center mb-4">
-          <i className={`fas ${calc.icon} text-2xl text-[#2D3691] mr-4`}></i>
-          <h4 className="text-lg font-bold text-gray-800">{calc.title}</h4>
-        </div>
-        <p className="text-left text-gray-600 mb-4">{calc.description}</p>
-        <button
-          onClick={() => navigate(calc.route)}
-          className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap"
-        >
-          Use Calculator <i className="fas fa-arrow-right ml-2"></i>
-        </button>
-      </div>
-    ))}
-  </div>
-)}
+              {activeTab === 'calculators' && (
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {calculatorsData.map((calc, idx) => (
+                    <div key={idx} className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
+                      <div className="flex items-center mb-4">
+                        <i className={`fas ${calc.icon} text-2xl text-[#2D3691] mr-4`}></i>
+                        <h4 className="text-lg font-bold text-gray-800">{calc.title}</h4>
+                      </div>
+                      <p className="text-left text-gray-600 mb-4">{calc.description}</p>
+                      <button
+                        onClick={() => navigate(calc.route)}
+                        className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap"
+                      >
+                        Use Calculator <i className="fas fa-arrow-right ml-2"></i>
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              )}
               {activeTab === 'guides' && (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
@@ -508,16 +514,16 @@ const handleDownload = (file) => {
                       <h4 className="text-lg font-bold text-gray-800">Complete Insurance Guide</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">A comprehensive guide covering all aspects of insurance planning for individuals and families.</p>
-                  <a
-  href="/Term_Insurance_Guide.pdf"
-  download="Term_Insurance_Guide.pdf"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-    Download PDF <i className="fas fa-download ml-2"></i>
-  </button>
-</a>
+                    <a
+                      href="/Term_Insurance_Guide.pdf"
+                      download="Term_Insurance_Guide.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+                        Download PDF <i className="fas fa-download ml-2"></i>
+                      </button>
+                    </a>
 
 
 
@@ -529,15 +535,15 @@ const handleDownload = (file) => {
                     </div>
                     <p className="text-left text-gray-600 mb-4">An easy-to-understand glossary explaining common insurance terms and concepts.</p>
                     <a
-  href="/Insurance_Terms_Glossary.pdf"
-  download
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-    Download PDF <i className="fas fa-download ml-2"></i>
-  </button>
-</a>
+                      href="/Insurance_Terms_Glossary.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+                        Download PDF <i className="fas fa-download ml-2"></i>
+                      </button>
+                    </a>
                   </div>
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                     <div className="flex items-center mb-4">
@@ -545,16 +551,16 @@ const handleDownload = (file) => {
                       <h4 className="text-lg font-bold text-gray-800">Claims Process Handbook</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">Step-by-step guide to navigating the insurance claims process efficiently.</p>
-                                      <a
-  href="/Claims_Process_Handbook.pdf"
-  download
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-    Download PDF <i className="fas fa-download ml-2"></i>
-  </button>
-</a>
+                    <a
+                      href="/Claims_Process_Handbook.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+                        Download PDF <i className="fas fa-download ml-2"></i>
+                      </button>
+                    </a>
                   </div>
                   <div className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                     <div className="flex items-center mb-4">
@@ -562,16 +568,16 @@ const handleDownload = (file) => {
                       <h4 className="text-lg font-bold text-gray-800">Rural Insurance Guide</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">Specialized guide for rural communities to understand insurance benefits and options.</p>
-                                                       <a
-  href="/Rural_Insurance_Guide.pdf"
-  download
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-    Download PDF <i className="fas fa-download ml-2"></i>
-  </button>
-</a>
+                    <a
+                      href="/Rural_Insurance_Guide.pdf"
+                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
+                        Download PDF <i className="fas fa-download ml-2"></i>
+                      </button>
+                    </a>
                   </div>
                 </div>
               )}
@@ -603,27 +609,27 @@ const handleDownload = (file) => {
                         <span className="mb-2 sm:mb-0">{file.title}</span>
                         <div className="flex gap-4 text-red-600">
                           <img
-    src={shareIcon}
-    alt="Share"
-    className="w-5 h-5 cursor-pointer"
-    onClick={() => handleShare(file)}
-  />
+                            src={shareIcon}
+                            alt="Share"
+                            className="w-5 h-5 cursor-pointer"
+                            onClick={() => handleShare(file)}
+                          />
 
-  {/* View */}
-  <img
-    src={viewIcon}
-    alt="View"
-    className="w-5 h-5 cursor-pointer"
-    onClick={() => handleView(file)}
-  />
+                          {/* View */}
+                          <img
+                            src={viewIcon}
+                            alt="View"
+                            className="w-5 h-5 cursor-pointer"
+                            onClick={() => handleView(file)}
+                          />
 
-  {/* Download (was PlayIcon in your code) */}
-  <img
-    src={PlayIcon}
-    alt="Download"
-    className="w-5 h-5 cursor-pointer"
-    onClick={() => handleDownload(file)}
-  />
+                          {/* Download (was PlayIcon in your code) */}
+                          <img
+                            src={PlayIcon}
+                            alt="Download"
+                            className="w-5 h-5 cursor-pointer"
+                            onClick={() => handleDownload(file)}
+                          />
                         </div>
                       </div>
                     ))}

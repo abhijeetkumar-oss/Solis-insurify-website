@@ -8,7 +8,7 @@ import Child from '../../PlanIcon/child.png';
 
 export const plansData = {
   terminsurance: {
-    title: 'Term Plan',
+    title: 'Term Insurance',
     icon: Term,
     subheading: 'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {

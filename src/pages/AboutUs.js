@@ -148,7 +148,7 @@ const App = () => {
                 </button>
               </div>
 
-              <div className="space-y-8">
+              <div className="space-y-8 text-left">
                 {activeTab === 'overview' && (
                   <div className="space-y-6">
                     <h2 className="text-4xl font-bold text-[#2D3691] mb-6">Who We Are</h2>
