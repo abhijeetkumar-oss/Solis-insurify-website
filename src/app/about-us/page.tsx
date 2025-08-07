@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Banner from '@/components/About/Banner';
-import Layout from '@/components/Layouts/Layout';
+import Layout from '../../components/layouts/Layout';
 import CallToAction from '@/components/Home/CallToAction';
 import OurValues from '@/components/About/ValuesGrid';
 import TeamGrid from '@/components/About/TeamGrid';

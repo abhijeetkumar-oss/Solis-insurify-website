@@ -1,6 +1,6 @@
 import ContactSection from '@/components/Contact';
 import HealthInsuranceLanding from '@/components/Insurance/HealthInsurance';
-import Layout from '@/components/Layouts/Layout';
+import Layout from '@/components/layouts/Layout';
 
 const HealthPage = () => (
   <div>

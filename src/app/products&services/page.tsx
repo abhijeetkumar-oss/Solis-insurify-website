@@ -1,4 +1,4 @@
-import Layout from '@/components/Layouts/Layout';
+import Layout from '@/components/layouts/Layout';
 import ProductsAndServices from '@/components/Pages/Products&Services/ProductsServices';
 
 const ContactPage = () => (

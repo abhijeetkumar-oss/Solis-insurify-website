@@ -1,6 +1,6 @@
 import GroupInsuranceDetail from '@/components/Insurance/GroupInsurance';
 import MotorInsuranceDetail from '@/components/Insurance/MotorInsurance';
-import Layout from '@/components/Layouts/Layout';
+import Layout from '@/components/layouts/Layout';
 
 const MotorPage = () => (
   <div>

@@ -1,7 +1,7 @@
 import InsuranceForm from "@/components/Home/Insuranceform";
 import InsuranceSolutions from "@/components/Home/InsuranceSolutions";
 import WhyChooseUs from "@/components/Home/WhyChooseUs";
-import Layout from "@/components/Layouts/Layout";
+import Layout from "@/components/layouts/Layout";
 import BannerCarousel, { BannerSlide } from "@/components/Home/HomeBanner"; // Use BannerSlide for type!
 import Banner from "../../public/images/bannerone.jpg";
 import Bannertwo from "../../public/images/bannertwo.jpg";

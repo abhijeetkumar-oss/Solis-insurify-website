@@ -15,7 +15,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <div className="scroll-smooth">
         {children}
       </div>
-      <Footer />
+     <Footer />
     </>
   );
 };
