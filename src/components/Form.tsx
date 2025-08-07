@@ -22,6 +22,8 @@ const GetForm: React.FC = () => {
   const [email, setEmail] = useState("");
   const [errors, setErrors] = useState<{ [key: string]: string }>({});
   const [submitting, setSubmitting] = useState(false);
+  const [pincode, setPincode] = useState('');
+
   const dateInputRef = useRef<HTMLInputElement>(null);
 
   // Validation function
@@ -146,35 +148,40 @@ const GetForm: React.FC = () => {
         {errors.selectedType && <div className="text-red-500 text-xs mt-1">{errors.selectedType}</div>}
       </div>
 
-      {/* Date of Birth */}
+      {/* PinCode */}
       <div className="mb-4 sm:mb-6 relative">
-        <input
-          type="text"
-          value={dob}
-          onChange={e => setDob(e.target.value)}
-          className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
-          placeholder="DD MM YYYY"
-          maxLength={10}
-          autoComplete="off"
-        />
-        <button
-          type="button"
-          className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 text-gray-500"
-          tabIndex={-1}
-          onClick={() => dateInputRef.current && dateInputRef.current.showPicker && dateInputRef.current.showPicker()}
-        >
-          <FaCalendarAlt />
-        </button>
-        <input
-          ref={dateInputRef}
-          type="date"
-          value={dob}
-          onChange={e => setDob(e.target.value)}
-          className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
-          tabIndex={-1}
-        />
-        {errors.dob && <div className="text-red-500 text-xs mt-1">{errors.dob}</div>}
-      </div>
+  <input
+    type="text"
+    value={pincode}
+    onChange={e => setPincode(e.target.value.replace(/\D/, ""))} // Only numbers
+    className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+    placeholder="PINCODE"
+    maxLength={6}
+    autoComplete="off"
+    inputMode="numeric"
+    pattern="[0-9]*"
+  />
+  <span
+    className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none"
+    tabIndex={-1}
+  >
+    {/* Simple map pin SVG */}
+    <svg
+      width="20"
+      height="20"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      viewBox="0 0 24 24"
+    >
+      <path d="M21 10c0 6-9 13-9 13S3 16 3 10a9 9 0 1 1 18 0z" />
+      <circle cx="12" cy="10" r="3" />
+    </svg>
+  </span>
+  {errors.pincode && <div className="text-red-500 text-xs mt-1">{errors.pincode}</div>}
+</div>
 
       {/* Phone Number */}
       <div className="mb-4 sm:mb-6">
