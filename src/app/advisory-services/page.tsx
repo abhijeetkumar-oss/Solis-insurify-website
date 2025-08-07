@@ -1,0 +1,13 @@
+import ContactSection from '@/components/Contact';
+import Layout from '@/components/Layouts/Layout';
+import AdvisoryServices from '@/components/Pages/AdvisoryServices';
+
+const Advisory = () => (
+  <div>
+    <Layout >
+    <AdvisoryServices />
+    </Layout>
+  </div>
+);
+
+export default Advisory;

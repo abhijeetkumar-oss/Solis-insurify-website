@@ -1,27 +1,142 @@
-
-
-import Footer from "@/components/layouts/Footer";
-import Header from "@/components/layouts/Header";
+import InsuranceForm from "@/components/Home/Insuranceform";
+import InsuranceSolutions from "@/components/Home/InsuranceSolutions";
+import WhyChooseUs from "@/components/Home/WhyChooseUs";
+import Layout from "@/components/Layouts/Layout";
+import BannerCarousel, { BannerSlide } from "@/components/Home/HomeBanner"; // Use BannerSlide for type!
+import Banner from "../../public/images/bannerone.jpg";
+import Bannertwo from "../../public/images/bannertwo.jpg";
+import Bannerthree from "../../public/images/bannerthree.jpg";
+import Bannerfour from "../../public/images/bannerfour.jpg";
+import Bannerfive from "../../public/images/bannerfive.jpg";
+import GetForm from "../components/Form";
 import Image from "next/image";
+import TrustBadges from "@/components/Home/TrustBadges";
+import Testimonials from "@/components/Home/Testimonials";
+import OurPartner from "@/components/Home/OurPartner";
+import CTASection from "@/components/Home/PospCta";
+import CallToAction from "@/components/Home/CallToAction";
+
+const slidesData: BannerSlide[] = [
+  {
+    image: Banner.src,
+    heading: (
+      <>
+        <span>
+          <span className="text-[#e05315]">STATIC ASSETS,</span><br />
+          <span className="text-[#2D3691]">SMARTLY SAFE.</span>
+        </span>
+      </>
+    ),
+     subheading: (
+      <span className="text-black">
+        Protect your home, business and valuables from unexpected loss.
+      </span>
+    ),
+    paraheading: (
+      <>
+        <span className="text-black">STARTING AT JUST </span>
+        <span className="text-[#2D3691]">₹50K/year*</span>
+      </>
+    ),
+    button1: "Get a Quote",
+    button2: "Contact Us",
+  },
+  {
+    image: Bannertwo.src,
+    heading: (
+      <>
+        <span>
+          <span className="text-[#e05315]">LIFE COVERAGE,</span><br />
+          <span className="text-[#2D3691]">LIFELONG CONFIDENCE.</span>
+        </span>
+      </>
+    ),
+    subheading: (<span className="text-black">A plan that grows with your needs and safeguards your future.</span>),
+    paraheading: (
+      <>
+        <span className="text-black">STARTING AT JUST </span>
+        <span className="text-[#2D3691]">₹475/month*</span>
+      </>
+    ),
+    button1: "Get a Quote",
+    button2: "Contact Us",
+  },
+  {
+    image: Bannerthree.src,
+    heading: (
+      <>
+        <span>
+          <span className="text-[#e05315] text-[56px] ">EVERYDAY PROTECTION,</span><br />
+          <span className="text-[#2D3691] text-[56px]">EXTRAORDINARY CARE.</span>
+        </span>
+      </>
+    ),
+    subheading: (<span className="text-black">Shield yourself against life’s sudden shocks and setbacks.</span>),
+    paraheading: (
+      <>
+        <span className="text-black">STARTS AT </span>
+        <span className="text-[#2D3691]">₹999/year*</span>
+      </>
+    ),
+    button1: "Get a Quote",
+    button2: "Contact Us",
+  },
+  {
+    image: Bannerfour.src,
+    heading: (
+      <>
+        <span>
+          <span className="text-[#e05315]">SMART TRAVEL BEGINS,</span><br />
+          <span className="text-[#2D3691]">WITH SMARTER INSURANCE.</span>
+        </span>
+      </>
+    ),
+    subheading: (<span className="text-black">Wherever you travel, your safety, comfort and coverage go with you.</span>),
+    paraheading: (
+      <>
+        <span className="text-black">PLANS FROM </span>
+        <span className="text-[#2D3691]">₹2499/International Trip*</span>
+      </>
+    ),
+    button1: "Get a Quote",
+    button2: "Contact Us",
+  },
+  {
+    image: Bannerfive.src,
+    heading: (
+      <>
+        <span>
+          <span className="text-[#e05315]">RELIABLE COVER FOR</span><br />
+          <span className="text-[#2D3691]">LIFE'S UNCERTAINTIES.</span>
+        </span>
+      </>
+    ),
+    subheading: (<span className="text-black">Medical emergencies are manageable, financially and emotionally.</span>),
+    paraheading: (
+      <>
+        <span className="text-black">PREMIUMS FROM </span>
+        <span className="text-[#2D3691]">₹399/month*</span>
+      </>
+    ),
+    button1: "Get a Quote",
+    button2: "Contact Us",
+  },
+];
 
 export default function Home() {
   return (
-   <>
-  <Header />
-    <main style={{ padding: '2rem', textAlign: 'center' }}>
-      <h1 style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>Welcome to Solis Insurify</h1>
-      <p style={{ fontSize: '1.2rem', color: '#555' }}>
-        Your trusted partner in insurance solutions.
-      </p>
-      <Image
-        src="/images/hero-image.jpg"
-        alt="Hero Image"
-        width={800}
-        height={400}
-        style={{ marginTop: '2rem', borderRadius: '8px' }}
-      />
-    </main>
-    <Footer />
-   </>
+    <Layout>
+      <>
+         <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
+        <TrustBadges />
+        <InsuranceForm />
+        <InsuranceSolutions />
+        <WhyChooseUs />
+        <Testimonials />
+        <OurPartner />
+        <CTASection />
+        <CallToAction />
+      </>
+    </Layout>
   );
 }
