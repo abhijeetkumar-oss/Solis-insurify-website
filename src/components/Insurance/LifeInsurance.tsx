@@ -220,9 +220,9 @@ const LifeInsuranceLanding = () => {
                 <div
                   key={index}
                   onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
-                  <div className="h-32 flex items-center justify-center">
+                  <div className="h-30 flex items-center justify-center">
                     <Image
                       src={serviceItem.icon}
                       alt={serviceItem.title}
@@ -231,8 +231,8 @@ const LifeInsuranceLanding = () => {
                       className="object-contain"
                     />
                   </div>
-                  <div className="p-2">
-                    <h3 className="text-sm text-center font-medium text-gray-800">
+                  <div className="p-1">
+                    <h3 className="text-sm text-center text-gray-800 break-words">
                       {serviceItem.title}
                     </h3>
                   </div>

@@ -7,6 +7,8 @@ import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
 // For navigation, use useRouter from next/navigation
 import { useRouter } from 'next/navigation';
+// FontAwesome icon classes replaced with react-icons for benefits
+import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown } from 'react-icons/fa';
 
 // Type for accordion
 type Faq = { question: string; answer: string; };
@@ -187,7 +189,6 @@ export default function HealthInsuranceLanding() {
                   className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
-                    {/* Next.js public folder images: src must start with "/" */}
                     <Image src={serviceItem.icon} alt={serviceItem.title} width={96} height={96} className="w-24 h-24" />
                   </div>
                   <div className="p-2">
@@ -202,29 +203,35 @@ export default function HealthInsuranceLanding() {
 
       {/* FAQ Section */}
       <section className="py-12 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Frequently Asked Questions</h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
-          <div className="max-w-5xl lg:w-2/3 mx-auto">
-            {service.faq.map((faq, index) => (
-              <div key={index} className="border-b border-gray-200 py-4">
-                <button
-                  className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
-                  onClick={() => toggleAccordion(index)}
-                >
-                  <span className="font-medium text-gray-800">{faq.question}</span>
-                  <i className={`fas ${activeAccordion === index ? 'fa-chevron-up' : 'fa-chevron-down'} text-gray-500`}></i>
-                </button>
-                {activeAccordion === index && (
-                  <div className="mt-3 text-gray-600 text-left">
-                    <p>{faq.answer}</p>
-                  </div>
-                )}
+              <div className="container mx-auto px-4">
+                <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
+                  Frequently Asked Questions
+                </h2>
+                <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+                <div className="max-w-5xl lg:w-2/3 mx-auto">
+                  {service.faq.map((faq, index) => (
+                    <div key={index} className="border-b border-gray-200 py-4">
+                      <button
+                        className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
+                        onClick={() => toggleAccordion(index)}
+                      >
+                        <span className="font-medium text-gray-800">{faq.question}</span>
+                        {activeAccordion === index ? (
+                          <FaChevronUp className="text-gray-500" />
+                        ) : (
+                          <FaChevronDown className="text-gray-500" />
+                        )}
+                      </button>
+                      {activeAccordion === index && (
+                        <div className="mt-3 text-gray-600 text-left">
+                          <p>{faq.answer}</p>
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
+            </section>
 
       {/* Related Resources Section */}
       <section className="py-12 bg-gray-50">

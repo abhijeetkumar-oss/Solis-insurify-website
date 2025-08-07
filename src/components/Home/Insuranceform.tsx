@@ -20,6 +20,7 @@ const InsuranceForm: React.FC = () => {
   const [dob, setDob] = useState<string>("");
   const [phone, setPhone] = useState<string>("");
   const [email, setEmail] = useState<string>("");
+  const [pincode, setPincode] = useState('');
   const dateInputRef = useRef<HTMLInputElement>(null);
 
   // Validation function
@@ -124,34 +125,39 @@ const InsuranceForm: React.FC = () => {
                   className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                 />
               </div>
-              {/* Date of Birth */}
-              <div>
-                <label className="text-start block text-gray-700 font-medium mb-2">Date of Birth</label>
-                <div className="relative">
-                  <input
-                    type="text"
-                    value={dob}
-                    onClick={() => dateInputRef.current && dateInputRef.current.showPicker && dateInputRef.current.showPicker()}
-                    placeholder="Enter DOB"
-                    className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 pr-10 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-                    readOnly
-                  />
-                  <span
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 cursor-pointer"
-                    onClick={() => dateInputRef.current && dateInputRef.current.showPicker && dateInputRef.current.showPicker()}
-                  >
-                    <FaCalendarAlt />
-                  </span>
-                  <input
-                    ref={dateInputRef}
-                    type="date"
-                    value={dob}
-                    onChange={e => setDob(e.target.value)}
-                    className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
-                    tabIndex={-1}
-                  />
-                </div>
-              </div>
+              {/* Pincode */}
+<div>
+  <label className="text-start block text-gray-700 font-medium mb-2">Pincode</label>
+  <div className="relative">
+    <input
+      type="text"
+      value={pincode}
+      onChange={e => setPincode(e.target.value.replace(/\D/, ''))} // only numbers
+      maxLength={6}
+      placeholder="Enter Pincode"
+      className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 pr-10 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+      inputMode="numeric"
+      pattern="[0-9]*"
+    />
+    <span className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">
+      <svg
+        width="20"
+        height="20"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={2}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        viewBox="0 0 24 24"
+      >
+        {/* Simple map pin icon */}
+        <path d="M21 10c0 6-9 13-9 13S3 16 3 10a9 9 0 1 1 18 0z" />
+        <circle cx="12" cy="10" r="3" />
+      </svg>
+    </span>
+  </div>
+</div>
+
               {/* Phone Number */}
               <div>
                 <label className="text-start block text-gray-700 font-medium mb-2">Phone Number</label>
