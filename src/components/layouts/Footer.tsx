@@ -51,12 +51,12 @@ const Footer = () => {
                         <h4 className="text-lg font-bold mb-6">Insurance Products</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/insurance/health" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/health" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Health Insurance
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/insurance/life/life-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="life/life-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Life Insurance
                                 </Link>
                             </li>
@@ -75,13 +75,13 @@ const Footer = () => {
                                     Home Insurance
                                 </Link>
                             </li>
-                            <li>
+                            {/* <li>
                                 <Link href="/businessinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Business Insurance
                                 </Link>
-                            </li>
+                            </li> */}
                             <li>
-                                <Link href="/travelinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/travel-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Travel Insurance
                                 </Link>
                             </li>
@@ -129,13 +129,13 @@ const Footer = () => {
                         <h4 className="text-lg font-bold mb-6">Address</h4>
                         <ul className="space-y-3">
                             <li className="flex items-start text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-                                <FaMapMarkerAlt size={26} className="mt-1 mr-2 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
+                                <FaMapMarkerAlt size={26} className="mr-3" />
                                 <span className="text-left">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
                             </li>
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaPhoneAlt className="mr-3" />
-                                <a href="tel:+919988890470" className="hover:underline">
-                                    +91 99888-90470
+                                <a href="tel:+919899476000" className="hover:underline">
+                                    +91 9899-476000
                                 </a>
                             </li>
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
@@ -164,8 +164,8 @@ const Footer = () => {
                     <div className="text-left">
                         <ul className="space-y-3">
   <li className="flex items-start">
-    <FaMapMarkerAlt className="mt-1 mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
-    <span className="text-left font-medium">Solis Insurify IMF Pvt. Ltd.</span>
+    {/* <FaMapMarkerAlt className="mt-1 mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" /> */}
+    <h4 className="text-lg font-bold mb-6">Solis Insurify IMF Pvt. Ltd.</h4>
   </li>
   <li className="flex items-start text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
     <FaIdCard className="mt-1 mr-3" />
@@ -180,8 +180,8 @@ const Footer = () => {
   <li className="flex items-center">
     <FaPhoneAlt className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
     <span>
-      <a href="tel:+919988890470" className="hover:underline text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-        +91 99888-90470
+      <a href="tel:+919899476000" className="hover:underline text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+        +91 9899-476000
       </a>
     </span>
   </li>

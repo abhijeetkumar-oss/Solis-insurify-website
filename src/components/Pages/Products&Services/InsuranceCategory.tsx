@@ -70,7 +70,7 @@ export default function InsuranceTabsSection() {
                 <div className="md:w-3/5 p-6 md:p-8">
                   <div className="flex items-center mb-4">
                     <FaHospital className="text-[#F26422] text-2xl mr-3" />
-                    <h3 className="text-2xl font-bold text-gray-800">Mediclaim Policy</h3>
+                    <h3 className="text-2xl font-bold text-gray-700">Mediclaim Policy</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-6">
                     Covers hospitalization expenses for individuals and families, ensuring access to quality healthcare. Our mediclaim policies provide comprehensive coverage for pre and post hospitalization expenses, day care procedures, and more.
@@ -108,7 +108,7 @@ export default function InsuranceTabsSection() {
                 <div className="md:w-3/5 p-6 md:p-8">
                   <div className="flex items-center mb-4">
                     <FaPlusCircle className="text-[#F26422] text-2xl mr-3" />
-                    <h3 className="text-2xl font-bold text-gray-800">Super Top-Up Plan</h3>
+                    <h3 className="text-2xl font-bold text-gray-700">Super Top-Up Plan</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-6">
                     Offers extra coverage over and above your existing health insurance policy for major medical expenses. These plans activate once your base insurance coverage is exhausted, providing an additional safety net.
@@ -146,7 +146,7 @@ export default function InsuranceTabsSection() {
                 <div className="md:w-3/5 p-6 md:p-8">
                   <div className="flex items-center mb-4">
                     <FaShieldAlt className="text-[#F26422] text-2xl mr-3" />
-                    <h3 className="text-2xl font-bold text-gray-800">Term Insurance</h3>
+                    <h3 className="text-2xl font-bold text-gray-700">Term Insurance</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-6">
                     Offers affordable coverage to secure your family's financial future in case of an untimely demise. Term insurance provides high coverage at low premiums for a specified period.
@@ -178,7 +178,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaPiggyBank className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Endowment Plans</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Endowment Plans</h3>
       </div>
       <p className=" text-justify text-gray-600 mb-6">
         Combines insurance with savings to provide you with both protection and an opportunity to accumulate wealth. These plans help you meet your long-term financial goals while ensuring protection.
@@ -211,7 +211,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaChartLine className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Unit Linked Insurance Plans</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Unit Linked Insurance Plans</h3>
       </div>
       <p className=" text-justify text-gray-600 mb-6">
         Offers a dual benefit of life coverage along with an investment opportunity, allowing wealth-building for your future. ULIPs provide the flexibility to choose your investment strategy.
@@ -244,7 +244,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaChild className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Child Insurance Plans</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Child Insurance Plans</h3>
       </div>
       <p className=" text-justify text-gray-600 mb-6">
         Offers a dual benefit of life coverage along with an investment opportunity, allowing wealth-building for your future. ULIPs provide the flexibility to choose your investment strategy.
@@ -283,7 +283,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaHandHoldingUsd className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Pension Plans</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Pension Plans</h3>
       </div>
       <p className="text-justify text-gray-600 mb-6">
         Provides a steady income after retirement, ensuring you live your post-working years with financial peace of mind. Our pension plans help you build a corpus for your retirement years.
@@ -321,7 +321,7 @@ export default function InsuranceTabsSection() {
                 <div className="md:w-3/5 p-6 md:p-8">
                   <div className="flex items-center mb-4">
                     <FaFire className="text-[#F26422] text-2xl mr-3" />
-                    <h3 className="text-2xl font-bold text-gray-800">Fire Insurance</h3>
+                    <h3 className="text-2xl font-bold text-gray-700">Fire Insurance</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-6">
                     Protects against damages caused by fire and related perils, covering your property and assets. Our fire insurance policies provide comprehensive protection for both residential and commercial properties.
@@ -353,7 +353,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaShip className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Burglary Insurance</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Burglary Insurance</h3>
       </div>
       <p className="text-justify text-gray-600 mb-6">
         Safeguards against losses caused by theft or burglary, ensuring your belongings are covered. Our burglary insurance provides financial protection for your valuable possessions.
@@ -392,7 +392,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaShip className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Marine Insurance</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Marine Insurance</h3>
       </div>
       <p className="text-justify text-gray-600 mb-6">
         Covers risks related to goods in transit, providing protection from theft, damage, or loss during shipping and transportation. Our marine insurance ensures your cargo reaches its destination safely.
@@ -431,7 +431,7 @@ export default function InsuranceTabsSection() {
     <div className="md:w-3/5 p-6 md:p-8">
       <div className="flex items-center mb-4">
         <FaGavel className="text-[#F26422] text-2xl mr-3" />
-        <h3 className="text-2xl font-bold text-gray-800">Liability Insurance</h3>
+        <h3 className="text-2xl font-bold text-gray-700">Liability Insurance</h3>
       </div>
       <p className=" text-justify text-gray-600 mb-6">
         Protects against third-party claims arising from accidents, negligence, or other legal liabilities. Our liability insurance shields you from financial losses due to legal claims.

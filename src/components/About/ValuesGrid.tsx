@@ -49,7 +49,7 @@ const OurValues: React.FC = () => (
               <div className="w-12 h-12 rounded-full bg-[#F26422]/10 flex items-center justify-center mr-4">
                 {val.icon}
               </div>
-              <h3 className="text-xl font-bold text-gray-800">{val.title}</h3>
+              <h3 className="text-xl font-bold text-gray-700">{val.title}</h3>
             </div>
             <p className="text-left text-gray-600 leading-relaxed">{val.description}</p>
           </div>

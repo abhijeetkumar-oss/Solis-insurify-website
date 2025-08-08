@@ -151,12 +151,12 @@ const MotorInsuranceDetail = () => {
             <div className="md:w-1/2 h-auto lg:w-2/3 lg:mx-auto text-white mb-8 md:mb-0 flex flex-col items-center md:items-start text-center md:text-left">
               <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">{service.hero.title}</h1>
               <p className="text-black text-lg mb-6">{service.hero.subtitle}</p>
-              <button
+              {/* <button
                 className={`${service.hero.button.color} ${service.hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
                 onClick={() => setShowInsuranceForm(true)}
               >
                 {service.hero.button.text}
-              </button>
+              </button> */}
               {showInsuranceForm && (
                 <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
                   <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
@@ -190,7 +190,7 @@ const MotorInsuranceDetail = () => {
                   <div className="flex justify-center mb-4">
                     {Icon && <Icon className="text-4xl text-[#2D3691]" />}
                   </div>
-                  <h3 className="text-xl font-semibold mb-2">{benefit.title}</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
                   <p className="text-gray-600">{benefit.desc}</p>
                 </div>
               );
@@ -220,7 +220,7 @@ const MotorInsuranceDetail = () => {
                     <Image src={serviceItem.icon} alt={serviceItem.title} width={96} height={96} />
                   </div>
                   <div className="p-2">
-                    <h3 className="text-sm text-center font-medium text-gray-800">{serviceItem.title}</h3>
+                    <h3 className="text-sm text-center font-medium text-gray-700">{serviceItem.title}</h3>
                   </div>
                 </div>
               ))}
@@ -243,7 +243,7 @@ const MotorInsuranceDetail = () => {
                   className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
                   onClick={() => toggleAccordion(index)}
                 >
-                  <span className="font-medium text-gray-800">{faq.question}</span>
+                  <span className="font-medium text-gray-700">{faq.question}</span>
                   {activeAccordion === index ? (
                     <FaChevronUp className="text-gray-500" />
                   ) : (
@@ -262,7 +262,7 @@ const MotorInsuranceDetail = () => {
       </section>
 
       {/* Related Resources Section */}
-      <section className="py-12 bg-gray-50">
+      {/* <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
             Related Resources
@@ -281,7 +281,7 @@ const MotorInsuranceDetail = () => {
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="text-lg font-semibold mb-2">{res.title}</h3>
+                  <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3>
                   <p className="text-gray-600 mb-4">{res.description}</p>
                   <a href={res.link} className="text-blue-600 hover:text-[#2D3691] font-medium">Read More</a>
                 </div>
@@ -289,7 +289,7 @@ const MotorInsuranceDetail = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Contact Section */}
       <section className="py-12 bg-white">
@@ -305,7 +305,7 @@ const MotorInsuranceDetail = () => {
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaPhoneAlt className="text-[#2D3691] text-xl" />
               </div>
-              <h3 className="text-xl font-semibold mb-2">Call Us</h3>
+              <h3 className="text-xl font-semibold mb-2 text-gray-700">Call Us</h3>
               <p className="text-gray-600 mb-4">Speak directly with our insurance experts</p>
               <p className="text-[#2D3691] font-bold text-lg mb-4">{service.contact.phone}</p>
               <p className="text-sm text-gray-500">{service.contact.hours}</p>
@@ -314,7 +314,7 @@ const MotorInsuranceDetail = () => {
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaComments className="text-[#2D3691] text-xl" />
               </div>
-              <h3 className="text-xl font-semibold mb-2">Live Chat</h3>
+              <h3 className="text-xl font-semibold mb-2 text-gray-700">Live Chat</h3>
               <p className="text-gray-600 mb-6">Chat with our customer support team</p>
               <button className="text-[#2D3691] bg-[#2D3691] text-white px-6 py-2 rounded-md hover:bg-blue-700 cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
             </div>

@@ -70,7 +70,7 @@ const UpcomingWorkshops = () => {
                                     <button onClick={handlePrevMonth} className="text-gray-500 hover:text-gray-700 cursor-pointer">
                                         <FaChevronLeft />
                                     </button>
-                                    <h3 className="text-xl font-bold text-gray-800 mx-4">
+                                    <h3 className="text-xl font-bold text-gray-700 mx-4">
                                         {months[currentMonth]} {currentYear}
                                     </h3>
                                     <button onClick={handleNextMonth} className="text-gray-500 hover:text-gray-700 cursor-pointer">
@@ -112,7 +112,7 @@ const UpcomingWorkshops = () => {
                                                     <span className="block text-sm text-gray-600">{months[workshop.date.getMonth()].substring(0, 3)}</span>
                                                 </div>
                                                 <div>
-                                                    <h4 className="text-left text-lg font-bold text-gray-800">{workshop.title}</h4>
+                                                    <h4 className="text-left text-lg font-bold text-gray-700">{workshop.title}</h4>
                                                     <p className=" text-left text-gray-600 mb-2">{workshop.description}</p>
                                                     <div className="flex flex-wrap items-center text-sm text-gray-500">
                                                         <span className="flex items-center mr-4 mb-2 md:mb-0">

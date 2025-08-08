@@ -54,7 +54,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaShieldAlt className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Trusted Protection</h3>
+                        <h3 className="font-bold text-gray-700">Trusted Protection</h3>
                       </div>
                       <p className="text-left text-gray-600">Safeguarding what matters most to you.</p>
                     </div>
@@ -63,7 +63,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaUsers className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Client First</h3>
+                        <h3 className="font-bold text-gray-700">Client First</h3>
                       </div>
                       <p className="text-left text-gray-600">Your needs drive our solutions.</p>
                     </div>
@@ -84,7 +84,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaLightbulb className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Personalized Guidance</h3>
+                        <h3 className="font-bold text-gray-700">Personalized Guidance</h3>
                       </div>
                       <p className="text-left text-gray-600">Tailored solutions that match your life, not just your policy.</p>
                     </div>
@@ -93,7 +93,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaHandsHelping className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Transparent Advice</h3>
+                        <h3 className="font-bold text-gray-700">Transparent Advice</h3>
                       </div>
                       <p className="text-left text-gray-600">Clear, unbiased recommendations you can trust.</p>
                     </div>
@@ -114,7 +114,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaBullseye className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Empowered Choices</h3>
+                        <h3 className="font-bold text-gray-700">Empowered Choices</h3>
                       </div>
                       <p className="text-left text-gray-600">Helping you make smarter, stress-free insurance decisions.</p>
                     </div>
@@ -123,7 +123,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaEye className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Future-Focused</h3>
+                        <h3 className="font-bold text-gray-700">Future-Focused</h3>
                       </div>
                       <p className="text-left text-gray-600">Building long-term security for generations to come.</p>
                     </div>
@@ -144,7 +144,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaShieldAlt className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Empowering Protection</h3>
+                        <h3 className="font-bold text-gray-700">Empowering Protection</h3>
                       </div>
                       <p className="text-left text-gray-600"> Insurance that supports your goals, not just covers risks.</p>
                     </div>
@@ -153,7 +153,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaBullseye className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-800">Driven by Purpose</h3>
+                        <h3 className="font-bold text-gray-700">Driven by Purpose</h3>
                       </div>
                       <p className="text-left text-gray-600">Guided by service, built on trust.</p>
                     </div>

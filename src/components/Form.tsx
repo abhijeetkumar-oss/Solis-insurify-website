@@ -132,7 +132,7 @@ const GetForm: React.FC = () => {
                 {insuranceTypes.map(type => (
                   <li
                     key={type}
-                    className="text-gray-800 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer text-sm sm:text-base"
+                    className="text-gray-700 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer text-sm sm:text-base"
                     onClick={() => {
                       setSelectedType(type);
                       setIsDropdownOpen(false);
@@ -176,8 +176,7 @@ const GetForm: React.FC = () => {
       strokeLinejoin="round"
       viewBox="0 0 24 24"
     >
-      <path d="M21 10c0 6-9 13-9 13S3 16 3 10a9 9 0 1 1 18 0z" />
-      <circle cx="12" cy="10" r="3" />
+      
     </svg>
   </span>
   {errors.pincode && <div className="text-red-500 text-xs mt-1">{errors.pincode}</div>}

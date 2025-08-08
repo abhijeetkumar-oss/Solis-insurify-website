@@ -85,7 +85,7 @@ export default function InteractiveLearningTools() {
                 <button
                   key={tab.key}
                   onClick={() => setActiveTab(tab.key)}
-                  className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === tab.key ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-800'}`}
+                  className={`px-6 py-4 font-medium whitespace-nowrap cursor-pointer ${activeTab === tab.key ? 'text-[#F26422] border-b-2 border-[#F26422]' : 'text-gray-600 hover:text-gray-700'}`}
                 >
                   {tab.label}
                 </button>
@@ -110,7 +110,7 @@ export default function InteractiveLearningTools() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <h4 className="text-lg font-bold text-gray-800 mb-2">Insurance Video Tutorial</h4>
+                  <h4 className="text-lg font-bold text-gray-700 mb-2">Insurance Video Tutorial</h4>
                   <p className="text-gray-600 text-sm">Watch this educational video to understand the basics of insurance in simple terms.</p>
                 </div>
                 {/* More Example Tutorials */}
@@ -127,7 +127,7 @@ export default function InteractiveLearningTools() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <h4 className="text-lg font-bold text-gray-800 mb-2">Life Insurance Planning</h4>
+                  <h4 className="text-lg font-bold text-gray-700 mb-2">Life Insurance Planning</h4>
                   <p className="text-gray-600 text-sm">Understand how life insurance works and how to secure your family's financial future.</p>
                 </div>
               <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
@@ -143,7 +143,7 @@ export default function InteractiveLearningTools() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <h4 className="text-lg font-bold text-gray-800 mb-2">Auto Insurance Coverage</h4>
+                  <h4 className="text-lg font-bold text-gray-700 mb-2">Auto Insurance Coverage</h4>
                   <p className="text-gray-600 text-sm">Learn about different types of auto insurance coverage and what's right for you.</p>
                 </div>
                 <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
@@ -159,7 +159,7 @@ export default function InteractiveLearningTools() {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <h4 className="text-lg font-bold text-gray-800 mb-2">Home Insurance Guide</h4>
+                  <h4 className="text-lg font-bold text-gray-700 mb-2">Home Insurance Guide</h4>
                   <p className="text-gray-600 text-sm">Discover how to protect your home and belongings with the right insurance coverage.</p>
                 </div>
               </div>
@@ -173,7 +173,7 @@ export default function InteractiveLearningTools() {
                     <div key={idx} className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                       <div className="flex items-center mb-4">
                         {Icon && <Icon className="text-2xl text-[#2D3691] mr-4" />}
-                        <h4 className="text-lg font-bold text-gray-800">{calc.title}</h4>
+                        <h4 className="text-lg font-bold text-gray-700">{calc.title}</h4>
                       </div>
                       <p className="text-left text-gray-600 mb-4">{calc.description}</p>
                       <button
@@ -194,7 +194,7 @@ export default function InteractiveLearningTools() {
                   <div key={idx} className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors duration-200">
                     <div className="flex items-center mb-4">
                       <FaFilePdf className="text-2xl text-[#F26422] mr-4" />
-                      <h4 className="text-lg font-bold text-gray-800">{file.title}</h4>
+                      <h4 className="text-lg font-bold text-gray-700">{file.title}</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">
                       {file.title === 'Term Insurance Guide' && "A comprehensive guide covering all aspects of insurance planning for individuals and families."}
@@ -218,7 +218,7 @@ export default function InteractiveLearningTools() {
             )}
             {/* --- Learn (Latest Updates) --- */}
             {activeTab === 'learn' && (
-              <div className="px-4 py-4 sm:px-6 md:px-10 lg:px-20 bg-white rounded-lg max-w-full text-gray-800">
+              <div className="px-4 py-4 sm:px-6 md:px-10 lg:px-20 bg-white rounded-lg max-w-full text-gray-700">
                 <h2 className="text-base sm:text-lg font-semibold mb-4">Latest Updates</h2>
                 <div className="border rounded-md p-4 bg-gray-50">
                   {/* Header Row */}

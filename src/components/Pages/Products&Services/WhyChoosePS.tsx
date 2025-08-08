@@ -16,7 +16,7 @@ export default function WhyChooseUs() {
             <div className="flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-6 mx-auto">
               <FaShieldAlt className="text-3xl" />
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">
+            <h3 className="text-xl font-bold text-gray-700 mb-4 text-center">
               Comprehensive Coverage
             </h3>
             <p className="text-gray-600 text-center">
@@ -27,7 +27,7 @@ export default function WhyChooseUs() {
             <div className="flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-6 mx-auto">
               <FaBuilding className="text-3xl" />
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">
+            <h3 className="text-xl font-bold text-gray-700 mb-4 text-center">
               Top Insurance Providers
             </h3>
             <p className="text-gray-600 text-center">
@@ -38,7 +38,7 @@ export default function WhyChooseUs() {
             <div className="flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-6 mx-auto">
               <FaUserTie className="text-3xl" />
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">
+            <h3 className="text-xl font-bold text-gray-700 mb-4 text-center">
               Expert Guidance
             </h3>
             <p className="text-gray-600 text-center">
@@ -49,7 +49,7 @@ export default function WhyChooseUs() {
             <div className="flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-6 mx-auto">
               <FaHandHoldingUsd className="text-3xl" />
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">
+            <h3 className="text-xl font-bold text-gray-700 mb-4 text-center">
               Affordable Plans
             </h3>
             <p className="text-gray-600 text-center">

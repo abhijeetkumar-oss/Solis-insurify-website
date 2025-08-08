@@ -54,7 +54,7 @@ const Header: React.FC = () => {
                   <Link
                     href={link.path}
                     className={`font-[16px] ${
-                      pathname === link.path ? 'text-[#F26422]' : 'text-gray-800'
+                      pathname === link.path ? 'text-[#F26422]' : 'text-gray-700'
                     }`}
                   >
                     {link.name}
@@ -75,7 +75,7 @@ const Header: React.FC = () => {
         <div className="lg:hidden">
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="text-gray-800 cursor-pointer text-2xl"
+            className="text-gray-700 cursor-pointer text-2xl"
           >
             <i className={`fas ${isMenuOpen ? 'fa-times' : 'fa-bars'}`}></i>
           </button>
@@ -91,7 +91,7 @@ const Header: React.FC = () => {
                 <li key={link.name}>
                   <Link
                     href={link.path}
-                    className="text-gray-800 hover:text-[#F26422] font-[16px]"
+                    className="text-gray-700 hover:text-[#F26422] font-[16px]"
                     onClick={() => setIsMenuOpen(false)}
                   >
                     {link.name}

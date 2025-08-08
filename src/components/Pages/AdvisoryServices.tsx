@@ -166,7 +166,7 @@ const AdvisoryServices = () => {
                       <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mr-4">
                         {iconMap[resource.icon]}
                       </div>
-                      <h3 className="text-start text-lg font-bold text-gray-800">{resource.title}</h3>
+                      <h3 className="text-start text-lg font-bold text-gray-700">{resource.title}</h3>
                     </div>
                     <p className="text-left text-gray-600 mb-4">{resource.description}</p>
                     <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
@@ -201,7 +201,7 @@ const AdvisoryServices = () => {
                     <div className="w-10 h-10 bg-[#2D3691] rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <span className="text-white font-bold">1</span>
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-800">Initial Consultation</h3>
+                    <h3 className="text-2xl font-bold text-gray-700">Initial Consultation</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-4">
                     We begin with a comprehensive consultation to understand your specific needs, goals, and concerns. This helps us create a foundation for personalized recommendations.
@@ -229,7 +229,7 @@ const AdvisoryServices = () => {
                     <div className="w-10 h-10 bg-[#2D3691] rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <span className="text-white font-bold">2</span>
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-800 text-start">Risk Analysis Development</h3>
+                    <h3 className="text-2xl font-bold text-gray-700 text-start">Risk Analysis Development</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-4">
                     Our experts conduct a thorough analysis of your risk profile and develop a comprehensive strategy to address your insurance needs.
@@ -271,7 +271,7 @@ const AdvisoryServices = () => {
                     <div className="w-10 h-10 bg-[#2D3691] rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <span className="text-white font-bold">3</span>
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-800"> Solutions & Implementation</h3>
+                    <h3 className="text-2xl font-bold text-gray-700"> Solutions & Implementation</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-4">
                     We present tailored insurance solutions and guide you through the implementation process, ensuring a seamless transition to your new coverage.
@@ -314,7 +314,7 @@ const AdvisoryServices = () => {
                     <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mr-4 ">
                       {iconMap[service.icon]}
                     </div>
-                    <h3 className="text-xl font-bold text-gray-800">{service.title}</h3>
+                    <h3 className="text-xl font-bold text-gray-700">{service.title}</h3>
                   </div>
                   <p className="text-left text-gray-600 mb-4">{service.description}</p>
                   <ul className="space-y-2 mb-6">

@@ -46,13 +46,13 @@ const WhyChooseUs: React.FC = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {features.map((feature) => (
           <div
-            className="border bg-white rounded-xl shadow-md p-6 text-center"
+            className=" bg-white rounded-xl shadow-md p-6 text-center"
             key={feature.title}
           >
             <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#2D3691]/10 text-[#2D3691] mb-4">
               {feature.icon}
             </div>
-            <h3 className="text-xl font-bold text-gray-800 mb-3">
+            <h3 className="text-xl font-bold text-gray-700 mb-3">
               {feature.title}
             </h3>
             <p className="text-gray-600">{feature.desc}</p>

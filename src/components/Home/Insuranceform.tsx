@@ -150,9 +150,6 @@ const InsuranceForm: React.FC = () => {
         strokeLinejoin="round"
         viewBox="0 0 24 24"
       >
-        {/* Simple map pin icon */}
-        <path d="M21 10c0 6-9 13-9 13S3 16 3 10a9 9 0 1 1 18 0z" />
-        <circle cx="12" cy="10" r="3" />
       </svg>
     </span>
   </div>

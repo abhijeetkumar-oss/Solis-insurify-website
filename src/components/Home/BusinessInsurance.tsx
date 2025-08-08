@@ -97,7 +97,7 @@ const BusinessInsuranceComponent: React.FC = () => {
                 className="w-10 h-10 sm:w-10 sm:h-10 md:w-16 md:h-16 object-contain mb-1"
                 priority={true}
               />
-              <h3 className="lg:text-sm text-[12px] text-center font-medium text-gray-800 leading-tight">
+              <h3 className="lg:text-sm text-[12px] text-center font-medium text-gray-700 leading-tight">
                 {service.title}
               </h3>
             </div>

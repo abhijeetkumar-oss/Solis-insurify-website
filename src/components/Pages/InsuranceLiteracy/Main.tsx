@@ -121,7 +121,7 @@ export default function InsuranceLiteracy() {
                                     {item.icon}
                                 </div>
                                 <div className="flex justify-center gap-3 mb-4">
-                                    <h3 className="text-md lg:text-xl font-bold text-gray-800">{item.title}</h3>
+                                    <h3 className="text-md lg:text-xl font-bold text-gray-700">{item.title}</h3>
                                     {item.badge && (
                                         <span className="bg-red-100 text-red-600 border border-red-300 rounded-lg px-2 py-1 text-[12px] font-semibold">
                                             {item.badge}
@@ -164,7 +164,7 @@ export default function InsuranceLiteracy() {
                                     <div className="w-16 h-16 rounded-full bg-[#2D3691]/10 flex items-center justify-center mb-4">
                                         {getIcon(resource.icon)}
                                     </div>
-                                    <h3 className="text-xl font-bold text-gray-800 mb-2">{resource.title}</h3>
+                                    <h3 className="text-xl font-bold text-gray-700 mb-2">{resource.title}</h3>
                                     <p className="text-gray-600 mb-4">{resource.description}</p>
                                 </div>
                             </div>

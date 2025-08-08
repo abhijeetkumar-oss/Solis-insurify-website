@@ -69,22 +69,22 @@ const ContactSection: React.FC = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* Contact Info */}
               <div className="bg-gray-50 rounded-xl p-8">
-                <h3 className="text-xl font-bold text-gray-800 mb-6 text-left">Contact Information</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Contact Information</h3>
                 <div className="space-y-4 mb-8">
                   <div className="flex items-start">
                     <FaMapMarkerAlt className="mt-1 text-[#F26422] mr-4" size={20} />
                     <div>
-                      <h4 className="font-medium text-gray-800 text-left">Contact Us</h4>
+                      <h4 className="font-medium text-gray-700 text-left">Contact Us</h4>
                       <p className="text-left text-gray-600">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
                     </div>
                   </div>
                   <div className="flex items-center">
                     <FaPhoneAlt className="text-[#F26422] mr-4" size={18} />
                     <div>
-                      <h4 className="font-medium text-gray-800 text-left">Phone Number</h4>
+                      <h4 className="font-medium text-gray-700 text-left">Phone Number</h4>
                       <p className="text-gray-600">
-                        <a href="tel:+919988890470" className="hover:underline text-gray-700">
-                          +91 99888 90470
+                        <a href="tel:+919899476000" className="hover:underline text-gray-700">
+                          +91 9899-476000
                         </a>
                       </p>
                     </div>
@@ -92,7 +92,7 @@ const ContactSection: React.FC = () => {
                   <div className="flex items-center">
                     <FaEnvelope className="text-[#F26422] mr-4" size={18} />
                     <div>
-                      <h4 className="font-medium text-gray-800 text-left">Email</h4>
+                      <h4 className="font-medium text-gray-700 text-left">Email</h4>
                       <p className="text-gray-600">
                         <a href="mailto:solis@solisinsurify.in" className="hover:underline text-gray-700">
                           solis@solisinsurify.in
@@ -102,7 +102,7 @@ const ContactSection: React.FC = () => {
                   </div>
                 </div>
 
-                <h3 className="text-xl font-bold text-gray-800 mb-4 text-left">Follow Us</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-4 text-left">Follow Us</h3>
                 <div className="flex space-x-4">
                   <a
                     href="https://www.facebook.com/profile.php?id=61575472327942"
@@ -157,7 +157,7 @@ const ContactSection: React.FC = () => {
 
               {/* Contact Form */}
               <div className="bg-gray-50 rounded-xl p-8">
-                <h3 className="text-xl font-bold text-gray-800 mb-6 text-left">Enquiry</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry</h3>
                 <form onSubmit={handleSubmit}>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div>

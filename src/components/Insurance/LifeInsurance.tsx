@@ -119,7 +119,7 @@ const LifeInsuranceLanding = () => {
   };
 
   const handleCardClick = (id: string) => {
-    router.push(`/insurance/life/${id}`);
+    router.push(`/life/${id}`);
   };
 
   return (
@@ -152,12 +152,12 @@ const LifeInsuranceLanding = () => {
                 {service.hero.title}
               </h1>
               <p className="text-black text-lg mb-6">{service.hero.subtitle}</p>
-              <button
+              {/* <button
                 className={`${service.hero.button.color} ${service.hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
                 onClick={() => setShowInsuranceForm(true)}
               >
                 {service.hero.button.text}
-              </button>
+              </button> */}
               {showInsuranceForm && (
                 <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
                   <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
@@ -232,7 +232,7 @@ const LifeInsuranceLanding = () => {
                     />
                   </div>
                   <div className="p-1">
-                    <h3 className="text-sm text-center text-gray-800 break-words">
+                    <h3 className="text-sm text-center text-gray-700 break-words">
                       {serviceItem.title}
                     </h3>
                   </div>
@@ -259,7 +259,7 @@ const LifeInsuranceLanding = () => {
                   className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
                   onClick={() => toggleAccordion(index)}
                 >
-                  <span className="font-medium text-gray-800">{faq.question}</span>
+                  <span className="font-medium text-gray-700">{faq.question}</span>
                   {activeAccordion === index ? (
                     <FaChevronUp className="text-gray-500" />
                   ) : (

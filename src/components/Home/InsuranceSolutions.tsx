@@ -11,12 +11,12 @@ import Health from '../../../public/images/health.png';
 import Travel from '../../../public/images/travel.png';
 
 const servicesData = [
-  { icon: Lifeicon, title: 'Life Insurance', path: '/insurance/life/life-insurance' },
-  { icon: Health, title: 'Health Insurance', path: '/insurance/health' },
+  { icon: Lifeicon, title: 'Life Insurance', path: '/life/life-insurance' },
+  { icon: Health, title: 'Health Insurance', path: '/health' },
   { icon: Groupicon, title: 'Group Insurance', path: '/group' },
   { icon: Motoicon, title: 'Motor Insurance', path: '/motor' },
-  { icon: Personalicon, title: 'Personal Accidental Insurance', path: '/personalinsurance' },
-  { icon: Travel, title: 'Travel Insurance', path: '/travelinsurance' },
+  { icon: Personalicon, title: 'Personal Accidental Insurance', path: '/personal-accidental' },
+  { icon: Travel, title: 'Travel Insurance', path: '/travel-insurance' },
 ];
 
 const InsuranceSolutions = () => {
@@ -75,7 +75,7 @@ const InsuranceSolutions = () => {
                     <Image src={service.icon} alt={service.title} className="w-24 h-24" width={96} height={96} />
                   </div>
                   <div className="">
-                    <h3 className="text-sm text-center font-medium text-gray-800">{service.title}</h3>
+                    <h3 className="text-sm text-center font-medium text-gray-700">{service.title}</h3>
                   </div>
                 </div>
               ))}

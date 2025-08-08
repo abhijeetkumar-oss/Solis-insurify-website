@@ -2,41 +2,81 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-// import Partner and GetForm as Next.js components (adjust the import path as needed)
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
-// For navigation, use useRouter from next/navigation
 import { useRouter } from 'next/navigation';
-// FontAwesome icon classes replaced with react-icons for benefits
-import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown } from 'react-icons/fa';
+import plansDataa from '../../data/healthPlanData';
+import {
+  FaShieldAlt,
+  FaBriefcase,
+  FaHandHoldingUsd,
+  FaPhoneAlt,
+  FaComments,
+  FaChevronUp,
+  FaChevronDown
+} from 'react-icons/fa';
 
-// Type for accordion
-type Faq = { question: string; answer: string; };
+type Faq = { question: string; answer: string };
 type Plan = {
   icon: string;
   iconBg: string;
   iconColor: string;
   title: string;
-  tags: { text: string; bg: string; color: string; }[];
+  tags: { text: string; bg: string; color: string }[];
   starting: string;
   coverage: string;
-  premium: string;
+  premium?: string;
 };
-type ServiceData = { icon: string; title: string; };
+type ServiceData = { icon: string; title: string };
+
+type Service = {
+  title: string;
+  description: string;
+  hero: {
+    title: string;
+    subtitle: string;
+    button: { text: string; color: string; textColor: string };
+  };
+  keyBenefits: {
+    icon: string; // fixed to string for mapping
+    title: string;
+    desc: string;
+  }[];
+  plans: Plan[];
+  servicesData: ServiceData[];
+  faq: Faq[];
+  resources: {
+    image: string;
+    title: string;
+    description: string;
+    link: string;
+  }[];
+  contact: {
+    phone: string;
+    hours: string;
+  };
+};
+
+const iconMap: { [key: string]: React.ElementType } = {
+  'fas fa-shield-alt': FaShieldAlt,
+  'fas fa-briefcase': FaBriefcase,
+  'fas fa-hand-holding-usd': FaHandHoldingUsd,
+};
 
 export default function HealthInsuranceLanding() {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
   const router = useRouter();
 
-  // Static content for the page
-  const service = {
+  // You would typically fetch this from your data source
+  const service: Service = {
     title: "Health Insurance",
-    description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
+    description:
+      "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
     hero: {
       title: "Secure Your Health Future",
       subtitle: "Get the best coverage for your health needs.",
-      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
       { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Wide protection for your assets and liabilities." },
@@ -62,8 +102,8 @@ export default function HealthInsuranceLanding() {
       }
     ],
     servicesData: [
-      { icon: "/PlanIcon/portbusi.png", title: 'Health (Port Business)' },
-      { icon: "/PlanIcon/newbusi.png", title: 'Health (New Business)' },
+      { icon: "/images/PlanIcon/portbusi.png", title: 'Health (Port Business)' },
+      { icon: "/images/PlanIcon/newbusi.png", title: 'Health (New Business)' },
     ],
     faq: [
       { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
@@ -99,41 +139,36 @@ export default function HealthInsuranceLanding() {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
-  // For navigation, use router.push (title could be a slug in a real app)
   const handleCardClick = (title: string) => {
     router.push(`/healthinsurance/${encodeURIComponent(title)}`);
   };
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* SEO meta: Use <Head> from 'next/head' for real meta tags */}
-      {/* Breadcrumb */}
+      {/* Hero/Breadcrumb */}
       <section className="relative">
         <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
           <nav className="mx-auto px-4 py-8" aria-label="Breadcrumb">
             <ol className="flex items-center space-x-0 text-sm text-gray-600 lg:w-2/3 lg:mx-auto">
               <li>
-                {/* Use <a> for home, or next/link if desired */}
                 <a href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">Home</a>
               </li>
               <li>
                 <span className="mx-2 text-gray-400">/</span>
               </li>
-              <li className="text-[#2D3691] font-semibold">
-                {service.title}
-              </li>
+              <li className="text-[#2D3691] font-semibold">{service.title}</li>
             </ol>
           </nav>
           <div className="container mx-auto px-4 flex flex-col md:flex-row md:text-left">
             <div className="md:w-1/2 h-auto lg:w-2/3 lg:mx-auto text-white mb-8 md:mb-0 flex flex-col items-center md:items-start text-center md:text-left">
               <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">{service.hero.title}</h1>
               <p className="text-black text-lg mb-6">{service.hero.subtitle}</p>
-              <button
+              {/* <button
                 className={`${service.hero.button.color} ${service.hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
                 onClick={() => setShowInsuranceForm(true)}
               >
                 {service.hero.button.text}
-              </button>
+              </button> */}
               {showInsuranceForm && (
                 <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
                   <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
@@ -158,17 +193,25 @@ export default function HealthInsuranceLanding() {
       {/* Key Benefits Section */}
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">Key Benefits</h2>
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">
+            Key Benefits
+          </h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
-            {service.keyBenefits.map((benefit, idx) => (
-              <div key={idx} className="text-center border bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg">
-                <div className="flex justify-center mb-4">
-                  <i className={`${benefit.icon} text-4xl text-[#2D3691]`}></i>
+            {service.keyBenefits.map((benefit, idx) => {
+              const Icon = iconMap[benefit.icon];
+              return (
+                <div
+                  key={idx}
+                  className="text-center border bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg"
+                >
+                  <div className="flex justify-center mb-4">
+                    {Icon && <Icon className="text-4xl text-[#2D3691]" />}
+                  </div>
+                  <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
+                  <p className="text-gray-600">{benefit.desc}</p>
                 </div>
-                <h3 className="text-xl font-semibold text-gray-700 mb-2">{benefit.title}</h3>
-                <p className="text-gray-600">{benefit.desc}</p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
@@ -181,7 +224,7 @@ export default function HealthInsuranceLanding() {
             Choose from our range of flexible plans tailored to meet your specific needs
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28 lg:w-1/2 mx-auto">
-            <div className=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
               {service.servicesData.map((serviceItem, index) => (
                 <div
                   key={index}
@@ -189,10 +232,11 @@ export default function HealthInsuranceLanding() {
                   className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
+                    {/* If using public/PlanIcon, use / prefix, else static import for next/image */}
                     <Image src={serviceItem.icon} alt={serviceItem.title} width={96} height={96} className="w-24 h-24" />
                   </div>
                   <div className="p-2">
-                    <h3 className="text-sm text-center font-medium text-gray-800">{serviceItem.title}</h3>
+                    <h3 className="text-sm text-center font-medium text-gray-700">{serviceItem.title}</h3>
                   </div>
                 </div>
               ))}
@@ -203,38 +247,38 @@ export default function HealthInsuranceLanding() {
 
       {/* FAQ Section */}
       <section className="py-12 bg-white">
-              <div className="container mx-auto px-4">
-                <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
-                  Frequently Asked Questions
-                </h2>
-                <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
-                <div className="max-w-5xl lg:w-2/3 mx-auto">
-                  {service.faq.map((faq, index) => (
-                    <div key={index} className="border-b border-gray-200 py-4">
-                      <button
-                        className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
-                        onClick={() => toggleAccordion(index)}
-                      >
-                        <span className="font-medium text-gray-800">{faq.question}</span>
-                        {activeAccordion === index ? (
-                          <FaChevronUp className="text-gray-500" />
-                        ) : (
-                          <FaChevronDown className="text-gray-500" />
-                        )}
-                      </button>
-                      {activeAccordion === index && (
-                        <div className="mt-3 text-gray-600 text-left">
-                          <p>{faq.answer}</p>
-                        </div>
-                      )}
-                    </div>
-                  ))}
-                </div>
+        <div className="container mx-auto px-4">
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
+            Frequently Asked Questions
+          </h2>
+          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          <div className="max-w-5xl lg:w-2/3 mx-auto">
+            {service.faq.map((faq, index) => (
+              <div key={index} className="border-b border-gray-200 py-4">
+                <button
+                  className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
+                  onClick={() => toggleAccordion(index)}
+                >
+                  <span className="font-medium text-gray-700">{faq.question}</span>
+                  {activeAccordion === index ? (
+                    <FaChevronUp className="text-gray-500" />
+                  ) : (
+                    <FaChevronDown className="text-gray-500" />
+                  )}
+                </button>
+                {activeAccordion === index && (
+                  <div className="mt-3 text-gray-600 text-left">
+                    <p>{faq.answer}</p>
+                  </div>
+                )}
               </div>
-            </section>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Related Resources Section */}
-      <section className="py-12 bg-gray-50">
+      {/* <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
@@ -257,7 +301,7 @@ export default function HealthInsuranceLanding() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Contact Section */}
       <section className="py-12 bg-white">
@@ -267,18 +311,18 @@ export default function HealthInsuranceLanding() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             <div className="bg-white p-8 rounded-lg shadow-md text-center border">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <i className="fas fa-phone-alt text-[#2D3691] text-xl"></i>
+                <FaPhoneAlt className="text-[#2D3691] text-xl" />
               </div>
-              <h3 className="text-xl font-semibold mb-2">Call Us</h3>
+              <h3 className="text-xl font-semibold mb-2 text-gray-700">Call Us</h3>
               <p className="text-gray-600 mb-4">Speak directly with our insurance experts</p>
               <p className="text-[#2D3691] font-bold text-lg mb-4">{service.contact.phone}</p>
               <p className="text-sm text-gray-500">{service.contact.hours}</p>
             </div>
             <div className="bg-white p-8 rounded-lg shadow-md text-center border">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <i className="fas fa-comments text-[#2D3691] text-xl"></i>
+                <FaComments className="text-[#2D3691] text-xl" />
               </div>
-              <h3 className="text-xl font-semibold mb-2">Live Chat</h3>
+              <h3 className="text-xl font-semibold mb-2 text-gray-700">Live Chat</h3>
               <p className="text-gray-600 mb-6">Chat with our customer support team</p>
               <button className="text-[#2D3691] bg-[#2D3691] text-white px-6 py-2 rounded-md hover:bg-blue-700 cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
             </div>
