@@ -66,8 +66,8 @@ const slidesData: BannerSlide[] = [
     heading: (
       <>
         <span>
-          <span className="text-[#e05315] text-[56px] ">EVERYDAY PROTECTION,</span><br />
-          <span className="text-[#2D3691] text-[56px]">EXTRAORDINARY CARE.</span>
+          <span className="text-[#e05315]">EVERYDAY PROTECTION,</span><br />
+          <span className="text-[#2D3691] ">EXTRAORDINARY CARE.</span>
         </span>
       </>
     ),

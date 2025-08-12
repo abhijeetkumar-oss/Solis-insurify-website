@@ -67,7 +67,7 @@ const Testimonials: React.FC = () => (
           autoplay={{ delay: 5000 }}
           spaceBetween={30}
           slidesPerView={1}
-          className="testimonial-swiper"
+          className="relative orange-swiper "
         >
           {testimonials.map((t, idx) => (
             <SwiperSlide key={idx}>

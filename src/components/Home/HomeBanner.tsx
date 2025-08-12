@@ -9,7 +9,7 @@ import Link from "next/link";
 
 // Types for your slides
 export type BannerSlide = {
-  image: string; // Path to image
+  image: string; // Path or URL to image
   heading: string | ReactNode;
   subheading: string | ReactNode;
   paraheading: string | ReactNode;
@@ -35,27 +35,31 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
         autoplay={{ delay: 8000, disableOnInteraction: false }}
         loop
         pagination={{ clickable: true }}
-        slidesPerView={1} 
-        className="relative "
+        slidesPerView={1}
+        className="relative orange-swiper"
       >
         {slidesData.map((slide, i) => (
           <SwiperSlide key={i}>
             <section
-              className={`
-                relative md:h-100 lg:h-screen flex items-center mt-20 md:mb-12 md:text-center mx-auto md:mt-20 lg:mt-2 xl:mb-0 
-                bg-cover bg-center
-              `}
-              style={{
-                backgroundImage: `url('${slide.image}')`,
-                backgroundSize: "cover",
-                backgroundPosition: "center",
-              }}
+              className="
+                relative md:h-100 lg:h-screen flex items-center
+                mt-20 md:mb-12 mx-auto md:mt-20 lg:mt-2 xl:mb-0
+              "
             >
-              <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:w-full text-center md:text-center lg:text-left">
-                <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-2 lg:mt-0 mt-10">
+              {/* Desktop-only background image layer */}
+             <div
+  className="hidden lg:block absolute inset-0 bg-cover bg-center z-0"
+  style={{ backgroundImage: `url(${slide.image})` }}   // quotes optional, this is fine
+  aria-hidden="true"
+/>
+
+
+              {/* Foreground content (always visible) */}
+              <div className="relative z-10 font-roboto px-4 sm:px-8 md:px-10 max-w-full w-full text-center lg:text-left">
+                <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4 lg:mt-0 mt-10">
                   {slide.heading}
                 </h1>
-                <p className=" inline-block text-sm sm:text-base md:text-lg lg:text-xl mb-4">
+                <p className="border-black inline-block mt-4 text-sm sm:text-base md:text-lg lg:text-xl mb-4">
                   {slide.subheading}
                 </p>
                 <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6">
@@ -63,7 +67,7 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 flex-wrap md:justify-center lg:justify-start">
                   <button
-                    className="bg-[#F26422] text-white px-4 sm:px-6 py-3 lg:py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition "
+                    className="bg-[#F26422] text-white px-4 sm:px-6 py-3 lg:py-2 rounded-md text-sm font-semibold hover:bg-orange-600 transition"
                     onClick={() => setShowInsuranceForm(true)}
                   >
                     {slide.button1}

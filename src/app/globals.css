@@ -18,6 +18,31 @@
     --foreground: #ededed;
   }
 }
+/* Scope to just this carousel */
+/* ---- Swiper dots: scoped to this carousel only ---- */
+.orange-swiper {
+  /* Active bullet color (preferred way) */
+  --swiper-theme-color: #F26422;
+  --swiper-pagination-color: #F26422;
+
+  /* Optional: inactive look + sizing/spacing */
+  --swiper-pagination-bullet-inactive-color: #e5e7eb; /* gray-200 */
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  --swiper-pagination-bullet-size: 10px;
+  --swiper-pagination-bullet-horizontal-gap: 6px;
+
+}
+@layer utilities {
+  /* Chrome, Safari, Opera */
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  /* Firefox */
+  .no-scrollbar { scrollbar-width: none; }
+  /* IE/Edge (legacy) */
+  .no-scrollbar { -ms-overflow-style: none; }
+}
+
+
+
 
 body {
   background: var(--background);

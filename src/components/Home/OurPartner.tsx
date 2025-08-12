@@ -49,7 +49,7 @@ const sliderSettings: Settings = {
   pauseOnHover: false,
   swipe: false,
   draggable: false,
-  slidesToShow: 5,
+  slidesToShow: 8,
   slidesToScroll: 1,
   responsive: [
     { breakpoint: 1024, settings: { slidesToShow: 3 } },
@@ -59,32 +59,35 @@ const sliderSettings: Settings = {
 
 const OurPartner: React.FC = () => {
   return (
-    <section className="py-10 bg-white">
-      <div className="container mx-auto">
-        <h2 className="text-3xl font-bold text-[#2D3691] mb-12 text-center">Our Partners</h2>
+   <section className="py-0 bg-white">
+  <div className="container mx-auto px-0"> {/* or max-w-screen-xl mx-auto px-0 */}
+    {/* Optional: keep or remove this heading */}
+    {/* <h2 className="text-3xl font-bold text-[#2D3691] mb-3 text-center">Our Partners</h2> */}
 
-        <Slider {...sliderSettings}>
-          {marqueePartners.map((logo, idx) => (
-            <div key={idx} className="px-2">
-              <div
-                className="bg-white rounded-2xl flex items-center justify-center overflow-hidden"
-                style={{ width: CARD_WIDTH, height: CARD_HEIGHT }}
-              >
-                <Image
-                  src={logo}
-                  alt={`Partner ${idx + 1}`}
-                  width={LOGO_MAX_WIDTH}
-                  height={LOGO_MAX_HEIGHT}
-                  className="object-contain"
-                  style={{ maxWidth: LOGO_MAX_WIDTH, maxHeight: LOGO_MAX_HEIGHT }}
-                  priority={idx < partners.length}
-                />
-              </div>
-            </div>
-          ))}
-        </Slider>
-      </div>
-    </section>
+    <Slider {...sliderSettings}>
+      {marqueePartners.map((logo, idx) => (
+        // remove px-2 here
+        <div key={idx} className="px-0">
+          <div
+            className="bg-white rounded-2xl flex items-center justify-center overflow-hidden"
+            style={{ width: CARD_WIDTH, height: CARD_HEIGHT }}
+          >
+            <Image
+              src={logo}
+              alt={`Partner ${idx + 1}`}
+              width={LOGO_MAX_WIDTH}
+              height={LOGO_MAX_HEIGHT}
+              className="object-contain"
+              style={{ maxWidth: LOGO_MAX_WIDTH, maxHeight: LOGO_MAX_HEIGHT }}
+              priority
+            />
+          </div>
+        </div>
+      ))}
+    </Slider>
+  </div>
+</section>
+
   );
 };
 
