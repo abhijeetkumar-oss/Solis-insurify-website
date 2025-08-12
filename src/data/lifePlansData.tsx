@@ -45,7 +45,7 @@ type PlanData = {
   resources: Resource[];
 };
 
-export const plansData: Record<string, PlanData> = {
+export const lifePlansData: Record<string, PlanData> = {
   'term-plan': {
     title: 'Term Plan',
     icon: Term,

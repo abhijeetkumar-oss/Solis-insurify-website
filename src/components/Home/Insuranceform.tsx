@@ -1,9 +1,9 @@
 'use client';
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { FaChevronDown, FaChevronUp, FaCalendarAlt, FaArrowRight } from "react-icons/fa";
 import { Toaster, toast } from 'react-hot-toast';
 
-const insuranceTypes = [
+const insuranceTypes: string[] = [
   "Health Insurance",
   "Life Insurance",
   "Auto Insurance",
@@ -22,6 +22,7 @@ const InsuranceForm: React.FC = () => {
   const [email, setEmail] = useState<string>("");
   const [pincode, setPincode] = useState('');
   const dateInputRef = useRef<HTMLInputElement>(null);
+    const dropdownRef = useRef<HTMLDivElement>(null);
 
   // Validation function
   const validate = (): string => {
@@ -53,12 +54,24 @@ const InsuranceForm: React.FC = () => {
     }, 500);
   };
 
+  useEffect(() => {
+    function handleClickOutside(event: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setIsDropdownOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, []);
+
   return (
     <section className="py-16 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Find Your Perfect Insurance Plan</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
+          <p className="text-gray-600 mx-auto text-center">
             Answer a few simple questions to discover the insurance coverage that best fits your needs and budget.
           </p>
         </div>
@@ -66,44 +79,51 @@ const InsuranceForm: React.FC = () => {
         <form onSubmit={handleSubmit}>
           <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-lg p-8 border border-gray-100">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-              {/* Insurance Type Dropdown */}
               <div>
-                <label className="text-start block text-gray-700 font-medium mb-2">Insurance Type</label>
-                <div className="relative">
-                  <button
-                    type="button"
-                    onClick={() => setIsDropdownOpen((prev) => !prev)}
-                    className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center text-gray-400"
+        <label className="text-start block text-gray-700 font-medium mb-2">
+          Insurance Type
+        </label>
+
+        <div className="relative" ref={dropdownRef}>
+          <button
+            type="button"
+            onClick={() => setIsDropdownOpen((prev) => !prev)}
+            className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center text-gray-400"
+            aria-haspopup="listbox"
+            aria-expanded={isDropdownOpen}
+          >
+            <span className={selectedType ? "text-gray-600" : ""}>
+              {selectedType || "Select Insurance"}
+            </span>
+            {isDropdownOpen ? (
+              <FaChevronUp className="text-gray-300" />
+            ) : (
+              <FaChevronDown className="text-gray-300" />
+            )}
+          </button>
+
+          {isDropdownOpen && (
+            <div className="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg">
+              <ul role="listbox">
+                {insuranceTypes.map((type) => (
+                  <li
+                    key={type}
+                    role="option"
+                    aria-selected={selectedType === type}
+                    className="text-gray-900 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer"
+                    onClick={() => {
+                      setSelectedType(type);
+                      setIsDropdownOpen(false);
+                    }}
                   >
-                    <span className={selectedType ? "text-gray-600" : ""}>
-                      {selectedType || "Select Insurance"}
-                    </span>
-                    {isDropdownOpen ? (
-                      <FaChevronUp className="text-gray-300" />
-                    ) : (
-                      <FaChevronDown className="text-gray-300" />
-                    )}
-                  </button>
-                  {isDropdownOpen && (
-                    <div className="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg">
-                      <ul>
-                        {insuranceTypes.map((type) => (
-                          <li
-                            key={type}
-                            className="text-gray-900 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer"
-                            onClick={() => {
-                              setSelectedType(type);
-                              setIsDropdownOpen(false);
-                            }}
-                          >
-                            {type}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </div>
-              </div>
+                    {type}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
               {/* Name */}
               <div>
                 <label className="text-start block text-gray-700 font-medium mb-2">First Name</label>

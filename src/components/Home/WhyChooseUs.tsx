@@ -38,7 +38,7 @@ const WhyChooseUs: React.FC = () => (
         <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
           Why Choose Solis Insurify IMF Pvt. Ltd.
         </h2>
-        <p className="text-gray-600 max-w-2xl mx-auto">
+        <p className="text-gray-600 mx-auto text-center">
           We're committed to providing exceptional service and tailored insurance solutions that meet your unique needs.
         </p>
       </div>

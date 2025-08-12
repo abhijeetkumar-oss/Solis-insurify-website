@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import motorPlansData from '@/data/motorPlansData';
 
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
@@ -15,7 +16,7 @@ import Four from '../../../public/images/PlanIcon/fwheeler.png';
 import Comm from '../../../public/images/PlanIcon/commercial.png';
 
 // react-icons for benefit and contact/FAQ icons
-import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown, FaPhoneAlt, FaComments } from 'react-icons/fa';
+import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown, FaPhoneAlt, FaComments, FaWallet } from 'react-icons/fa';
 
 type Benefit = {
   icon: keyof typeof iconMap;
@@ -41,6 +42,7 @@ const iconMap = {
   'fa-shield-alt': FaShieldAlt,
   'fa-briefcase': FaBriefcase,
   'fa-hand-holding-usd': FaHandHoldingUsd,
+  'fas fa-wallet': FaWallet,
 } as const;
 
 const service = {
@@ -85,19 +87,19 @@ const service = {
   ] as FAQ[],
   resources: [
     {
-      image: "https://via.placeholder.com/400x250",
-      title: "Business Insurance Basics",
+      image: "https://images.unsplash.com/photo-1558898268-92ae44e7670e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      title: "Motor Insurance Basics",
       description: "Learn the fundamentals of business insurance.",
       link: "#"
     },
     {
-      image: "https://via.placeholder.com/400x250",
+      image: "https://images.unsplash.com/photo-1558898268-92ae44e7670e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       title: "How to File a Claim",
       description: "Step-by-step guide to filing your insurance claim.",
       link: "#"
     },
     {
-      image: "https://via.placeholder.com/400x250",
+      image: "https://images.unsplash.com/photo-1558898268-92ae44e7670e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       title: "Risk Management Tips",
       description: "Reduce your business risks with these tips.",
       link: "#"
@@ -118,8 +120,14 @@ const MotorInsuranceDetail = () => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
+  const servicesData = Object.entries(motorPlansData).map(([id, plan]) => ({
+    id,
+    icon: plan.icon, // Should be StaticImageData (imported image)
+    title: plan.title,
+  }));
+
   const handleCardClick = (id: string) => {
-    router.push(`/motorinsurance/${id}`);
+    router.push(`/motor/${id}`);
   };
 
   return (
@@ -210,11 +218,11 @@ const MotorInsuranceDetail = () => {
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
-              {service.servicesData.map((serviceItem, index) => (
+              {servicesData.map((serviceItem, index) => (
                 <div
                   key={index}
-                  onClick={() => handleCardClick(serviceItem.title)}
-                  className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  onClick={() => handleCardClick(serviceItem.id)}
+                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
                     <Image src={serviceItem.icon} alt={serviceItem.title} width={96} height={96} />
@@ -261,15 +269,16 @@ const MotorInsuranceDetail = () => {
         </div>
       </section>
 
-      {/* Related Resources Section */}
-      {/* <section className="py-12 bg-gray-50">
+      {/* Blogs Section */}
+      <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
-            Related Resources
+            Blogs
           </h2>
           <p className="text-gray-600 text-center mb-8">
             Explore our guides and articles to learn more
           </p>
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
               <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
@@ -283,13 +292,29 @@ const MotorInsuranceDetail = () => {
                 <div className="p-6">
                   <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3>
                   <p className="text-gray-600 mb-4">{res.description}</p>
-                  <a href={res.link} className="text-blue-600 hover:text-[#2D3691] font-medium">Read More</a>
+                  <a
+                    href={res.link}
+                    className="text-blue-600 hover:text-[#2D3691] font-medium"
+                  >
+                    Read More
+                  </a>
                 </div>
               </div>
             ))}
           </div>
+
+          {/* View All Button */}
+          <div className="mt-10 text-center">
+            <a
+              href="/blogs" // replace with your actual blogs page route
+              className="inline-block px-6 py-3 bg-[#F26422] text-white rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300"
+            >
+              View All
+            </a>
+          </div>
         </div>
-      </section> */}
+      </section>
+
 
       {/* Contact Section */}
       <section className="py-12 bg-white">
@@ -316,7 +341,7 @@ const MotorInsuranceDetail = () => {
               </div>
               <h3 className="text-xl font-semibold mb-2 text-gray-700">Live Chat</h3>
               <p className="text-gray-600 mb-6">Chat with our customer support team</p>
-              <button className="text-[#2D3691] bg-[#2D3691] text-white px-6 py-2 rounded-md hover:bg-blue-700 cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
+              <button className="text-[#2D3691] text-white px-6 py-2 rounded-md bg-[#F26422] hover:bg-[#e05315] cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
             </div>
           </div>
         </div>

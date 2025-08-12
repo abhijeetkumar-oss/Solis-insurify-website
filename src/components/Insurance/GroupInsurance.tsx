@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import plansData from '../../data/groupPlanData';
 
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
@@ -131,8 +132,14 @@ const GroupInsuranceDetail = () => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
+  const servicesData = Object.entries(plansData).map(([id, plan]) => ({
+    id,
+    icon: plan.icon, // Should be StaticImageData (imported image)
+    title: plan.title,
+  }));
+
   const handleCardClick = (id: string) => {
-    router.push(`/groupinsurance/${id}`);
+    router.push(`/group/${id}`);
   };
 
   return (
@@ -223,11 +230,11 @@ const GroupInsuranceDetail = () => {
           </p>
           <div className="container mx-auto px-4 sm:px-6 lg:px-12 py-6 text-center lg:w-2/3">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-6">
-              {service.servicesData.map((serviceItem, index) => (
+              {servicesData.map((serviceItem, index) => (
                 <div
                   key={index}
-                  onClick={() => handleCardClick(serviceItem.title)}
-                  className="cursor-pointer bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition duration-300 ease-in-out"
+                  onClick={() => handleCardClick(serviceItem.id)}
+                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="flex items-center justify-center h-32">
                     <Image
@@ -282,18 +289,19 @@ const GroupInsuranceDetail = () => {
         </div>
       </section>
 
-      {/* Related Resources Section */}
-      {/* <section className="py-12 bg-gray-50">
+      {/* Blogs Section */}
+      <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
-            Related Resources
+            Blogs
           </h2>
           <p className="text-gray-600 text-center mb-8">
             Explore our guides and articles to learn more
           </p>
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
             {service.resources.map((res, idx) => (
-              <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden text-gray-700">
+              <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="h-48 overflow-hidden">
                   <img
                     src={res.image}
@@ -302,15 +310,31 @@ const GroupInsuranceDetail = () => {
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="text-lg font-semibold mb-2">{res.title}</h3>
+                  <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3>
                   <p className="text-gray-600 mb-4">{res.description}</p>
-                  <a href={res.link} className="text-blue-600 hover:text-[#2D3691] font-medium">Read More</a>
+                  <a
+                    href={res.link}
+                    className="text-blue-600 hover:text-[#2D3691] font-medium"
+                  >
+                    Read More
+                  </a>
                 </div>
               </div>
             ))}
           </div>
+
+          {/* View All Button */}
+          <div className="mt-10 text-center">
+            <a
+              href="/blogs" // replace with your actual blogs page route
+              className="inline-block px-6 py-3 bg-[#F26422] text-white rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300"
+            >
+              View All
+            </a>
+          </div>
         </div>
-      </section> */}
+      </section>
+
 
       {/* Contact Section */}
       <section className="py-12 bg-white">
@@ -337,7 +361,7 @@ const GroupInsuranceDetail = () => {
               </div>
               <h3 className="text-xl font-semibold mb-2 text-gray-700">Live Chat</h3>
               <p className="text-gray-600 mb-6">Chat with our customer support team</p>
-              <button className="text-[#2D3691] bg-[#2D3691] text-white px-6 py-2 rounded-md hover:bg-blue-700 cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
+              <button className="text-[#2D3691] bg-[#F26422] hover:bg-[#e05315] text-white px-6 py-2 rounded-md cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
             </div>
           </div>
         </div>

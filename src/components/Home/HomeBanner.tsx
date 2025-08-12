@@ -35,8 +35,8 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
         autoplay={{ delay: 8000, disableOnInteraction: false }}
         loop
         pagination={{ clickable: true }}
-        slidesPerView={1} // Make sure only one slide per view
-        className="relative"
+        slidesPerView={1} 
+        className="relative "
       >
         {slidesData.map((slide, i) => (
           <SwiperSlide key={i}>
@@ -52,10 +52,10 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
               }}
             >
               <div className="font-roboto relative z-10 px-4 sm:px-8 md:px-10 max-w-full md:w-full text-center md:text-center lg:text-left">
-                <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-4 lg:mt-0 mt-10">
+                <h1 className="font-[900] text-2xl sm:text-3xl md:text-5xl lg:text-[60px] leading-tight mb-2 lg:mt-0 mt-10">
                   {slide.heading}
                 </h1>
-                <p className="border-b border-black inline-block mt-4 text-sm sm:text-base md:text-lg lg:text-xl mb-4">
+                <p className=" inline-block text-sm sm:text-base md:text-lg lg:text-xl mb-4">
                   {slide.subheading}
                 </p>
                 <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6">

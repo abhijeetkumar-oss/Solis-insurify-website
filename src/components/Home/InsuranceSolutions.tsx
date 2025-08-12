@@ -32,7 +32,7 @@ const InsuranceSolutions = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Insurance Solutions</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
+          <p className="text-gray-600 mx-auto text-center">
             Explore our comprehensive range of insurance products designed to protect what matters most to you.
           </p>
         </div>

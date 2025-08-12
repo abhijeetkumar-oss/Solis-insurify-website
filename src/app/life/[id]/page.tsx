@@ -1,20 +1,17 @@
 import { notFound } from 'next/navigation';
 import PlansSection from '../../../components/PlansSection';
-import { plansData } from '../../../data/lifePlansData';
+import { lifePlansData } from '../../../data/lifePlansData';
 import Layout from '@/components/layouts/Layout';
 
-type Props = {
-  // Next.js 15: params is a Promise
+// Explicitly define params as a Promise
+interface Props {
   params: Promise<{ id: string }>;
-  // (optional) include this if you plan to read query strings
-  // searchParams?: Promise<Record<string, string | string[] | undefined>>;
-};
+}
 
 export default async function LifePlanPage({ params }: Props) {
-  const { id } = await params; // ⬅️ await the promise
+  const { id } = await params;
 
-  const plan = plansData[id];
-  // Safe-guard for unknown ids
+  const plan = lifePlansData[id];
   if (!plan) return notFound();
 
   // (Optional) server logs for debugging
@@ -31,7 +28,7 @@ export default async function LifePlanPage({ params }: Props) {
           icon={plan.icon}
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'Life Insurance', href: '/lifeinsurance' },
+            { label: 'Life Insurance', href: '/life/life-insurance' },
             { label: plan.title },
           ]}
           hero={plan.hero}

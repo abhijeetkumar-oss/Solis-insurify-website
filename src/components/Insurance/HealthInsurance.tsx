@@ -5,7 +5,7 @@ import Image from 'next/image';
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
 import { useRouter } from 'next/navigation';
-import plansDataa from '../../data/healthPlanData';
+import healthPlansData from '../../data/healthPlanData';
 import {
   FaShieldAlt,
   FaBriefcase,
@@ -13,7 +13,8 @@ import {
   FaPhoneAlt,
   FaComments,
   FaChevronUp,
-  FaChevronDown
+  FaChevronDown,
+  FaWallet
 } from 'react-icons/fa';
 
 type Faq = { question: string; answer: string };
@@ -61,6 +62,7 @@ const iconMap: { [key: string]: React.ElementType } = {
   'fas fa-shield-alt': FaShieldAlt,
   'fas fa-briefcase': FaBriefcase,
   'fas fa-hand-holding-usd': FaHandHoldingUsd,
+  'fas fa-wallet': FaWallet,
 };
 
 export default function HealthInsuranceLanding() {
@@ -111,19 +113,19 @@ export default function HealthInsuranceLanding() {
     ],
     resources: [
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop",
         title: "Business Insurance Basics",
         description: "Learn the fundamentals of business insurance.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop",
         title: "How to File a Claim",
         description: "Step-by-step guide to filing your insurance claim.",
         link: "#"
       },
       {
-        image: "https://via.placeholder.com/400x250",
+        image: "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop",
         title: "Risk Management Tips",
         description: "Reduce your business risks with these tips.",
         link: "#"
@@ -139,8 +141,14 @@ export default function HealthInsuranceLanding() {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
-  const handleCardClick = (title: string) => {
-    router.push(`/healthinsurance/${encodeURIComponent(title)}`);
+  const servicesData = Object.entries(healthPlansData).map(([id, plan]) => ({
+    id,
+    icon: plan.icon, // Should be StaticImageData (imported image)
+    title: plan.title,
+  }));
+
+  const handleCardClick = (id: string) => {
+    router.push(`/health/${id}`);
   };
 
   return (
@@ -225,11 +233,11 @@ export default function HealthInsuranceLanding() {
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28 lg:w-1/2 mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
-              {service.servicesData.map((serviceItem, index) => (
+               {servicesData.map((serviceItem, index) => (
                 <div
                   key={index}
-                  onClick={() => handleCardClick(serviceItem.title)}
-                  className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  onClick={() => handleCardClick(serviceItem.id)}
+                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
                     {/* If using public/PlanIcon, use / prefix, else static import for next/image */}
@@ -277,31 +285,52 @@ export default function HealthInsuranceLanding() {
         </div>
       </section>
 
-      {/* Related Resources Section */}
-      {/* <section className="py-12 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2>
-          <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
-            {service.resources.map((res, idx) => (
-              <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
-                <div className="h-48 overflow-hidden">
-                  <img
-                    src={res.image}
-                    alt={res.title}
-                    className="w-full h-full object-cover object-top"
-                  />
-                </div>
-                <div className="p-6">
-                  <h3 className="text-lg font-semibold mb-2">{res.title}</h3>
-                  <p className="text-gray-600 mb-4">{res.description}</p>
-                  <a href={res.link} className="text-blue-600 hover:text-[#2D3691] font-medium">Read More</a>
-                </div>
-              </div>
-            ))}
+      {/* Blogs Section */}
+      <section className="py-12 bg-gray-50">
+  <div className="container mx-auto px-4">
+    <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
+      Blogs
+    </h2>
+    <p className="text-gray-600 text-center mb-8">
+      Explore our guides and articles to learn more
+    </p>
+
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
+      {service.resources.map((res, idx) => (
+        <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
+          <div className="h-48 overflow-hidden">
+            <img
+              src={res.image}
+              alt={res.title}
+              className="w-full h-full object-cover object-top"
+            />
+          </div>
+          <div className="p-6">
+            <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3>
+            <p className="text-gray-600 mb-4">{res.description}</p>
+            <a
+              href={res.link}
+              className="text-blue-600 hover:text-[#2D3691] font-medium"
+            >
+              Read More
+            </a>
           </div>
         </div>
-      </section> */}
+      ))}
+    </div>
+
+    {/* View All Button */}
+    <div className="mt-10 text-center">
+      <a
+        href="/blogs" // replace with your actual blogs page route
+        className="inline-block px-6 py-3 bg-[#F26422] text-white rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300"
+      >
+        View All
+      </a>
+    </div>
+  </div>
+</section>
+
 
       {/* Contact Section */}
       <section className="py-12 bg-white">
@@ -324,7 +353,7 @@ export default function HealthInsuranceLanding() {
               </div>
               <h3 className="text-xl font-semibold mb-2 text-gray-700">Live Chat</h3>
               <p className="text-gray-600 mb-6">Chat with our customer support team</p>
-              <button className="text-[#2D3691] bg-[#2D3691] text-white px-6 py-2 rounded-md hover:bg-blue-700 cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
+              <button className="text-[#2D3691] bg-[#F26422] hover:bg-[#e05315] text-white px-6 py-2 rounded-md cursor-pointer !rounded-button whitespace-nowrap">Start Chat</button>
             </div>
           </div>
         </div>

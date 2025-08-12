@@ -80,28 +80,29 @@ const BusinessInsuranceComponent: React.FC = () => {
   const visibleCards = showAll ? servicesDataa.length : cardsPerRow * 2;
 
   return (
-    <div className="px-2 sm:px-4 md:px-8 lg:px-24">
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
+    <div className="px-12 sm:px-4 md:px-8 lg:px-28">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
         {servicesDataa.slice(0, visibleCards).map((service) => (
-          <Link
-            href={`/business-insurance/${service.id}`}
-            key={service.id}
-            className="cursor-pointer h-32 sm:h-36 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 flex flex-col items-center justify-center transition-all"
-          >
-            <div className="flex flex-col items-center justify-center h-full w-full px-1 py-2">
-              <Image
-                src={service.icon}
-                alt={service.title}
-                width={64}
-                height={64}
-                className="w-10 h-10 sm:w-10 sm:h-10 md:w-16 md:h-16 object-contain mb-1"
-                priority={true}
-              />
-              <h3 className="lg:text-sm text-[12px] text-center font-medium text-gray-700 leading-tight">
-                {service.title}
-              </h3>
-            </div>
-          </Link>
+         <Link
+  href={`/business-insurance/${service.id}`}
+  key={service.id}
+  className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 flex flex-col items-center justify-center transition-transform"
+>
+  <div className="flex flex-col items-center justify-center w-full px-2 py-3">
+    <Image
+      src={service.icon}
+      alt={service.title}
+      width={96}
+      height={96}
+      className="w-24 h-24 object-contain mb-1"
+      priority
+    />
+    <h3 className="text-sm text-center font-medium text-gray-700 leading-tight">
+      {service.title}
+    </h3>
+  </div>
+</Link>
+
         ))}
       </div>
       <div className="flex justify-center mt-6">

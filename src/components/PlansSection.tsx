@@ -1,7 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 import OurPartner from './Home/OurPartner';
-import { FaStar, FaShieldAlt, FaUserShield, FaClock, FaChevronDown, FaChevronUp } from "react-icons/fa";
+import { FaStar, FaShieldAlt, FaUserShield, FaClock, FaChevronDown, FaChevronUp, FaWallet, FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import Link from 'next/link';
 import GetForm from './Form';
@@ -38,7 +38,7 @@ type PlansSectionProps = {
   icon?: any; // pass StaticImageData or string as needed
   breadcrumbs: { label: string; href?: string }[];
   hero: HeroSection;
-  GetForm?: React.ComponentType<any>; // For modal form, pass the component itself as prop
+  FormComponent?: React.ComponentType<any>;
   subheading?: string;
   plans: Plan[];
   keyBenefits: KeyBenefit[];
@@ -51,6 +51,10 @@ const iconMap: Record<string, IconType> = {
   "fas fa-shield-alt": FaShieldAlt,
   "fas fa-user-shield": FaUserShield,
   "fas fa-clock": FaClock,
+  'fas fa-wallet': FaWallet,
+  "fas fa-car-crash": FaCarCrash,
+  'fas fa-cogs': FaCogs,
+  'fas fa-balance-scale': FaBalanceScale,
   // add more as needed
 };
 
@@ -60,7 +64,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
   icon,
   breadcrumbs,
   hero,
-  GetForm,
+  FormComponent,
   subheading,
   plans,
   keyBenefits,
@@ -218,8 +222,8 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      <button className="flex items-center gap-2 bg-[#2D3691] text-white px-4 py-2 rounded-md hover:bg-blue-700 text-sm w-full md:w-auto">
-                        <i className="fab fa-whatsapp text-lg"></i> Reach Us
+                      <button className="flex items-center gap-2 bg-[#F26422] text-white px-4 py-2 rounded-md hover:bg-[#e05315] text-sm w-full md:w-auto">
+                        <FaWhatsapp className='text-lg' /> Reach Us
                       </button>
                     </a>
                   </div>
@@ -266,27 +270,48 @@ const PlansSection: React.FC<PlansSectionProps> = ({
       </section>
 
       {/* Resources */}
-      {/* <section className="py-12 bg-gray-50"> */}
-        {/* <div className="container mx-auto px-4"> */}
-          {/* <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Related Resources</h2> */}
-          {/* <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p> */}
-          {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto"> */}
-            {/* {resources.map((res, idx) => ( */}
-              {/* <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden"> */}
-                {/* <div className="h-48 overflow-hidden"> */}
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {/* <img src={res.image} alt={res.title} className="w-full h-full object-cover object-top" /> */}
-                {/* </div> */}
-                {/* <div className="p-6"> */}
-                  {/* <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3> */}
-                  {/* <p className="text-gray-600 mb-4">{res.description}</p> */}
-                  {/* <a href={res.link} className="text-blue-600 hover:text-[#2D3691] font-medium" target="_blank" rel="noopener noreferrer">Read More</a> */}
-                {/* </div> */}
-              {/* </div> */}
-            {/* ))} */}
-          {/* </div> */}
-        {/* </div> */}
-      {/* </section> */}
+      <section className="py-12 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Blogs</h2>
+          <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
+            {resources.map((res, idx) => (
+              <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
+                <div className="h-48 overflow-hidden">
+                  <img
+                    src={res.image}
+                    alt={res.title}
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div className="p-6">
+                  <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3>
+                  <p className="text-gray-600 mb-4">{res.description}</p>
+                  <a
+                    href={res.link}
+                    className="text-blue-600 hover:text-[#2D3691] font-medium"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Read More
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* View All Button */}
+          <div className="mt-10 text-center">
+            <a
+              href="/blogs" // replace with your actual blogs page route
+              className="inline-block px-6 py-3 bg-[#F26422] text-white rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300"
+            >
+              View All
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* Partners */}
       <OurPartner />

@@ -2,51 +2,81 @@
 
 import React, { useState } from "react";
 import Head from "next/head";
-import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaFacebookF, FaTwitter, FaLinkedinIn, FaInstagram } from "react-icons/fa";
+import {
+  FaMapMarkerAlt,
+  FaPhoneAlt,
+  FaEnvelope,
+  FaFacebookF,
+  FaTwitter,
+  FaLinkedinIn,
+  FaInstagram,
+} from "react-icons/fa";
 import axios from "axios";
 
+type FormData = {
+  name: string;
+  lastName: string;
+  phone: string;
+  email: string;
+  subject: string;
+  message: string;
+};
+
+type Errors = Record<keyof FormData, string> | Partial<Record<keyof FormData, string>>;
+
+const initialFormData: FormData = {
+  name: "",
+  lastName: "",
+  phone: "",
+  email: "",
+  subject: "",
+  message: "",
+};
+
 const ContactSection: React.FC = () => {
-  const [formData, setFormData] = useState({
-    name: "",
-    lastName: "",
-    phone: "",
-    email: "",
-    subject: "",
-    message: "",
-  });
+  const [formData, setFormData] = useState<FormData>(initialFormData);
+  const [errors, setErrors] = useState<Errors>({});
 
-  const [errors, setErrors] = useState<Record<string, string>>({});
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  ) => {
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const validate = () => {
-    const newErrors: Record<string, string> = {};
+  const validate = (): Errors => {
+    const newErrors: Errors = {};
     if (!formData.name.trim()) newErrors.name = "First name is required";
     if (!formData.lastName.trim()) newErrors.lastName = "Last name is required";
+
     if (!formData.email.trim()) newErrors.email = "Email is required";
-    else if (!/^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$/.test(formData.email)) newErrors.email = "Enter a valid email";
+    else if (!/^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$/i.test(formData.email))
+      newErrors.email = "Enter a valid email";
+
     if (!formData.phone.trim()) newErrors.phone = "Phone number is required";
-    else if (!/^\d{10}$/.test(formData.phone)) newErrors.phone = "Please enter a valid 10-digit phone number";
+    else if (!/^\d{10}$/.test(formData.phone))
+      newErrors.phone = "Please enter a valid 10-digit phone number";
+
     if (!formData.subject.trim()) newErrors.subject = "Subject is required";
     if (!formData.message.trim()) newErrors.message = "Message is required";
+
     return newErrors;
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const validationErrors = validate();
     setErrors(validationErrors);
     if (Object.keys(validationErrors).length > 0) return;
 
     try {
-      await axios.post("http://localhost:5000/api/contact", formData);
+      await axios.post("/api/contact", formData); // change to your prod URL if needed
       alert("Message sent successfully!");
-      setFormData({ name: "", lastName: "", phone: "", email: "", subject: "", message: "" });
+      setFormData(initialFormData);
       setErrors({});
     } catch (error) {
       alert("Error sending message");
+      // eslint-disable-next-line no-console
       console.error(error);
     }
   };
@@ -56,12 +86,14 @@ const ContactSection: React.FC = () => {
       <Head>
         <title>Contact Us - solis</title>
       </Head>
+
       <section className="py-16 bg-white mt-16">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Get In Touch</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Have questions about our insurance literacy programs? Contact our education team or register for an upcoming workshop.
+              Have questions about our insurance literacy programs? Contact our education
+              team or register for an upcoming workshop.
             </p>
           </div>
 
@@ -69,15 +101,21 @@ const ContactSection: React.FC = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* Contact Info */}
               <div className="bg-gray-50 rounded-xl p-8">
-                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Contact Information</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">
+                  Contact Information
+                </h3>
+
                 <div className="space-y-4 mb-8">
                   <div className="flex items-start">
                     <FaMapMarkerAlt className="mt-1 text-[#F26422] mr-4" size={20} />
                     <div>
                       <h4 className="font-medium text-gray-700 text-left">Contact Us</h4>
-                      <p className="text-left text-gray-600">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
+                      <p className="text-left text-gray-600">
+                        Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003
+                      </p>
                     </div>
                   </div>
+
                   <div className="flex items-center">
                     <FaPhoneAlt className="text-[#F26422] mr-4" size={18} />
                     <div>
@@ -89,12 +127,16 @@ const ContactSection: React.FC = () => {
                       </p>
                     </div>
                   </div>
+
                   <div className="flex items-center">
                     <FaEnvelope className="text-[#F26422] mr-4" size={18} />
                     <div>
                       <h4 className="font-medium text-gray-700 text-left">Email</h4>
                       <p className="text-gray-600">
-                        <a href="mailto:solis@solisinsurify.in" className="hover:underline text-gray-700">
+                        <a
+                          href="mailto:solis@solisinsurify.in"
+                          className="hover:underline text-gray-700"
+                        >
                           solis@solisinsurify.in
                         </a>
                       </p>
@@ -141,16 +183,15 @@ const ContactSection: React.FC = () => {
                     <FaInstagram size={18} />
                   </a>
                 </div>
+
                 <div className="mt-12 rounded-lg overflow-hidden h-64">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3507.947598057497!2d77.0706411!3d28.450996!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xad043ba096cb40ed%3A0x6115e51659e47a1e!2sSolis%20Technology!5e0!3m2!1sen!2sin!4v1750338092794!5m2!1sen!2sin"
-                    width="600"
-                    height="450"
-                    style={{ border: 0 }}
-                    allowFullScreen
+                    title="Solis Insurify Office Location"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.9466227173243!2d77.0731766!3d28.4510254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x45df2573eff5dff%3A0x41a65ef75f8e909e!2sSolis%20Insurify%20IMF%20Private%20Limited!5e0!3m2!1sen!2sin!4v1754976460434!5m2!1sen!2sin"
+                    className="w-full h-full border-0"
                     loading="lazy"
+                    allowFullScreen
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Google Map"
                   />
                 </div>
               </div>
@@ -158,10 +199,13 @@ const ContactSection: React.FC = () => {
               {/* Contact Form */}
               <div className="bg-gray-50 rounded-xl p-8">
                 <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry</h3>
+
                 <form onSubmit={handleSubmit}>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div>
-                      <label className="block text-gray-700 text-sm font-medium mb-2 text-left">First Name</label>
+                      <label className="block text-gray-700 text-sm font-medium mb-2 text-left">
+                        First Name
+                      </label>
                       <input
                         name="name"
                         type="text"
@@ -169,10 +213,15 @@ const ContactSection: React.FC = () => {
                         onChange={handleChange}
                         className="w-full bg-white border border-gray-300 rounded-lg px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                       />
-                      {errors.name && <p className="text-red-500 text-xs mt-1">{errors.name}</p>}
+                      {errors.name && (
+                        <p className="text-red-500 text-xs mt-1">{errors.name}</p>
+                      )}
                     </div>
+
                     <div>
-                      <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Last Name</label>
+                      <label className="block text-gray-700 text-sm font-medium mb-2 text-left">
+                        Last Name
+                      </label>
                       <input
                         name="lastName"
                         type="text"
@@ -180,12 +229,16 @@ const ContactSection: React.FC = () => {
                         onChange={handleChange}
                         className="w-full bg-white border border-gray-300 rounded-lg px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                       />
-                      {errors.lastName && <p className="text-red-500 text-xs mt-1">{errors.lastName}</p>}
+                      {errors.lastName && (
+                        <p className="text-red-500 text-xs mt-1">{errors.lastName}</p>
+                      )}
                     </div>
                   </div>
 
                   <div className="mb-4">
-                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Email</label>
+                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">
+                      Email
+                    </label>
                     <input
                       name="email"
                       type="email"
@@ -193,11 +246,15 @@ const ContactSection: React.FC = () => {
                       onChange={handleChange}
                       className="w-full bg-white border border-gray-300 rounded-lg px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                     />
-                    {errors.email && <p className="text-red-500 text-xs mt-1">{errors.email}</p>}
+                    {errors.email && (
+                      <p className="text-red-500 text-xs mt-1">{errors.email}</p>
+                    )}
                   </div>
 
                   <div className="mb-4">
-                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Phone Number</label>
+                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">
+                      Phone Number
+                    </label>
                     <input
                       name="phone"
                       type="tel"
@@ -205,11 +262,15 @@ const ContactSection: React.FC = () => {
                       onChange={handleChange}
                       className="w-full bg-white border border-gray-300 rounded-lg px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                     />
-                    {errors.phone && <p className="text-red-500 text-xs mt-1">{errors.phone}</p>}
+                    {errors.phone && (
+                      <p className="text-red-500 text-xs mt-1">{errors.phone}</p>
+                    )}
                   </div>
 
                   <div className="mb-4">
-                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Subject</label>
+                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">
+                      Subject
+                    </label>
                     <input
                       name="subject"
                       type="text"
@@ -217,19 +278,25 @@ const ContactSection: React.FC = () => {
                       onChange={handleChange}
                       className="w-full bg-white border border-gray-300 rounded-lg px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
                     />
-                    {errors.subject && <p className="text-red-500 text-xs mt-1">{errors.subject}</p>}
+                    {errors.subject && (
+                      <p className="text-red-500 text-xs mt-1">{errors.subject}</p>
+                    )}
                   </div>
 
                   <div className="mb-6">
-                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">Message</label>
+                    <label className="block text-gray-700 text-sm font-medium mb-2 text-left">
+                      Message
+                    </label>
                     <textarea
                       name="message"
                       rows={4}
                       value={formData.message}
                       onChange={handleChange}
                       className="w-full bg-white border border-gray-300 rounded-lg px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
-                    ></textarea>
-                    {errors.message && <p className="text-red-500 text-xs mt-1">{errors.message}</p>}
+                    />
+                    {errors.message && (
+                      <p className="text-red-500 text-xs mt-1">{errors.message}</p>
+                    )}
                   </div>
 
                   <button

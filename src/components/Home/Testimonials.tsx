@@ -85,7 +85,7 @@ const Testimonials: React.FC = () => (
                       {t.quote}
                     </p>
                     <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-700">{t.name}</h4>
-                    <p className="md:text-left lg:text-start text-gray-500">{t.profession}</p>
+                    {/* <p className="md:text-left lg:text-start text-gray-500">{t.profession}</p> */}
                   </div>
                 </div>
               </div>

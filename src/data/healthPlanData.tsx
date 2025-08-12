@@ -1,5 +1,3 @@
-// plansDataa.ts
-
 import Term from '../../public/images/PlanIcon/term.png';
 import Ulip from '../../public/images/PlanIcon/ulip.png';
 
@@ -14,6 +12,7 @@ export interface Plan {
   coverage: string;
   premium?: string;
   details: string[];
+  subtitle?: string;
 }
 
 export interface KeyBenefit {
@@ -42,262 +41,369 @@ export interface HeroData {
 
 export interface PlanData {
   title: string;
-  icon: any; // PNG imported as a module, so 'any' (or 'StaticImageData' if using next/image)
+  icon: any;
   description: string;
   hero: HeroData;
   plans: Plan[];
   keyBenefits: KeyBenefit[];
   faq: FaqItem[];
   resources: Resource[];
+  subheading?: string;
 }
 
 // The actual data:
-const plansDataa: Record<string, PlanData> = {
-  'Health (Port Business)': {
-    title: 'Health (Port Business)',
-    icon: Term,
-    description: 'Health (Port Business) insurance provides life cover for a specified period at affordable rates.',
-    hero: {
-      title: "Protect Your Family's Future",
-      subtitle: "Affordable term insurance for peace of mind.",
-      button: { text: "Get Term Quote", color: "bg-[#F26422]", textColor: "text-white" },
-    },
-    plans: [
-      {
-        title: "HDFC Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹6,000/year*",
-        coverage: "₹10 Lakhs-1 Cr",
-        details: [
-          "Guaranteed maturity benefits with flexible payouts",
-          "Premium waiver on death of parent",
-          "Tax benefits under Section 80C & 10(10D)",
-          "Investment + insurance combo plans",
-          "ULIP and Traditional plan options available"
-        ]
-      },
-      {
-        title: "HDFC Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹6,000/year*",
-        coverage: "₹10 Lakhs-1 Cr",
-        details: [
-          "Guaranteed maturity benefits with flexible payouts",
-          "Premium waiver on death of parent",
-          "Tax benefits under Section 80C & 10(10D)",
-          "Investment + insurance combo plans",
-          "ULIP and Traditional plan options available"
-        ]
-      },
-      {
-        title: "HDFC Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹6,000/year*",
-        coverage: "₹10 Lakhs-1 Cr",
-        details: [
-          "Guaranteed maturity benefits with flexible payouts",
-          "Premium waiver on death of parent",
-          "Tax benefits under Section 80C & 10(10D)",
-          "Investment + insurance combo plans",
-          "ULIP and Traditional plan options available"
-        ]
-      },
-      {
-        title: "Axis Max Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹999",
-        coverage: "₹1 cr",
-        premium: "₹999",
-        details: [
-          "Low-cost premium starting at ₹999",
-          "High claim settlement ratio",
-          "Option for riders like accidental cover",
-          "Return of premium option available",
-          "Online purchase in 5 minutes"
-        ]
-      }
-    ],
-    keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "High Coverage", desc: "Large sum assured at low premium." },
-      { icon: "fas fa-user-shield", title: "Financial Security", desc: "Protects your family’s future." },
-      { icon: "fas fa-clock", title: "Flexible Tenure", desc: "Choose policy term as per your need." }
-    ],
-    faq: [
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness.It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-    ],
-    resources: [
-      {
-        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900",
-        title: "Business Insurance Basics",
-        description: "Learn the fundamentals of business insurance.",
-        link: "#"
-      },
-      {
-        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900",
-        title: "How to File a Claim",
-        description: "Step-by-step guide to filing your insurance claim.",
-        link: "#"
-      },
-      {
-        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900",
-        title: "Risk Management Tips",
-        description: "Reduce your business risks with these tips.",
-        link: "#"
-      }
-    ]
+const healthPlansData: Record<string, PlanData> = {
+'port-business': {
+  title: 'Health – Port Business',
+  icon: Term,
+  description:
+    'Port to a better health insurance plan seamlessly while retaining your waiting period and coverage benefits.',
+  hero: {
+    title: 'Switch Your Health Insurance, Keep Your Benefits',
+    subtitle:
+      'Port to a better plan seamlessly while retaining your waiting period and coverage benefits.',
+    button: { text: 'Get Porting Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
   },
-
-  'Health (New Business)': {
-    title: 'Health (New Business)',
-    icon: Ulip,
-    description: 'Health (New Business) combines insurance and investment in one plan.',
-    hero: {
-      title: "Grow & Protect Your Wealth",
-      subtitle: "Investment + insurance in one plan.",
-      button: { text: "Get ULIP Quote", color: "bg-[#F26422]", textColor: "text-white" }
+  subheading:
+    'Switch smartly with Solis Insurify, explore port-ready plans that offer greater value and complete protection.',
+  plans: [
+    {
+      title: 'ManipalCigna',
+      subtitle: 'ProHealth Protect',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹7,000/year*',
+      coverage: '₹5–25 Lakhs',
+      details: [
+        'Comprehensive hospitalization coverage including daycare procedures',
+        'Free annual health check-up for all insured members',
+        'Worldwide emergency cover',
+        'Unlimited restoration of sum insured',
+        'Cashless network across 7500+ hospitals',
+      ],
     },
-    plans: [
-      {
-        title: "HDFC Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹6,000/year*",
-        coverage: "₹10 Lakhs-1 Cr",
-        details: [
-          "Guaranteed maturity benefits with flexible payouts",
-          "Premium waiver on death of parent",
-          "Tax benefits under Section 80C & 10(10D)",
-          "Investment + insurance combo plans",
-          "ULIP and Traditional plan options available"
-        ]
-      },
-      {
-        title: "HDFC Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹6,000/year*",
-        coverage: "₹10 Lakhs-1 Cr",
-        details: [
-          "Guaranteed maturity benefits with flexible payouts",
-          "Premium waiver on death of parent",
-          "Tax benefits under Section 80C & 10(10D)",
-          "Investment + insurance combo plans",
-          "ULIP and Traditional plan options available"
-        ]
-      },
-      {
-        title: "HDFC Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹6,000/year*",
-        coverage: "₹10 Lakhs-1 Cr",
-        details: [
-          "Guaranteed maturity benefits with flexible payouts",
-          "Premium waiver on death of parent",
-          "Tax benefits under Section 80C & 10(10D)",
-          "Investment + insurance combo plans",
-          "ULIP and Traditional plan options available"
-        ]
-      },
-      {
-        title: "Axis Max Life",
-        icon: "fas fa-star",
-        iconBg: "bg-blue-100",
-        iconColor: "text-[#2D3691]",
-        tags: [
-          { text: "1 Cr", bg: "bg-blue-100", color: "text-blue-800" },
-          { text: "5 Years", bg: "bg-green-100", color: "text-green-800" }
-        ],
-        starting: "₹999",
-        coverage: "₹1 cr",
-        premium: "₹999",
-        details: [
-          "Low-cost premium starting at ₹999",
-          "High claim settlement ratio",
-          "Option for riders like accidental cover",
-          "Return of premium option available",
-          "Online purchase in 5 minutes"
-        ]
-      }
-    ],
-    keyBenefits: [
-      { icon: "fas fa-chart-line", title: "Market Linked Returns", desc: "Grow your money with market performance." },
-      { icon: "fas fa-exchange-alt", title: "Switch Funds", desc: "Switch between equity and debt funds." },
-      { icon: "fas fa-lock", title: "Life Cover", desc: "Insurance protection for your family." }
-    ],
-    faq: [
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." },
-      { question: "What does life insurance cover?", answer: "It covers death, terminal illness, and sometimes critical illness." },
-      { question: "How do I choose the right plan?", answer: "Assess your needs and consult our experts for guidance." }
-    ],
-    resources: [
-      {
-        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
-        title: "Business Insurance Basics",
-        description: "Learn the fundamentals of business insurance.",
-        link: "#"
-      },
-      {
-        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
-        title: "How to File a Claim",
-        description: "Step-by-step guide to filing your insurance claim.",
-        link: "#"
-      },
-      {
-        image: "https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg",
-        title: "Risk Management Tips",
-        description: "Reduce your business risks with these tips.",
-        link: "#"
-      }
-    ]
-  }
+    {
+      title: 'Niva Bupa',
+      subtitle: 'ReAssure 2.0 Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹9,000/year*',
+      coverage: '₹10–50 Lakhs',
+      details: [
+        'Unlimited reinstatement of sum insured post every claim',
+        'No capping on room rent or disease-specific limits',
+        'Health coach & wellness rewards',
+        'Pre- and post-hospitalization coverage up to 60 & 180 days',
+        'Lifetime renewability with no claim-based loading',
+      ],
+    },
+    {
+      title: 'Reliance General Health',
+      subtitle: 'Care Plus Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹3–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹6,500/year*',
+      coverage: '₹3–20 Lakhs',
+      details: [
+        'Quick policy issuance with minimal paperwork',
+        'OPD consultations and diagnostics included',
+        'Ambulance and domiciliary treatment coverage',
+        'No sub-limits on common treatments',
+        'Wide cashless network with 8600+ hospitals',
+      ],
+    },
+    {
+      title: 'Care Health Insurance',
+      subtitle:'Care Supreme Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹8,500/year*',
+      coverage: '₹5–50 Lakhs',
+      details: [
+        'No sub-limits on ICU or disease-specific treatments',
+        'Multiple wellness benefits and annual health check-ups',
+        '100% sum insured restoration',
+        'Coverage for mental illness and advanced treatments',
+        'Smooth portability process with 100% claim support',
+      ],
+    },
+    {
+      title: 'Aditya Birla Health',
+      subtitle: 'Activ Fit Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹7,200/year*',
+      coverage: '₹5–25 Lakhs',
+      details: [
+        'Tailored for young and active individuals',
+        'Up to 100% HealthReturns (cashback) for staying fit',
+        'OPD and mental wellness cover',
+        'Day 1 coverage for chronic conditions',
+        'Seamless digital claims and health tracking app',
+      ],
+    },
+  ],
+  keyBenefits: [
+    // Using icons that already exist in your iconMap to avoid rendering issues
+    { icon: 'fas fa-clock', title: 'Seamless Porting', desc: 'Switch easily without losing waiting period benefits.' },
+    { icon: 'fas fa-shield-alt', title: 'Better Coverage', desc: 'Get higher sum insured and extra benefits.' },
+    { icon: 'fas fa-user-shield', title: 'Expert Support', desc: 'End-to-end help for a hassle-free transition.' },
+  ],
+  faq: [
+    {
+      question: 'What is health insurance portability?',
+      answer:
+        'Health insurance portability lets you switch to a new insurer without losing waiting period benefits from your existing policy, ensuring continued coverage while upgrading to a better plan.',
+    },
+    {
+      question: 'Will I lose my accumulated benefits if I port my policy?',
+      answer:
+        'No, when you port your policy, you retain benefits like waiting periods and no-claim bonuses, ensuring continuity of coverage.',
+    },
+    {
+      question: 'When can I port my health insurance policy?',
+      answer:
+        'You can port your policy at the time of renewal by applying to your new insurer at least 45 days before your renewal date.',
+    },
+    {
+      question: 'Can I upgrade my coverage while porting?',
+      answer:
+        'Yes, you can opt for a higher sum insured or additional benefits while porting, but the new coverage may have fresh waiting periods for those enhanced benefits.',
+    },
+    {
+      question: 'Is the porting process complicated?',
+      answer:
+        'No, the process is simple and guided. Submit your porting request 45 days before renewal and your new insurer will handle the transfer smoothly.',
+    },
+  ],
+  resources: [
+    {
+      image:
+        'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop',
+      title: 'Health Insurance Guide',
+      description: 'Everything you need to know about porting your policy.',
+      link: '#',
+    },
+    {
+      image:
+        'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop',
+      title: 'Top Tips for a Smooth Switch',
+      description: 'Maximize benefits when moving to a new insurer.',
+      link: '#',
+    },
+    {
+      image:
+        'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop',
+      title: 'Compare Port-Ready Plans',
+      description: 'Find the best plans that accept portability requests.',
+      link: '#',
+    },
+  ],
+},
+
+
+  'new-business': {
+  title: 'Health – New Business',
+  icon: Ulip,
+  description:
+    'Get comprehensive health insurance for hospital bills, cashless treatment, and peace of mind for your family.',
+  hero: {
+    title: 'Protect Your Health with the Right Cover',
+    subtitle:
+      'Get comprehensive health insurance for hospital bills, cashless treatment and peace of mind for your family.',
+    button: { text: 'Get Health Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+  },
+  subheading:
+    'Your search for the perfect health plan ends here—affordable premiums, wide coverage and zero stress.',
+  plans: [
+    {
+      title: 'ManipalCigna',
+      subtitle: 'ProHealth Prime Advantage',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹8,000/year*',
+      coverage: '₹10–50 Lakhs',
+      details: [
+        'Comprehensive cover with no room rent limit',
+        'Unlimited reinstatement of sum insured',
+        'Annual health check-ups from day 1',
+        'Coverage for mental illness and OPD treatments',
+        'Optional global coverage add-on',
+      ],
+    },
+    {
+      title: 'Niva Bupa',
+      subtitle: 'ReAssure 2.0 Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹7,500/year*',
+      coverage: '₹5–50 Lakhs',
+      details: [
+        'ReAssure benefit: unlimited cover reuse for future claims',
+        'Lock your entry age premium for life',
+        'Health check-ups every policy year',
+        'Coverage for modern treatments and day care procedures',
+        'No-claim bonus up to 200%',
+      ],
+    },
+    {
+      title: 'Reliance General ',
+      subtitle: 'Health Infinity Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹3–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹6,500/year*',
+      coverage: '₹3–30 Lakhs',
+      details: [
+        'Unlimited sum insured restoration',
+        'Wellness rewards and fitness-based discounts',
+        'Maternity and newborn cover included',
+        'No room rent capping, private room covered',
+        'Pre- and post-hospitalization up to 90/180 days',
+      ],
+    },
+    {
+      title: 'Care Health',
+      subtitle: 'Care Supreme Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹5–40 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹7,000/year*',
+      coverage: '₹5–40 Lakhs',
+      details: [
+        'No claim-based loading, even after multiple claims',
+        'Free annual health check-up',
+        'Advanced treatments like robotic surgery covered',
+        'Earn wellness points for healthy habits',
+        'Unlimited automatic recharge of sum insured',
+      ],
+    },
+    {
+      title: 'Aditya Birla',
+      subtitle: 'Activ Health Platinum Enhanced Plan',
+      icon: 'fas fa-star',
+      iconBg: 'bg-blue-100',
+      iconColor: 'text-[#2D3691]',
+      tags: [
+        { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+        { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
+      ],
+      starting: '₹6,800/year*',
+      coverage: '₹5–25 Lakhs',
+      details: [
+        'Chronic care management with day 1 cover',
+        '150% booster on sum insured for claim-free years',
+        'Earn HealthReturns™ for fitness activities',
+        'Optional critical illness and wellness coaching riders',
+        'Organ donor expenses covered',
+      ],
+    },
+  ],
+  keyBenefits: [
+    { icon: 'fas fa-shield-alt', title: 'Wide Coverage', desc: 'Hospitalisation, pre/post-treatment and more.' },
+    { icon: 'fas fa-user-shield', title: 'Cashless Access', desc: '10,000+ hospitals across India.' },
+    { icon: 'fas fa-clock', title: 'Tax Savings', desc: 'Save up to ₹75,000 under Section 80D.' },
+  ],
+  faq: [
+    {
+      question: 'What is health insurance and why do I need it?',
+      answer:
+        'Health insurance covers medical and hospital expenses, protecting you from high healthcare costs. It ensures cashless treatment and financial security for your family during medical emergencies.',
+    },
+    {
+      question: 'Who can be covered under a health insurance policy?',
+      answer:
+        'You can cover yourself, your spouse, children and parents under a health insurance policy, ensuring protection for the entire family.',
+    },
+    {
+      question: 'What is a cashless hospital network?',
+      answer:
+        'It’s a network of hospitals where you can get treatment without paying upfront, as the insurer settles the bills directly with the hospital.',
+    },
+    {
+      question: 'Are pre-existing diseases covered?',
+      answer:
+        'Yes, but pre-existing diseases are covered after a waiting period, typically 2–4 years, depending on the policy.',
+    },
+    {
+      question: 'Can I buy health insurance online?',
+      answer:
+        'Yes, you can easily compare, choose and buy health insurance online with instant policy issuance.',
+    },
+    {
+      question: 'Do I get tax benefits on health insurance?',
+      answer:
+        'Yes, you get tax benefits under Section 80D on premiums paid for yourself and your family.',
+    },
+  ],
+  resources: [
+    {
+      image:
+        'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop',
+      title: 'Choosing the Right Health Plan',
+      description: 'Learn how to compare and pick the best health coverage.',
+      link: '#',
+    },
+    {
+      image:
+        'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop',
+      title: 'Cashless Hospital Networks Explained',
+      description: 'Understand how cashless health insurance works.',
+      link: '#',
+    },
+    {
+      image:
+        'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop',
+      title: 'Tax Benefits of Health Insurance',
+      description: 'Save on taxes while protecting your health.',
+      link: '#',
+    },
+  ],
+}
+
 };
 
-export default plansDataa;
+export default healthPlansData;
