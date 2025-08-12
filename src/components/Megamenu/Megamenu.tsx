@@ -36,8 +36,8 @@ function ToggleIcon({ isOpen, catRouteActive }: ToggleIconProps) {
 /** Category type now supports subBase, slugMap, and optional icon */
 type Category = {
   title: string;
-  href: string;                 // parent link
-  sub: string[];                // submenu labels
+  href: string;                 
+  sub: string[];                
   subBase?: string;             // base for sub links (e.g. '/life')
   slugMap?: Record<string, string>; // label -> slug override
   icon?: string;                // optional icon path (e.g. '/images/life.png')
