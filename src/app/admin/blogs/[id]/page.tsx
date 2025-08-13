@@ -13,6 +13,7 @@
 //   return <EditForm blog={blog} />;
 // }
 
+
 import EditForm from "../[id]/ui";
 
 async function getBlog(id: string) {
@@ -23,15 +24,15 @@ async function getBlog(id: string) {
   return all.find((b: any) => b.id === id);
 }
 
-// ✅ Correct type for params: plain object, not Promise
+// Match the Promise-based params interface
 interface EditBlogPageProps {
-  params: {
-    id: string;
-  };
+  params: Promise<{ id: string }>;
 }
 
 export default async function EditBlogPage({ params }: EditBlogPageProps) {
-  const blog = await getBlog(params.id);
+  const { id } = await params;
+
+  const blog = await getBlog(id);
 
   if (!blog) {
     return <div className="p-6">Not found</div>;
