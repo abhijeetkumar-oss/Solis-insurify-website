@@ -1,0 +1,96 @@
+'use client';
+
+import { useState } from 'react';
+import RichTextEditor from '@/components/admin/RichTextEditor';
+
+export default function NewBlogPage() {
+  const [coverImages, setCoverImages] = useState<FileList | null>(null);
+  const [enableSchema, setEnableSchema] = useState(false);
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const fd = new FormData(e.currentTarget);
+
+    // normalize boolean checkbox
+    fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
+
+    if (coverImages) Array.from(coverImages).forEach(f => fd.append('coverImages', f));
+
+    const res = await fetch('/api/admin/blogs', { method: 'POST', body: fd });
+    if (res.ok) window.location.href = '/admin/blogs';
+    else alert('Failed to create blog');
+  }
+
+  return (
+    <main className="max-w-5xl mx-auto p-6">
+      <h1 className="text-xl font-semibold mb-4">Create Blog</h1>
+
+      <form onSubmit={onSubmit} className="space-y-8">
+        {/* Basic */}
+        <section className="space-y-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input name="title" className="border p-2 rounded" placeholder="Title" required />
+            <input name="slug" className="border p-2 rounded" placeholder="Slug" required />
+            <input name="author" className="border p-2 rounded" placeholder="Author" />
+            <input name="category" className="border p-2 rounded" placeholder="Category" />
+            <input name="tags" className="border p-2 rounded md:col-span-2" placeholder="Tags (comma or JSON)" />
+          </div>
+        </section>
+
+        {/* Content */}
+        <section className="space-y-4">
+          <RichTextEditor name="sortContent" label="Short Content" height={280} />
+          <RichTextEditor name="content" label="Content" height={520} />
+        </section>
+
+        {/* SEO */}
+        <section className="space-y-4">
+          <h2 className="text-lg font-semibold">SEO Settings</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input name="metaTitle" className="border p-2 rounded" placeholder="Meta Title" />
+            <input name="metaDescription" className="border p-2 rounded" placeholder="Meta Description" />
+            <input name="canonicalUrl" className="border p-2 rounded" placeholder="Canonical URL" />
+            <input
+              name="metaRobots"
+              className="border p-2 rounded"
+              placeholder='Meta Robots (e.g., "index,follow")'
+            />
+            <input name="customH1" className="border p-2 rounded md:col-span-2" placeholder="Custom H1 (optional)" />
+          </div>
+
+          <div className="flex items-center gap-3">
+            <input
+              id="enableCustomSchema"
+              type="checkbox"
+              checked={enableSchema}
+              onChange={(e) => setEnableSchema(e.target.checked)}
+              className="h-4 w-4"
+            />
+            <label htmlFor="enableCustomSchema" className="select-none">Enable Custom Schema (JSON‑LD)</label>
+            {/* mirrored boolean for non-JS clients; we still normalize in onSubmit */}
+            <input type="hidden" name="enableCustomSchema" value={enableSchema ? 'true' : 'false'} />
+          </div>
+
+          <textarea
+            name="customSchema"
+            className="border p-2 rounded w-full min-h-[120px]"
+            placeholder='Paste JSON‑LD here (only used if "Enable" is checked)'
+          />
+        </section>
+
+        {/* Images */}
+        <section className="space-y-2">
+          <h2 className="text-lg font-semibold">Cover Images</h2>
+          <input type="file" multiple onChange={(e) => setCoverImages(e.target.files)} />
+          <input
+            name="coverImageAlts"
+            className="border p-2 rounded w-full"
+            placeholder="Image alt texts (comma or JSON; align with upload order)"
+          />
+        </section>
+
+        <button className="bg-black text-white px-4 py-2 rounded">Save</button>
+      </form>
+    </main>
+  );
+}
