@@ -1,18 +1,17 @@
-import { notFound } from "next/navigation";
-import Layout from "@/components/layouts/Layout";
-import { nonMotorPages } from "@/data/nonMotorData";
-import PlansSection from "@/components/PlansSection";
+import { notFound } from 'next/navigation';
+import Layout from '@/components/layouts/Layout';
+import PlansSection from '@/components/PlansSection';
+import{nonMotorPages} from '@/data/nonMotorData';
 
-type Props = {
-  params: { slug: string };
-  searchParams?: { [key: string]: string | string[] | undefined };
-};
+interface Props {
+  params: Promise<{ slug: string }>;
+}
 
-export default function Page({ params }: Props) {
-  const { slug } = params;
-
+export default async function NonMotorPlanPage({ params }: Props) {
+  const { slug } = await params;
   const plan = nonMotorPages[slug as keyof typeof nonMotorPages];
-  if (!plan) notFound(); // throws and renders 404
+
+  if (!plan) return notFound();
 
   return (
     <main>
@@ -21,8 +20,8 @@ export default function Page({ params }: Props) {
           title={plan.title}
           icon={plan.icon}
           breadcrumbs={[
-            { label: "Home", href: "/" },
-            { label: "Group Insurance", href: "/group" },
+            { label: 'Home', href: '/' },
+            { label: 'Non-Motor Insurance', href: '/non-motor' },
             { label: plan.title },
           ]}
           hero={plan.hero}
@@ -37,6 +36,6 @@ export default function Page({ params }: Props) {
   );
 }
 
-export function generateStaticParams(): { slug: string }[] {
+export async function generateStaticParams() {
   return Object.keys(nonMotorPages).map((slug) => ({ slug }));
 }
