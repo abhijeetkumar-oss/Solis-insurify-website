@@ -194,22 +194,29 @@ const Header: React.FC = () => {
       </Dialog>
 
       {/* GetForm Modal */}
-      {showInsuranceForm && (
-        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-4 w-full max-w-md md:max-w-2xl relative">
-            <button
-              className="absolute top-2 right-3 text-gray-400 hover:text-gray-700 text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
-            >
-              &times;
-            </button>
-            <div className="text-xs sm:text-sm">
-              <GetForm />
-            </div>
-          </div>
-        </div>
-      )}
+             {showInsuranceForm && GetForm && (
+  <div
+    className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
+    onClick={() => setShowInsuranceForm(false)} // close on outside click
+  >
+    <div
+      className="bg-white rounded-lg p-10 p-3 max-w-md md:max-w-2xl relative"
+      onClick={(e) => e.stopPropagation()} // prevent close when clicking inside
+    >
+      <button
+        className="absolute top-2 right-4 text-gray-900 hover:text-gray-700 text-3xl"
+        onClick={() => setShowInsuranceForm(false)}
+        aria-label="Close"
+      >
+        &times;
+      </button>
+      <div className="text-xs sm:text-sm">
+        <GetForm />
+      </div>
+    </div>
+  </div>
+)}
+
     </header>
   );
 };

@@ -116,22 +116,29 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               >
                 {hero.button.text}
               </button>
-              {showInsuranceForm && GetForm && (
-                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-                  <div className="bg-white rounded-lg p-3 w-2/3 max-w-md md:max-w-2xl relative">
-                    <button
-                      className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl"
-                      onClick={() => setShowInsuranceForm(false)}
-                      aria-label="Close"
-                    >
-                      &times;
-                    </button>
-                    <div className="text-xs sm:text-sm">
-                      <GetForm />
-                    </div>
-                  </div>
-                </div>
-              )}
+             {showInsuranceForm && GetForm && (
+  <div
+    className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
+    onClick={() => setShowInsuranceForm(false)} // close on outside click
+  >
+    <div
+      className="bg-white rounded-lg p-10 p-3 max-w-md md:max-w-2xl relative"
+      onClick={(e) => e.stopPropagation()} // prevent close when clicking inside
+    >
+      <button
+        className="absolute top-2 right-4 text-gray-900 hover:text-gray-700 text-3xl"
+        onClick={() => setShowInsuranceForm(false)}
+        aria-label="Close"
+      >
+        &times;
+      </button>
+      <div className="text-xs sm:text-sm">
+        <GetForm />
+      </div>
+    </div>
+  </div>
+)}
+
             </div>
           </div>
         </div>
@@ -142,7 +149,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">Key Benefits</h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
             {keyBenefits.map((benefit, idx) => (
-              <div key={idx} className="text-center border bg-white rounded-xl p-8 shadow-lg">
+              <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 shadow-lg">
                 <div className="flex justify-center mb-4">
                   {benefit.icon && iconMap[benefit.icon] && (
                     React.createElement(iconMap[benefit.icon], { className: "text-4xl text-[#2D3691]" })

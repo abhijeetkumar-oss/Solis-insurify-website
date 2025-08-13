@@ -206,7 +206,7 @@ const GroupInsuranceDetail = () => {
             {service.keyBenefits.map((benefit, idx) => {
               const Icon = iconMap[benefit.icon];
               return (
-                <div key={idx} className="text-center border bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
+                <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
                   <div className="flex justify-center mb-4">
                     {Icon && <Icon className="text-4xl text-[#2D3691]" />}
                   </div>

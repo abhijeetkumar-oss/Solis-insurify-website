@@ -158,7 +158,7 @@ const AdvisoryServices = () => {
               <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Key Advisory Services Include</h2>
               <p className="text-gray-600 max-w-2xl mx-auto">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {ducationalResources.map(resource => (
                 <div key={resource.id} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                   <div className="p-6">
