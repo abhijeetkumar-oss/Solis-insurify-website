@@ -62,7 +62,7 @@ const healthPlansData: Record<string, PlanData> = {
     title: 'Switch Your Health Insurance, Keep Your Benefits',
     subtitle:
       'Port to a better plan seamlessly while retaining your waiting period and coverage benefits.',
-    button: { text: 'Get Porting Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
   },
   subheading:
     'Switch smartly with Solis Insurify, explore port-ready plans that offer greater value and complete protection.',
@@ -236,7 +236,7 @@ const healthPlansData: Record<string, PlanData> = {
     title: 'Protect Your Health with the Right Cover',
     subtitle:
       'Get comprehensive health insurance for hospital bills, cashless treatment and peace of mind for your family.',
-    button: { text: 'Get Health Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
   },
   subheading:
     'Your search for the perfect health plan ends here—affordable premiums, wide coverage and zero stress.',

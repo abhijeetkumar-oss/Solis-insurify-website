@@ -55,7 +55,7 @@ export const lifePlansData: Record<string, PlanData> = {
       title: 'Protect Your Family with Affordable Term Insurance',
       subtitle:
         'Secure high life cover at low premiums—peace of mind for life’s uncertainties.',
-      button: { text: 'Get Term Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
       {
@@ -220,7 +220,7 @@ export const lifePlansData: Record<string, PlanData> = {
     hero: {
       title: 'Maximize Your Wealth with ULIPs',
       subtitle: 'Invest & Insure for Smart Growth. Secure Your Future Now!',
-      button: { text: 'Get ULIP Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
       {
@@ -383,7 +383,7 @@ export const lifePlansData: Record<string, PlanData> = {
     hero: {
       title: 'Invest in protection that grows your wealth.',
       subtitle: 'Ideal for conservative investors seeking guaranteed benefits and stable savings.',
-      button: { text: 'Get Bonus Plan Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
       {
@@ -554,7 +554,7 @@ export const lifePlansData: Record<string, PlanData> = {
     hero: {
       title: "Secure Child’s Future with Confidence",
       subtitle: "Build a strong financial foundation for your child’s dreams with guaranteed savings and protection.",
-      button: { text: "Get Child Plan Quote", color: "bg-[#F26422]", textColor: "text-white" },
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     plans: [
       {
@@ -737,7 +737,7 @@ export const lifePlansData: Record<string, PlanData> = {
     hero: {
       title: 'Retire with Confidence',
       subtitle: 'Build a steady income stream for a worry-free retirement.',
-      button: { text: 'Get Retirement Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
       {
@@ -906,7 +906,7 @@ export const lifePlansData: Record<string, PlanData> = {
     hero: {
       title: 'Guaranteed Returns, Assured Peace of Mind',
       subtitle: 'A risk-free plan that ensures fixed returns and life-long protection.',
-      button: { text: 'Get Guaranteed Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
       {

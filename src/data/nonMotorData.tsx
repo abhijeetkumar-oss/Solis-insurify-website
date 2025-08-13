@@ -1,4 +1,34 @@
 // src/data/nonMotorData.ts
+import ShopInsurance from "../../public/images/shop.png";
+import JewelryInsurance from "../../public/images/jew.png";
+import CoverageForValuable from "../../public/images/coverage.png";
+import MarineInsurance from "../../public/images/marine.png";
+import HomeSecureInsurance from "../../public/images/homesecure.png";
+import AgricultureInsurance from "../../public/images/agri.png";
+import CreditInsurance from "../../public/images/credit.png";
+import CyberInsurance from "../../public/images/cyber.png";
+import CattleInsurance from "../../public/images/cattle.png";
+import PumpInsurance from "../../../public/images/pump.png";
+import LegTunnelInsurance from "../../public/images/leg.png";
+import WorkmanCompensation from "../../public/images/work.png";
+import ErrorsAndOmissions from "../../public/images/errors.png";
+import PublicLiability from "../../public/images/public.png";
+import BoilersAndMachinery from "../../public/images/boiler.png";
+import BusinessSurkshaPolicy from "../../public/images/business.png";
+import CropInsurancePolicy from "../../public/images/crop.png";
+import STFIInsurance from "../../public/images/stfi.png";
+import FarmerPackageInsurance from "../../public/images/farmer.png";
+import FidelityInsurance from "../../public/images/fidelity.png";
+import PlantGlassInsurance from "../../public/images/plant.png";
+import DelayInStartupInsurancePolicy from "../../public/images/delay.png";
+import MultimediaLiability from "../../public/images/multimedia.png";
+import ContractorInsurance from "../../public/images/contrator.png";
+import PoliticalInsurance from "../../public/images/political.png";
+import ErectionInsurance from "../../public/images/erection.png";
+import EarthquakeInsurance from "../../public/images/earth.png";
+import MutualFundAssets from "../../public/images/mutualfun.png";
+import Kidnapransom from "../../public/images/kidnap.png";
+import Fire from "../../public/images/fire.png";
 
 export interface InsurancePage {
     title: string;
@@ -61,6 +91,7 @@ export const nonMotorPages: Record<string, PlanData> = {
 
     "fire-insurance": {
         title: "Fire Insurance",
+        icon: Fire,
         description: "Secure your assets against fire with comprehensive coverage for your home, office, or business.",
         hero: {
             title: "Secure Your Assets Against Fire",
@@ -227,6 +258,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "marine-insurance": {
         title: "Marine Insurance",
+        icon: MarineInsurance,
         description: "Protect your goods and vessels from losses during transit over sea, air, or land.",
         hero: {
             title: "Safeguard Your Cargo and Vessels",
@@ -393,6 +425,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "home-secure-insurance": {
         title: "Home Secure Insurance",
+        icon: HomeSecureInsurance,
         description: "Protect your home and belongings from fire, theft, natural disasters, and accidental damage with comprehensive coverage.",
         hero: {
             title: "Protect Your Home, Safeguard Your Future",
@@ -559,6 +592,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "credit-insurance": {
         title: "Credit Insurance",
+        icon: CreditInsurance,
         description: "Protect your business receivables from customer payment defaults and ensure uninterrupted cash flow.",
         hero: {
             title: "Protect Your Business from Customer Payment Defaults",
@@ -726,6 +760,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "cyber-risk-insurance": {
         title: "Cyber Risk Insurance",
+        icon: CyberInsurance,
         description: "Comprehensive protection against data breaches, cyberattacks, and online risks for individuals and businesses.",
         hero: {
             title: "Protect Your Business from Cyber Threats",
@@ -894,6 +929,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "professional-indemnity": {
         title: "Professional Indemnity Insurance",
+        icon: WorkmanCompensation,
         description: "Protect your business and personal assets from claims of negligence, errors, or omissions in professional services.",
         hero: {
             title: "Shield Your Business from Legal Risks",
@@ -1061,6 +1097,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "jewelry-shop-insurance": {
         title: "Jewelry Shop Insurance",
+        icon: JewelryInsurance,
         description: "Comprehensive protection for jewelers against theft, fire, damage, and liability—covering stock, transit, and exhibitions.",
         hero: {
             title: "Secure Your Jewelry Business Today with Expert Jewelry Shop Insurance",
@@ -1228,6 +1265,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "shop-insurance": {
         title: "Shop Insurance",
+        icon: ShopInsurance,
         description: "Flexible and comprehensive protection for shop owners against losses from theft, fire, disasters, and liability—ensuring business continuity.",
         hero: {
             title: "Smart Coverage for Every Shop Owner",
@@ -1394,6 +1432,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "boilers-machinery-insurance": {
         title: "Boilers & Machinery Insurance",
+        icon: BoilersAndMachinery,
         description: "Comprehensive protection for boilers, machinery, and critical equipment against sudden breakdowns, ensuring minimal downtime and reduced financial burden.",
         hero: {
             title: "Protect Your Equipment, Protect Your Business",
@@ -1560,6 +1599,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "errors-omissions-insurance": {
         title: "Errors & Omissions (E&O) Insurance",
+        icon: ErrorsAndOmissions,
         description: "Protects professionals and service providers against legal claims, negligence, and financial losses caused by mistakes, omissions, or professional errors.",
         hero: {
             title: "Don’t Let Errors Drain Your Business",
@@ -1726,6 +1766,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "workmens-compensation-policy": {
         title: "Workmen’s Compensation Insurance",
+        icon: WorkmanCompensation,
         description: "Statutory coverage for workplace injuries, disabilities, and employer liabilities, ensuring compliance and financial protection for both employees and employers.",
         hero: {
             title: "Cover Workplace Injuries",
@@ -1892,6 +1933,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "cattle-insurance": {
         title: "Cattle Insurance",
+        icon: CattleInsurance,
         description: "Comprehensive livestock coverage for farmers and cattle owners, protecting against losses from death, disease, accidents, theft, and natural calamities.",
         hero: {
             title: "Protect Your Livestock Investment",
@@ -2057,9 +2099,9 @@ export const nonMotorPages: Record<string, PlanData> = {
         ],
         content: "Cattle Insurance is a vital safeguard for farmers, providing financial protection against losses from death, disease, accidents, theft, and natural disasters. With affordable premiums and multiple coverage options, it ensures stability for rural livelihoods."
     },
-
     "stfi-insurance": {
         title: "STFI (Storm, Tempest, Flood, Inundation) Insurance",
+        icon: STFIInsurance,
         description: "Protection for your assets against natural disasters such as storms, cyclones, floods, and heavy rains under Fire & Special Perils policies.",
         hero: {
             title: "Protect Your Assets from Natural Disasters",
@@ -2226,6 +2268,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "earthquake-volcano-insurance": {
         title: "Earthquake & Volcanic Activity Insurance",
+        icon: EarthquakeInsurance,
         description: "Protect your property, belongings, and livelihood from the devastating effects of earthquakes and volcanic eruptions with comprehensive coverage options.",
         hero: {
             title: "Protect What Matters When the Ground Shakes.",
@@ -2393,6 +2436,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "tunnel-work-insurance": {
         title: "Leg Tunnel Work Insurance",
+        icon: LegTunnelInsurance,
         description: "Specialized coverage designed to protect workers, equipment, and projects in tunnel construction, ensuring safety and minimizing financial risk during underground works.",
         hero: {
             title: "Secure Your Leg Tunnel Project with Comprehensive Insurance",
@@ -2562,6 +2606,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "coverage-for-valuable-documents": {
         title: "Coverage for valuable documents",
+        icon: CoverageForValuable,
         description: "Specialized insurance that safeguards important legal, financial, and personal records from loss, theft, or damage, ensuring recovery and peace of mind.",
         hero: {
             title: "Protect Your Priceless Documents",
@@ -2734,6 +2779,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "contractor-plant-machinery-insurance": {
         title: "Contractor's Plant & Machinery Insurance",
+        icon: ContractorInsurance,
         description: "Specialized coverage for construction equipment, protecting against damage, theft, breakdowns, and operational risks both on-site and in transit.",
 
         hero: {
@@ -2907,6 +2953,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "public-liability-insurance": {
         title: "Public Liability Insurance",
+        icon: PublicLiability,
         description: "Protects businesses from legal and financial liabilities arising from third-party bodily injury, property damage, and associated legal costs.",
 
         hero: {
@@ -3073,6 +3120,7 @@ export const nonMotorPages: Record<string, PlanData> = {
     },
     "agriculture-pump-set-insurance": {
         title: "Agriculture Pump Set Policy",
+        icon: AgricultureInsurance,
         description: "Comprehensive cover for pump sets—protecting against fire, theft, breakdowns and more.",
 
         hero: {
@@ -3224,1861 +3272,1872 @@ export const nonMotorPages: Record<string, PlanData> = {
         ]
     },
     "contractor-all-risk-car": {
-    title: "Contractor All Risk Insurance",
-    description: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
-    
-    hero: {
-        title: "Secure every step of your construction journey.",
-        subtitle: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
-        button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        title: "Contractor All Risk Insurance",
+        icon: WorkmanCompensation,
+        description: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
+
+        hero: {
+            title: "Secure every step of your construction journey.",
+            subtitle: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
+
+        subheading: "Comprehensive insurance for construction projects, covering accidental damage, material loss, and third-party liabilities from initiation to completion.",
+
+        keyBenefits: [
+            { icon: "fas fa-hard-hat", title: "Comprehensive Project Coverage", desc: "Protects construction works, materials and on-site equipment against accidental damage." },
+            { icon: "fas fa-user-shield", title: "Third-Party Liability Protection", desc: "Covers legal liability for injury or property damage to third parties during construction." },
+            { icon: "fas fa-coins", title: "Minimized Financial Loss", desc: "Reduces out-of-pocket expenses from unforeseen site incidents, delays or damage." }
+        ],
+
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Contractors All Risk Insurance",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Varies; typically ~0.1–0.3% of contract value",
+                coverage: "Custom, corresponding to total contract value",
+                details: [
+                    "Covers accidental physical damage to construction works, buildings, bridges, tunnels",
+                    "Includes legal liability for third-party injury and property damage",
+                    "Extended cover for subcontractors, principal's interest & site clearing",
+                    "Policy term aligns with construction schedule",
+                    "Quick claim support for uninterrupted project progress"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Contractors All Risks Insurance",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Contract/work value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Typically ~0.1–0.3% of sum insured",
+                coverage: "Equivalent to contract/work value",
+                details: [
+                    "Section I: Material damage to works-in-progress",
+                    "Section II: Third-party liability for injury or property damage",
+                    "Optional add-ons: debris removal, earthquake, terrorism, maintenance",
+                    "Flexible premium payments (quarterly instalments)",
+                    "Supports contract extensions via escalation clause"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Contractors All Risk Policy",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Based on project cost", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Generally ~0.1–0.3% of contract value",
+                coverage: "Based on project cost",
+                details: [
+                    "Comprehensive accidental damage cover for civil projects",
+                    "Third-party liability section for injury or damage claims",
+                    "Extensions for debris removal, surrounding property, earthquake, demolition",
+                    "Joint coverage for principal, contractor & subcontractor"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Contractors All Risk Insurance",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to project value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Typically ~0.1–0.3% of contract value",
+                coverage: "Up to total contract/project value",
+                details: [
+                    "Protects civil works from accidental on-site damage",
+                    "Third-party liability for site-related injury/damage",
+                    "Add-ons: partner interest, debris removal, terrorism, boiler cover",
+                    "Rapid claim settlement",
+                    "Policy period tailored to project timeline"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Contractor’s All Risk Insurance",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Full contract/project valuation", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Generally ~0.1–0.3% of insured value",
+                coverage: "Up to full contract/project valuation",
+                details: [
+                    "Covers accidental damage/loss to construction work",
+                    "Third-party liability for injury/property damage",
+                    "Optional cover: debris removal, principal interest, terrorism",
+                    "Supports single & multi-location projects",
+                    "Efficient claims and project continuity"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Contractor’s All Risk Insurance",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Equal to contract value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Typically ~0.1–0.3% of contract value",
+                coverage: "Equal to contract cost/project value",
+                details: [
+                    "Accidental damage cover for ongoing works",
+                    "Third-party liability protection",
+                    "Add-ons: surrounding property, debris, earthquake, terrorism",
+                    "Covers principal's, contractor's & subcontractor's interests",
+                    "Policy aligned with project duration"
+                ]
+            }
+        ],
+
+        faq: [
+            { question: "What is Contractor’s All Risk Insurance?", answer: "CAR Insurance covers construction projects against accidental physical damage to works, materials and third-party liabilities during execution." },
+            { question: "Who should buy this policy?", answer: "Contractors, builders, civil engineers, infrastructure developers and project owners involved in construction or renovation projects." },
+            { question: "What does the policy typically cover?", answer: "Damage to works, equipment, materials; third-party injury/property damage; loss due to fire, storms, theft, collapse, negligence; optional add-ons like debris removal, terrorism, earthquake." },
+            { question: "Is third-party liability included?", answer: "Yes, CAR policies include a section for third-party liability—covering injury and property damage caused to others." },
+            { question: "What is the policy period?", answer: "Usually valid for the full duration of the project—from mobilization to completion or handover, with extension options." },
+            { question: "How is the premium calculated?", answer: "Based on total contract value, nature of construction, project duration, risk exposure and add-ons. Typically 0.1%–0.3% of project cost." },
+            { question: "Does it cover damage caused by natural disasters?", answer: "Yes, with relevant add-ons for earthquakes, floods and storms." }
+        ],
+
+        content: "Contractor All Risk Insurance safeguards construction projects from accidental damage, equipment loss, and third-party liabilities, ensuring uninterrupted progress until completion.",
+
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?q=80&w=800&auto=format&fit=crop",
+                title: "Construction Site Safety",
+                description: "Best practices to keep your construction projects safe and on track.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1581579184806-9f64ef3f0fbd?q=80&w=800&auto=format&fit=crop",
+                title: "Risk Management in Construction",
+                description: "Strategies to mitigate risks and protect your project investments.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop",
+                title: "Understanding CAR Insurance",
+                description: "Everything you need to know about Contractor All Risk coverage.",
+                link: "#"
+            }
+        ]
     },
+    "erection-all-risk-ear": {
+        title: "Election All Risk Insurance",
+        icon: ErectionInsurance,
+        description: "Comprehensive coverage for equipment, staff and liabilities during elections.",
 
-    subheading: "Comprehensive insurance for construction projects, covering accidental damage, material loss, and third-party liabilities from initiation to completion.",
+        hero: {
+            title: "Protect Your Business from the Uncertainty of Election Season.",
+            subtitle: "Comprehensive coverage for equipment, staff and liabilities during elections.",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
 
-    keyBenefits: [
-        { icon: "fas fa-hard-hat", title: "Comprehensive Project Coverage", desc: "Protects construction works, materials and on-site equipment against accidental damage." },
-        { icon: "fas fa-user-shield", title: "Third-Party Liability Protection", desc: "Covers legal liability for injury or property damage to third parties during construction." },
-        { icon: "fas fa-coins", title: "Minimized Financial Loss", desc: "Reduces out-of-pocket expenses from unforeseen site incidents, delays or damage." }
-    ],
+        subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities, and unforeseen incidents from setup to result day.",
 
-    plans: [
-        {
-            title: "Iffco Tokio",
-            subtitle: "Contractors All Risk Insurance",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Varies; typically ~0.1–0.3% of contract value",
-            coverage: "Custom, corresponding to total contract value",
-            details: [
-                "Covers accidental physical damage to construction works, buildings, bridges, tunnels",
-                "Includes legal liability for third-party injury and property damage",
-                "Extended cover for subcontractors, principal's interest & site clearing",
-                "Policy term aligns with construction schedule",
-                "Quick claim support for uninterrupted project progress"
-            ]
-        },
-        {
-            title: "New India Assurance",
-            subtitle: "Contractors All Risks Insurance",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Contract/work value", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Typically ~0.1–0.3% of sum insured",
-            coverage: "Equivalent to contract/work value",
-            details: [
-                "Section I: Material damage to works-in-progress",
-                "Section II: Third-party liability for injury or property damage",
-                "Optional add-ons: debris removal, earthquake, terrorism, maintenance",
-                "Flexible premium payments (quarterly instalments)",
-                "Supports contract extensions via escalation clause"
-            ]
-        },
-        {
-            title: "United India Insurance",
-            subtitle: "Contractors All Risk Policy",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Based on project cost", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Generally ~0.1–0.3% of contract value",
-            coverage: "Based on project cost",
-            details: [
-                "Comprehensive accidental damage cover for civil projects",
-                "Third-party liability section for injury or damage claims",
-                "Extensions for debris removal, surrounding property, earthquake, demolition",
-                "Joint coverage for principal, contractor & subcontractor"
-            ]
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "Contractors All Risk Insurance",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to project value", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Typically ~0.1–0.3% of contract value",
-            coverage: "Up to total contract/project value",
-            details: [
-                "Protects civil works from accidental on-site damage",
-                "Third-party liability for site-related injury/damage",
-                "Add-ons: partner interest, debris removal, terrorism, boiler cover",
-                "Rapid claim settlement",
-                "Policy period tailored to project timeline"
-            ]
-        },
-        {
-            title: "HDFC Ergo",
-            subtitle: "Contractor’s All Risk Insurance",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Full contract/project valuation", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Generally ~0.1–0.3% of insured value",
-            coverage: "Up to full contract/project valuation",
-            details: [
-                "Covers accidental damage/loss to construction work",
-                "Third-party liability for injury/property damage",
-                "Optional cover: debris removal, principal interest, terrorism",
-                "Supports single & multi-location projects",
-                "Efficient claims and project continuity"
-            ]
-        },
-        {
-            title: "Oriental Insurance",
-            subtitle: "Contractor’s All Risk Insurance",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Equal to contract value", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Typically ~0.1–0.3% of contract value",
-            coverage: "Equal to contract cost/project value",
-            details: [
-                "Accidental damage cover for ongoing works",
-                "Third-party liability protection",
-                "Add-ons: surrounding property, debris, earthquake, terrorism",
-                "Covers principal's, contractor's & subcontractor's interests",
-                "Policy aligned with project duration"
-            ]
-        }
-    ],
+        keyBenefits: [
+            { icon: "fas fa-box", title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths, and other essential assets." },
+            { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
+            { icon: "fas fa-truck-moving", title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
+        ],
 
-    faq: [
-        { question: "What is Contractor’s All Risk Insurance?", answer: "CAR Insurance covers construction projects against accidental physical damage to works, materials and third-party liabilities during execution." },
-        { question: "Who should buy this policy?", answer: "Contractors, builders, civil engineers, infrastructure developers and project owners involved in construction or renovation projects." },
-        { question: "What does the policy typically cover?", answer: "Damage to works, equipment, materials; third-party injury/property damage; loss due to fire, storms, theft, collapse, negligence; optional add-ons like debris removal, terrorism, earthquake." },
-        { question: "Is third-party liability included?", answer: "Yes, CAR policies include a section for third-party liability—covering injury and property damage caused to others." },
-        { question: "What is the policy period?", answer: "Usually valid for the full duration of the project—from mobilization to completion or handover, with extension options." },
-        { question: "How is the premium calculated?", answer: "Based on total contract value, nature of construction, project duration, risk exposure and add-ons. Typically 0.1%–0.3% of project cost." },
-        { question: "Does it cover damage caused by natural disasters?", answer: "Yes, with relevant add-ons for earthquakes, floods and storms." }
-    ],
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Election Cover – All Risks Policy",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to ₹50 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.05–0.15% of sum insured annually",
+                coverage: "Custom, up to ₹50 Cr (based on project value)",
+                details: [
+                    "Safeguards property/assets from election-time riots, strikes, civil disturbance",
+                    "Covers plant, machinery, stock during unrest",
+                    "Optional add-ons: third-party liability for public injury or damage",
+                    "Wide coverage for temporary sites, booths and transit phases",
+                    "Fast claims support post-incident"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Election Risk Insurance Policy",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.05–0.15% per year",
+                coverage: "Up to ₹100 Cr (planable to client scale)",
+                details: [
+                    "Covers destruction/damage during violent or unlawful election events",
+                    "Legal liability for property damage to third parties",
+                    "Transit & temporary structure coverage optional",
+                    "Optional riot & strike extension with debris removal",
+                    "Nationwide PSU-backed support"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Election All Risk Policy",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.05–0.15% annually",
+                coverage: "Tailored up to ₹100 Cr+",
+                details: [
+                    "Covers assets, sites, temporary setups during election unrest",
+                    "Includes third-party liability for injury/property damage",
+                    "Add-ons: strikes, riots, terrorism, political violence",
+                    "Joint coverage for contractor, principal, or event manager"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "All Risks Election & Political Violence Cover",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to ₹200 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.05–0.2% of insured value",
+                coverage: "Market value based—up to ₹200 Cr",
+                details: [
+                    "Covers political violence, civil commotion, election disturbances",
+                    "Damage to machinery, equipment, temporary installations",
+                    "Third-party liability for public harm/property damage",
+                    "Optional: terrorism, debris removal, transit cover",
+                    "Quick claims aligned to event timelines"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Election Risk All–Risk Insurance",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Approx 0.05–0.2% of sum insured annually",
+                coverage: "Custom up to ₹100 Cr",
+                details: [
+                    "Loss/damage due to election rioting, strikes, political acts",
+                    "Protects property, equipment, voter booths",
+                    "Adds third-party liability for public damage/injury",
+                    "Flexible term aligned to polling schedules"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Election All Risk Insurance",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.05–0.15% per year",
+                coverage: "Up to ₹100 Cr+",
+                details: [
+                    "Asset protection from political volatility during elections",
+                    "Includes machinery, stalls, booths, temporary structures",
+                    "Third-party liability for unrest-related damages",
+                    "Optional: terrorism, debris cleanup, transit risks",
+                    "Ideal for poll workers, agencies, governments"
+                ]
+            }
+        ],
 
-    content: "Contractor All Risk Insurance safeguards construction projects from accidental damage, equipment loss, and third-party liabilities, ensuring uninterrupted progress until completion.",
+        faq: [
+            { question: "What is Election All Risk Insurance?", answer: "A specialized policy covering risks related to conducting elections, including equipment, personnel, and liabilities." },
+            { question: "What does the policy cover?", answer: "Covers EVMs, polling booths, transit risks, accidental damage, third-party liability, and employee injury." },
+            { question: "Who can buy this policy?", answer: "Election commissions, government bodies, and authorized agencies involved in election operations." },
+            { question: "Is transit of election materials covered?", answer: "Yes, the policy includes coverage for loss or damage during transit." },
+            { question: "Are temporary polling stations covered?", answer: "Yes, damage to or loss from temporary setups like booths or storage units is typically covered." }
+        ],
 
-    resources: [
-        {
-            image: "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?q=80&w=800&auto=format&fit=crop",
-            title: "Construction Site Safety",
-            description: "Best practices to keep your construction projects safe and on track.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1581579184806-9f64ef3f0fbd?q=80&w=800&auto=format&fit=crop",
-            title: "Risk Management in Construction",
-            description: "Strategies to mitigate risks and protect your project investments.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop",
-            title: "Understanding CAR Insurance",
-            description: "Everything you need to know about Contractor All Risk coverage.",
-            link: "#"
-        }
-    ]
-},
-"erection-all-risk-ear": {
-    title: "Election All Risk Insurance",
-    description: "Comprehensive coverage for equipment, staff and liabilities during elections.",
-    
-    hero: {
-        title: "Protect Your Business from the Uncertainty of Election Season.",
-        subtitle: "Comprehensive coverage for equipment, staff and liabilities during elections.",
-        button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        content: "Election All Risk Insurance ensures comprehensive protection for election operations, covering critical assets, liabilities, and transit risks to maintain smooth, secure polling processes.",
+
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1604328704032-f1a5b2cb3a02?q=80&w=800&auto=format&fit=crop",
+                title: "Managing Election Logistics",
+                description: "Best practices for securing election assets during operations.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1581093448798-5a0e3e5f9a3b?q=80&w=800&auto=format&fit=crop",
+                title: "Political Risk Management",
+                description: "Strategies to minimize disruptions during election season.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1583277131159-dbe3c9d5e465?q=80&w=800&auto=format&fit=crop",
+                title: "Understanding Election Risk Insurance",
+                description: "An overview of coverage benefits for election-related activities.",
+                link: "#"
+            }
+        ]
     },
+    "plant-glass-insurance": {
+        title: "Plant Glass Insurance Policy",
+        icon: PlantGlassInsurance,
+        description: "Coverage against accidental breakage of fixed glass in industrial and commercial premises.",
 
-    subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities, and unforeseen incidents from setup to result day.",
+        hero: {
+            title: "Protect Your Green Investments from Nature’s Uncertainty.",
+            subtitle: "Coverage against accidental breakage of fixed glass in industrial and commercial premises.",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
 
-    keyBenefits: [
-        { icon: "fas fa-box", title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths, and other essential assets." },
-        { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
-        { icon: "fas fa-truck-moving", title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
-    ],
+        subheading: "Specialized insurance to protect fixed glass installations from unexpected breakage, vandalism, and natural perils, ensuring minimal downtime and cost-effective repairs.",
 
-    plans: [
-        {
-            title: "Iffco Tokio",
-            subtitle: "Election Cover – All Risks Policy",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to ₹50 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.05–0.15% of sum insured annually",
-            coverage: "Custom, up to ₹50 Cr (based on project value)",
-            details: [
-                "Safeguards property/assets from election-time riots, strikes, civil disturbance",
-                "Covers plant, machinery, stock during unrest",
-                "Optional add-ons: third-party liability for public injury or damage",
-                "Wide coverage for temporary sites, booths and transit phases",
-                "Fast claims support post-incident"
-            ]
-        },
-        {
-            title: "New India Assurance",
-            subtitle: "Election Risk Insurance Policy",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.05–0.15% per year",
-            coverage: "Up to ₹100 Cr (planable to client scale)",
-            details: [
-                "Covers destruction/damage during violent or unlawful election events",
-                "Legal liability for property damage to third parties",
-                "Transit & temporary structure coverage optional",
-                "Optional riot & strike extension with debris removal",
-                "Nationwide PSU-backed support"
-            ]
-        },
-        {
-            title: "United India Insurance",
-            subtitle: "Election All Risk Policy",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.05–0.15% annually",
-            coverage: "Tailored up to ₹100 Cr+",
-            details: [
-                "Covers assets, sites, temporary setups during election unrest",
-                "Includes third-party liability for injury/property damage",
-                "Add-ons: strikes, riots, terrorism, political violence",
-                "Joint coverage for contractor, principal, or event manager"
-            ]
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "All Risks Election & Political Violence Cover",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to ₹200 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.05–0.2% of insured value",
-            coverage: "Market value based—up to ₹200 Cr",
-            details: [
-                "Covers political violence, civil commotion, election disturbances",
-                "Damage to machinery, equipment, temporary installations",
-                "Third-party liability for public harm/property damage",
-                "Optional: terrorism, debris removal, transit cover",
-                "Quick claims aligned to event timelines"
-            ]
-        },
-        {
-            title: "HDFC Ergo",
-            subtitle: "Election Risk All–Risk Insurance",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Approx 0.05–0.2% of sum insured annually",
-            coverage: "Custom up to ₹100 Cr",
-            details: [
-                "Loss/damage due to election rioting, strikes, political acts",
-                "Protects property, equipment, voter booths",
-                "Adds third-party liability for public damage/injury",
-                "Flexible term aligned to polling schedules"
-            ]
-        },
-        {
-            title: "Oriental Insurance",
-            subtitle: "Election All Risk Insurance",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.05–0.15% per year",
-            coverage: "Up to ₹100 Cr+",
-            details: [
-                "Asset protection from political volatility during elections",
-                "Includes machinery, stalls, booths, temporary structures",
-                "Third-party liability for unrest-related damages",
-                "Optional: terrorism, debris cleanup, transit risks",
-                "Ideal for poll workers, agencies, governments"
-            ]
-        }
-    ],
+        keyBenefits: [
+            { icon: "fas fa-bolt", title: "Accidental Breakage Cover", desc: "Protection against unexpected damage to fixed glass panels." },
+            { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Covers glass in windows, doors, partitions, and display areas." },
+            { icon: "fas fa-tools", title: "Cost-Effective Repairs", desc: "Includes replacement and installation costs, minimizing financial loss." }
+        ],
 
-    faq: [
-        { question: "What is Election All Risk Insurance?", answer: "A specialized policy covering risks related to conducting elections, including equipment, personnel, and liabilities." },
-        { question: "What does the policy cover?", answer: "Covers EVMs, polling booths, transit risks, accidental damage, third-party liability, and employee injury." },
-        { question: "Who can buy this policy?", answer: "Election commissions, government bodies, and authorized agencies involved in election operations." },
-        { question: "Is transit of election materials covered?", answer: "Yes, the policy includes coverage for loss or damage during transit." },
-        { question: "Are temporary polling stations covered?", answer: "Yes, damage to or loss from temporary setups like booths or storage units is typically covered." }
-    ],
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Greenscape Guard Plan",
+                icon: "fas fa-seedling",
+                iconBg: "bg-green-100",
+                iconColor: "text-green-700",
+                tags: [
+                    { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
+                    { text: "Premium: ₹1,500 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹1,500/year*",
+                coverage: "₹50,000 – ₹5 L per location",
+                details: [
+                    "Protects lawns, turf, plants, shrubs from fire, storms, pests, accidental damage",
+                    "Covers replacement cost of plants & landscaping elements",
+                    "Includes temporary planting and re-turfing expenses",
+                    "Add-ons: flood/waterlogging cover",
+                    "Quick claim support to restore landscape beauty promptly"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Garden & Green Cover",
+                icon: "fas fa-seedling",
+                iconBg: "bg-green-100",
+                iconColor: "text-green-700",
+                tags: [
+                    { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
+                    { text: "Premium: ₹1,800 – ₹8,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹1,800/year*",
+                coverage: "₹50,000 – ₹7 L per site",
+                details: [
+                    "Insures decorative plants, gardens, turf from natural perils & accidents",
+                    "Covers theft, uprooting, pest/disease damage",
+                    "Includes expenses for soil preparation and replanting",
+                    "Optional: irrigation damage, flood protection",
+                    "Fast claims process to revive greenery swiftly"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Landscaper’s Lawn Insurance",
+                icon: "fas fa-seedling",
+                iconBg: "bg-green-100",
+                iconColor: "text-green-700",
+                tags: [
+                    { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
+                    { text: "Premium: ₹1,500 – ₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹1,500/year*",
+                coverage: "₹50,000 – ₹5 L",
+                details: [
+                    "Protects landscaped gardens, plants, turf from weather, fire, theft",
+                    "Covers accidental damage from maintenance or machinery",
+                    "Includes costs for replacement planting & soil restoration",
+                    "Add-ons: pest/disease, water damage protection",
+                    "Reliable PSU-backed claim settlement"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Plant & Turf Care Policy",
+                icon: "fas fa-seedling",
+                iconBg: "bg-green-100",
+                iconColor: "text-green-700",
+                tags: [
+                    { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
+                    { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹2,000/year*",
+                coverage: "₹50,000 – ₹10 L",
+                details: [
+                    "Covers plants, shrubs, turf from fire, storms, pests, accidental harm",
+                    "Includes replanting, landscaping & soil rejuvenation",
+                    "Add-ons: flood, irrigation equipment damage, pests",
+                    "Ideal for golf courses, parks, estates, public gardens",
+                    "Swift claims to minimize downtime"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Greenery Protection Plan",
+                icon: "fas fa-seedling",
+                iconBg: "bg-green-100",
+                iconColor: "text-green-700",
+                tags: [
+                    { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
+                    { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹2,000/year*",
+                coverage: "₹50,000 – ₹10 L",
+                details: [
+                    "Protects lawns, gardens, shrubs, trees from perils, theft, accidents",
+                    "Covers replanting, soil treatment, landscape repair",
+                    "Optional: irrigation damage, pest infestation",
+                    "Ideal for residential colonies, resorts, commercial landscapes",
+                    "Smooth claim process for quick restoration"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Plant & Lawn Insurance Scheme",
+                icon: "fas fa-seedling",
+                iconBg: "bg-green-100",
+                iconColor: "text-green-700",
+                tags: [
+                    { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
+                    { text: "Premium: ₹1,800 – ₹9,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹1,800/year*",
+                coverage: "₹50,000 – ₹7 L",
+                details: [
+                    "Insures turf, decorative plants, shrubs, lawns from perils & accidents",
+                    "Includes replacement planting & maintenance costs",
+                    "Add-ons: flood/waterlogging, pest control, irrigation damage",
+                    "Customized for landscaped spaces, parks, golf clubs",
+                    "Efficient PSU claim support"
+                ]
+            }
+        ],
 
-    content: "Election All Risk Insurance ensures comprehensive protection for election operations, covering critical assets, liabilities, and transit risks to maintain smooth, secure polling processes.",
+        faq: [
+            { question: "What is Public Glass Insurance?", answer: "Public Glass Insurance covers accidental breakage or damage to fixed glass installations in public or commercial spaces, such as storefronts, office buildings and showrooms." },
+            { question: "Who should buy this insurance?", answer: "Business owners, retailers, commercial property managers, and anyone with large glass installations in public-facing areas should consider this coverage." },
+            { question: "What does the policy typically cover?", answer: "It usually covers accidental breakage of fixed internal and external glass, vandalism/riot damage, temporary boarding and installation costs, and frames/signage if included as an add-on." },
+            { question: "Is damage from natural disasters covered?", answer: "Yes, if opted for. Add-ons are available to cover breakage due to earthquakes, floods, or storms." },
+            { question: "Does it cover glass in transit or during installation?", answer: "No. Standard policies usually cover only fixed glass. For in-transit or under-installation coverage, a separate policy or extension is required." },
+            { question: "How is the premium calculated?", answer: "Premium depends on type & size of glass, location, risk exposure, and chosen add-ons. Typically calculated per square foot or per ₹1,000 of sum insured." },
+            { question: "What documents are needed to file a claim?", answer: "Usually: claim form, damage photographs, cost estimates/invoices, FIR (if due to vandalism/riot)." }
+        ],
 
-    resources: [
-        {
-            image: "https://images.unsplash.com/photo-1604328704032-f1a5b2cb3a02?q=80&w=800&auto=format&fit=crop",
-            title: "Managing Election Logistics",
-            description: "Best practices for securing election assets during operations.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1581093448798-5a0e3e5f9a3b?q=80&w=800&auto=format&fit=crop",
-            title: "Political Risk Management",
-            description: "Strategies to minimize disruptions during election season.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1583277131159-dbe3c9d5e465?q=80&w=800&auto=format&fit=crop",
-            title: "Understanding Election Risk Insurance",
-            description: "An overview of coverage benefits for election-related activities.",
-            link: "#"
-        }
-    ]
-},
-"plant-glass-insurance": {
-    title: "Plant Glass Insurance Policy",
-    description: "Coverage against accidental breakage of fixed glass in industrial and commercial premises.",
-    
-    hero: {
-        title: "Protect Your Green Investments from Nature’s Uncertainty.",
-        subtitle: "Coverage against accidental breakage of fixed glass in industrial and commercial premises.",
-        button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        content: "Plant Glass Insurance Policy ensures your fixed glass installations remain protected against breakage, vandalism, and natural calamities, reducing downtime and unexpected expenses.",
+
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop",
+                title: "Glass Safety in Commercial Spaces",
+                description: "Best practices for protecting glass installations in public buildings.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1520880867055-1e30d1cb001c?q=80&w=800&auto=format&fit=crop",
+                title: "Preventing Accidental Glass Damage",
+                description: "Tips to safeguard your glass installations from everyday hazards.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1595258980876-d3b96b0a019c?q=80&w=800&auto=format&fit=crop",
+                title: "Understanding Glass Insurance",
+                description: "An overview of how glass insurance works for businesses.",
+                link: "#"
+            }
+        ]
     },
+    "fidelity-insurance": {
+        "title": "Fidelity Insurance",
+        "icon": FidelityInsurance,
+        "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud, and embezzlement.",
 
-    subheading: "Specialized insurance to protect fixed glass installations from unexpected breakage, vandalism, and natural perils, ensuring minimal downtime and cost-effective repairs.",
+        "hero": {
+            "title": "Safeguard Your Business from Employee Dishonesty",
+            "subtitle": "Shield your business against employee theft, fraud, and embezzlement with comprehensive fidelity coverage.",
+            "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        },
 
-    keyBenefits: [
-        { icon: "fas fa-bolt", title: "Accidental Breakage Cover", desc: "Protection against unexpected damage to fixed glass panels." },
-        { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Covers glass in windows, doors, partitions, and display areas." },
-        { icon: "fas fa-tools", title: "Cost-Effective Repairs", desc: "Includes replacement and installation costs, minimizing financial loss." }
-    ],
+        "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust, and safeguard your reputation.",
 
-    plans: [
-        {
-            title: "Iffco Tokio",
-            subtitle: "Greenscape Guard Plan",
-            icon: "fas fa-seedling",
-            iconBg: "bg-green-100",
-            iconColor: "text-green-700",
-            tags: [
-                { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
-                { text: "Premium: ₹1,500 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "₹1,500/year*",
-            coverage: "₹50,000 – ₹5 L per location",
-            details: [
-                "Protects lawns, turf, plants, shrubs from fire, storms, pests, accidental damage",
-                "Covers replacement cost of plants & landscaping elements",
-                "Includes temporary planting and re-turfing expenses",
-                "Add-ons: flood/waterlogging cover",
-                "Quick claim support to restore landscape beauty promptly"
-            ]
-        },
-        {
-            title: "New India Assurance",
-            subtitle: "Garden & Green Cover",
-            icon: "fas fa-seedling",
-            iconBg: "bg-green-100",
-            iconColor: "text-green-700",
-            tags: [
-                { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
-                { text: "Premium: ₹1,800 – ₹8,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "₹1,800/year*",
-            coverage: "₹50,000 – ₹7 L per site",
-            details: [
-                "Insures decorative plants, gardens, turf from natural perils & accidents",
-                "Covers theft, uprooting, pest/disease damage",
-                "Includes expenses for soil preparation and replanting",
-                "Optional: irrigation damage, flood protection",
-                "Fast claims process to revive greenery swiftly"
-            ]
-        },
-        {
-            title: "United India Insurance",
-            subtitle: "Landscaper’s Lawn Insurance",
-            icon: "fas fa-seedling",
-            iconBg: "bg-green-100",
-            iconColor: "text-green-700",
-            tags: [
-                { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
-                { text: "Premium: ₹1,500 – ₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "₹1,500/year*",
-            coverage: "₹50,000 – ₹5 L",
-            details: [
-                "Protects landscaped gardens, plants, turf from weather, fire, theft",
-                "Covers accidental damage from maintenance or machinery",
-                "Includes costs for replacement planting & soil restoration",
-                "Add-ons: pest/disease, water damage protection",
-                "Reliable PSU-backed claim settlement"
-            ]
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "Plant & Turf Care Policy",
-            icon: "fas fa-seedling",
-            iconBg: "bg-green-100",
-            iconColor: "text-green-700",
-            tags: [
-                { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
-                { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "₹2,000/year*",
-            coverage: "₹50,000 – ₹10 L",
-            details: [
-                "Covers plants, shrubs, turf from fire, storms, pests, accidental harm",
-                "Includes replanting, landscaping & soil rejuvenation",
-                "Add-ons: flood, irrigation equipment damage, pests",
-                "Ideal for golf courses, parks, estates, public gardens",
-                "Swift claims to minimize downtime"
-            ]
-        },
-        {
-            title: "HDFC Ergo",
-            subtitle: "Greenery Protection Plan",
-            icon: "fas fa-seedling",
-            iconBg: "bg-green-100",
-            iconColor: "text-green-700",
-            tags: [
-                { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
-                { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "₹2,000/year*",
-            coverage: "₹50,000 – ₹10 L",
-            details: [
-                "Protects lawns, gardens, shrubs, trees from perils, theft, accidents",
-                "Covers replanting, soil treatment, landscape repair",
-                "Optional: irrigation damage, pest infestation",
-                "Ideal for residential colonies, resorts, commercial landscapes",
-                "Smooth claim process for quick restoration"
-            ]
-        },
-        {
-            title: "Oriental Insurance",
-            subtitle: "Plant & Lawn Insurance Scheme",
-            icon: "fas fa-seedling",
-            iconBg: "bg-green-100",
-            iconColor: "text-green-700",
-            tags: [
-                { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
-                { text: "Premium: ₹1,800 – ₹9,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "₹1,800/year*",
-            coverage: "₹50,000 – ₹7 L",
-            details: [
-                "Insures turf, decorative plants, shrubs, lawns from perils & accidents",
-                "Includes replacement planting & maintenance costs",
-                "Add-ons: flood/waterlogging, pest control, irrigation damage",
-                "Customized for landscaped spaces, parks, golf clubs",
-                "Efficient PSU claim support"
-            ]
-        }
-    ],
+        "keyBenefits": [
+            { "icon": "fas fa-shield-alt", "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud, or embezzlement." },
+            { "icon": "fas fa-handshake", "title": "Peace of Mind", "desc": "Safeguards your business assets and reputation." },
+            { "icon": "fas fa-briefcase", "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
+        ],
 
-    faq: [
-        { question: "What is Public Glass Insurance?", answer: "Public Glass Insurance covers accidental breakage or damage to fixed glass installations in public or commercial spaces, such as storefronts, office buildings and showrooms." },
-        { question: "Who should buy this insurance?", answer: "Business owners, retailers, commercial property managers, and anyone with large glass installations in public-facing areas should consider this coverage." },
-        { question: "What does the policy typically cover?", answer: "It usually covers accidental breakage of fixed internal and external glass, vandalism/riot damage, temporary boarding and installation costs, and frames/signage if included as an add-on." },
-        { question: "Is damage from natural disasters covered?", answer: "Yes, if opted for. Add-ons are available to cover breakage due to earthquakes, floods, or storms." },
-        { question: "Does it cover glass in transit or during installation?", answer: "No. Standard policies usually cover only fixed glass. For in-transit or under-installation coverage, a separate policy or extension is required." },
-        { question: "How is the premium calculated?", answer: "Premium depends on type & size of glass, location, risk exposure, and chosen add-ons. Typically calculated per square foot or per ₹1,000 of sum insured." },
-        { question: "What documents are needed to file a claim?", answer: "Usually: claim form, damage photographs, cost estimates/invoices, FIR (if due to vandalism/riot)." }
-    ],
+        "plans": [
+            {
+                "title": "Iffco Tokio",
+                "subtitle": "Employee Dishonesty Cover",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: Custom per employee/position", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.1–0.5% of sum insured annually",
+                "coverage": "Up to the specified limit per employee or role",
+                "details": [
+                    "Covers direct financial loss due to employee theft, fraud, or embezzlement",
+                    "Flexible coverage: individual, position-based, or floater",
+                    "Ideal for high-risk roles like cashiers, accountants, and storekeepers",
+                    "Designed for businesses with weak internal controls",
+                    "Quick claims processing to reduce financial impact"
+                ]
+            },
+            {
+                "title": "New India Assurance",
+                "subtitle": "Fidelity Guarantee Policy",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.1–0.5% of sum insured",
+                "coverage": "₹1 L to ₹10 Cr+",
+                "details": [
+                    "Protects against pecuniary loss from employee dishonesty",
+                    "Covers both office-based and transit-related losses",
+                    "Can insure individual employees or groups",
+                    "Add-ons for transit or off-premises work",
+                    "PSU-backed reliability with wide branch network"
+                ]
+            },
+            {
+                "title": "United India Insurance",
+                "subtitle": "Fidelity Guarantee Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "Approx 0.1–0.5% annually",
+                "coverage": "₹1 L to ₹10 Cr+",
+                "details": [
+                    "Covers financial loss from employee fraud or misappropriation",
+                    "Position-wise and floater basis supported",
+                    "Covers loss during employment until policy expiry",
+                    "Ideal for roles like cashiers, storekeepers, accountants",
+                    "Timely PSU-grade claim settlements"
+                ]
+            },
+            {
+                "title": "ICICI Lombard",
+                "subtitle": "Fidelity Guarantee Insurance Policy",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: Up to ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.1–0.5% of sum insured",
+                "coverage": "Individual or position-based limits up to ₹10 Cr",
+                "details": [
+                    "Covers monetary loss due to employee dishonesty or fraud",
+                    "Named or floater basis coverage",
+                    "Premium depends on internal controls and audits",
+                    "Best for businesses seeking risk mitigation in key roles"
+                ]
+            },
+            {
+                "title": "HDFC Ergo",
+                "subtitle": "Fidelity Guarantee Insurance Policy",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: Custom", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.1–0.5% annually",
+                "coverage": "Custom per employee or position",
+                "details": [
+                    "Covers financial loss from employee theft, fraud, or dishonesty",
+                    "Includes collateral, money, and assets mishandled by staff",
+                    "Optional terrorism-related dishonesty coverage",
+                    "Covers acts during tenure and up to 12 months post-termination",
+                    "24/7 claims support"
+                ]
+            },
+            {
+                "title": "Oriental Insurance",
+                "subtitle": "Fidelity Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.1–0.5% of sum insured",
+                "coverage": "₹1 L to ₹10 Cr+",
+                "details": [
+                    "Covers direct loss due to employee larceny, embezzlement, or fraud",
+                    "Named or position-based coverage",
+                    "Ideal for cash-handling roles",
+                    "Loss covered only during service period",
+                    "Nationwide PSU support"
+                ]
+            }
+        ],
 
-    content: "Plant Glass Insurance Policy ensures your fixed glass installations remain protected against breakage, vandalism, and natural calamities, reducing downtime and unexpected expenses.",
+        "faq": [
+            { "question": "What is Fidelity Insurance?", "answer": "Fidelity Insurance protects businesses from financial losses caused by employee dishonesty, including theft, fraud, or embezzlement." },
+            { "question": "Who should buy Fidelity Insurance?", "answer": "Any business with employees handling cash, assets, or sensitive data should consider Fidelity Insurance." },
+            { "question": "What does it typically cover?", "answer": "Covers theft of cash/goods, embezzlement, forgery, and fraudulent accounting." },
+            { "question": "Can all employees be covered under one policy?", "answer": "Yes. You can choose named, position, or floater basis." },
+            { "question": "How is the premium calculated?", "answer": "Based on number of employees, type of roles, internal controls, and sum insured (generally 0.1–0.5%)." },
+            { "question": "Does it cover fraud discovered after the employee leaves?", "answer": "Yes, within 12 months post-termination if loss occurred during employment." }
+        ],
 
-    resources: [
-        {
-            image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop",
-            title: "Glass Safety in Commercial Spaces",
-            description: "Best practices for protecting glass installations in public buildings.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1520880867055-1e30d1cb001c?q=80&w=800&auto=format&fit=crop",
-            title: "Preventing Accidental Glass Damage",
-            description: "Tips to safeguard your glass installations from everyday hazards.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1595258980876-d3b96b0a019c?q=80&w=800&auto=format&fit=crop",
-            title: "Understanding Glass Insurance",
-            description: "An overview of how glass insurance works for businesses.",
-            link: "#"
-        }
-    ]
-},
-"fidelity-insurance": {
-    "title": "Fidelity Insurance",
-    "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud, and embezzlement.",
+        "content": "Fidelity Insurance offers peace of mind by safeguarding your business from losses caused by employee dishonesty, whether intentional or accidental. With flexible coverage formats and customizable limits, it is a crucial tool for protecting assets and maintaining trust in your workforce.",
 
-    "hero": {
-        "title": "Safeguard Your Business from Employee Dishonesty",
-        "subtitle": "Shield your business against employee theft, fraud, and embezzlement with comprehensive fidelity coverage.",
-        "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        "resources": [
+            {
+                "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
+                "title": "Understanding Fidelity Insurance",
+                "description": "Learn the essentials of protecting your business from employee fraud.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
+                "title": "Managing Workplace Risk",
+                "description": "How to implement controls to prevent employee dishonesty.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?q=80&w=800&auto=format&fit=crop",
+                "title": "Choosing the Right Fidelity Policy",
+                "description": "A guide to selecting coverage that fits your business needs.",
+                "link": "#"
+            }
+        ]
     },
+    "multimedia-liability-insurance": {
+        "title": "Multimedia Liability Insurance",
+        icon: MultimediaLiability,
+        "description": "Coverage for defamation, copyright infringement, and other media-related liabilities.",
 
-    "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust, and safeguard your reputation.",
+        "hero": {
+            "title": "Protect Your Business from Multimedia Risks",
+            "subtitle": "Comprehensive coverage for defamation, intellectual property infringement, and other media-related liabilities.",
+            "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        },
 
-    "keyBenefits": [
-        { "icon": "fas fa-shield-alt", "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud, or embezzlement." },
-        { "icon": "fas fa-handshake", "title": "Peace of Mind", "desc": "Safeguards your business assets and reputation." },
-        { "icon": "fas fa-briefcase", "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
-    ],
+        "subheading": "Specialized protection for businesses, agencies, and content creators against legal liabilities from print, digital, and broadcast media operations.",
 
-    "plans": [
-        {
-            "title": "Iffco Tokio",
-            "subtitle": "Employee Dishonesty Cover",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: Custom per employee/position", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.1–0.5% of sum insured annually",
-            "coverage": "Up to the specified limit per employee or role",
-            "details": [
-                "Covers direct financial loss due to employee theft, fraud, or embezzlement",
-                "Flexible coverage: individual, position-based, or floater",
-                "Ideal for high-risk roles like cashiers, accountants, and storekeepers",
-                "Designed for businesses with weak internal controls",
-                "Quick claims processing to reduce financial impact"
-            ]
-        },
-        {
-            "title": "New India Assurance",
-            "subtitle": "Fidelity Guarantee Policy",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.1–0.5% of sum insured",
-            "coverage": "₹1 L to ₹10 Cr+",
-            "details": [
-                "Protects against pecuniary loss from employee dishonesty",
-                "Covers both office-based and transit-related losses",
-                "Can insure individual employees or groups",
-                "Add-ons for transit or off-premises work",
-                "PSU-backed reliability with wide branch network"
-            ]
-        },
-        {
-            "title": "United India Insurance",
-            "subtitle": "Fidelity Guarantee Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "Approx 0.1–0.5% annually",
-            "coverage": "₹1 L to ₹10 Cr+",
-            "details": [
-                "Covers financial loss from employee fraud or misappropriation",
-                "Position-wise and floater basis supported",
-                "Covers loss during employment until policy expiry",
-                "Ideal for roles like cashiers, storekeepers, accountants",
-                "Timely PSU-grade claim settlements"
-            ]
-        },
-        {
-            "title": "ICICI Lombard",
-            "subtitle": "Fidelity Guarantee Insurance Policy",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: Up to ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.1–0.5% of sum insured",
-            "coverage": "Individual or position-based limits up to ₹10 Cr",
-            "details": [
-                "Covers monetary loss due to employee dishonesty or fraud",
-                "Named or floater basis coverage",
-                "Premium depends on internal controls and audits",
-                "Best for businesses seeking risk mitigation in key roles"
-            ]
-        },
-        {
-            "title": "HDFC Ergo",
-            "subtitle": "Fidelity Guarantee Insurance Policy",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: Custom", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.1–0.5% annually",
-            "coverage": "Custom per employee or position",
-            "details": [
-                "Covers financial loss from employee theft, fraud, or dishonesty",
-                "Includes collateral, money, and assets mishandled by staff",
-                "Optional terrorism-related dishonesty coverage",
-                "Covers acts during tenure and up to 12 months post-termination",
-                "24/7 claims support"
-            ]
-        },
-        {
-            "title": "Oriental Insurance",
-            "subtitle": "Fidelity Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.1–0.5% of sum insured",
-            "coverage": "₹1 L to ₹10 Cr+",
-            "details": [
-                "Covers direct loss due to employee larceny, embezzlement, or fraud",
-                "Named or position-based coverage",
-                "Ideal for cash-handling roles",
-                "Loss covered only during service period",
-                "Nationwide PSU support"
-            ]
-        }
-    ],
+        "keyBenefits": [
+            { "icon": "fas fa-gavel", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel, and slander claims." },
+            { "icon": "fas fa-copyright", "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
+            { "icon": "fas fa-broadcast-tower", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast, and social media." }
+        ],
 
-    "faq": [
-        { "question": "What is Fidelity Insurance?", "answer": "Fidelity Insurance protects businesses from financial losses caused by employee dishonesty, including theft, fraud, or embezzlement." },
-        { "question": "Who should buy Fidelity Insurance?", "answer": "Any business with employees handling cash, assets, or sensitive data should consider Fidelity Insurance." },
-        { "question": "What does it typically cover?", "answer": "Covers theft of cash/goods, embezzlement, forgery, and fraudulent accounting." },
-        { "question": "Can all employees be covered under one policy?", "answer": "Yes. You can choose named, position, or floater basis." },
-        { "question": "How is the premium calculated?", "answer": "Based on number of employees, type of roles, internal controls, and sum insured (generally 0.1–0.5%)." },
-        { "question": "Does it cover fraud discovered after the employee leaves?", "answer": "Yes, within 12 months post-termination if loss occurred during employment." }
-    ],
+        "plans": [
+            {
+                "title": "Iffco Tokio",
+                "subtitle": "Creative Media Liability Cover",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: From ₹15,000/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "From ₹15,000/year*",
+                "coverage": "₹10 L – ₹5 Cr",
+                "details": [
+                    "Covers copyright infringement, defamation, and privacy violations",
+                    "Includes legal defense costs, settlements, and court awards",
+                    "Ideal for agencies, content creators, and digital marketers",
+                    "Optional add-ons for advertising injury and content claims"
+                ]
+            },
+            {
+                "title": "New India Assurance",
+                "subtitle": "Multimedia Liability Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "Approx. ₹12,000 – ₹50,000/year*",
+                "coverage": "₹10 L – ₹5 Cr",
+                "details": [
+                    "Covers libel, slander, defamation, and image rights",
+                    "Protection for print, digital, broadcast, and social media projects",
+                    "Optional extension for data privacy and cyber liabilities",
+                    "Includes legal defense and claim settlement costs"
+                ]
+            },
+            {
+                "title": "United India Insurance",
+                "subtitle": "Media & Content Liability Plan",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹12k – ₹45k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹12,000 – ₹45,000/year*",
+                "coverage": "₹10 L – ₹5 Cr",
+                "details": [
+                    "Protects against intellectual property infringement and reputational risks",
+                    "Includes legal expenses, settlements, and third-party claims",
+                    "Add-ons for privacy breaches and product disparagement",
+                    "Suitable for agencies, influencers, and publishers"
+                ]
+            },
+            {
+                "title": "ICICI Lombard",
+                "subtitle": "Media Liability Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹20k – ₹60k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹20,000 – ₹60,000/year*",
+                "coverage": "₹10 L – ₹10 Cr",
+                "details": [
+                    "Covers copyright, trademark, defamation, and privacy breaches",
+                    "Part of ICICI's cyber liability suite",
+                    "Tailored for agencies, app developers, and publishers",
+                    "Optional extensions for advertising and social media campaigns"
+                ]
+            },
+            {
+                "title": "HDFC Ergo",
+                "subtitle": "Media & Privacy Liability Cover",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹18k – ₹55k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹18,000 – ₹55,000/year*",
+                "coverage": "₹10 L – ₹10 Cr",
+                "details": [
+                    "Covers defamation, privacy invasion, copyright/trademark infringement",
+                    "Includes legal defense and claim payment",
+                    "Optional add-ons for advertising injury and data breaches",
+                    "Ideal for production houses, PR agencies, and digital media"
+                ]
+            },
+            {
+                "title": "Oriental Insurance",
+                "subtitle": "Multimedia Liability Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹12,000 – ₹50,000/year*",
+                "coverage": "₹10 L – ₹5 Cr",
+                "details": [
+                    "Covers defamation, IP violations, and media negligence",
+                    "Suitable for print, digital, broadcast, and event media",
+                    "Extensions for privacy breaches and advertising content",
+                    "Includes defense costs and third-party claims"
+                ]
+            }
+        ],
 
-    "content": "Fidelity Insurance offers peace of mind by safeguarding your business from losses caused by employee dishonesty, whether intentional or accidental. With flexible coverage formats and customizable limits, it is a crucial tool for protecting assets and maintaining trust in your workforce.",
+        "faq": [
+            { "question": "What is Multimedia Liability Insurance?", "answer": "It covers businesses against defamation, copyright infringement, and other media-related legal liabilities." },
+            { "question": "Who needs this insurance?", "answer": "Businesses, content creators, agencies, and media professionals in print, digital, or broadcast sectors." },
+            { "question": "What does it cover?", "answer": "Defamation, intellectual property infringement, advertising errors, and other legal claims." },
+            { "question": "Why is it important?", "answer": "It protects against expensive lawsuits and legal costs from media-related issues." },
+            { "question": "Does it cover social media risks?", "answer": "Yes, it can include coverage for social media content risks like defamation and IP infringement." },
+            { "question": "Is legal defense included?", "answer": "Yes, policies typically cover legal defense costs for covered claims." }
+        ],
 
-    "resources": [
-        {
-            "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
-            "title": "Understanding Fidelity Insurance",
-            "description": "Learn the essentials of protecting your business from employee fraud.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
-            "title": "Managing Workplace Risk",
-            "description": "How to implement controls to prevent employee dishonesty.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?q=80&w=800&auto=format&fit=crop",
-            "title": "Choosing the Right Fidelity Policy",
-            "description": "A guide to selecting coverage that fits your business needs.",
-            "link": "#"
-        }
-    ]
-},
-"multimedia-liability-insurance": {
-    "title": "Multimedia Liability Insurance",
-    "description": "Coverage for defamation, copyright infringement, and other media-related liabilities.",
-    
-    "hero": {
-        "title": "Protect Your Business from Multimedia Risks",
-        "subtitle": "Comprehensive coverage for defamation, intellectual property infringement, and other media-related liabilities.",
-        "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        "content": "Multimedia Liability Insurance offers comprehensive protection against legal liabilities in the creation and distribution of media content—covering print, digital, broadcast, and social channels.",
+
+        "resources": [
+            {
+                "image": "https://images.unsplash.com/photo-1557825835-90a0e666d57d?q=80&w=800&auto=format&fit=crop",
+                "title": "Managing Media Risks",
+                "description": "Best practices to reduce exposure to multimedia legal claims.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1551033406-611cf9a28f67?q=80&w=800&auto=format&fit=crop",
+                "title": "Copyright Law Basics for Creators",
+                "description": "Understanding intellectual property rights in media production.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1603968450915-429f9b0b9b35?q=80&w=800&auto=format&fit=crop",
+                "title": "Social Media Compliance",
+                "description": "How to stay compliant and avoid liability on social platforms.",
+                "link": "#"
+            }
+        ]
     },
+    "kidnap-ransom-extortion-policy": {
+        "title": "Kidnap, Ransom & Extortion Policy",
+        icon: Kidnapransom,
+        "description": "Coverage for detention, ransom demands, and extortion events with expert crisis response support.",
 
-    "subheading": "Specialized protection for businesses, agencies, and content creators against legal liabilities from print, digital, and broadcast media operations.",
+        "hero": {
+            "title": "Protect Against Kidnap, Ransom & Extortion Threats",
+            "subtitle": "Comprehensive financial protection, crisis management, and global coverage for individuals and businesses.",
+            "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        },
 
-    "keyBenefits": [
-        { "icon": "fas fa-gavel", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel, and slander claims." },
-        { "icon": "fas fa-copyright", "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
-        { "icon": "fas fa-broadcast-tower", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast, and social media." }
-    ],
+        "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats, and wrongful detention, with 24/7 crisis response and worldwide protection.",
 
-    "plans": [
-        {
-            "title": "Iffco Tokio",
-            "subtitle": "Creative Media Liability Cover",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: From ₹15,000/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "From ₹15,000/year*",
-            "coverage": "₹10 L – ₹5 Cr",
-            "details": [
-                "Covers copyright infringement, defamation, and privacy violations",
-                "Includes legal defense costs, settlements, and court awards",
-                "Ideal for agencies, content creators, and digital marketers",
-                "Optional add-ons for advertising injury and content claims"
-            ]
-        },
-        {
-            "title": "New India Assurance",
-            "subtitle": "Multimedia Liability Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "Approx. ₹12,000 – ₹50,000/year*",
-            "coverage": "₹10 L – ₹5 Cr",
-            "details": [
-                "Covers libel, slander, defamation, and image rights",
-                "Protection for print, digital, broadcast, and social media projects",
-                "Optional extension for data privacy and cyber liabilities",
-                "Includes legal defense and claim settlement costs"
-            ]
-        },
-        {
-            "title": "United India Insurance",
-            "subtitle": "Media & Content Liability Plan",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹12k – ₹45k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹12,000 – ₹45,000/year*",
-            "coverage": "₹10 L – ₹5 Cr",
-            "details": [
-                "Protects against intellectual property infringement and reputational risks",
-                "Includes legal expenses, settlements, and third-party claims",
-                "Add-ons for privacy breaches and product disparagement",
-                "Suitable for agencies, influencers, and publishers"
-            ]
-        },
-        {
-            "title": "ICICI Lombard",
-            "subtitle": "Media Liability Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹20k – ₹60k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹20,000 – ₹60,000/year*",
-            "coverage": "₹10 L – ₹10 Cr",
-            "details": [
-                "Covers copyright, trademark, defamation, and privacy breaches",
-                "Part of ICICI's cyber liability suite",
-                "Tailored for agencies, app developers, and publishers",
-                "Optional extensions for advertising and social media campaigns"
-            ]
-        },
-        {
-            "title": "HDFC Ergo",
-            "subtitle": "Media & Privacy Liability Cover",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹18k – ₹55k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹18,000 – ₹55,000/year*",
-            "coverage": "₹10 L – ₹10 Cr",
-            "details": [
-                "Covers defamation, privacy invasion, copyright/trademark infringement",
-                "Includes legal defense and claim payment",
-                "Optional add-ons for advertising injury and data breaches",
-                "Ideal for production houses, PR agencies, and digital media"
-            ]
-        },
-        {
-            "title": "Oriental Insurance",
-            "subtitle": "Multimedia Liability Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹12,000 – ₹50,000/year*",
-            "coverage": "₹10 L – ₹5 Cr",
-            "details": [
-                "Covers defamation, IP violations, and media negligence",
-                "Suitable for print, digital, broadcast, and event media",
-                "Extensions for privacy breaches and advertising content",
-                "Includes defense costs and third-party claims"
-            ]
-        }
-    ],
+        "keyBenefits": [
+            { "icon": "fas fa-hand-holding-usd", "title": "Financial Protection", "desc": "Covers ransom payments, loss of income, and related expenses." },
+            { "icon": "fas fa-user-shield", "title": "Crisis Response Support", "desc": "Access to expert negotiators, consultants, and legal advisors." },
+            { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protection for individuals and employees anywhere in the world." }
+        ],
 
-    "faq": [
-        { "question": "What is Multimedia Liability Insurance?", "answer": "It covers businesses against defamation, copyright infringement, and other media-related legal liabilities." },
-        { "question": "Who needs this insurance?", "answer": "Businesses, content creators, agencies, and media professionals in print, digital, or broadcast sectors." },
-        { "question": "What does it cover?", "answer": "Defamation, intellectual property infringement, advertising errors, and other legal claims." },
-        { "question": "Why is it important?", "answer": "It protects against expensive lawsuits and legal costs from media-related issues." },
-        { "question": "Does it cover social media risks?", "answer": "Yes, it can include coverage for social media content risks like defamation and IP infringement." },
-        { "question": "Is legal defense included?", "answer": "Yes, policies typically cover legal defense costs for covered claims." }
-    ],
+        "plans": [
+            {
+                "title": "Iffco Tokio",
+                "subtitle": "Kidnap, Ransom & Extortion Cover",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹4–12 Lakh*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹4–12 Lakh*",
+                "coverage": "Up to ₹40 Cr*",
+                "details": [
+                    "Covers ransom/extortion payments, medical & personal accident",
+                    "Loss of ransom in transit and wrongful detention",
+                    "Includes negotiator fees, legal expenses, and crisis consultants",
+                    "Covers product, cyber, and criminal extortion events",
+                    "24/7 emergency response and global support"
+                ]
+            },
+            {
+                "title": "New India Assurance",
+                "subtitle": "K&R All Risk Policy",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹8–40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: 3.3–10.5k/employee/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "3.3k–10.5k per employee/year*",
+                "coverage": "₹8–40 Cr*",
+                "details": [
+                    "Covers ransom/extortion, delivery loss, wrongful detention",
+                    "Includes political violence and threat-only events",
+                    "Crisis response consultancy and legal defense",
+                    "Options for trauma, PR expenses, and evacuation",
+                    "Customizable limits for employees, families, and assets"
+                ]
+            },
+            {
+                "title": "United India Insurance",
+                "subtitle": "Kidnap & Ransom Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹4.29–₹12.87 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹4.29–₹12.87 Lakh/year*",
+                "coverage": "₹40 Cr*",
+                "details": [
+                    "Comprehensive cover for ransom, extortion, detention, and hijack",
+                    "Covers ransom in transit and delivery failures",
+                    "Includes crisis management consulting and negotiation",
+                    "Legal liability and personal accident coverage",
+                    "Add-ons for business interruption and PR expenses"
+                ]
+            },
+            {
+                "title": "ICICI Lombard",
+                "subtitle": "Kidnap, Ransom & Extortion Cover",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹3–10 Lakh/year* per executive",
+                "coverage": "₹8–40 Cr",
+                "details": [
+                    "Covers ransom, extortion, and cyber extortion threats",
+                    "Includes negotiators, crisis consultants, and legal costs",
+                    "Wrongful detention and hostage crisis coverage",
+                    "Additional expenses for medical, travel, PR, and salary continuation",
+                    "Popular with contractors and executives in high-risk zones"
+                ]
+            },
+            {
+                "title": "HDFC Ergo",
+                "subtitle": "Kidnap, Ransom & Extortion Insurance",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹3–13 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹3–13 Lakh/year*",
+                "coverage": "₹8–40 Cr",
+                "details": [
+                    "Reimburses ransom/extortion payments and transit losses",
+                    "Provides negotiators and crisis consultants",
+                    "Covers wrongful detention and legal liabilities",
+                    "Medical, delivery, and personal accident expenses included",
+                    "Optional terrorism, evacuation, and reputational injury cover"
+                ]
+            },
+            {
+                "title": "Oriental Insurance",
+                "subtitle": "Kidnap & Ransom Cover",
+                "icon": "fas fa-shield-alt",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "₹3–10 Lakh/year* per person",
+                "coverage": "Up to ₹40 Cr*",
+                "details": [
+                    "Covers ransom, extortion, and wrongful detention",
+                    "Includes ransom delivery/transit, personal accident, and legal fees",
+                    "Crisis management, medical, and evacuation costs covered",
+                    "Optional PR, business interruption, and political violence cover",
+                    "Confidential issuance with code names for insured individuals"
+                ]
+            }
+        ],
 
-    "content": "Multimedia Liability Insurance offers comprehensive protection against legal liabilities in the creation and distribution of media content—covering print, digital, broadcast, and social channels.",
+        "faq": [
+            { "question": "What is Kidnap, Ransom & Extortion (K&R) Insurance?", "answer": "Provides financial protection and expert support in cases of kidnapping, ransom demands, extortion, and unlawful detention." },
+            { "question": "Who should consider this policy?", "answer": "Corporate executives, high-net-worth individuals, journalists, NGO workers, diplomats, and companies with global or remote operations." },
+            { "question": "What does it typically cover?", "answer": "Ransom/extortion payments, ransom delivery loss, crisis consultants, legal expenses, personal accident, trauma counseling, and evacuation." },
+            { "question": "Is ransom reimbursed or paid directly?", "answer": "Insurers reimburse after the insured pays and submits a claim with verification—direct payment by insurers is rare." },
+            { "question": "Does it cover threats or attempted extortion?", "answer": "Yes, it covers credible threats and attempted extortion, including security and crisis management costs." },
+            { "question": "Is coverage worldwide?", "answer": "Yes, most policies offer global coverage, with some exclusions like active war zones." },
+            { "question": "Is identity kept confidential?", "answer": "Yes, with discreet handling of all claims and policy details to protect privacy and security." }
+        ],
 
-    "resources": [
-        {
-            "image": "https://images.unsplash.com/photo-1557825835-90a0e666d57d?q=80&w=800&auto=format&fit=crop",
-            "title": "Managing Media Risks",
-            "description": "Best practices to reduce exposure to multimedia legal claims.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1551033406-611cf9a28f67?q=80&w=800&auto=format&fit=crop",
-            "title": "Copyright Law Basics for Creators",
-            "description": "Understanding intellectual property rights in media production.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1603968450915-429f9b0b9b35?q=80&w=800&auto=format&fit=crop",
-            "title": "Social Media Compliance",
-            "description": "How to stay compliant and avoid liability on social platforms.",
-            "link": "#"
-        }
-    ]
-},
-"kidnap-ransom-extortion-policy": {
-    "title": "Kidnap, Ransom & Extortion Policy",
-    "description": "Coverage for detention, ransom demands, and extortion events with expert crisis response support.",
-    
-    "hero": {
-        "title": "Protect Against Kidnap, Ransom & Extortion Threats",
-        "subtitle": "Comprehensive financial protection, crisis management, and global coverage for individuals and businesses.",
-        "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        "content": "Kidnap, Ransom & Extortion (K&R) Insurance safeguards individuals and businesses from the severe financial and operational risks of kidnapping, ransom demands, and extortion events—backed by expert crisis management and global support.",
+
+        "resources": [
+            {
+                "image": "https://images.unsplash.com/photo-1556740772-1a741367b93e?q=80&w=800&auto=format&fit=crop",
+                "title": "Managing Kidnap & Extortion Risks",
+                "description": "Best practices for reducing exposure to kidnap and extortion threats.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1521790361650-1d6a6409f9db?q=80&w=800&auto=format&fit=crop",
+                "title": "Corporate Travel Security",
+                "description": "Essential safety measures for executives and employees in high-risk zones.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1589820296156-2454bb8a6c55?q=80&w=800&auto=format&fit=crop",
+                "title": "Crisis Response Planning",
+                "description": "How to prepare your organization for potential ransom or extortion events.",
+                "link": "#"
+            }
+        ]
     },
+    "crop-insurance": {
+        "title": "Crop Insurance Policy",
+        "icon": CropInsurancePolicy,
+        "description": "Comprehensive coverage to protect farmers from financial losses caused by natural disasters, pests, and crop failure, ensuring income stability and food security.",
 
-    "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats, and wrongful detention, with 24/7 crisis response and worldwide protection.",
+        "hero": {
+            "title": "Protect Your Crop, Secure Your Future",
+            "subtitle": "Coverage against natural disasters, pests, and crop failure.",
+            "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        },
 
-    "keyBenefits": [
-        { "icon": "fas fa-hand-holding-usd", "title": "Financial Protection", "desc": "Covers ransom payments, loss of income, and related expenses." },
-        { "icon": "fas fa-user-shield", "title": "Crisis Response Support", "desc": "Access to expert negotiators, consultants, and legal advisors." },
-        { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protection for individuals and employees anywhere in the world." }
-    ],
+        "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks, and unpredictable weather conditions—tailored for farmers of all scales.",
 
-    "plans": [
-        {
-            "title": "Iffco Tokio",
-            "subtitle": "Kidnap, Ransom & Extortion Cover",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹4–12 Lakh*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹4–12 Lakh*",
-            "coverage": "Up to ₹40 Cr*",
-            "details": [
-                "Covers ransom/extortion payments, medical & personal accident",
-                "Loss of ransom in transit and wrongful detention",
-                "Includes negotiator fees, legal expenses, and crisis consultants",
-                "Covers product, cyber, and criminal extortion events",
-                "24/7 emergency response and global support"
-            ]
-        },
-        {
-            "title": "New India Assurance",
-            "subtitle": "K&R All Risk Policy",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹8–40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: 3.3–10.5k/employee/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "3.3k–10.5k per employee/year*",
-            "coverage": "₹8–40 Cr*",
-            "details": [
-                "Covers ransom/extortion, delivery loss, wrongful detention",
-                "Includes political violence and threat-only events",
-                "Crisis response consultancy and legal defense",
-                "Options for trauma, PR expenses, and evacuation",
-                "Customizable limits for employees, families, and assets"
-            ]
-        },
-        {
-            "title": "United India Insurance",
-            "subtitle": "Kidnap & Ransom Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹4.29–₹12.87 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹4.29–₹12.87 Lakh/year*",
-            "coverage": "₹40 Cr*",
-            "details": [
-                "Comprehensive cover for ransom, extortion, detention, and hijack",
-                "Covers ransom in transit and delivery failures",
-                "Includes crisis management consulting and negotiation",
-                "Legal liability and personal accident coverage",
-                "Add-ons for business interruption and PR expenses"
-            ]
-        },
-        {
-            "title": "ICICI Lombard",
-            "subtitle": "Kidnap, Ransom & Extortion Cover",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹3–10 Lakh/year* per executive",
-            "coverage": "₹8–40 Cr",
-            "details": [
-                "Covers ransom, extortion, and cyber extortion threats",
-                "Includes negotiators, crisis consultants, and legal costs",
-                "Wrongful detention and hostage crisis coverage",
-                "Additional expenses for medical, travel, PR, and salary continuation",
-                "Popular with contractors and executives in high-risk zones"
-            ]
-        },
-        {
-            "title": "HDFC Ergo",
-            "subtitle": "Kidnap, Ransom & Extortion Insurance",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹3–13 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹3–13 Lakh/year*",
-            "coverage": "₹8–40 Cr",
-            "details": [
-                "Reimburses ransom/extortion payments and transit losses",
-                "Provides negotiators and crisis consultants",
-                "Covers wrongful detention and legal liabilities",
-                "Medical, delivery, and personal accident expenses included",
-                "Optional terrorism, evacuation, and reputational injury cover"
-            ]
-        },
-        {
-            "title": "Oriental Insurance",
-            "subtitle": "Kidnap & Ransom Cover",
-            "icon": "fas fa-shield-alt",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "₹3–10 Lakh/year* per person",
-            "coverage": "Up to ₹40 Cr*",
-            "details": [
-                "Covers ransom, extortion, and wrongful detention",
-                "Includes ransom delivery/transit, personal accident, and legal fees",
-                "Crisis management, medical, and evacuation costs covered",
-                "Optional PR, business interruption, and political violence cover",
-                "Confidential issuance with code names for insured individuals"
-            ]
-        }
-    ],
+        "keyBenefits": [
+            { "icon": "fas fa-seedling", "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests, and crop failure." },
+            { "icon": "fas fa-hand-holding-usd", "title": "Risk Mitigation", "desc": "Helps stabilize income during unpredictable farming conditions." },
+            { "icon": "fas fa-smile", "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
+        ],
 
-    "faq": [
-        { "question": "What is Kidnap, Ransom & Extortion (K&R) Insurance?", "answer": "Provides financial protection and expert support in cases of kidnapping, ransom demands, extortion, and unlawful detention." },
-        { "question": "Who should consider this policy?", "answer": "Corporate executives, high-net-worth individuals, journalists, NGO workers, diplomats, and companies with global or remote operations." },
-        { "question": "What does it typically cover?", "answer": "Ransom/extortion payments, ransom delivery loss, crisis consultants, legal expenses, personal accident, trauma counseling, and evacuation." },
-        { "question": "Is ransom reimbursed or paid directly?", "answer": "Insurers reimburse after the insured pays and submits a claim with verification—direct payment by insurers is rare." },
-        { "question": "Does it cover threats or attempted extortion?", "answer": "Yes, it covers credible threats and attempted extortion, including security and crisis management costs." },
-        { "question": "Is coverage worldwide?", "answer": "Yes, most policies offer global coverage, with some exclusions like active war zones." },
-        { "question": "Is identity kept confidential?", "answer": "Yes, with discreet handling of all claims and policy details to protect privacy and security." }
-    ],
+        "plans": [
+            {
+                "title": "Iffco Tokio",
+                "subtitle": "PMFBY / Weather-Based Crop Insurance",
+                "icon": "fas fa-star",
+                "iconBg": "bg-green-100",
+                "iconColor": "text-green-700",
+                "tags": [
+                    { "text": "Area & individual assessment", "bg": "bg-green-100", "color": "text-green-700" },
+                    { "text": "Govt-supported claims", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "2% (Kharif), 1.5% (Rabi), 5% (Commercial/Horticulture)",
+                "coverage": "Sum insured based on full cost of cultivation",
+                "details": [
+                    "Protects against drought, floods, hailstorms, pests, diseases",
+                    "Supports area-based and individual loss models",
+                    "Covers post-harvest losses within two weeks of harvest",
+                    "Available for food grains, oilseeds, and horticultural crops",
+                    "Fast, government-supported claim process"
+                ]
+            },
+            {
+                "title": "New India Assurance",
+                "subtitle": "Horticulture & Field Crop Insurance",
+                "icon": "fas fa-star",
+                "iconBg": "bg-green-100",
+                "iconColor": "text-green-700",
+                "tags": [
+                    { "text": "Horticulture & plantation focus", "bg": "bg-green-100", "color": "text-green-700" },
+                    { "text": "Optional theft & pest cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "Actuarial (2%–5% of sum insured)",
+                "coverage": "Based on input cost (manure, labor, seedlings, etc.)",
+                "details": [
+                    "Covers plants, trees, fruits, and field crops from fire, flood, and riots",
+                    "Protection against natural disasters and standing crop losses",
+                    "Optional theft, pest damage, or irrigation mishap cover"
+                ]
+            },
+            {
+                "title": "United India",
+                "subtitle": "Field & Tree Crop Protection",
+                "icon": "fas fa-star",
+                "iconBg": "bg-green-100",
+                "iconColor": "text-green-700",
+                "tags": [
+                    { "text": "Post-harvest loss cover", "bg": "bg-green-100", "color": "text-green-700" },
+                    { "text": "Customizable risk cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "Actuarial (2%–5% of sum insured)",
+                "coverage": "Based on cost of cultivation & crop season",
+                "details": [
+                    "Shields field crops & plantations from natural perils",
+                    "Covers post-harvest losses due to weather",
+                    "Customizable for pests, diseases, flood, and storms"
+                ]
+            },
+            {
+                "title": "ICICI Lombard",
+                "subtitle": "Weather-Indexed Crop Insurance",
+                "icon": "fas fa-star",
+                "iconBg": "bg-green-100",
+                "iconColor": "text-green-700",
+                "tags": [
+                    { "text": "Weather index payouts", "bg": "bg-green-100", "color": "text-green-700" },
+                    { "text": "Quick claim settlement", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "Actuarial (crop & region-specific)",
+                "coverage": "Based on weather index representing crop value",
+                "details": [
+                    "Pays indemnity for adverse weather triggers",
+                    "Covers food grains, oilseeds, commercial crops",
+                    "Quick payouts using verified weather data",
+                    "Minimal documentation required"
+                ]
+            },
+            {
+                "title": "HDFC Ergo",
+                "subtitle": "Crop / Weather Insurance Cover",
+                "icon": "fas fa-star",
+                "iconBg": "bg-green-100",
+                "iconColor": "text-green-700",
+                "tags": [
+                    { "text": "Weather & pest cover", "bg": "bg-green-100", "color": "text-green-700" },
+                    { "text": "Area or farm level", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "Actuarial (based on crop & location)",
+                "coverage": "Based on crop input cost/value",
+                "details": [
+                    "Covers yield loss due to weather, pests, or diseases",
+                    "Payouts aligned with area or farm-level assessments",
+                    "Premiums based on historical weather data"
+                ]
+            },
+            {
+                "title": "Oriental Insurance",
+                "subtitle": "PMFBY Crop Insurance",
+                "icon": "fas fa-star",
+                "iconBg": "bg-green-100",
+                "iconColor": "text-green-700",
+                "tags": [
+                    { "text": "Govt PMFBY scheme", "bg": "bg-green-100", "color": "text-green-700" },
+                    { "text": "Full crop value cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "2% (Kharif), 1.5% (Rabi), 5% (Commercial/Horticulture)",
+                "coverage": "Full crop value as per PMFBY guidelines",
+                "details": [
+                    "Standard PMFBY coverage under govt mandate",
+                    "Covers yield loss and post-harvest damage",
+                    "Includes third-party crop losses"
+                ]
+            }
+        ],
 
-    "content": "Kidnap, Ransom & Extortion (K&R) Insurance safeguards individuals and businesses from the severe financial and operational risks of kidnapping, ransom demands, and extortion events—backed by expert crisis management and global support.",
+        "faq": [
+            { "question": "What is Crop Insurance?", "answer": "Crop insurance protects farmers from financial losses due to crop damage caused by natural disasters, pests, and diseases." },
+            { "question": "Which crops are covered?", "answer": "Food grains, oilseeds, commercial crops like cotton and sugarcane, and horticultural crops like fruits and vegetables." },
+            { "question": "What risks are covered?", "answer": "Drought, flood, hail, cyclone, unseasonal rain, pests, plant diseases, fire, and storm damage. Some plans also cover post-harvest losses." },
+            { "question": "Who can buy crop insurance?", "answer": "Farmers, cooperatives, agribusinesses, and agricultural producers of all scales." },
+            { "question": "How is the premium calculated?", "answer": "Based on crop type, risk level, coverage amount, and historical yield data." },
+            { "question": "What is the claim process?", "answer": "Claims are processed via weather data, crop-cutting experiments, or area-based assessments; some policies offer fast weather-index payouts." },
+            { "question": "Is there a deadline to apply?", "answer": "Yes, usually before the planting season or a cut-off date set by the insurer." }
+        ],
 
-    "resources": [
-        {
-            "image": "https://images.unsplash.com/photo-1556740772-1a741367b93e?q=80&w=800&auto=format&fit=crop",
-            "title": "Managing Kidnap & Extortion Risks",
-            "description": "Best practices for reducing exposure to kidnap and extortion threats.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1521790361650-1d6a6409f9db?q=80&w=800&auto=format&fit=crop",
-            "title": "Corporate Travel Security",
-            "description": "Essential safety measures for executives and employees in high-risk zones.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1589820296156-2454bb8a6c55?q=80&w=800&auto=format&fit=crop",
-            "title": "Crisis Response Planning",
-            "description": "How to prepare your organization for potential ransom or extortion events.",
-            "link": "#"
-        }
-    ]
-},
-"crop-insurance": {
-    "title": "Crop Insurance Policy",
-    "description": "Comprehensive coverage to protect farmers from financial losses caused by natural disasters, pests, and crop failure, ensuring income stability and food security.",
-    
-    "hero": {
-        "title": "Protect Your Crop, Secure Your Future",
-        "subtitle": "Coverage against natural disasters, pests, and crop failure.",
-        "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        "resources": [
+            {
+                "image": "https://images.unsplash.com/photo-1516685304081-de7947d419d1?q=80&w=800&auto=format&fit=crop",
+                "title": "Best Practices for Crop Protection",
+                "description": "Learn essential tips to safeguard your crops from weather and pests.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop",
+                "title": "Understanding PMFBY",
+                "description": "A complete guide to the Pradhan Mantri Fasal Bima Yojana scheme.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop",
+                "title": "Weather Risk & Farming",
+                "description": "How weather index-based insurance benefits farmers.",
+                "link": "#"
+            }
+        ],
+
+        "content": "Crop Insurance provides farmers with financial protection against losses from natural disasters, pests, and crop failure. It ensures income stability, supports post-harvest damage claims, and offers quick payouts under weather-indexed schemes. Suitable for all types of farmers, agribusinesses, and cooperatives, these policies reduce financial risks in agriculture."
     },
+    "art-insurance": {
+        "title": "Art Insurance Policy",
+        icon: WorkmanCompensation,
+        "description": "Comprehensive coverage for valuable artworks against loss, theft, damage, and restoration costs, with worldwide protection whether in storage, transit, or display.",
 
-    "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks, and unpredictable weather conditions—tailored for farmers of all scales.",
+        "hero": {
+            "title": "Protect Your Priceless Art Collection",
+            "subtitle": "Comprehensive coverage for loss, theft, damage, and restoration of artworks.",
+            "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        },
 
-    "keyBenefits": [
-        { "icon": "fas fa-seedling", "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests, and crop failure." },
-        { "icon": "fas fa-hand-holding-usd", "title": "Risk Mitigation", "desc": "Helps stabilize income during unpredictable farming conditions." },
-        { "icon": "fas fa-smile", "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
-    ],
+        "subheading": "Tailored insurance solutions for fine art collectors, galleries, and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",
 
-    "plans": [
-        {
-            "title": "Iffco Tokio",
-            "subtitle": "PMFBY / Weather-Based Crop Insurance",
-            "icon": "fas fa-star",
-            "iconBg": "bg-green-100",
-            "iconColor": "text-green-700",
-            "tags": [
-                { "text": "Area & individual assessment", "bg": "bg-green-100", "color": "text-green-700" },
-                { "text": "Govt-supported claims", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "2% (Kharif), 1.5% (Rabi), 5% (Commercial/Horticulture)",
-            "coverage": "Sum insured based on full cost of cultivation",
-            "details": [
-                "Protects against drought, floods, hailstorms, pests, diseases",
-                "Supports area-based and individual loss models",
-                "Covers post-harvest losses within two weeks of harvest",
-                "Available for food grains, oilseeds, and horticultural crops",
-                "Fast, government-supported claim process"
-            ]
-        },
-        {
-            "title": "New India Assurance",
-            "subtitle": "Horticulture & Field Crop Insurance",
-            "icon": "fas fa-star",
-            "iconBg": "bg-green-100",
-            "iconColor": "text-green-700",
-            "tags": [
-                { "text": "Horticulture & plantation focus", "bg": "bg-green-100", "color": "text-green-700" },
-                { "text": "Optional theft & pest cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "Actuarial (2%–5% of sum insured)",
-            "coverage": "Based on input cost (manure, labor, seedlings, etc.)",
-            "details": [
-                "Covers plants, trees, fruits, and field crops from fire, flood, and riots",
-                "Protection against natural disasters and standing crop losses",
-                "Optional theft, pest damage, or irrigation mishap cover"
-            ]
-        },
-        {
-            "title": "United India",
-            "subtitle": "Field & Tree Crop Protection",
-            "icon": "fas fa-star",
-            "iconBg": "bg-green-100",
-            "iconColor": "text-green-700",
-            "tags": [
-                { "text": "Post-harvest loss cover", "bg": "bg-green-100", "color": "text-green-700" },
-                { "text": "Customizable risk cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "Actuarial (2%–5% of sum insured)",
-            "coverage": "Based on cost of cultivation & crop season",
-            "details": [
-                "Shields field crops & plantations from natural perils",
-                "Covers post-harvest losses due to weather",
-                "Customizable for pests, diseases, flood, and storms"
-            ]
-        },
-        {
-            "title": "ICICI Lombard",
-            "subtitle": "Weather-Indexed Crop Insurance",
-            "icon": "fas fa-star",
-            "iconBg": "bg-green-100",
-            "iconColor": "text-green-700",
-            "tags": [
-                { "text": "Weather index payouts", "bg": "bg-green-100", "color": "text-green-700" },
-                { "text": "Quick claim settlement", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "Actuarial (crop & region-specific)",
-            "coverage": "Based on weather index representing crop value",
-            "details": [
-                "Pays indemnity for adverse weather triggers",
-                "Covers food grains, oilseeds, commercial crops",
-                "Quick payouts using verified weather data",
-                "Minimal documentation required"
-            ]
-        },
-        {
-            "title": "HDFC Ergo",
-            "subtitle": "Crop / Weather Insurance Cover",
-            "icon": "fas fa-star",
-            "iconBg": "bg-green-100",
-            "iconColor": "text-green-700",
-            "tags": [
-                { "text": "Weather & pest cover", "bg": "bg-green-100", "color": "text-green-700" },
-                { "text": "Area or farm level", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "Actuarial (based on crop & location)",
-            "coverage": "Based on crop input cost/value",
-            "details": [
-                "Covers yield loss due to weather, pests, or diseases",
-                "Payouts aligned with area or farm-level assessments",
-                "Premiums based on historical weather data"
-            ]
-        },
-        {
-            "title": "Oriental Insurance",
-            "subtitle": "PMFBY Crop Insurance",
-            "icon": "fas fa-star",
-            "iconBg": "bg-green-100",
-            "iconColor": "text-green-700",
-            "tags": [
-                { "text": "Govt PMFBY scheme", "bg": "bg-green-100", "color": "text-green-700" },
-                { "text": "Full crop value cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "2% (Kharif), 1.5% (Rabi), 5% (Commercial/Horticulture)",
-            "coverage": "Full crop value as per PMFBY guidelines",
-            "details": [
-                "Standard PMFBY coverage under govt mandate",
-                "Covers yield loss and post-harvest damage",
-                "Includes third-party crop losses"
-            ]
-        }
-    ],
+        "keyBenefits": [
+            { "icon": "fas fa-shield-alt", "title": "Loss & Theft Protection", "desc": "Covers theft, loss, or accidental damage to artworks." },
+            { "icon": "fas fa-tools", "title": "Restoration Coverage", "desc": "Includes costs for repair and restoration of damaged pieces." },
+            { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protects your art whether at home, in transit, or on display worldwide." }
+        ],
 
-    "faq": [
-        { "question": "What is Crop Insurance?", "answer": "Crop insurance protects farmers from financial losses due to crop damage caused by natural disasters, pests, and diseases." },
-        { "question": "Which crops are covered?", "answer": "Food grains, oilseeds, commercial crops like cotton and sugarcane, and horticultural crops like fruits and vegetables." },
-        { "question": "What risks are covered?", "answer": "Drought, flood, hail, cyclone, unseasonal rain, pests, plant diseases, fire, and storm damage. Some plans also cover post-harvest losses." },
-        { "question": "Who can buy crop insurance?", "answer": "Farmers, cooperatives, agribusinesses, and agricultural producers of all scales." },
-        { "question": "How is the premium calculated?", "answer": "Based on crop type, risk level, coverage amount, and historical yield data." },
-        { "question": "What is the claim process?", "answer": "Claims are processed via weather data, crop-cutting experiments, or area-based assessments; some policies offer fast weather-index payouts." },
-        { "question": "Is there a deadline to apply?", "answer": "Yes, usually before the planting season or a cut-off date set by the insurer." }
-    ],
+        "plans": [
+            {
+                "title": "Iffco Tokio",
+                "subtitle": "Fine Arts Insurance",
+                "icon": "fas fa-palette",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Worldwide coverage", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.2%–0.5% of insured value/year",
+                "coverage": "Customized; up to agreed market value",
+                "details": [
+                    "Covers accidental loss or damage to art, collectibles, and antiques",
+                    "Insures artworks in transit, display, or storage—including exhibitions",
+                    "Agreed-value basis ensures full payout without depreciation",
+                    "Worldwide territorial coverage (within policy schedule)",
+                    "Simple claims process tailored for high-value pieces"
+                ]
+            },
+            {
+                "title": "New India Assurance",
+                "subtitle": "Fine Art & Antique Cover",
+                "icon": "fas fa-palette",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Transit coverage included", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "0.2%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.2%–0.6% of sum insured/year",
+                "coverage": "Up to market value of the collection",
+                "details": [
+                    "Protects against fire, theft, accidental breakage, and natural disasters",
+                    "Covers artworks during movement—transit insurance included",
+                    "Agreed-value settlement ensures complete valuation support",
+                    "Extension options: display coverage, packing/unpacking"
+                ]
+            },
+            {
+                "title": "United India",
+                "subtitle": "Artwork and Antique Insurance",
+                "icon": "fas fa-palette",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "PSU-backed reliability", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.2%–0.5% of insured amount/year",
+                "coverage": "Up to full agreed market value",
+                "details": [
+                    "Insures fine art, antiques, and collectibles in homes, offices, or galleries",
+                    "Covers risks including burglary, fire, and vandalism",
+                    "Optional transit and exhibition extension",
+                    "PSU-backed reliability and claims processing"
+                ]
+            },
+            {
+                "title": "ICICI Lombard",
+                "subtitle": "Fine Arts & Collectibles Cover",
+                "icon": "fas fa-palette",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Agreed-value basis", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "₹20k–₹50k/year for ₹1 Cr value", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~₹20,000–₹50,000/year for ₹1 Cr value",
+                "coverage": "Up to ₹10 Cr+ depending on appraised value",
+                "details": [
+                    "Covers art pieces, antiques, and collectibles against accidental damage, theft, fire, and natural perils",
+                    "Includes transit to/from exhibitions",
+                    "Global coverage on agreed-value basis",
+                    "Easy claims handling with art-valuation expertise"
+                ]
+            },
+            {
+                "title": "HDFC Ergo",
+                "subtitle": "Fine Art Insurance Policy",
+                "icon": "fas fa-palette",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "Display & transit cover", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "0.25%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.25%–0.6% of insured value/year",
+                "coverage": "Up to market value as agreed",
+                "details": [
+                    "Protects against loss or damage at home, gallery, transit, or exhibition",
+                    "Covers fire, breakage, theft, storm, and water damage",
+                    "Offers agreed-value settlement—no depreciation involved",
+                    "Extensions available for packing and display setups"
+                ]
+            },
+            {
+                "title": "Oriental Insurance",
+                "subtitle": "Artwork & Antique Insurance",
+                "icon": "fas fa-palette",
+                "iconBg": "bg-blue-100",
+                "iconColor": "text-[#2D3691]",
+                "tags": [
+                    { "text": "PSU-backed claims", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                    { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
+                ],
+                "starting": "~0.2%–0.5% of insured value/year",
+                "coverage": "Custom up to market value",
+                "details": [
+                    "Covers accidental damage, theft, fire, and natural perils for artwork and antiques",
+                    "Transit/exhibition coverage available as add-on",
+                    "Agreed-value payouts—peace of mind for collectors",
+                    "PSU reliability with simplified claim procedure"
+                ]
+            }
+        ],
 
-    "resources": [
-        {
-            "image": "https://images.unsplash.com/photo-1516685304081-de7947d419d1?q=80&w=800&auto=format&fit=crop",
-            "title": "Best Practices for Crop Protection",
-            "description": "Learn essential tips to safeguard your crops from weather and pests.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop",
-            "title": "Understanding PMFBY",
-            "description": "A complete guide to the Pradhan Mantri Fasal Bima Yojana scheme.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop",
-            "title": "Weather Risk & Farming",
-            "description": "How weather index-based insurance benefits farmers.",
-            "link": "#"
-        }
-    ],
+        "faq": [
+            { "question": "What is Art Insurance?", "answer": "Art insurance provides coverage for valuable artworks against risks like theft, damage, loss, and accidental destruction, ensuring protection for collectors and galleries." },
+            { "question": "What types of art are covered under the policy?", "answer": "Paintings, sculptures, photographs, antiques, and other valuable artwork, including those on display, in storage or in transit." },
+            { "question": "Do I need an appraisal to get my artwork insured?", "answer": "Yes, an appraisal is usually required to determine the value of the artwork and set the appropriate coverage amount." },
+            { "question": "Does the policy cover art during transit or exhibition?", "answer": "Yes, most art insurance policies cover artworks during transit and while on display at exhibitions or galleries." },
+            { "question": "Is theft covered under art insurance?", "answer": "Yes, art insurance covers theft, including stolen artwork from galleries, private collections or while in transit." },
+            { "question": "How is the value of my art determined?", "answer": "The value is typically determined through an appraisal by a certified expert, considering factors like market value, provenance, condition, and rarity." },
+            { "question": "What is the claims process like for art insurance?", "answer": "To file a claim, report the loss or damage to the insurer, provide necessary documentation, and allow for an assessment. The insurer will review the claim and determine compensation based on the policy terms." }
+        ],
 
-    "content": "Crop Insurance provides farmers with financial protection against losses from natural disasters, pests, and crop failure. It ensures income stability, supports post-harvest damage claims, and offers quick payouts under weather-indexed schemes. Suitable for all types of farmers, agribusinesses, and cooperatives, these policies reduce financial risks in agriculture."
-},
-"art-insurance": {
-    "title": "Art Insurance Policy",
-    "description": "Comprehensive coverage for valuable artworks against loss, theft, damage, and restoration costs, with worldwide protection whether in storage, transit, or display.",
-    
-    "hero": {
-        "title": "Protect Your Priceless Art Collection",
-        "subtitle": "Comprehensive coverage for loss, theft, damage, and restoration of artworks.",
-        "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+        "resources": [
+            {
+                "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
+                "title": "Caring for Your Art Collection",
+                "description": "Best practices for protecting your art from environmental damage and theft.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
+                "title": "Understanding Art Valuation",
+                "description": "How professional appraisals determine the value of artworks.",
+                "link": "#"
+            },
+            {
+                "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
+                "title": "Art Insurance Explained",
+                "description": "A complete guide to insuring your art collection effectively.",
+                "link": "#"
+            }
+        ],
+
+        "content": "Art Insurance Policy offers financial protection for valuable artworks, antiques, and collectibles against loss, theft, accidental damage, and restoration expenses. It provides worldwide coverage, agreed-value settlements, and options for transit or exhibition protection, making it essential for collectors, galleries, and institutions."
     },
-
-    "subheading": "Tailored insurance solutions for fine art collectors, galleries, and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",
-
-    "keyBenefits": [
-        { "icon": "fas fa-shield-alt", "title": "Loss & Theft Protection", "desc": "Covers theft, loss, or accidental damage to artworks." },
-        { "icon": "fas fa-tools", "title": "Restoration Coverage", "desc": "Includes costs for repair and restoration of damaged pieces." },
-        { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protects your art whether at home, in transit, or on display worldwide." }
-    ],
-
-    "plans": [
-        {
-            "title": "Iffco Tokio",
-            "subtitle": "Fine Arts Insurance",
-            "icon": "fas fa-palette",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Worldwide coverage", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.2%–0.5% of insured value/year",
-            "coverage": "Customized; up to agreed market value",
-            "details": [
-                "Covers accidental loss or damage to art, collectibles, and antiques",
-                "Insures artworks in transit, display, or storage—including exhibitions",
-                "Agreed-value basis ensures full payout without depreciation",
-                "Worldwide territorial coverage (within policy schedule)",
-                "Simple claims process tailored for high-value pieces"
-            ]
+    "farmer-package-policy": {
+        title: "Farmer Package Policy",
+        icon: FarmerPackageInsurance,
+        description: "Comprehensive protection for farmers covering crops, livestock, equipment, property, and personal accidents under one convenient policy.",
+        hero: {
+            title: "Comprehensive Protection for Your Farming Business",
+            subtitle: "Coverage for crops, livestock, equipment, and more, all in one policy.",
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
         },
-        {
-            "title": "New India Assurance",
-            "subtitle": "Fine Art & Antique Cover",
-            "icon": "fas fa-palette",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Transit coverage included", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "0.2%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.2%–0.6% of sum insured/year",
-            "coverage": "Up to market value of the collection",
-            "details": [
-                "Protects against fire, theft, accidental breakage, and natural disasters",
-                "Covers artworks during movement—transit insurance included",
-                "Agreed-value settlement ensures complete valuation support",
-                "Extension options: display coverage, packing/unpacking"
-            ]
-        },
-        {
-            "title": "United India",
-            "subtitle": "Artwork and Antique Insurance",
-            "icon": "fas fa-palette",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "PSU-backed reliability", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.2%–0.5% of insured amount/year",
-            "coverage": "Up to full agreed market value",
-            "details": [
-                "Insures fine art, antiques, and collectibles in homes, offices, or galleries",
-                "Covers risks including burglary, fire, and vandalism",
-                "Optional transit and exhibition extension",
-                "PSU-backed reliability and claims processing"
-            ]
-        },
-        {
-            "title": "ICICI Lombard",
-            "subtitle": "Fine Arts & Collectibles Cover",
-            "icon": "fas fa-palette",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Agreed-value basis", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "₹20k–₹50k/year for ₹1 Cr value", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~₹20,000–₹50,000/year for ₹1 Cr value",
-            "coverage": "Up to ₹10 Cr+ depending on appraised value",
-            "details": [
-                "Covers art pieces, antiques, and collectibles against accidental damage, theft, fire, and natural perils",
-                "Includes transit to/from exhibitions",
-                "Global coverage on agreed-value basis",
-                "Easy claims handling with art-valuation expertise"
-            ]
-        },
-        {
-            "title": "HDFC Ergo",
-            "subtitle": "Fine Art Insurance Policy",
-            "icon": "fas fa-palette",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "Display & transit cover", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "0.25%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.25%–0.6% of insured value/year",
-            "coverage": "Up to market value as agreed",
-            "details": [
-                "Protects against loss or damage at home, gallery, transit, or exhibition",
-                "Covers fire, breakage, theft, storm, and water damage",
-                "Offers agreed-value settlement—no depreciation involved",
-                "Extensions available for packing and display setups"
-            ]
-        },
-        {
-            "title": "Oriental Insurance",
-            "subtitle": "Artwork & Antique Insurance",
-            "icon": "fas fa-palette",
-            "iconBg": "bg-blue-100",
-            "iconColor": "text-[#2D3691]",
-            "tags": [
-                { "text": "PSU-backed claims", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
-                { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
-            ],
-            "starting": "~0.2%–0.5% of insured value/year",
-            "coverage": "Custom up to market value",
-            "details": [
-                "Covers accidental damage, theft, fire, and natural perils for artwork and antiques",
-                "Transit/exhibition coverage available as add-on",
-                "Agreed-value payouts—peace of mind for collectors",
-                "PSU reliability with simplified claim procedure"
-            ]
-        }
-    ],
-
-    "faq": [
-        { "question": "What is Art Insurance?", "answer": "Art insurance provides coverage for valuable artworks against risks like theft, damage, loss, and accidental destruction, ensuring protection for collectors and galleries." },
-        { "question": "What types of art are covered under the policy?", "answer": "Paintings, sculptures, photographs, antiques, and other valuable artwork, including those on display, in storage or in transit." },
-        { "question": "Do I need an appraisal to get my artwork insured?", "answer": "Yes, an appraisal is usually required to determine the value of the artwork and set the appropriate coverage amount." },
-        { "question": "Does the policy cover art during transit or exhibition?", "answer": "Yes, most art insurance policies cover artworks during transit and while on display at exhibitions or galleries." },
-        { "question": "Is theft covered under art insurance?", "answer": "Yes, art insurance covers theft, including stolen artwork from galleries, private collections or while in transit." },
-        { "question": "How is the value of my art determined?", "answer": "The value is typically determined through an appraisal by a certified expert, considering factors like market value, provenance, condition, and rarity." },
-        { "question": "What is the claims process like for art insurance?", "answer": "To file a claim, report the loss or damage to the insurer, provide necessary documentation, and allow for an assessment. The insurer will review the claim and determine compensation based on the policy terms." }
-    ],
-
-    "resources": [
-        {
-            "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
-            "title": "Caring for Your Art Collection",
-            "description": "Best practices for protecting your art from environmental damage and theft.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
-            "title": "Understanding Art Valuation",
-            "description": "How professional appraisals determine the value of artworks.",
-            "link": "#"
-        },
-        {
-            "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
-            "title": "Art Insurance Explained",
-            "description": "A complete guide to insuring your art collection effectively.",
-            "link": "#"
-        }
-    ],
-
-    "content": "Art Insurance Policy offers financial protection for valuable artworks, antiques, and collectibles against loss, theft, accidental damage, and restoration expenses. It provides worldwide coverage, agreed-value settlements, and options for transit or exhibition protection, making it essential for collectors, galleries, and institutions."
-},
-"farmer-package-policy": {
-    title: "Farmer Package Policy",
-    description: "Comprehensive protection for farmers covering crops, livestock, equipment, property, and personal accidents under one convenient policy.",
-    hero: {
-        title: "Comprehensive Protection for Your Farming Business",
-        subtitle: "Coverage for crops, livestock, equipment, and more, all in one policy.",
-        button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
+        subheading: "Safeguard your farming livelihood with all-in-one coverage tailored to your specific agricultural needs.",
+        plans: [
+            {
+                title: "HDFC ERGO",
+                subtitle: "Kisan Sarva Suraksha Kawach",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Covers Livestock & Equipment", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "Flexible Sum Insured", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Varies by selected sections and sum insured",
+                coverage: "Up to ₹50,000 for property damage in Plan I",
+                details: [
+                    "Covers farm assets, livestock, and personal accidents",
+                    "Insures pumpsets, animal-driven carts, and household contents",
+                    "Optional tractor and farm equipment coverage",
+                    "Personal accident cover for insured and family",
+                    "Flexible sum insured options for each section",
+                ],
+            },
+            {
+                title: "IFFCO Tokio",
+                subtitle: "Kisan Suvidha Bima",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Household & Produce Cover", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "Includes Tractor Insurance", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Varies by section and sum insured",
+                coverage: "₹50,000 for household contents",
+                details: [
+                    "Covers household contents against fire, burglary, and perils",
+                    "Farm produce coverage against fire and burglary",
+                    "Includes tractor insurance",
+                    "Personal accident & critical illness cover",
+                    "Tailored for rural households",
+                ],
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Farmers Package Policy",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Fire & Allied Perils", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "Optional Equipment Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Premium as per selected section rates",
+                coverage: "E.g., ₹100 for Class I construction; ₹5 per ₹100 sum insured for fire",
+                details: [
+                    "Fire and allied peril cover for buildings and contents",
+                    "Farm produce protection (excluding open storage)",
+                    "Covers burglary, livestock, and pumpsets",
+                    "Optional animal-driven cart and tractor coverage",
+                    "Extras like pedal cycles & TV/VCR coverage",
+                ],
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Farmer Package Policy",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Crops & Livestock", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "Household Protection", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Based on selected sections and sum insured",
+                coverage: "Flexible sum insured options",
+                details: [
+                    "Covers crops, livestock, and farm assets",
+                    "Personal accident cover for insured and family",
+                    "Optional tractor & farm equipment cover",
+                    "Residential structures & household contents protection",
+                    "Customisable coverage options",
+                ],
+            },
+            {
+                title: "HDFC ERGO",
+                subtitle: "Agriculture Crop Insurance Policy",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Yield-Based Protection", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "Weather Index Option", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Actuarial rates based on crop & location",
+                coverage: "Sum insured based on crop value and yield",
+                details: [
+                    "Protects against yield loss from calamities, pests & diseases",
+                    "Includes weather index-based insurance options",
+                    "Ideal for individual farmers & institutions",
+                    "Claims via crop-cutting experiments",
+                    "Coverage tailored to crop type and region",
+                ],
+            },
+        ],
+        keyBenefits: [
+            { icon: "fas fa-seedling", title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment, and property." },
+            { icon: "fas fa-shield-alt", title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft, and accidents." },
+            { icon: "fas fa-sliders-h", title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
+        ],
+        faq: [
+            { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery, and property under one policy." },
+            { question: "Who can buy this policy?", answer: "Farmers, farm owners, tenant farmers, and agricultural businesses." },
+            { question: "What does the policy typically cover?", answer: "Crops, livestock, equipment, residential & farm structures, personal accident, and liability risks." },
+            { question: "Is crop damage due to weather included?", answer: "Yes, damage from drought, floods, storms, and hail is typically covered." },
+            { question: "Can I customize my policy?", answer: "Yes, coverage can be tailored to your farm’s specific risks and needs." },
+            { question: "What is the policy duration?", answer: "Typically one year, renewable annually." },
+            { question: "How do I file a claim?", answer: "Notify the insurer, submit a claim form with documents, and allow inspection for assessment." },
+        ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1606761568499-6d2451b23c9b?q=80&w=1170&auto=format&fit=crop",
+                title: "Complete Guide to Farmer Package Insurance",
+                description: "Understand how to protect your entire farming business under one policy.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?q=80&w=1170&auto=format&fit=crop",
+                title: "Government Subsidies for Farmer Insurance",
+                description: "Find out how to reduce your premium costs with subsidy programs.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1170&auto=format&fit=crop",
+                title: "Best Practices for Farm Risk Management",
+                description: "Tips to minimise losses and make the most of your insurance coverage.",
+                link: "#",
+            },
+        ],
+        content: "The Farmer Package Policy is an all-in-one protection solution for farmers, covering everything from crops and livestock to farm equipment and residential property. With flexible options and tailored coverage, it offers peace of mind and financial security against a wide range of risks."
     },
-    subheading: "Safeguard your farming livelihood with all-in-one coverage tailored to your specific agricultural needs.",
-    plans: [
-        {
-            title: "HDFC ERGO",
-            subtitle: "Kisan Sarva Suraksha Kawach",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Covers Livestock & Equipment", bg: "bg-green-100", color: "text-green-800" },
-                { text: "Flexible Sum Insured", bg: "bg-yellow-100", color: "text-yellow-800" },
-            ],
-            starting: "Varies by selected sections and sum insured",
-            coverage: "Up to ₹50,000 for property damage in Plan I",
-            details: [
-                "Covers farm assets, livestock, and personal accidents",
-                "Insures pumpsets, animal-driven carts, and household contents",
-                "Optional tractor and farm equipment coverage",
-                "Personal accident cover for insured and family",
-                "Flexible sum insured options for each section",
-            ],
-        },
-        {
-            title: "IFFCO Tokio",
-            subtitle: "Kisan Suvidha Bima",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Household & Produce Cover", bg: "bg-green-100", color: "text-green-800" },
-                { text: "Includes Tractor Insurance", bg: "bg-yellow-100", color: "text-yellow-800" },
-            ],
-            starting: "Varies by section and sum insured",
-            coverage: "₹50,000 for household contents",
-            details: [
-                "Covers household contents against fire, burglary, and perils",
-                "Farm produce coverage against fire and burglary",
-                "Includes tractor insurance",
-                "Personal accident & critical illness cover",
-                "Tailored for rural households",
-            ],
-        },
-        {
-            title: "United India Insurance",
-            subtitle: "Farmers Package Policy",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Fire & Allied Perils", bg: "bg-green-100", color: "text-green-800" },
-                { text: "Optional Equipment Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
-            ],
-            starting: "Premium as per selected section rates",
-            coverage: "E.g., ₹100 for Class I construction; ₹5 per ₹100 sum insured for fire",
-            details: [
-                "Fire and allied peril cover for buildings and contents",
-                "Farm produce protection (excluding open storage)",
-                "Covers burglary, livestock, and pumpsets",
-                "Optional animal-driven cart and tractor coverage",
-                "Extras like pedal cycles & TV/VCR coverage",
-            ],
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "Farmer Package Policy",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Crops & Livestock", bg: "bg-green-100", color: "text-green-800" },
-                { text: "Household Protection", bg: "bg-yellow-100", color: "text-yellow-800" },
-            ],
-            starting: "Based on selected sections and sum insured",
-            coverage: "Flexible sum insured options",
-            details: [
-                "Covers crops, livestock, and farm assets",
-                "Personal accident cover for insured and family",
-                "Optional tractor & farm equipment cover",
-                "Residential structures & household contents protection",
-                "Customisable coverage options",
-            ],
-        },
-        {
-            title: "HDFC ERGO",
-            subtitle: "Agriculture Crop Insurance Policy",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Yield-Based Protection", bg: "bg-green-100", color: "text-green-800" },
-                { text: "Weather Index Option", bg: "bg-yellow-100", color: "text-yellow-800" },
-            ],
-            starting: "Actuarial rates based on crop & location",
-            coverage: "Sum insured based on crop value and yield",
-            details: [
-                "Protects against yield loss from calamities, pests & diseases",
-                "Includes weather index-based insurance options",
-                "Ideal for individual farmers & institutions",
-                "Claims via crop-cutting experiments",
-                "Coverage tailored to crop type and region",
-            ],
-        },
-    ],
-    keyBenefits: [
-        { icon: "fas fa-seedling", title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment, and property." },
-        { icon: "fas fa-shield-alt", title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft, and accidents." },
-        { icon: "fas fa-sliders-h", title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
-    ],
-    faq: [
-        { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery, and property under one policy." },
-        { question: "Who can buy this policy?", answer: "Farmers, farm owners, tenant farmers, and agricultural businesses." },
-        { question: "What does the policy typically cover?", answer: "Crops, livestock, equipment, residential & farm structures, personal accident, and liability risks." },
-        { question: "Is crop damage due to weather included?", answer: "Yes, damage from drought, floods, storms, and hail is typically covered." },
-        { question: "Can I customize my policy?", answer: "Yes, coverage can be tailored to your farm’s specific risks and needs." },
-        { question: "What is the policy duration?", answer: "Typically one year, renewable annually." },
-        { question: "How do I file a claim?", answer: "Notify the insurer, submit a claim form with documents, and allow inspection for assessment." },
-    ],
-    resources: [
-        {
-            image: "https://images.unsplash.com/photo-1606761568499-6d2451b23c9b?q=80&w=1170&auto=format&fit=crop",
-            title: "Complete Guide to Farmer Package Insurance",
-            description: "Understand how to protect your entire farming business under one policy.",
-            link: "#",
-        },
-        {
-            image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?q=80&w=1170&auto=format&fit=crop",
-            title: "Government Subsidies for Farmer Insurance",
-            description: "Find out how to reduce your premium costs with subsidy programs.",
-            link: "#",
-        },
-        {
-            image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1170&auto=format&fit=crop",
-            title: "Best Practices for Farm Risk Management",
-            description: "Tips to minimise losses and make the most of your insurance coverage.",
-            link: "#",
-        },
-    ],
-    content: "The Farmer Package Policy is an all-in-one protection solution for farmers, covering everything from crops and livestock to farm equipment and residential property. With flexible options and tailored coverage, it offers peace of mind and financial security against a wide range of risks."
-},
-"business-suraksha-policy": {
-    title: "Business Suraksha Policy",
-    description: "Comprehensive insurance coverage for businesses against fire, theft, natural calamities, and liabilities—ideal for protecting premises, stock, equipment, and operations.",
+    "business-suraksha-policy": {
+        title: "Business Suraksha Policy",
+        icon: BusinessSurkshaPolicy,
+        description: "Comprehensive insurance coverage for businesses against fire, theft, natural calamities, and liabilities—ideal for protecting premises, stock, equipment, and operations.",
 
-    hero: {
-        title: "Protect Your Business, Secure Your Future",
-        subtitle: "Comprehensive Coverage for Fire, Theft, Liability and Natural Calamities",
-        button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        hero: {
+            title: "Protect Your Business, Secure Your Future",
+            subtitle: "Comprehensive Coverage for Fire, Theft, Liability and Natural Calamities",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
+
+        subheading: "Safeguard your physical assets, stock, machinery, and legal liabilities with customizable all-in-one protection plans tailored for small to medium enterprises.",
+
+        keyBenefits: [
+            { icon: "fas fa-fire-extinguisher", title: "Covers Fire, Theft & Natural Calamities", desc: "Safeguards physical assets from major risks" },
+            { icon: "fas fa-industry", title: "Protects Stock & Machinery", desc: "Ensures coverage for damage or loss to business assets" },
+            { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities to third parties" }
+        ],
+
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Trade Suvidha Policy",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Business asset-based coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Affordable premium", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Affordable; instant issuance",
+                coverage: "Based on value of business assets",
+                details: [
+                    "Covers fire, burglary, natural disasters & electronic equipment damage",
+                    "Includes personal accident, fidelity, burglary, and money-in-transit cover",
+                    "Optional add-ons: cash in safe, public liability, glass breakage"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Bharat Sookshma Udyam Suraksha Policy (≤ ₹5 Cr risk)",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "MSME Focused", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Quick claims", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.1%–0.3% of sum insured",
+                coverage: "Up to ₹5 Cr",
+                details: [
+                    "Protection for building, machinery, stock, and plant against fire and perils",
+                    "Includes additions, temporary removals, debris removal, and outside stocks",
+                    "24/7 support with claims processed within 10 days"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Bharat Laghu Udyam Suraksha Policy (₹5–50 Cr risk)",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Medium-scale businesses", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Custom cover", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.1%–0.3% of sum insured",
+                coverage: "₹5–50 Cr",
+                details: [
+                    "Covers large business assets—buildings, plant, machinery, stock up to ₹50 Cr",
+                    "Includes temporary stocks, start-up expenses, and debris removal",
+                    "Tailored for medium-scale enterprises"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Corporate–Office Package",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Custom coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Wide protection", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.1%–0.4% of sum insured",
+                coverage: "Custom by asset value",
+                details: [
+                    "Covers fire, burglary, all-risk, legal liability, data restoration, and in-transit cash",
+                    "Includes personal accident, fidelity, cheque forgery, glass damage",
+                    "Add-ons: earthquake, terrorism, loss of rent, tenant’s liability"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Corporate/Office Package Insurance",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Modular add-ons", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Comprehensive cover", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.1%–0.4% of sum insured",
+                coverage: "Based on insured assets",
+                details: [
+                    "Comprehensive protection: fire, theft, all-risk equipment cover, liability",
+                    "Covers money, fidelity, personal accident, and more",
+                    "Modular add-ons: terrorism, earthquake, loss of rent, transit"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Business Shield / Corporate Cover",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Flexible protection", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Fast claim", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "From ₹10,000+ for ₹1 Cr asset value",
+                coverage: "Customizable to suit MSMEs",
+                details: [
+                    "Covers fire, theft, natural perils, burglary, cash, debris removal",
+                    "Includes personal accident, fidelity, money in transit, data loss",
+                    "Add-ons: liability, glass breakage, tenant’s improvements"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Business Package Policy",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "All-in-one cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Tailored for SMEs", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.1%–0.4% of sum insured",
+                coverage: "Based on asset sum insured",
+                details: [
+                    "All-in-one cover: fire, burglary, machinery breakdown, money, fidelity",
+                    "Optional extensions: liability, earthquake, terrorism, rent loss",
+                    "Tailored for shops, offices, small industries"
+                ]
+            }
+        ],
+
+        faq: [
+            { question: "What is a Business Suraksha Policy?", answer: "It's a comprehensive insurance policy that protects your business premises, assets, and liabilities against risks like fire, theft, natural disasters and third-party claims. Ideal for small to medium enterprises." },
+            { question: "Who should buy a Business Suraksha Policy?", answer: "Business owners, shopkeepers, manufacturers, and service providers looking to protect their premises, stock, equipment and liabilities should consider this policy." },
+            { question: "What is typically covered under this policy?", answer: "The policy usually covers fire, burglary, natural calamities, machinery and stock damage, business interruption and third-party liability." },
+            { question: "Can I customize the coverage based on my business needs?", answer: "Yes, the policy offers flexible add-ons and optional covers to tailor protection as per your specific business requirements." },
+            { question: "Is stock-in-trade covered under the policy?", answer: "Yes, stock-in-trade is covered against risks like fire, theft and natural calamities, subject to policy terms." },
+            { question: "Does the policy cover natural calamities like floods or earthquakes?", answer: "Yes, the policy can cover natural calamities such as floods and earthquakes, depending on the selected coverage and add-ons." },
+            { question: "How is the premium calculated?", answer: "The premium is calculated based on factors like the value of assets, coverage limits, business type, location and the chosen add-ons." }
+        ],
+
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
+                title: "Protecting Legal Documents",
+                description: "Learn strategies to safeguard essential legal and financial papers.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
+                title: "Disaster Preparedness for Document Safety",
+                description: "How to keep critical records safe during natural disasters.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
+                title: "Understanding Insurance for Documents",
+                description: "A complete guide to valuable documents insurance coverage.",
+                link: "#"
+            }
+        ],
+
+        content: "Business Suraksha Policy provides complete protection for business premises, assets, and liabilities against fire, theft, natural calamities, and legal risks. Ideal for MSMEs, it offers modular coverage options, fast claims, and flexible add-ons tailored to your industry needs."
     },
+    "political-risk-policy": {
+        title: "Political Risk Policy",
+        icon: PoliticalInsurance,
+        description: "Insurance coverage that protects businesses from financial losses caused by political events such as war, terrorism, expropriation, civil unrest, or currency inconvertibility in foreign or unstable markets.",
 
-    subheading: "Safeguard your physical assets, stock, machinery, and legal liabilities with customizable all-in-one protection plans tailored for small to medium enterprises.",
+        hero: {
+            title: "Protect Your Business from Political Uncertainty",
+            subtitle: "Coverage for War, Terrorism, Expropriation and Civil Unrest",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
 
-    keyBenefits: [
-        { icon: "fas fa-fire-extinguisher", title: "Covers Fire, Theft & Natural Calamities", desc: "Safeguards physical assets from major risks" },
-        { icon: "fas fa-industry", title: "Protects Stock & Machinery", desc: "Ensures coverage for damage or loss to business assets" },
-        { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities to third parties" }
-    ],
+        subheading: "Safeguard your investments and overseas operations from losses caused by political instability, ensuring minimal disruption to your business.",
 
-    plans: [
-        {
-            title: "Iffco Tokio",
-            subtitle: "Trade Suvidha Policy",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Business asset-based coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Affordable premium", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "Affordable; instant issuance",
-            coverage: "Based on value of business assets",
-            details: [
-                "Covers fire, burglary, natural disasters & electronic equipment damage",
-                "Includes personal accident, fidelity, burglary, and money-in-transit cover",
-                "Optional add-ons: cash in safe, public liability, glass breakage"
-            ]
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "Bharat Sookshma Udyam Suraksha Policy (≤ ₹5 Cr risk)",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "MSME Focused", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Quick claims", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.1%–0.3% of sum insured",
-            coverage: "Up to ₹5 Cr",
-            details: [
-                "Protection for building, machinery, stock, and plant against fire and perils",
-                "Includes additions, temporary removals, debris removal, and outside stocks",
-                "24/7 support with claims processed within 10 days"
-            ]
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "Bharat Laghu Udyam Suraksha Policy (₹5–50 Cr risk)",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Medium-scale businesses", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Custom cover", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.1%–0.3% of sum insured",
-            coverage: "₹5–50 Cr",
-            details: [
-                "Covers large business assets—buildings, plant, machinery, stock up to ₹50 Cr",
-                "Includes temporary stocks, start-up expenses, and debris removal",
-                "Tailored for medium-scale enterprises"
-            ]
-        },
-        {
-            title: "New India Assurance",
-            subtitle: "Corporate–Office Package",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Custom coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Wide protection", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.1%–0.4% of sum insured",
-            coverage: "Custom by asset value",
-            details: [
-                "Covers fire, burglary, all-risk, legal liability, data restoration, and in-transit cash",
-                "Includes personal accident, fidelity, cheque forgery, glass damage",
-                "Add-ons: earthquake, terrorism, loss of rent, tenant’s liability"
-            ]
-        },
-        {
-            title: "United India Insurance",
-            subtitle: "Corporate/Office Package Insurance",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Modular add-ons", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Comprehensive cover", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.1%–0.4% of sum insured",
-            coverage: "Based on insured assets",
-            details: [
-                "Comprehensive protection: fire, theft, all-risk equipment cover, liability",
-                "Covers money, fidelity, personal accident, and more",
-                "Modular add-ons: terrorism, earthquake, loss of rent, transit"
-            ]
-        },
-        {
-            title: "HDFC Ergo",
-            subtitle: "Business Shield / Corporate Cover",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Flexible protection", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Fast claim", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "From ₹10,000+ for ₹1 Cr asset value",
-            coverage: "Customizable to suit MSMEs",
-            details: [
-                "Covers fire, theft, natural perils, burglary, cash, debris removal",
-                "Includes personal accident, fidelity, money in transit, data loss",
-                "Add-ons: liability, glass breakage, tenant’s improvements"
-            ]
-        },
-        {
-            title: "Oriental Insurance",
-            subtitle: "Business Package Policy",
-            icon: "fas fa-star",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "All-in-one cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Tailored for SMEs", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.1%–0.4% of sum insured",
-            coverage: "Based on asset sum insured",
-            details: [
-                "All-in-one cover: fire, burglary, machinery breakdown, money, fidelity",
-                "Optional extensions: liability, earthquake, terrorism, rent loss",
-                "Tailored for shops, offices, small industries"
-            ]
-        }
-    ],
+        keyBenefits: [
+            { icon: "fas fa-flag", title: "Protection Against Political Instability", desc: "Covers losses from events like war, terrorism, and civil unrest." },
+            { icon: "fas fa-hand-holding-usd", title: "Safeguards Investments", desc: "Provides coverage for expropriation or nationalization of assets." },
+            { icon: "fas fa-business-time", title: "Minimizes Business Interruptions", desc: "Protects against disruptions due to political events in foreign markets." }
+        ],
 
-    faq: [
-        { question: "What is a Business Suraksha Policy?", answer: "It's a comprehensive insurance policy that protects your business premises, assets, and liabilities against risks like fire, theft, natural disasters and third-party claims. Ideal for small to medium enterprises." },
-        { question: "Who should buy a Business Suraksha Policy?", answer: "Business owners, shopkeepers, manufacturers, and service providers looking to protect their premises, stock, equipment and liabilities should consider this policy." },
-        { question: "What is typically covered under this policy?", answer: "The policy usually covers fire, burglary, natural calamities, machinery and stock damage, business interruption and third-party liability." },
-        { question: "Can I customize the coverage based on my business needs?", answer: "Yes, the policy offers flexible add-ons and optional covers to tailor protection as per your specific business requirements." },
-        { question: "Is stock-in-trade covered under the policy?", answer: "Yes, stock-in-trade is covered against risks like fire, theft and natural calamities, subject to policy terms." },
-        { question: "Does the policy cover natural calamities like floods or earthquakes?", answer: "Yes, the policy can cover natural calamities such as floods and earthquakes, depending on the selected coverage and add-ons." },
-        { question: "How is the premium calculated?", answer: "The premium is calculated based on factors like the value of assets, coverage limits, business type, location and the chosen add-ons." }
-    ],
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Export Credit (Political Risk) Insurance",
+                icon: "fas fa-globe",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Export-focused", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Global co-insurance", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.2–0.5% of turnover",
+                coverage: "Up to insured turnover",
+                details: [
+                    "Protects against non-payment by overseas buyers due to political events",
+                    "Covers risks like war, civil unrest, import license cancellation",
+                    "Ideal for exporters and businesses engaged in global trade",
+                    "Backed by co-insurance of global expert Coface"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Political Risk Insurance (PRI)",
+                icon: "fas fa-globe-asia",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Global claim processing", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.2–0.6% of insured amount",
+                coverage: "Custom, based on exposure",
+                details: [
+                    "Shields businesses from political events impacting foreign receivables",
+                    "Covers political violence, expropriation, currency inconvertibility",
+                    "Suited for exporters, overseas projects, and international lenders"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Export Credit & Political Risk Cover",
+                icon: "fas fa-ship",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Combined coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.2–0.6% of turnover",
+                coverage: "Based on export value per contract",
+                details: [
+                    "Combines commercial and political risk coverage under one policy",
+                    "Protects against buyer insolvency due to political actions or currency blockades",
+                    "Supports exporters and overseas contractors",
+                    "Flexible policy terms and limits per export contract"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Credit Insurance (Political Risk Extension)",
+                icon: "fas fa-file-contract",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "High-risk country cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Receivables protection", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.3–0.7% of turnover",
+                coverage: "Turnover-based or individual contract value",
+                details: [
+                    "Intended for non-payment due to political violence, war, government restrictions",
+                    "Covers protracted defaults, license cancellations, moratoriums",
+                    "Ideal for exporters to high-risk countries",
+                    "Flexible; indemnity based on outstanding receivables"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Political Risk & Credit Protection",
+                icon: "fas fa-shield-alt",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Customizable by industry", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Cross-border projects", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.3–0.7% of exposure",
+                coverage: "Up to foreign receivables or project value",
+                details: [
+                    "Protects exporters from default due to political instability abroad",
+                    "Covers government interference, war, currency convertibility issues",
+                    "Suitable for cross-border trade, infrastructure projects, overseas investments"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Export Credit & Political Risk Insurance",
+                icon: "fas fa-flag-checkered",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Risk-geography tailored", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Flexible contract basis", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "~0.2–0.6% of coverage",
+                coverage: "Per contract or turnover basis",
+                details: [
+                    "Offers protection against buyer default due to political or economic events",
+                    "Covers political violence, civil unrest, expropriation, currency controls",
+                    "Tailored for exporters and overseas service providers"
+                ]
+            }
+        ],
 
-    resources: [
-        {
-            image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
-            title: "Protecting Legal Documents",
-            description: "Learn strategies to safeguard essential legal and financial papers.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
-            title: "Disaster Preparedness for Document Safety",
-            description: "How to keep critical records safe during natural disasters.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
-            title: "Understanding Insurance for Documents",
-            description: "A complete guide to valuable documents insurance coverage.",
-            link: "#"
-        }
-    ],
+        faq: [
+            { question: "What is Political Risk Insurance?", answer: "Political Risk Insurance protects businesses against financial losses caused by political events like war, terrorism, expropriation, civil unrest, or currency inconvertibility in foreign or unstable regions." },
+            { question: " Who should consider buying Political Risk Insurance?", answer: "Businesses investing or operating in politically unstable or foreign countries—such as exporters, manufacturers, and multinational companies—should consider this insurance." },
+            { question: "What types of risks are covered under this policy?", answer: "The policy covers risks like war, terrorism, civil unrest, expropriation, political violence, and currency inconvertibility." },
+            { question: "Does this policy cover contract frustration or payment default?", answer: "Yes, it can cover contract frustration and payment default due to political events, subject to policy terms and conditions." },
+            { question: "What’s not covered under this insurance?", answer: "It typically excludes losses from commercial disputes, poor business decisions, non-political causes of default, and pre-existing conditions not disclosed." },
+            { question: "How is the premium calculated?", answer: "The premium is based on factors like country risk, type of coverage, investment size, duration of the policy, and industry sector." },
+            { question: "How do I file a claim for a political risk loss?", answer: "Notify your insurer immediately, provide detailed documentation of the loss and political event, and follow the insurer’s claims process as outlined in the policy." }
+        ],
 
-    content: "Business Suraksha Policy provides complete protection for business premises, assets, and liabilities against fire, theft, natural calamities, and legal risks. Ideal for MSMEs, it offers modular coverage options, fast claims, and flexible add-ons tailored to your industry needs."
-},
-"political-risk-policy": {
-    title: "Political Risk Policy",
-    description: "Insurance coverage that protects businesses from financial losses caused by political events such as war, terrorism, expropriation, civil unrest, or currency inconvertibility in foreign or unstable markets.",
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?q=80&w=800&auto=format&fit=crop",
+                title: "Managing Political Risks in International Business",
+                description: "Key strategies for mitigating political risks when operating in foreign markets.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1549924231-f129b911e442?q=80&w=800&auto=format&fit=crop",
+                title: "Understanding Export Credit & Political Risk Insurance",
+                description: "A complete guide to protecting exports and investments from political events.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1554224154-22dec7ec8818?q=80&w=800&auto=format&fit=crop",
+                title: "Case Studies on Political Risk Claims",
+                description: "Real-world examples of how political risk insurance saved businesses.",
+                link: "#"
+            }
+        ],
 
-    hero: {
-        title: "Protect Your Business from Political Uncertainty",
-        subtitle: "Coverage for War, Terrorism, Expropriation and Civil Unrest",
-        button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
-    },
-
-    subheading: "Safeguard your investments and overseas operations from losses caused by political instability, ensuring minimal disruption to your business.",
-
-    keyBenefits: [
-        { icon: "fas fa-flag", title: "Protection Against Political Instability", desc: "Covers losses from events like war, terrorism, and civil unrest." },
-        { icon: "fas fa-hand-holding-usd", title: "Safeguards Investments", desc: "Provides coverage for expropriation or nationalization of assets." },
-        { icon: "fas fa-business-time", title: "Minimizes Business Interruptions", desc: "Protects against disruptions due to political events in foreign markets." }
-    ],
-
-    plans: [
-        {
-            title: "Iffco Tokio",
-            subtitle: "Export Credit (Political Risk) Insurance",
-            icon: "fas fa-globe",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Export-focused", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Global co-insurance", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.2–0.5% of turnover",
-            coverage: "Up to insured turnover",
-            details: [
-                "Protects against non-payment by overseas buyers due to political events",
-                "Covers risks like war, civil unrest, import license cancellation",
-                "Ideal for exporters and businesses engaged in global trade",
-                "Backed by co-insurance of global expert Coface"
-            ]
-        },
-        {
-            title: "New India Assurance",
-            subtitle: "Political Risk Insurance (PRI)",
-            icon: "fas fa-globe-asia",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Global claim processing", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.2–0.6% of insured amount",
-            coverage: "Custom, based on exposure",
-            details: [
-                "Shields businesses from political events impacting foreign receivables",
-                "Covers political violence, expropriation, currency inconvertibility",
-                "Suited for exporters, overseas projects, and international lenders"
-            ]
-        },
-        {
-            title: "United India Insurance",
-            subtitle: "Export Credit & Political Risk Cover",
-            icon: "fas fa-ship",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Combined coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.2–0.6% of turnover",
-            coverage: "Based on export value per contract",
-            details: [
-                "Combines commercial and political risk coverage under one policy",
-                "Protects against buyer insolvency due to political actions or currency blockades",
-                "Supports exporters and overseas contractors",
-                "Flexible policy terms and limits per export contract"
-            ]
-        },
-        {
-            title: "ICICI Lombard",
-            subtitle: "Credit Insurance (Political Risk Extension)",
-            icon: "fas fa-file-contract",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "High-risk country cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Receivables protection", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.3–0.7% of turnover",
-            coverage: "Turnover-based or individual contract value",
-            details: [
-                "Intended for non-payment due to political violence, war, government restrictions",
-                "Covers protracted defaults, license cancellations, moratoriums",
-                "Ideal for exporters to high-risk countries",
-                "Flexible; indemnity based on outstanding receivables"
-            ]
-        },
-        {
-            title: "HDFC Ergo",
-            subtitle: "Political Risk & Credit Protection",
-            icon: "fas fa-shield-alt",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Customizable by industry", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Cross-border projects", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.3–0.7% of exposure",
-            coverage: "Up to foreign receivables or project value",
-            details: [
-                "Protects exporters from default due to political instability abroad",
-                "Covers government interference, war, currency convertibility issues",
-                "Suitable for cross-border trade, infrastructure projects, overseas investments"
-            ]
-        },
-        {
-            title: "Oriental Insurance",
-            subtitle: "Export Credit & Political Risk Insurance",
-            icon: "fas fa-flag-checkered",
-            iconBg: "bg-blue-100",
-            iconColor: "text-[#2D3691]",
-            tags: [
-                { text: "Risk-geography tailored", bg: "bg-blue-100", color: "text-[#2D3691]" },
-                { text: "Flexible contract basis", bg: "bg-yellow-100", color: "text-yellow-800" }
-            ],
-            starting: "~0.2–0.6% of coverage",
-            coverage: "Per contract or turnover basis",
-            details: [
-                "Offers protection against buyer default due to political or economic events",
-                "Covers political violence, civil unrest, expropriation, currency controls",
-                "Tailored for exporters and overseas service providers"
-            ]
-        }
-    ],
-
-    faq: [
-        { question: "What is Political Risk Insurance?", answer: "Political Risk Insurance protects businesses against financial losses caused by political events like war, terrorism, expropriation, civil unrest, or currency inconvertibility in foreign or unstable regions." },
-        { question:" Who should consider buying Political Risk Insurance?", answer: "Businesses investing or operating in politically unstable or foreign countries—such as exporters, manufacturers, and multinational companies—should consider this insurance." },
-        { question: "What types of risks are covered under this policy?", answer: "The policy covers risks like war, terrorism, civil unrest, expropriation, political violence, and currency inconvertibility." },
-        { question: "Does this policy cover contract frustration or payment default?", answer: "Yes, it can cover contract frustration and payment default due to political events, subject to policy terms and conditions." },
-        { question: "What’s not covered under this insurance?", answer: "It typically excludes losses from commercial disputes, poor business decisions, non-political causes of default, and pre-existing conditions not disclosed." },
-        { question: "How is the premium calculated?", answer: "The premium is based on factors like country risk, type of coverage, investment size, duration of the policy, and industry sector." },
-        { question: "How do I file a claim for a political risk loss?", answer: "Notify your insurer immediately, provide detailed documentation of the loss and political event, and follow the insurer’s claims process as outlined in the policy." }
-    ],
-
-    resources: [
-        {
-            image: "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?q=80&w=800&auto=format&fit=crop",
-            title: "Managing Political Risks in International Business",
-            description: "Key strategies for mitigating political risks when operating in foreign markets.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1549924231-f129b911e442?q=80&w=800&auto=format&fit=crop",
-            title: "Understanding Export Credit & Political Risk Insurance",
-            description: "A complete guide to protecting exports and investments from political events.",
-            link: "#"
-        },
-        {
-            image: "https://images.unsplash.com/photo-1554224154-22dec7ec8818?q=80&w=800&auto=format&fit=crop",
-            title: "Case Studies on Political Risk Claims",
-            description: "Real-world examples of how political risk insurance saved businesses.",
-            link: "#"
-        }
-    ],
-
-    content: "Political Risk Insurance shields businesses from losses caused by political instability, violence, expropriation, and currency controls in foreign markets. Essential for exporters, investors, and multinational companies, it ensures financial protection and operational continuity during geopolitical disruptions."
-}
+        content: "Political Risk Insurance shields businesses from losses caused by political instability, violence, expropriation, and currency controls in foreign markets. Essential for exporters, investors, and multinational companies, it ensures financial protection and operational continuity during geopolitical disruptions."
+    }
 
 
 

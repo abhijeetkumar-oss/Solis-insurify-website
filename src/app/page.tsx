@@ -23,18 +23,18 @@ const slidesData: BannerSlide[] = [
       <>
         <span>
           <span className="text-[#e05315]">STATIC ASSETS,</span><br />
-          <span className="text-[#2D3691]">SMARTLY SAFE.</span>
+          <span className="text-[#2D3691]">SMARTLY SAFE</span>
         </span>
       </>
     ),
      subheading: (
       <span className="text-black">
-        Protect your home, business and valuables from unexpected loss.
+        Protect your home, business and valuables from unexpected loss
       </span>
     ),
     paraheading: (
       <>
-        <span className="text-black">STARTING AT JUST </span>
+       <span className="text-black tracking-wide">Starting at just </span>
         <span className="text-[#2D3691]">₹50K/year*</span>
       </>
     ),
@@ -47,14 +47,14 @@ const slidesData: BannerSlide[] = [
       <>
         <span>
           <span className="text-[#e05315]">LIFE COVERAGE,</span><br />
-          <span className="text-[#2D3691]">LIFELONG CONFIDENCE.</span>
+          <span className="text-[#2D3691]">LIFELONG CONFIDENCE</span>
         </span>
       </>
     ),
-    subheading: (<span className="text-black">A plan that grows with your needs and safeguards your future.</span>),
+    subheading: (<span className="text-black">A plan that grows with your needs and safeguards your future</span>),
     paraheading: (
       <>
-        <span className="text-black">STARTING AT JUST </span>
+         <span className="text-black tracking-wide">Starting at just </span>
         <span className="text-[#2D3691]">₹475/month*</span>
       </>
     ),
@@ -67,14 +67,14 @@ const slidesData: BannerSlide[] = [
       <>
         <span>
           <span className="text-[#e05315]">EVERYDAY PROTECTION,</span><br />
-          <span className="text-[#2D3691] ">EXTRAORDINARY CARE.</span>
+          <span className="text-[#2D3691] ">EXTRAORDINARY CARE</span>
         </span>
       </>
     ),
-    subheading: (<span className="text-black">Shield yourself against life’s sudden shocks and setbacks.</span>),
+    subheading: (<span className="text-black">Shield yourself against life’s sudden shocks and setbacks</span>),
     paraheading: (
       <>
-        <span className="text-black">STARTS AT </span>
+        <span className="text-black tracking-wide">Starts at </span>
         <span className="text-[#2D3691]">₹999/year*</span>
       </>
     ),
@@ -87,14 +87,14 @@ const slidesData: BannerSlide[] = [
       <>
         <span>
           <span className="text-[#e05315]">SMART TRAVEL BEGINS,</span><br />
-          <span className="text-[#2D3691]">WITH SMARTER INSURANCE.</span>
+          <span className="text-[#2D3691]">WITH SMARTER INSURANCE</span>
         </span>
       </>
     ),
-    subheading: (<span className="text-black">Wherever you travel, your safety, comfort and coverage go with you.</span>),
+    subheading: (<span className="text-black">Wherever you travel, your safety, comfort and coverage go with you</span>),
     paraheading: (
       <>
-        <span className="text-black">PLANS FROM </span>
+        <span className="text-black  tracking-wide">Plans from </span>
         <span className="text-[#2D3691]">₹2499/International Trip*</span>
       </>
     ),
@@ -107,14 +107,14 @@ const slidesData: BannerSlide[] = [
       <>
         <span>
           <span className="text-[#e05315]">RELIABLE COVER FOR</span><br />
-          <span className="text-[#2D3691]">LIFE'S UNCERTAINTIES.</span>
+          <span className="text-[#2D3691]">LIFE'S UNCERTAINTIES</span>
         </span>
       </>
     ),
-    subheading: (<span className="text-black">Medical emergencies are manageable, financially and emotionally.</span>),
+    subheading: (<span className="text-black">Medical emergencies are manageable, financially and emotionally</span>),
     paraheading: (
       <>
-        <span className="text-black">PREMIUMS FROM </span>
+        <span className="text-black  tracking-wide">Premium from </span>
         <span className="text-[#2D3691]">₹399/month*</span>
       </>
     ),

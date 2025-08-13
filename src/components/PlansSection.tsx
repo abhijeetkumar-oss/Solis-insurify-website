@@ -190,11 +190,11 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                         <h3 className="text-lg font-semibold text-gray-700">{item.title}</h3>
                         <p className="text-sm text-gray-600">{item.subtitle}</p>
                         <div className="flex space-x-2 mt-1 flex-wrap">
-                          {item.tags?.map((tag, i) => (
+                          {/* {item.tags?.map((tag, i) => (
                             <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
                               {tag.text}
                             </span>
-                          ))}
+                          ))} */}
                         </div>
                       </div>
                     </div>

@@ -116,7 +116,7 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/grievance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/grievance-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Grievance Policy
                                 </Link>
                             </li>

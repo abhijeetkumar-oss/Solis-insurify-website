@@ -6,7 +6,8 @@ import GetForm from '../Form';
 import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import Image from 'next/image';
+import Image, { StaticImageData } from 'next/image';
+import { travelPlansData } from '@/data/travelPlanData';
 import {
   FaShieldAlt,
   FaBriefcase,
@@ -16,6 +17,16 @@ import {
   FaPhoneAlt,
   FaComments,
 } from 'react-icons/fa';
+
+// ----------------------------------------------------
+// Icon mapping (declare before types that reference it)
+// ----------------------------------------------------
+const iconMap = {
+  'fas fa-shield-alt': FaShieldAlt,
+  'fas fa-briefcase': FaBriefcase,
+  'fas fa-hand-holding-usd': FaHandHoldingUsd,
+};
+type IconKey = keyof typeof iconMap;
 
 type ServiceItem = {
   id: string;
@@ -47,18 +58,26 @@ type Service = {
     subtitle: string;
     button: { text: string; color: string; textColor: string };
   };
-  keyBenefits: KeyBenefit[];
+  keyBenefits: {
+    icon: IconKey;
+    title: string;
+    desc: string;
+  }[];
   plans: Plan[];
-  servicesData: ServiceItem[];
-  faq: FAQ[];
-  resources: Resource[];
+  faq: { question: string; answer: string }[];
+  resources: {
+    title: string;
+    description: string;
+    image: string;
+    link: string;
+  }[];
   contact: { phone: string; hours: string };
 };
 
-const iconMap: { [key: string]: React.ElementType } = {
-  'fas fa-shield-alt': FaShieldAlt,
-  'fas fa-briefcase': FaBriefcase,
-  'fas fa-hand-holding-usd': FaHandHoldingUsd,
+type PlanCard = {
+  id: string;
+  icon: string | StaticImageData;
+  title: string;
 };
 
 const VISIBLE_COUNT = 6;
@@ -100,28 +119,7 @@ const TravelInsuranceDetail = () => {
         starting: "₹2999", coverage: "₹5,00,00,000", premium: "₹2,999"
       }
     ],
-    servicesData: [
-      { id: "domestic", icon: "/images/life.png", title: "Domestic" },
-      { id: "international", icon: "/images/health.png", title: "International Travel Insurance" },
-      { id: "single-trip", icon: "/images/group.png", title: "Single Trip Travel Insurance Plan" },
-      { id: "multi-trip", icon: "/images/moto.png", title: "Multi Trip Travel Insurance Plan" },
-      { id: "student", icon: "/images/personal.png", title: "Student Travel Insurance Plan" },
-      { id: "senior-citizen", icon: "/images/nonmoter.png", title: "Senior Citizen Travel Insurance Plan" },
-      { id: "family", icon: "/images/life.png", title: "Family Travel Insurance Plan" },
-      { id: "business", icon: "/images/health.png", title: "Business Travel Insurance Plan" },
-      { id: "group", icon: "/images/group.png", title: "Group Travel Insurance Plan" },
-      { id: "pilgrimage", icon: "/images/moto.png", title: "Pilgrimage Travel Insurance Plan" },
-      { id: "adventure", icon: "/images/personal.png", title: "Adventure Travel Insurance Plan" },
-      { id: "cruise", icon: "/images/nonmoter.png", title: "Cruise Travel Insurance Plan" },
-      { id: "schengen", icon: "/images/life.png", title: "Schengen Travel Insurance Plan" },
-      { id: "medical", icon: "/images/health.png", title: "Medical Travel Insurance Plan" },
-      { id: "trip-cancellation", icon: "/images/group.png", title: "Trip Cancellation Insurance Plan" },
-      { id: "baggage-loss", icon: "/images/moto.png", title: "Baggage Loss & Delay Cover" },
-      { id: "flight-delay", icon: "/images/personal.png", title: "Flight Delay & Missed Connection Cover" },
-      { id: "liability", icon: "/images/nonmoter.png", title: "Personal Liability During Travel" },
-      { id: "accidental-death", icon: "/images/life.png", title: "Accidental Death & Repatriation Cover" },
-      { id: "covid", icon: "/images/health.png", title: "Travel Insurance for COVID-19" },
-    ],
+    
     faq: [
       { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
       { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." }
@@ -152,6 +150,13 @@ const TravelInsuranceDetail = () => {
     }
   };
 
+   // Build service card data from imported data
+    const servicesData: PlanCard[] = Object.entries(travelPlansData).map(([id, plan]) => ({
+      id,
+      icon: (plan as any).icon,
+      title: (plan as any).title as string,
+    }));
+
   const handleCardClick = (id: string) => {
     router.push(`/travelinsurance/${id}`);
   };
@@ -159,10 +164,8 @@ const TravelInsuranceDetail = () => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
-  // Show only VISIBLE_COUNT items unless showAll is true
-  const visibleServices = showAll
-    ? service.servicesData
-    : service.servicesData.slice(0, VISIBLE_COUNT);
+  // Use the actual list we built (servicesData), not service.servicesData
+  const visibleServices = showAll ? servicesData : servicesData.slice(0, VISIBLE_COUNT);
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -248,7 +251,7 @@ const TravelInsuranceDetail = () => {
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
-              {visibleServices.map((serviceItem, index) => (
+              {visibleServices.map((serviceItem) => (
                 <div
                   key={serviceItem.id}
                   onClick={() => handleCardClick(serviceItem.id)}
@@ -270,7 +273,7 @@ const TravelInsuranceDetail = () => {
               ))}
             </div>
             {/* View More / View Less */}
-            {service.servicesData.length > VISIBLE_COUNT && (
+             {servicesData.length > VISIBLE_COUNT && (
               <div className="flex justify-center mt-8">
                 <button
                   onClick={() => setShowAll((prev) => !prev)}

@@ -63,7 +63,7 @@ const motorPlansData: Record<string, PlanData> = {
     title: "Ride Worry-Free, Stay Fully Covered",
     subtitle:
       "Insurance that protects your bike from Accidents, Theft, and Liabilities.",
-    button: { text: "Get Two Wheeler Quote", color: "bg-[#F26422]", textColor: "text-white" }
+    button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   plans: [
     {
@@ -228,7 +228,7 @@ const motorPlansData: Record<string, PlanData> = {
   hero: {
     title: "Your Car Deserves the Best Protection",
     subtitle: "Comprehensive Coverage, Cashless Repairs & Hassle-Free Claims",
-    button: { text: "Get Car Quote", color: "bg-[#F26422]", textColor: "text-white" }
+    button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   subheading:
     "Pick from trusted car insurance plans—easy renewals, wide garage networks, and solid claim support.",
@@ -415,7 +415,7 @@ const motorPlansData: Record<string, PlanData> = {
   hero: {
     title: "We’ve Got Your Business Covered",
     subtitle: "Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart.",
-    button: { text: "Get Commercial Plan Quote", color: "bg-[#F26422]", textColor: "text-white" }
+    button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   plans: [
     {

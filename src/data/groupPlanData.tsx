@@ -52,7 +52,7 @@ const plansData: Record<string, PlanData> = {
     hero: {
       title: "Protect Your Family's Future",
       subtitle: "Affordable term insurance for peace of mind.",
-      button: { text: "Get Term Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
    plans: [
       {
@@ -107,7 +107,7 @@ const plansData: Record<string, PlanData> = {
     hero: {
       title: "Grow & Protect Your Wealth",
       subtitle: "Investment + insurance in one plan.",
-      button: { text: "Get ULIP Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
     plans: [
       {
