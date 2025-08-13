@@ -22,13 +22,14 @@
 // }
 
 
+
 import { NextResponse } from 'next/server';
 
 export async function PATCH(
   req: Request,
-  context: { params: { id: string } }
+  context: { params: Promise<{ id: string }> }
 ) {
-  const { id } = context.params;
+  const { id } = await context.params;
   const body = await req.formData();
 
   const r = await fetch(`${process.env.INSURIFY_API_BASE_URL}/website/blogs/${id}`, {
@@ -43,9 +44,9 @@ export async function PATCH(
 
 export async function DELETE(
   req: Request,
-  context: { params: { id: string } }
+  context: { params: Promise<{ id: string }> }
 ) {
-  const { id } = context.params;
+  const { id } = await context.params;
 
   const r = await fetch(`${process.env.INSURIFY_API_BASE_URL}/website/blogs/${id}`, {
     method: 'DELETE',
