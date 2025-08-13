@@ -83,7 +83,7 @@ const GetForm: React.FC = () => {
   return (
     <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-8 bg-transparent" onSubmit={handleSubmit}>
       <h2 className="text-sm lg:text-xl font-bold text-[#2D3691] mb-4 sm:mb-6 text-center">
-        Fill in the form to get your insurance information.
+       Insurance Enquiry Form
       </h2>
 
       {/* First Name and Last Name */}

@@ -24,7 +24,6 @@
   /* Active bullet color (preferred way) */
   --swiper-theme-color: #F26422;
   --swiper-pagination-color: #F26422;
-
   /* Optional: inactive look + sizing/spacing */
   --swiper-pagination-bullet-inactive-color: #e5e7eb; /* gray-200 */
   --swiper-pagination-bullet-inactive-opacity: 1;
@@ -32,6 +31,7 @@
   --swiper-pagination-bullet-horizontal-gap: 6px;
 
 }
+
 @layer utilities {
   /* Chrome, Safari, Opera */
   .no-scrollbar::-webkit-scrollbar { display: none; }
@@ -49,3 +49,10 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+@media (max-width: 640px) {
+  .orange-swiper .swiper-pagination {
+    margin-top: 20px; /* Push dots down */
+    position: relative; /* Ensure it stays in normal flow */
+  }
+}
+

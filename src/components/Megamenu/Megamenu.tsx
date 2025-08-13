@@ -1,11 +1,16 @@
 'use client';
 
-import { Fragment, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Menu, Transition, Disclosure } from '@headlessui/react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { ArrowRightIcon, ChevronDownIcon, PlusIcon, MinusIcon } from '@heroicons/react/24/solid';
+import {
+  ArrowRightIcon,
+  ChevronDownIcon,
+  PlusIcon,
+  MinusIcon,
+} from '@heroicons/react/24/solid';
 
 const slugify = (s: string) =>
   s
@@ -33,163 +38,280 @@ function ToggleIcon({ isOpen, catRouteActive }: ToggleIconProps) {
   );
 }
 
-/** Category type now supports subBase, slugMap, and optional icon */
 type Category = {
   title: string;
-  href: string;                 // parent link
-  sub: string[];                // submenu labels
-  subBase?: string;             // base for sub links (e.g. '/life')
-  slugMap?: Record<string, string>; // label -> slug override
-  icon?: string;                // optional icon path (e.g. '/images/life.png')
+  href: string;
+  sub: string[];
+  subBase?: string;
+  slugMap?: Record<string, string>;
+  icon?: string;
 };
 
+const categories: Category[] = [
+  {
+    title: 'Life Insurance Policy',
+    href: '/life/life-insurance',
+    icon: '/images/megafav.svg',
+    subBase: '/life',
+    sub: [
+      'Term Plan',
+      'ULIP',
+      'participating bonus plan',
+      'Child Plan',
+      'Retirement plan',
+      'Guaranteed plan',
+    ],
+  },
+  {
+    title: 'Health Insurance',
+    href: '/health',
+    subBase: '/health',
+    icon: '/images/healthmega.svg',
+    slugMap: {
+      'Health Insurance – Port Business': 'port-business',
+      'Health Insurance – New Business': 'new-business',
+    },
+    sub: ['Health Insurance – Port Business', 'Health Insurance – New Business'],
+  },
+  {
+    title: 'Group Insurance',
+    href: '/group',
+    subBase: '/group',
+    icon: '/images/megagrp.svg',
+    slugMap: {
+      'Group Term Life Insurance': 'term-life',
+      'Group Health Insurance': 'top-up-health',
+      'Group Personal Accident Insurance': 'personal-accidental',
+      
+    },
+    sub: ['Group Term Life Insurance', 'Group Health Insurance', 'Group Personal Accident Insurance'],
+  },
+
+  {
+    title: 'Motor Insurance',
+    href: '/motor',
+    subBase: '/motor',
+    icon: '/images/megacar.svg',
+    slugMap: {
+      'Two Wheeler Insurance': '2-wheeler-insurance',
+      'Four Wheeler Car Insurance': '4-wheeler-insurance',
+      'Commercial Vehicle Insurance': 'commercial-vehicle-insurance',
+    },
+    sub: ['Two Wheeler Insurance', 'Four Wheeler Car Insurance', 'Commercial Vehicle Insurance'],
+  },
+  {
+    title: 'Personal Accidental Insurance',
+    href: '/personal-accidental',
+    subBase: '/personal-accidental',
+    icon: '/images/personalmega.svg',
+    slugMap: {
+      'Individual Insurance': 'individual-insurance',
+      'Group Insurance': 'group-insurance',
+      'Family Insurance': 'family-insurance',
+      'Student Insurance': 'student-insurance',
+      'Employee Insurance': 'employee-insurance',
+      'Driver & Conductor Policy': 'driver-conductor-policy',
+      'Passenger Insurance': 'passenger-insurance',
+      'Traffic/Travel Insurance': 'traffic-travel-insurance',
+      'Accidental Death Cover': 'accidental-death-cover',
+      'Permanent Total Disability (PTD) Cover': 'permanent-total-disability-cover',
+      'Permanent Partial Disability (PPD) Cover': 'permanent-partial-disability-cover',
+      'Temporary Total Disability (TTD) Cover': 'temporary-total-disability-cover',
+      'Children’s Policy': 'childrens-policy',
+      'Senior Citizen Cover': 'senior-citizen-cover',
+      'Adventure Sports Cover': 'adventure-sports-cover',
+    },
+    sub: [
+      'Individual Insurance',
+      'Group Insurance',
+      'Family Insurance',
+      'Student Insurance',
+      'Employee Insurance',
+      'Driver & Conductor Policy',
+      'Passenger Insurance',
+      'Traffic/Travel Insurance',
+      'Accidental Death Cover',
+      'Permanent Total Disability (PTD) Cover',
+      'Permanent Partial Disability (PPD) Cover',
+      'Temporary Total Disability (TTD) Cover',
+      'Children’s Policy',
+      'Senior Citizen Cover',
+      'Adventure Sports Cover',
+    ],
+  },
+  {
+    title: 'Non-motor Insurance',
+    href: '/non-motor',
+    subBase: '/non-motor',
+    icon: '/images/meganonmotor.svg',
+    slugMap: {
+      'Fire Insurance': 'fire-insurance',
+      'Marine Insurance': 'marine-insurance',
+      'Home Secure Insurance': 'home-secure-insurance',
+      'Trade Credit Insurance': 'credit-insurance',
+      'Cyber Risk Insurance': 'cyber-risk-insurance',
+      'Professional Indemnity Insurance': 'professional-indemnity',
+      'Jewelry Shop Insurance': 'jewelry-shop-insurance',
+      'Shop Insurance': 'shop-insurance',
+      'Errors & Omissions Insurance': 'errors-omissions-insurance',
+      'Boilers & Machinery Insurance': 'boilers-machinery-insurance',
+      'Workmen`s Compensation Insurance': 'workmens-compensation-policy',
+      'Cattle & Livestock Insurance': 'cattle-insurance',
+      'Storm, Tempest, Flood & Inundation (STFI) Insurance': 'stfi-insurance',
+      'Earthquake & Volcanic Activity Insurance': 'earthquake-volcano-insurance',
+      'Leg Tunnel Work Insurance': 'leg-tunnel-work-insurance',
+      'Coverage for Valuable Documents Insurance': 'valuable-documents-insurance',
+      'Contractor’s Plant & Machinery Insurance': 'contractor-plant-machinery-insurance',
+      'Public Liability Insurance': 'public-liability-insurance',
+      'Agriculture Pump Set Insurance': 'agriculture-pump-set-insurance',
+      'Contractor All Risk Insurance (CAR)': 'contractor-all-risk-insurance',
+      'Election All Risk Insurance (EAR)': 'election-all-risk-insurance',
+      'Plant & Glass Insurance': 'plant-glass-insurance',
+      'Fidelity Guarantee Insurance': 'fidelity-insurance',
+      'Mutual Fund Assets Insurance': 'mutual-fund-assets-insurance',
+      'Multimedia Liability Insurance': 'multimedia-liability-insurance',
+      'Kidnap, Ransom & Extortion Insurance': 'kidnap-ransom-extortion-policy',
+      'Delay in Startup Insurance- Link to Marine Cargo': 'delay-startup-insurance',
+      'Crop & Agricultural Insurance': 'crop-insurance',
+      'Art & Antique Insurance': 'art-insurance',
+      'Farmer’s Package Insurance': 'farmer-package-policy',
+      'Business Suraksha Policy': 'business-suraksha-policy',
+      'Political Risk Insurance': 'political-risk-policy',
+    },
+    sub: [
+      'Fire Insurance',
+      'Marine Insurance',
+      'Home Secure Insurance',
+      'Trade Credit Insurance',
+      'Cyber Risk Insurance',
+      'Professional Indemnity Insurance',
+      'Jewelry Shop Insurance',
+      'Shop Insurance',
+      'Errors & Omissions Insurance',
+      'Boilers & Machinery Insurance',
+      'Workmen`s Compensation Insurance',
+      'Cattle & Livestock Insurance',
+      'Storm, Tempest, Flood & Inundation (STFI) Insurance',
+      'Earthquake & Volcanic Activity Insurance',
+      'Leg Tunnel Work Insurance',
+      'Coverage for Valuable Documents Insurance',
+      'Contractor’s Plant & Machinery Insurance',
+      'Public Liability Insurance',
+      'Agriculture Pump Set Insurance',
+      'Contractor All Risk Insurance (CAR)',
+      'Election All Risk Insurance (EAR)',
+      'Plant & Glass Insurance Policy',
+      'Fidelity Guarantee Insurance',
+      'Mutual Fund Assets Insurance',
+      'Multimedia Liability Insurance',
+      'Kidnap, Ransom & Extortion Insurance',
+      'Delay in Startup Insurance- Link to Marine Cargo',
+      'Crop & Agricultural Insurance',
+      'Art & Antique Insurance',
+      'Farmer’s Package Insurance',
+      'Business Suraksha Policy',
+      'Political Risk Insurance',
+    ],
+  },
+  {
+    title: 'Travel Insurance',
+    href: '/travel-insurance',
+    subBase: '/travel',
+    icon: '/images/megatravel.svg',
+    slugMap: {
+      'Domestic Travel ': 'domestic-travel',
+      'International Travel ': 'international-travel',
+      'Single Trip Travel Insurance': 'single-trip',
+      'Multi-Trip Travel': 'multi-trip',
+      'Student Study Abroad': 'student-study-abroad',
+      'Senior Citizen Travel': 'senior-citizen-travel',
+      'Family Travel': 'family-travel',
+      'Business Travel': 'business-travel',
+      'Group Travel ': 'group-travel',
+      'Pilgrimage Travel': 'pilgrimage-travel',
+      'Adventure Travel': 'adventure-travel',
+      'Cruise Travel': 'cruise-travel',
+      'Schengen Travel': 'schengen-travel',
+      'Medical Travel': 'medical-travel',
+      'Trip Cancellation & Interruption': 'trip-cancellation-interruption',
+      'Baggage Loss & Delay Cover': 'baggage-loss-delay-cover',
+      'Flight Delay & Missed Connection Cover': 'flight-delay-missed-connection-cover',
+      'Personal Liability During Travel': 'personal-liability-during-travel',
+      'Accidental Death & Repatriation Cover': 'accidental-death-repatriation-cover',
+      'Travel Insurance for COVID-19': 'travel-insurance-covid-19',
+    },
+    sub: [
+      'Domestic Travel',
+      'International Travel',
+      'Single Trip Travel',
+      'Multi-Trip Travel',
+      'Student Study Abroad',
+      'Senior Citizen Travel',
+      'Family Travel',
+      'Business Travel',
+      'Group Travel',
+      'Pilgrimage Travel',
+      'Adventure Travel',
+      'Cruise Travel',
+      'Schengen Travel',
+      'Medical Travel',
+      'Trip Cancellation & Interruption',
+      'Baggage Loss & Delay Cover',
+      'Flight Delay & Missed Connection Cover',
+      'Personal Liability During Travel',
+      'Accidental Death & Repatriation Cover',
+      'Travel Insurance for COVID-19',
+    ],
+  },
+
+
+];
+
+// Use the first category title as the single source of truth
+const DEFAULT_CAT = categories[0].title;
+
 export default function MegaMenu({ onNavigate }: MegaMenuProps) {
+  const [activeSub, setActiveSub] = useState<string>(DEFAULT_CAT); // Life open by default
   const [open, setOpen] = useState(false);
-  const [activeSub, setActiveSub] = useState<string>('Life Insurance');
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pathname = usePathname() || '';
-
-  // which category panel is open on mobile/tablet (single-open)
   const [mobileOpenCat, setMobileOpenCat] = useState<string | null>(null);
 
-  const lifeSlugMap: Record<string, string> = {
-    'Term Plan': 'term-plan',
-    'ULIP (Unit Linked Insurance Plan )': 'ulip',
-    'Participating Plans (Bonus Plans)': 'participating-bonus-plan',
-    'Child Plan': 'child-plan',
-    'Retirement': 'retirement-plan',
-    'Guaranteed plan': 'guaranteed-plan',
-  };
-
-  const categories: Category[] = [
-    // LIFE
-    {
-      title: 'Life Insurance',
-      href: '/life/life-insurance',
-      icon: '/images/megafav.svg',
-      subBase: '/life',
-      slugMap: lifeSlugMap,
-      sub: [
-        'Term Plan',
-        'ULIP (Unit Linked Insurance Plan )',
-        'Participating Plans (Bonus Plans)',
-        'Child Plan',
-        'Retirement',
-        'Guaranteed plan',
-      ],
-    },
-
-    // HEALTH
-    {
-      title: 'Health Insurance',
-      href: '/health',
-      subBase: '/health',
-      icon: '/images/healthmega.svg',
-      slugMap: {
-        'Health (Port Business)': 'port-business',
-        'Health (New Business)': 'new-business',
-      },
-      sub: ['Health (Port Business)', 'Health (New Business)'],
-    },
-
-    // GROUP
-    {
-      title: 'Group Insurance',
-      href: '/group',
-      subBase: '/group',
-         icon: '/images/megagrp.svg',
-      slugMap: {
-        'Term life': 'term-life',
-        'Top-up health': 'top-up-health',
-        'Personal Accidental': 'personal-accidental',
-        'Topup health': 'top-up-health',
-      },
-      sub: ['Term life', 'Health', 'Personal Accidental', 'Top-up health'],
-    },
-
-    // MOTOR
-    {
-      title: 'Motor Insurance',
-      href: '/motor',
-      subBase: '/motor',
-      icon: '/images/megacar.svg',
-      slugMap: {
-        '2 Wheeler': '2-wheeler-insurance',
-        '4 Wheeler': '4-wheeler-insurance',
-        'Commercial': 'commercial-vehicle-insurance',
-      },
-      sub: ['2 Wheeler', '4 Wheeler', 'Commercial'],
-    },
-
-    // PERSONAL ACCIDENTAL
-    {
-      title: 'Personal Accidental Insurance',
-      href: '/personal-accidental',
-      subBase: '/personal-accidental',
-      icon: '/images/personalmega.svg',
-      sub: [
-        'Individual Insurance','Group Insurance','Family Insurance','Student Insurance','Employee Insurance',
-        'Driver & Conductor Policy','Passenger Insurance','Traffic/Travel Insurance','Accidental Death Cover',
-        'Permanent Total Disability (PTD) Cover','Permanent Partial Disability (PPD) Cover',
-        'Temporary Total Disability (TTD) Cover','Children’s Policy','Senior Citizen Cover','Adventure Sports Cover',
-      ],
-    },
-
-    // NON-MOTOR
-    {
-      title: 'Non-motor Insurance',
-      href: '/non-motor',
-      subBase: '/non-motor',
-         icon: '/images/meganonmotor.svg',
-      sub: [
-        'Fire','Marine','Home secure','Credit Insurance','Cyber Risk Insurance','Professional indemnity',
-        'Jewelry shop Insurance','Shop Insurance','Errors & Omissions','Boilers & machinery','Workmen`s compensation policy',
-        'Cattle Insurance','STFI (Storm, Tempest, flood, Inundation)','Earthquake, Volcanic activity','Leg tunnel work',
-        'Coverage for valuable documents','Contractor Plant in Machinery insurance','Public liability insurance',
-        'Agriculture Pump set policy','Contractor all risk insurance (CAR)','Election all risk insurance (EAR)',
-        'Plant glass insurance policy','Fidelity insurance','Mutual fund asserts insurance','Multimedia liability insurance',
-        'Kidnap/Ransom & extortion policy','Delay in startup insurance- link to marine cargo','Crop insurance policy',
-        'Art Insurance Policy','Farmer package policy','Business Suraksha Policy','Political Risk Policy',
-      ],
-    },
-
-    // TRAVEL
-    {
-      title: 'Travel Insurance',
-      href: '/travel',
-      subBase: '/travel',
-      icon: '/images/megatravel.svg',
-      sub: [
-        'Domestic Travel Insurance','International Travel Insurance','Single Trip Travel Insurance','Multi-Trip Travel Insurance',
-        'Student Travel Insurance','Senior Citizen Travel Insurance','Family Travel Insurance','Business Travel Insurance',
-        'Group Travel Insurance','Pilgrimage Travel Insurance','Adventure Travel Insurance',
-        'Cruise Travel Insurance','Schengen Travel Insurance','Medical Travel Insurance','Trip Cancellation & Interruption Insurance',
-        'Baggage Loss & Delay Cover','Flight Delay & Missed Connection Cover','Personal Liability During Travel',
-        'Accidental Death & Repatriation Cover','Travel Insurance for COVID-19',
-      ],
-    },
-  ];
-
-  // highlight top-level if current path hits any parent or its subBase
   const productsActive =
     pathname === '/products&services' ||
-    categories.some((c) => pathname.startsWith(c.href) || (c.subBase && pathname.startsWith(c.subBase)));
+    categories.some(
+      (c) => pathname.startsWith(c.href) || (c.subBase && pathname.startsWith(c.subBase)),
+    );
 
   const openMenu = () => {
     if (timerRef.current) clearTimeout(timerRef.current);
+    setActiveSub(DEFAULT_CAT); // ensure Life is selected when opening
     setOpen(true);
   };
+
   const closeMenu = () => {
+    if (timerRef.current) clearTimeout(timerRef.current);
+    // small delay so moving between button and panel doesn't flicker
     timerRef.current = setTimeout(() => {
       setOpen(false);
-      setActiveSub('Life Insurance');
-    }, 200);
+      setActiveSub(DEFAULT_CAT); // reset to Life on close
+    }, 150);
   };
 
-  const isCatRouteActive = (href: string, subBase?: string) =>
-    pathname === href || pathname.startsWith(href) || (subBase ? pathname.startsWith(subBase) : false);
+  useEffect(
+    () => () => {
+      if (timerRef.current) clearTimeout(timerRef.current);
+    },
+    [],
+  );
 
   const handleNav = () => onNavigate && onNavigate();
+
+  const getSubPath = (cat: Category, label: string) => {
+    const base = cat.subBase ?? cat.href;
+    const slug = cat.slugMap?.[label] ?? slugify(label);
+    return `${base}/${slug}`;
+  };
 
   return (
     <div className="relative">
@@ -203,17 +325,20 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                   topOpen || productsActive ? 'text-[#F26422]' : 'text-gray-900'
                 } hover:text-[#F26422]`}
               >
-                <span>Products & Services</span>
-                <span className="ml-1">
-                  <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
-                </span>
+                <div className="flex items-center w-full">
+  <span>Products & Services</span>
+  <span className="ml-34">
+    <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
+  </span>
+</div>
+
+
               </Disclosure.Button>
 
               <Disclosure.Panel className="mt-3 rounded-lg bg-white shadow">
                 <nav>
                   {categories.map((cat) => {
                     const isOpen = mobileOpenCat === cat.title;
-                    const catRouteActive = isCatRouteActive(cat.href, cat.subBase);
                     const panelId = `panel-${slugify(cat.title)}`;
 
                     return (
@@ -221,7 +346,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                         <div className="flex items-center justify-between py-3">
                           <Link
                             href={cat.href}
-                            className={`text-[18px] ${catRouteActive ? 'text-[#F26422]' : 'text-gray-900'} hover:text-[#F26422]`}
+                            className="text-[18px] text-gray-900 hover:text-[#F26422]"
                             onClick={handleNav}
                           >
                             {cat.title}
@@ -236,7 +361,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                               setMobileOpenCat((prev) => (prev === cat.title ? null : cat.title))
                             }
                           >
-                            <ToggleIcon isOpen={isOpen} catRouteActive={catRouteActive} />
+                            <ToggleIcon isOpen={isOpen} />
                             <span className="sr-only">
                               {isOpen ? `Collapse ${cat.title}` : `Expand ${cat.title}`}
                             </span>
@@ -246,10 +371,9 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                         <div id={panelId} className={`${isOpen ? 'block' : 'hidden'} pb-3`}>
                           <ul className="space-y-1">
                             {cat.sub.map((sub) => {
-                              const baseForSubs = cat.subBase ?? cat.href;
-                              const slug = cat.slugMap?.[sub] ?? slugify(sub);
-                              const subPath = `${baseForSubs}/${slug}`;
-                              const subActive = pathname === subPath || pathname.startsWith(subPath);
+                              const subPath = getSubPath(cat, sub);
+                              const subActive =
+                                pathname === subPath || pathname.startsWith(subPath);
                               return (
                                 <li key={sub}>
                                   <Link
@@ -277,7 +401,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
       </div>
 
       {/* ===== DESKTOP (≥ lg) ===== */}
-      <Menu as="div" className="relative text-left hidden lg:block ">
+      <Menu as="div" className="relative text-left hidden lg:block">
         <div onMouseEnter={openMenu} onMouseLeave={closeMenu}>
           <Menu.Button
             className={`inline-flex items-center font-medium ${
@@ -289,7 +413,6 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
           </Menu.Button>
 
           <Transition
-            as={Fragment}
             show={open}
             enter="transition duration-150 ease-out"
             enterFrom="opacity-0 scale-95"
@@ -300,86 +423,114 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
           >
             <Menu.Items
               static
-              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-[400px] z-50 rounded-b-lg"
+              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-[420px] z-50 rounded-b-lg"
               onMouseEnter={() => timerRef.current && clearTimeout(timerRef.current)}
               onMouseLeave={closeMenu}
             >
-              <div className="grid grid-cols-12 gap-4 h-full max-w-7xl mx-auto px-6 lg:px-8">
-                {/* LEFT: Category List (icon to the right of the text, inside Link) */}
-                <ul className="col-span-4 space-y-2 pr-2 overflow-y-auto">
-                  {categories.map((cat) => {
-                    const routeActive = isCatRouteActive(cat.href, cat.subBase);
-                    const catActive = routeActive || activeSub === cat.title || cat.title === 'Life Insurance';
-
-                    return (
-                      <li
-                        key={cat.title}
-                        className={`flex justify-between items-center px-24 text-left py-1 cursor-pointer ${
-                          catActive ? 'text-[#F26422]' : 'text-gray-900'
-                        } hover:text-[#F26422]`}
-                        onMouseEnter={() => setActiveSub(cat.title)}
-                      >
-                        <Link href={cat.href} className="block">
-                          <span className="flex items-center gap-2">
-                           
-                            {cat.icon && (
-                              <Image
-                                src={cat.icon}
-                                alt={`${cat.title} icon`}
-                                width={20}
-                                height={20}
-                                className="inline-block"
-                                aria-hidden="true"
-                              />
-                            )}
-                             <span>{cat.title}</span>
-                          </span>
-                        </Link>
-                        {catActive && <ArrowRightIcon className="h-4 w-4 text-[#F26422]" aria-hidden="true" />}
-                      </li>
-                    );
-                  })}
-                </ul>
-
-                {/* MIDDLE: Subcategory Panel */}
-                <div className="col-span-4 pl-2 max-h-full overflow-y-auto no-scrollbar">
-                  {categories.map((cat) =>
-                    activeSub === cat.title ? (
-                      <ul key={cat.title} className="space-y-1">
-                        {cat.sub.map((sub) => {
-                          const baseForSubs = cat.subBase ?? cat.href;
-                          const slug = cat.slugMap?.[sub] ?? slugify(sub);
-                          const subPath = `${baseForSubs}/${slug}`;
-                          const subActive = pathname === subPath || pathname.startsWith(subPath);
-
-                          return (
-                            <li
-                              key={sub}
-                              className={`px-2 py-1 cursor-pointer text-[14px] ${
-                                subActive ? 'text-[#F26422]' : 'text-gray-900'
-                              } hover:text-[#F26422]`}
-                            >
-                              <Link href={subPath} className="block">
-                                {sub}
-                              </Link>
-                            </li>
-                          );
-                        })}
-                      </ul>
-                    ) : null
-                  )}
+              <div className="grid grid-cols-12 gap-6 max-w-8xl px-6 lg:px-0 lg:pl-118 h-full min-h-0 mx-auto">
+                {/* LEFT: categories */}
+                <div className="col-span-4">
+                  <ul className="space-y-2">
+                    {categories.map((cat) => {
+                      const catActive = activeSub === cat.title;
+                      return (
+                        <li
+                          key={cat.title}
+                          className={`flex justify-between items-center text-left py-1 cursor-pointer ${
+                            catActive ? 'text-[#F26422]' : 'text-gray-900'
+                          }`}
+                          onMouseEnter={() => setActiveSub(cat.title)}
+                          onFocus={() => setActiveSub(cat.title)}
+                        >
+                          <Link href={cat.href} className="block">
+                            <span className="flex items-center gap-2">
+                              {cat.icon && (
+                                <Image
+                                  src={cat.icon}
+                                  alt={`${cat.title} icon`}
+                                  width={20}
+                                  height={20}
+                                  className="inline-block"
+                                  aria-hidden="true"
+                                />
+                              )}
+                              <span>{cat.title}</span>
+                            </span>
+                          </Link>
+                          {catActive && (
+                            <ArrowRightIcon className="h-4 w-4 text-[#F26422]" aria-hidden="true" />
+                          )}
+                        </li>
+                      );
+                    })}
+                  </ul>
                 </div>
 
-                {/* RIGHT: Image — desktop only */}
-                <div className="relative col-span-4 hidden lg:block">
-                  <div className="absolute inset-0">
-                    <Image
-                      src="/images/megaimg.jpg"
-                      alt="Products & Services"
-                      fill
-                      priority
-                    />
-                  </div>
+                {/* RIGHT: show current category’s sub list (first 10 static, the rest scroll Y) */}
+                <div className="col-span-8 h-full min-h-0">
+                  {categories.map((cat) => {
+                    if (activeSub !== cat.title) return null;
+
+                    const restList = cat.sub.slice(10);
+                    return (
+                      <div key={cat.title} className="grid grid-cols-12 gap-6 h-full min-h-0">
+                        {/* First 10 items, no scroll */}
+                        <ul className="col-span-4 space-y-1 self-start min-w-0">
+                          {cat.sub.slice(0, 10).map((sub) => {
+                            const subPath = getSubPath(cat, sub);
+                            const subActive =
+                              pathname === subPath || pathname.startsWith(subPath);
+                            return (
+                              <li
+                                key={sub}
+                                className={`px-2 py-1 cursor-pointer text-[14px] whitespace-normal break-words ${
+                                  subActive ? 'text-[#F26422]' : 'text-gray-900'
+                                } hover:text-[#F26422]`}
+                              >
+                                <Link href={subPath} className="block">
+                                  {sub}
+                                </Link>
+                              </li>
+                            );
+                          })}
+                        </ul>
+
+                        {/* Remaining items with vertical scroll only */}
+                        <div
+                          className={`col-span-8 h-full min-h-0 ${
+                            restList.length ? 'overflow-y-auto overflow-x-hidden' : ''
+                          } 
+                          [&::-webkit-scrollbar]:w-2
+                          [&::-webkit-scrollbar-thumb]:bg-gray-300
+                          [&::-webkit-scrollbar-thumb]:rounded-full
+                          [&::-webkit-scrollbar-track]:bg-transparent
+                          [scrollbar-width:thin]`}
+                        >
+                          {restList.length > 0 && (
+                            <ul className="space-y-1 pr-2 min-w-0">
+                              {restList.map((sub) => {
+                                const subPath = getSubPath(cat, sub);
+                                const subActive =
+                                  pathname === subPath || pathname.startsWith(subPath);
+                                return (
+                                  <li
+                                    key={sub}
+                                    className={`px-2 py-1 cursor-pointer text-[14px] whitespace-normal break-words ${
+                                      subActive ? 'text-[#F26422]' : 'text-gray-900'
+                                    } hover:text-[#F26422]`}
+                                  >
+                                    <Link href={subPath} className="block">
+                                      {sub}
+                                    </Link>
+                                  </li>
+                                );
+                              })}
+                            </ul>
+                          )}
+                        </div>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             </Menu.Items>

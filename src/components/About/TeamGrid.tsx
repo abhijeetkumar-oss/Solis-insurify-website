@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { FaLinkedinIn, FaTwitter, FaEnvelope } from "react-icons/fa";
 import Rahul from "../../../public/images/rahull.png";
-import Sudheer from '../../../public/images/sudheer.png';
+import Sachin from '../../../public/images/sirimg.jpg';
 
 // ...imports unchanged
 
@@ -19,23 +19,15 @@ const teamData = [
     email: "mailto:rahul@example.com"
   },
   {
-    name: "Muskan Malik",
-    role: "Human Resources Specialist",
-    image: Rahul,
-    description: "Muskan oversees our financial strategies, ensuring we deliver value to both clients and stakeholders.",
+    name: "Sachin Manchanda",
+    role: "Chairman",
+    image: Sachin,
+    description: "Visionary director Sachin Manchanda leads Solis Insurify, empowering communities through innovative insurance, education, inclusion.",
     linkedin: "#",
     twitter: "#",
-    email: "mailto:muskan@example.com"
+    email: "mailto:sachin@example.com"
   },
-  {
-    name: "Neeraj Shisodia",
-    role: "Chief Marketing Officer",
-    image: Sudheer,
-    description: "Neeraj drives brand strategy and growth through creative and data-driven marketing initiatives.",
-    linkedin: "#",
-    twitter: "#",
-    email: "mailto:neeraj@example.com"
-  }
+  
 ];
 
 const TeamGrid: React.FC = () => (
@@ -47,10 +39,10 @@ const TeamGrid: React.FC = () => (
           Our experienced team of professionals is dedicated to providing exceptional service and innovative insurance solutions.
         </p>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 lg:w-2/3 mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6 lg:w-1/2 mx-auto">
         {teamData.map((member, index) => (
           <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-            <div className="h-64 overflow-hidden relative">
+            <div className="h-84 overflow-hidden relative">
               <Image
                 src={member.image}
                 alt={member.name}

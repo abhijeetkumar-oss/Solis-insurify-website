@@ -210,7 +210,7 @@ export default function HealthInsuranceLanding() {
               return (
                 <div
                   key={idx}
-                  className="text-center border bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg"
+                  className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
                 >
                   <div className="flex justify-center mb-4">
                     {Icon && <Icon className="text-4xl text-[#2D3691]" />}

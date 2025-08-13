@@ -236,7 +236,7 @@ const LifeInsuranceLanding: React.FC = () => {
               return (
                 <div
                   key={idx}
-                  className="text-center border bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg"
+                  className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
                 >
                   <div className="flex justify-center mb-4">
                     <IconComp size={40} className="text-[#2D3691]" />
