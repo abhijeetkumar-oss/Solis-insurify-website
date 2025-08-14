@@ -56,7 +56,7 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
 
               {/* Foreground content (always visible) */}
               <div className="relative z-10 font-roboto px-4 sm:px-8 md:px-10 max-w-full w-full text-center lg:text-left">
-                <h1 className="font-[900] text-2xl sm:text-3xl md:text-4xl lg:text-[50px] leading-tight mb-4 lg:mt-0 mt-10">
+                <h1 className="font-[900] text-2xl sm:text-3xl md:text-3xl lg:text-[50px] leading-tight mb-4 lg:mt-0 mt-10">
                   {slide.heading}
                 </h1>
                 <p className="border-black inline-block mt-4 text-sm sm:text-base md:text-lg lg:text-xl mb-4">

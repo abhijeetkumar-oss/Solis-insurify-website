@@ -33,7 +33,7 @@ const Header: React.FC = () => {
   ];
   return (
     <header
-      className={`fixed top-0 left-0 right-0 bg-white z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0  bg-white z-50 transition-all duration-300 ${
         isScrolled ? 'shadow-lg' : 'shadow-md'
       }`}
     >

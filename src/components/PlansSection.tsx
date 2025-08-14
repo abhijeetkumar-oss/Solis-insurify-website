@@ -2,12 +2,12 @@
 import React, { useState } from 'react';
 import OurPartner from './Home/OurPartner';
 import { FaStar, FaShieldAlt, FaUserShield,
-  FaClock, FaChevronDown, FaChevronUp, FaWallet, 
-  FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp, 
-  FaFlag, FaHandHoldingUsd, FaBusinessTime, FaUserCheck,
+  FaClock, FaChevronDown, FaChevronUp, FaWallet, FaGlobeAmericas,
+  FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp, FaFirstAid, FaHiking,
+  FaFlag, FaHandHoldingUsd, FaBusinessTime, FaUserCheck, FaExpandArrowsAlt,
   FaUmbrellaBeach, FaGlobe , FaHandshake, FaFileInvoice, FaBan, FaChartLine, FaRocket, 
-  FaDatabase, FaBolt, FaBriefcaseMedical, FaWheelchair, FaSkullCrossbones, 
-  FaTags, FaHardHat, FaProjectDiagram, FaPeace, FaFileMedical, FaShip, FaTruckLoading, 
+  FaDatabase, FaBolt, FaBriefcaseMedical, FaWheelchair, FaSkullCrossbones,FaSlidersH, 
+  FaTags, FaHardHat, FaProjectDiagram, FaPeace, FaFileMedical, FaShip, FaTruckLoading, FaLayerGroup,
   FaWater, FaCoins, FaBox, FaTruckMoving, FaTools, FaSeedling, FaFireExtinguisher, FaIndustry } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import Link from 'next/link';
@@ -93,6 +93,15 @@ const iconMap: Record<string, IconType> = {
   'fas fa-seedling': FaSeedling,
   'fas fa-fire-extinguisher': FaFireExtinguisher,
   'fas fa-industry': FaIndustry,
+  "fas fa-layer-group": FaLayerGroup,
+  // "fas fa-hand-holding-usd": FaHandHoldingUsd,
+  "fas fa-sliders-h": FaSlidersH,
+  "fas fa-expand-arrows-alt": FaExpandArrowsAlt,
+  "fas fa-first-aid": FaFirstAid,
+  "fas fa-users": FaWhatsapp,
+  "fas fa-hiking": FaHiking,
+  // "fas fa-briefcase-medical": FaFirstAid,
+  "fas fa-globe-americas": FaGlobeAmericas,
   // add more as needed
 };
 

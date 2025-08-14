@@ -423,7 +423,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
           >
             <Menu.Items
               static
-              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-[420px] z-50 rounded-b-lg"
+              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-100 z-50 rounded-b-lg"
               onMouseEnter={() => timerRef.current && clearTimeout(timerRef.current)}
               onMouseLeave={closeMenu}
             >

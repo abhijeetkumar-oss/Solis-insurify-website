@@ -370,7 +370,7 @@ const TravelInsuranceDetail = () => {
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Get in Touch</h2>
           <p className="text-gray-600 text-center mb-8">Have questions or need assistance? Our team is here to help you.</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <div className="bg-white p-8 rounded-lg shadow-md text-center border">
+            <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaPhoneAlt className="text-[#2D3691] text-xl" />
               </div>
@@ -379,7 +379,7 @@ const TravelInsuranceDetail = () => {
               <p className="text-[#2D3691] font-bold text-lg mb-4">{service.contact.phone}</p>
               <p className="text-sm text-gray-500">{service.contact.hours}</p>
             </div>
-            <div className="bg-white p-8 rounded-lg shadow-md text-center border">
+            <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaComments className="text-[#2D3691] text-xl" />
               </div>

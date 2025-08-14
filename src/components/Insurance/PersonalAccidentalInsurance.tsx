@@ -92,14 +92,14 @@ const PersonalInsuranceDetail = () => {
     description:
       'Protect your personal with our comprehensive insurance plans tailored for all sizes and industries.',
     hero: {
-      title: 'Secure Your Personal Future',
-      subtitle: 'Get the best coverage for your personal needs.',
+      title: 'Every Life Deserves a Safety Net',
+      subtitle: 'Affordable accident insurance for individuals, families and employees.',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'Wide protection for your assets and liabilities.' },
-      { icon: 'fas fa-briefcase', title: 'Flexible Plans', desc: 'Choose plans that fit your business size and sector.' },
-      { icon: 'fas fa-hand-holding-usd', title: 'Affordable Premiums', desc: 'Get the best value for your investment.' },
+      { icon: 'fas fa-shield-alt', title: 'Accident Coverage ', desc: 'Financial protection for accidental death, injury or disability.' },
+      { icon: 'fas fa-briefcase', title: 'Income Support', desc: 'Lump sum payouts to manage loss of income during recovery or disability.' },
+      { icon: 'fas fa-hand-holding-usd', title: 'Affordable Premiums', desc: 'High coverage at low cost with optional add-ons for enhanced protection.' },
     ],
     plans: [
       {
@@ -129,10 +129,15 @@ const PersonalInsuranceDetail = () => {
         premium: '₹2,999',
       },
     ],
-    faq: [
-      { question: 'What does business insurance cover?', answer: 'It covers property, liability, and employee-related risks.' },
-      { question: 'How do I choose the right plan?', answer: 'Assess your business risks and consult our experts for guidance.' },
-    ],
+    faq:[
+  { question: "What is Personal Accident Insurance and why do I need it?", answer: "Personal Accident Insurance provides financial compensation in case of death or disability due to an accident. It acts as a crucial safety net for your family, ensuring financial stability during unexpected mishaps." },
+  { question: "What types of disabilities are covered under this policy?", answer: "Our policy covers Permanent Total Disability, Permanent Partial Disability and Temporary Total Disability caused solely by accidents. Each type of claim is paid based on the extent of impairment as per the terms and conditions." },
+  { question: "Does the insurance cover natural death or illness?", answer: "No, Personal Accident Insurance strictly covers injuries and outcomes resulting from accidents only. Natural death, illnesses or pre-existing conditions are not included." },
+  { question: "Can I buy this policy for my family or employees?", answer: "Yes, we offer both family and group policies. You can secure your spouse, children or employees under a single comprehensive plan with tailored benefits." },
+  { question: "Is hospitalization mandatory to claim the insurance benefit?", answer: "Not always. For death or permanent disabilities, hospitalization is not mandatory. However, in cases of temporary disability or medical reimbursement (if opted), hospital records may be required." },
+  { question: "What is the claim process for Personal Accident Insurance?", answer: "To file a claim, notify us immediately after the accident. Submit necessary documents such as FIR, medical reports, disability certificate and claim form. Our team will guide you throughout the process for a hassle-free settlement." }
+],
+
     resources: [
       {
         image: 'https://static.pbcdn.in/cdn/images/bu/term/1-crore-term-insurance-shield-desktop.png',
@@ -385,7 +390,7 @@ const PersonalInsuranceDetail = () => {
             Have questions or need assistance? Our team is here to help you.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <div className="bg-white p-8 rounded-lg shadow-md text-center border">
+            <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaPhoneAlt className="text-[#2D3691] text-xl" />
               </div>
@@ -394,7 +399,7 @@ const PersonalInsuranceDetail = () => {
               <p className="text-[#2D3691] font-bold text-lg mb-4">{service.contact.phone}</p>
               <p className="text-sm text-gray-500">{service.contact.hours}</p>
             </div>
-            <div className="bg-white p-8 rounded-lg shadow-md text-center border">
+            <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaComments className="text-[#2D3691] text-xl" />
               </div>

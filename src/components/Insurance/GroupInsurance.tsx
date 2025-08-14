@@ -60,14 +60,14 @@ const service = {
   title: "Group Insurance",
   description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
   hero: {
-    title: "Secure Your Group's Future",
-    subtitle: "Get the best coverage for your group's needs.",
+    title: "Health Coverage Made Collective",
+    subtitle: "Secure Your Team with Trusted Group Coverage.",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [
-    { icon: "fa-shield-alt", title: "Comprehensive Coverage", desc: "Wide protection for your assets and liabilities." },
-    { icon: "fa-briefcase", title: "Flexible Plans", desc: "Choose plans that fit your business size and sector." },
-    { icon: "fa-hand-holding-usd", title: "Affordable Premiums", desc: "Get the best value for your investment." }
+    { icon: "fa-shield-alt", title: "Enhanced Employee Retention", desc: "Boost hiring and loyalty with valuable insurance perks." },
+    { icon: "fa-briefcase", title: "Cost-Effective Coverage", desc: "Choose plans that fit your business size and sector." },
+    { icon: "fa-hand-holding-usd", title: "Hassle-Free Claims & Administration", desc: "Simplified processes and support for HR efficiency." }
   ] as Benefit[],
   plans: [
     {
@@ -94,8 +94,15 @@ const service = {
     { icon: Top, title: 'Top-up Health' },
   ] as ServiceItem[],
   faq: [
-    { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
-    { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." }
+  { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
+  { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." },
+  { question: "What is Group Insurance?", answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs." },
+  { question: "Who is eligible for group insurance policies?", answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage." },
+  { question: "Can we customize group insurance plans?", answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs." },
+  { question: "What are the tax benefits of group insurance for employers?", answer: "Premiums paid for group insurance are usually considered a business expense and may be eligible for tax deductions." },
+  { question: "How is the premium calculated in group insurance?", answer: "Premiums are based on group size, age distribution, coverage type and claim history, often resulting in lower per-person costs." },
+  { question: "How do claims work under group insurance?", answer: "Employees can file claims directly with the insurer or through a TPA, with support from the employer for documentation and processing." }
+
   ] as FAQ[],
   resources: [
     {
@@ -346,7 +353,7 @@ const GroupInsuranceDetail = () => {
             Have questions or need assistance? Our team is here to help you.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <div className="bg-white p-8 rounded-lg shadow-md text-center border">
+            <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaHandHoldingUsd className="text-[#2D3691] text-xl" />
               </div>
@@ -355,7 +362,7 @@ const GroupInsuranceDetail = () => {
               <p className="text-[#2D3691] font-bold text-lg mb-4">{service.contact.phone}</p>
               <p className="text-sm text-gray-500">{service.contact.hours}</p>
             </div>
-            <div className="bg-white p-8 rounded-lg shadow-md text-center border">
+            <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FaBriefcase className="text-[#2D3691] text-xl" />
               </div>
