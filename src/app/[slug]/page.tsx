@@ -21,7 +21,7 @@ export default async function NonMotorPlanPage({ params }: Props) {
           icon={plan.icon}
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'Non-Motor Insurance', href: '/non-motor' },
+            // { label: 'Non-Motor Insurance', href: '/non-motor' },
             { label: plan.title },
           ]}
           hero={plan.hero}

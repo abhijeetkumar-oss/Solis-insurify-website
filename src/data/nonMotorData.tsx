@@ -3133,7 +3133,7 @@ export const nonMotorPages: Record<string, PlanData> = {
 
         keyBenefits: [
             { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Protects against theft, fire, lightning and breakdowns." },
-            { icon: "fas fa-rupee-sign", title: "Affordable Premiums", desc: "Cost-effective protection tailored for farmers." },
+            { icon: "fas fa-wallet", title: "Affordable Premiums", desc: "Cost-effective protection tailored for farmers." },
             { icon: "fas fa-water", title: "Continuous Operations", desc: "Minimizes disruption to irrigation, ensuring your crops stay nourished." }
         ],
 
@@ -3252,19 +3252,19 @@ export const nonMotorPages: Record<string, PlanData> = {
 
         resources: [
             {
-                image: "https://images.unsplash.com/photo-1590559899731-0855b13b96db?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
                 title: "Farm Equipment Safety",
                 description: "Tips to ensure the safe operation of agricultural pump sets.",
                 link: "#"
             },
             {
-                image: "https://images.unsplash.com/photo-1563201189-828cd0bc820a?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
                 title: "Irrigation Best Practices",
                 description: "Maximize water efficiency while protecting your pumps.",
                 link: "#"
             },
             {
-                image: "https://images.unsplash.com/photo-1615472851986-c19e13cde8d3?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=800&auto=format&fit=crop",
                 title: "Insurance for Farm Assets",
                 description: "Comprehensive guide to insuring your agricultural equipment.",
                 link: "#"
@@ -3301,7 +3301,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#2D3691]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Varies; typically ~0.1–0.3% of contract value",
+                starting: "Typically ~0.1–0.3% of contract value",
                 coverage: "Custom, corresponding to total contract value",
                 details: [
                     "Covers accidental physical damage to construction works, buildings, bridges, tunnels",
@@ -3432,7 +3432,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 link: "#"
             },
             {
-                image: "https://images.unsplash.com/photo-1581579184806-9f64ef3f0fbd?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?q=80&w=800&auto=format&fit=crop",
                 title: "Risk Management in Construction",
                 description: "Strategies to mitigate risks and protect your project investments.",
                 link: "#"
@@ -3597,19 +3597,19 @@ export const nonMotorPages: Record<string, PlanData> = {
 
         resources: [
             {
-                image: "https://images.unsplash.com/photo-1604328704032-f1a5b2cb3a02?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 title: "Managing Election Logistics",
                 description: "Best practices for securing election assets during operations.",
                 link: "#"
             },
             {
-                image: "https://images.unsplash.com/photo-1581093448798-5a0e3e5f9a3b?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 title: "Political Risk Management",
                 description: "Strategies to minimize disruptions during election season.",
                 link: "#"
             },
             {
-                image: "https://images.unsplash.com/photo-1583277131159-dbe3c9d5e465?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 title: "Understanding Election Risk Insurance",
                 description: "An overview of coverage benefits for election-related activities.",
                 link: "#"
@@ -3639,9 +3639,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "Iffco Tokio",
                 subtitle: "Greenscape Guard Plan",
-                icon: "fas fa-seedling",
-                iconBg: "bg-green-100",
-                iconColor: "text-green-700",
+                icon: "fas fa-star",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
                     { text: "Premium: ₹1,500 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3659,9 +3659,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "New India Assurance",
                 subtitle: "Garden & Green Cover",
-                icon: "fas fa-seedling",
-                iconBg: "bg-green-100",
-                iconColor: "text-green-700",
+                icon: "fas fa-star",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
                     { text: "Premium: ₹1,800 – ₹8,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3679,9 +3679,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "United India Insurance",
                 subtitle: "Landscaper’s Lawn Insurance",
-                icon: "fas fa-seedling",
-                iconBg: "bg-green-100",
-                iconColor: "text-green-700",
+                icon: "fas fa-star",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
                     { text: "Premium: ₹1,500 – ₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3699,9 +3699,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "ICICI Lombard",
                 subtitle: "Plant & Turf Care Policy",
-                icon: "fas fa-seedling",
-                iconBg: "bg-green-100",
-                iconColor: "text-green-700",
+                icon: "fas fa-star",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
                     { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3719,9 +3719,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "HDFC Ergo",
                 subtitle: "Greenery Protection Plan",
-                icon: "fas fa-seedling",
-                iconBg: "bg-green-100",
-                iconColor: "text-green-700",
+                icon: "fas fa-star",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
                     { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3739,9 +3739,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "Oriental Insurance",
                 subtitle: "Plant & Lawn Insurance Scheme",
-                icon: "fas fa-seedling",
-                iconBg: "bg-green-100",
-                iconColor: "text-green-700",
+                icon: "fas fa-star",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
                     { text: "Premium: ₹1,800 – ₹9,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3784,7 +3784,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 link: "#"
             },
             {
-                image: "https://images.unsplash.com/photo-1595258980876-d3b96b0a019c?q=80&w=800&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1520880867055-1e30d1cb001c?q=80&w=800&auto=format&fit=crop",
                 title: "Understanding Glass Insurance",
                 description: "An overview of how glass insurance works for businesses.",
                 link: "#"
@@ -3807,14 +3807,14 @@ export const nonMotorPages: Record<string, PlanData> = {
         "keyBenefits": [
             { "icon": "fas fa-shield-alt", "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud, or embezzlement." },
             { "icon": "fas fa-handshake", "title": "Peace of Mind", "desc": "Safeguards your business assets and reputation." },
-            { "icon": "fas fa-briefcase", "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
+            { "icon": "fas fa-cogs", "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
         ],
 
         "plans": [
             {
                 "title": "Iffco Tokio",
                 "subtitle": "Employee Dishonesty Cover",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -3834,7 +3834,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "New India Assurance",
                 "subtitle": "Fidelity Guarantee Policy",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -3854,7 +3854,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "United India Insurance",
                 "subtitle": "Fidelity Guarantee Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -3874,7 +3874,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "ICICI Lombard",
                 "subtitle": "Fidelity Guarantee Insurance Policy",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -3893,7 +3893,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "HDFC Ergo",
                 "subtitle": "Fidelity Guarantee Insurance Policy",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -3913,7 +3913,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "Oriental Insurance",
                 "subtitle": "Fidelity Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -3978,16 +3978,16 @@ export const nonMotorPages: Record<string, PlanData> = {
         "subheading": "Specialized protection for businesses, agencies, and content creators against legal liabilities from print, digital, and broadcast media operations.",
 
         "keyBenefits": [
-            { "icon": "fas fa-gavel", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel, and slander claims." },
-            { "icon": "fas fa-copyright", "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
-            { "icon": "fas fa-broadcast-tower", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast, and social media." }
+            { "icon": "fas fa-cogs", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel, and slander claims." },
+            { "icon": "fas fa-globe", "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
+            { "icon": "fas fa-shield-alt", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast, and social media." }
         ],
 
         "plans": [
             {
                 "title": "Iffco Tokio",
                 "subtitle": "Creative Media Liability Cover",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4006,7 +4006,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "New India Assurance",
                 "subtitle": "Multimedia Liability Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4025,7 +4025,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "United India Insurance",
                 "subtitle": "Media & Content Liability Plan",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4044,7 +4044,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "ICICI Lombard",
                 "subtitle": "Media Liability Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4063,7 +4063,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "HDFC Ergo",
                 "subtitle": "Media & Privacy Liability Cover",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4082,7 +4082,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "Oriental Insurance",
                 "subtitle": "Multimedia Liability Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4113,7 +4113,7 @@ export const nonMotorPages: Record<string, PlanData> = {
 
         "resources": [
             {
-                "image": "https://images.unsplash.com/photo-1557825835-90a0e666d57d?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Managing Media Risks",
                 "description": "Best practices to reduce exposure to multimedia legal claims.",
                 "link": "#"
@@ -4125,7 +4125,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "link": "#"
             },
             {
-                "image": "https://images.unsplash.com/photo-1603968450915-429f9b0b9b35?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Social Media Compliance",
                 "description": "How to stay compliant and avoid liability on social platforms.",
                 "link": "#"
@@ -4155,7 +4155,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "Iffco Tokio",
                 "subtitle": "Kidnap, Ransom & Extortion Cover",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4175,7 +4175,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "New India Assurance",
                 "subtitle": "K&R All Risk Policy",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4195,7 +4195,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "United India Insurance",
                 "subtitle": "Kidnap & Ransom Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4215,7 +4215,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "ICICI Lombard",
                 "subtitle": "Kidnap, Ransom & Extortion Cover",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4235,7 +4235,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "HDFC Ergo",
                 "subtitle": "Kidnap, Ransom & Extortion Insurance",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4255,7 +4255,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "Oriental Insurance",
                 "subtitle": "Kidnap & Ransom Cover",
-                "icon": "fas fa-shield-alt",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4294,13 +4294,13 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "link": "#"
             },
             {
-                "image": "https://images.unsplash.com/photo-1521790361650-1d6a6409f9db?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Corporate Travel Security",
                 "description": "Essential safety measures for executives and employees in high-risk zones.",
                 "link": "#"
             },
             {
-                "image": "https://images.unsplash.com/photo-1589820296156-2454bb8a6c55?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Crisis Response Planning",
                 "description": "How to prepare your organization for potential ransom or extortion events.",
                 "link": "#"
@@ -4323,7 +4323,7 @@ export const nonMotorPages: Record<string, PlanData> = {
         "keyBenefits": [
             { "icon": "fas fa-seedling", "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests, and crop failure." },
             { "icon": "fas fa-hand-holding-usd", "title": "Risk Mitigation", "desc": "Helps stabilize income during unpredictable farming conditions." },
-            { "icon": "fas fa-smile", "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
+            { "icon": "fas fa-peace", "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
         ],
 
         "plans": [
@@ -4331,8 +4331,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "Iffco Tokio",
                 "subtitle": "PMFBY / Weather-Based Crop Insurance",
                 "icon": "fas fa-star",
-                "iconBg": "bg-green-100",
-                "iconColor": "text-green-700",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Area & individual assessment", "bg": "bg-green-100", "color": "text-green-700" },
                     { "text": "Govt-supported claims", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4351,8 +4351,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "New India Assurance",
                 "subtitle": "Horticulture & Field Crop Insurance",
                 "icon": "fas fa-star",
-                "iconBg": "bg-green-100",
-                "iconColor": "text-green-700",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Horticulture & plantation focus", "bg": "bg-green-100", "color": "text-green-700" },
                     { "text": "Optional theft & pest cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4369,8 +4369,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "United India",
                 "subtitle": "Field & Tree Crop Protection",
                 "icon": "fas fa-star",
-                "iconBg": "bg-green-100",
-                "iconColor": "text-green-700",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Post-harvest loss cover", "bg": "bg-green-100", "color": "text-green-700" },
                     { "text": "Customizable risk cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4387,8 +4387,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "ICICI Lombard",
                 "subtitle": "Weather-Indexed Crop Insurance",
                 "icon": "fas fa-star",
-                "iconBg": "bg-green-100",
-                "iconColor": "text-green-700",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Weather index payouts", "bg": "bg-green-100", "color": "text-green-700" },
                     { "text": "Quick claim settlement", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4406,8 +4406,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "HDFC Ergo",
                 "subtitle": "Crop / Weather Insurance Cover",
                 "icon": "fas fa-star",
-                "iconBg": "bg-green-100",
-                "iconColor": "text-green-700",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Weather & pest cover", "bg": "bg-green-100", "color": "text-green-700" },
                     { "text": "Area or farm level", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4424,8 +4424,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "Oriental Insurance",
                 "subtitle": "PMFBY Crop Insurance",
                 "icon": "fas fa-star",
-                "iconBg": "bg-green-100",
-                "iconColor": "text-green-700",
+                 iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Govt PMFBY scheme", "bg": "bg-green-100", "color": "text-green-700" },
                     { "text": "Full crop value cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4452,7 +4452,7 @@ export const nonMotorPages: Record<string, PlanData> = {
 
         "resources": [
             {
-                "image": "https://images.unsplash.com/photo-1516685304081-de7947d419d1?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop",
                 "title": "Best Practices for Crop Protection",
                 "description": "Learn essential tips to safeguard your crops from weather and pests.",
                 "link": "#"
@@ -4464,7 +4464,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "link": "#"
             },
             {
-                "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop",
                 "title": "Weather Risk & Farming",
                 "description": "How weather index-based insurance benefits farmers.",
                 "link": "#"
@@ -4496,7 +4496,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "Iffco Tokio",
                 "subtitle": "Fine Arts Insurance",
-                "icon": "fas fa-palette",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4516,7 +4516,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "New India Assurance",
                 "subtitle": "Fine Art & Antique Cover",
-                "icon": "fas fa-palette",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4535,7 +4535,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "United India",
                 "subtitle": "Artwork and Antique Insurance",
-                "icon": "fas fa-palette",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4554,7 +4554,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "ICICI Lombard",
                 "subtitle": "Fine Arts & Collectibles Cover",
-                "icon": "fas fa-palette",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4573,7 +4573,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "HDFC Ergo",
                 "subtitle": "Fine Art Insurance Policy",
-                "icon": "fas fa-palette",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4592,7 +4592,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 "title": "Oriental Insurance",
                 "subtitle": "Artwork & Antique Insurance",
-                "icon": "fas fa-palette",
+                "icon": "fas fa-star",
                 "iconBg": "bg-blue-100",
                 "iconColor": "text-[#2D3691]",
                 "tags": [
@@ -4622,19 +4622,19 @@ export const nonMotorPages: Record<string, PlanData> = {
 
         "resources": [
             {
-                "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Caring for Your Art Collection",
                 "description": "Best practices for protecting your art from environmental damage and theft.",
                 "link": "#"
             },
             {
-                "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Understanding Art Valuation",
                 "description": "How professional appraisals determine the value of artworks.",
                 "link": "#"
             },
             {
-                "image": "https://images.unsplash.com/photo-1524492449094-cb5e7e1d71b5?q=80&w=800&auto=format&fit=crop",
+                "image": "https://images.unsplash.com/photo-1637763723578-79a4ca9225f7?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                 "title": "Art Insurance Explained",
                 "description": "A complete guide to insuring your art collection effectively.",
                 "link": "#"
@@ -4758,7 +4758,7 @@ export const nonMotorPages: Record<string, PlanData> = {
         keyBenefits: [
             { icon: "fas fa-seedling", title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment, and property." },
             { icon: "fas fa-shield-alt", title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft, and accidents." },
-            { icon: "fas fa-sliders-h", title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
+            { icon: "fas fa-cogs", title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
         ],
         faq: [
             { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery, and property under one policy." },
@@ -4771,7 +4771,7 @@ export const nonMotorPages: Record<string, PlanData> = {
         ],
         resources: [
             {
-                image: "https://images.unsplash.com/photo-1606761568499-6d2451b23c9b?q=80&w=1170&auto=format&fit=crop",
+                image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1170&auto=format&fit=crop",
                 title: "Complete Guide to Farmer Package Insurance",
                 description: "Understand how to protect your entire farming business under one policy.",
                 link: "#",
@@ -4995,7 +4995,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "Iffco Tokio",
                 subtitle: "Export Credit (Political Risk) Insurance",
-                icon: "fas fa-globe",
+                icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
@@ -5014,7 +5014,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "New India Assurance",
                 subtitle: "Political Risk Insurance (PRI)",
-                icon: "fas fa-globe-asia",
+                icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
@@ -5032,7 +5032,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "United India Insurance",
                 subtitle: "Export Credit & Political Risk Cover",
-                icon: "fas fa-ship",
+                icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
@@ -5051,7 +5051,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "ICICI Lombard",
                 subtitle: "Credit Insurance (Political Risk Extension)",
-                icon: "fas fa-file-contract",
+                icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
@@ -5070,7 +5070,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "HDFC Ergo",
                 subtitle: "Political Risk & Credit Protection",
-                icon: "fas fa-shield-alt",
+                icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
@@ -5088,7 +5088,7 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "Oriental Insurance",
                 subtitle: "Export Credit & Political Risk Insurance",
-                icon: "fas fa-flag-checkered",
+                icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
@@ -5137,8 +5137,417 @@ export const nonMotorPages: Record<string, PlanData> = {
         ],
 
         content: "Political Risk Insurance shields businesses from losses caused by political instability, violence, expropriation, and currency controls in foreign markets. Essential for exporters, investors, and multinational companies, it ensures financial protection and operational continuity during geopolitical disruptions."
-    }
+    },
+    "mutual-fund-assets-insurance": {
+        title: "Mutual Fund Assets Insurance",
+        icon: MutualFundAssets,
+        description:
+            "Protect mutual fund assets from non‑market operational risks such as fraud, errors, cyber breaches, and vendor failures—enhancing investor confidence and business continuity.",
 
+        hero: {
+            title: "Because Even Funds Need a Safety Net",
+            subtitle: "Protect your mutual fund assets from fraud, error and disruption",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
+
+        subheading:
+            "Comprehensive protection for Asset Management Companies against non‑market risks—covering fraud, human/operational errors, cyber threats, and third‑party failures—so your fund operations stay resilient and trusted.",
+
+        keyBenefits: [
+            {
+                icon: "fas fa-shield-alt",
+                title: "Covers Non‑Market Risks",
+                desc: "Protects against fraud, operational errors, cyber threats, and vendor failures."
+            },
+            {
+                icon: "fas fa-user-check",
+                title: "Boosts Investor Trust",
+                desc: "Enhances credibility and confidence with robust risk transfer and compliance support."
+            },
+            {
+                icon: "fas fa-business-time",
+                title: "Ensures Business Continuity",
+                desc: "Minimizes financial disruption and downtime during unforeseen events."
+            }
+        ],
+
+        plans: [
+            {
+                title: "IFFCO Tokio",
+                subtitle: "Comprehensive non‑market risk cover",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Cyber + Fraud", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Regulatory support", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium starting at ₹2 lakh",
+                coverage: "Coverage up to ₹5 crore",
+                details: [
+                    "Comprehensive cover for operational errors, fraud and cyber risks",
+                    "Customized policies tailored for mutual fund asset managers",
+                    "Quick claims settlement with transparent processes",
+                    "Strong regulatory compliance support"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Operational & cyber risk protection",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium starting at ₹1.8 lakh",
+                coverage: "Coverage up to ₹4 crore",
+                details: [
+                    "Protection against employee dishonesty and system failures",
+                    "Covers financial losses from cyber‑attacks on asset data",
+                    "Flexible policy terms to match fund size and risk appetite",
+                    "Reliable claim support from a government‑backed insurer"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Fraud, cyber & vendor risk cover",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Vendor failures", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Institutional focus", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium starting at ₹1.7 lakh",
+                coverage: "Coverage up to ₹4 crore",
+                details: [
+                    "Safeguards assets from internal fraud and external cyber threats",
+                    "Includes cover for third‑party vendor failures impacting assets",
+                    "Tailored indemnity periods and coverage limits",
+                    "Strong track record with institutional clients"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Operational & technology risk program",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Tech risks", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Add‑ons", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium starting at ₹2.5 lakh",
+                coverage: "Coverage up to ₹6 crore",
+                details: [
+                    "Robust coverage against operational and technology risks",
+                    "Enhanced cyber liability protection included",
+                    "Fast digital claim processing for minimal downtime",
+                    "Add‑ons for extended coverage and business interruption"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Integrated asset & cyber protection",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "AMC‑tailored", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Digital‑first", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium starting at ₹2.2 lakh",
+                coverage: "Coverage up to ₹5 crore",
+                details: [
+                    "Comprehensive asset protection including employee fraud",
+                    "Cyber risk coverage integrated into the policy",
+                    "Flexible premium options based on fund asset size",
+                    "Digital‑first service for ease of policy management"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Employee dishonesty & cyber breach cover",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "PSU trust", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Vendor extensions", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium starting at ₹1.9 lakh",
+                coverage: "Coverage up to ₹4 crore",
+                details: [
+                    "Covers financial losses from employee dishonesty and cyber breaches",
+                    "Optional extensions for vendor and technology risks",
+                    "Focus on regulatory compliance and operational continuity",
+                    "Trusted public sector insurer with wide reach"
+                ]
+            }
+        ],
+
+        faq: [
+            {
+                question: "What is Mutual Fund Assets Insurance?",
+                answer:
+                    "It protects mutual fund assets from operational risks like fraud, errors, system failures, cyber threats, and vendor‑related disruptions. It does not cover market movements."
+            },
+            {
+                question: "Who should buy this insurance?",
+                answer:
+                    "Mutual fund managers and Asset Management Companies seeking to safeguard assets and operations from non‑market risks."
+            },
+            {
+                question: "What risks does it cover?",
+                answer:
+                    "Employee dishonesty, operational errors, cyberattacks on asset data, system failures, and third‑party/vendor risks."
+            },
+            {
+                question: "Does it cover market losses?",
+                answer:
+                    "No. It specifically covers non‑market operational risks and excludes losses purely due to market volatility."
+            },
+            {
+                question: "How is the premium determined?",
+                answer:
+                    "Premium depends on coverage amount, fund size, risk appetite, controls in place, and selected extensions."
+            }
+        ],
+
+        resources: [
+            {
+                image:
+                    "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=800&auto=format&fit=crop",
+                title: "Operational Risk Management for AMCs",
+                description:
+                    "Best practices to reduce fraud, error, and technology risks in fund operations.",
+                link: "#"
+            },
+            {
+                image:
+                    "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop",
+                title: "Cyber Risk in Asset Management",
+                description:
+                    "How funds can harden systems against breaches and data exfiltration.",
+                link: "#"
+            },
+            {
+                image:
+                    "https://images.unsplash.com/photo-1554224154-22dec7ec8818?q=80&w=800&auto=format&fit=crop",
+                title: "Claims Playbook for Non‑Market Losses",
+                description:
+                    "Documentation and timelines that speed up claim outcomes for AMCs.",
+                link: "#"
+            }
+        ],
+
+        content:
+            "Mutual Fund Assets Insurance is designed for Asset Management Companies to transfer non‑market operational risks—including fraud, human error, technology failures, cyber breaches, and vendor disruptions. By cushioning these exposures, it strengthens investor trust and supports uninterrupted fund operations."
+    },
+    "delay-startup-insurance": {
+  title: "Delay in Startup Insurance",
+  icon: DelayInStartupInsurancePolicy,
+  description:
+    "Link Marine Cargo with Delay in Startup Insurance to protect revenue from project delays caused by shipment setbacks such as cargo loss, damage, or late arrival.",
+
+  hero: {
+    title: "When Cargo Delays, Don’t Delay Your Startup",
+    subtitle: "Link Marine Cargo with Delay in Startup Insurance to keep projects on schedule.",
+    button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+  },
+
+  subheading:
+    "Protect your project's revenue and financial stability from delays caused by cargo-related issues. Designed for businesses relying on timely delivery of equipment, materials, or machinery for project commencement.",
+
+  keyBenefits: [
+    {
+      icon: "fas fa-chart-line",
+      title: "Covers Revenue Loss",
+      desc: "Compensates for income lost when project timelines are disrupted due to cargo-related delays."
+    },
+    {
+      icon: "fas fa-ship",
+      title: "Linked to Marine Cargo Risks",
+      desc: "Extends protection to delays arising from damaged, lost, or late-arriving cargo."
+    },
+    {
+      icon: "fas fa-business-time",
+      title: "Keeps Projects on Track",
+      desc: "Ensures financial stability even when shipping disruptions impact your schedules."
+    }
+  ],
+
+  plans: [
+    {
+      title: "IFFCO Tokio",
+      subtitle: "Revenue protection linked to Marine Cargo delays",
+      icon: "fas fa-star",
+      iconBg: "bg-blue-100",
+      iconColor: "text-[#2D3691]",
+      tags: [
+        { text: "Marine-linked", bg: "bg-blue-100", color: "text-[#2D3691]" },
+        { text: "Revenue protection", bg: "bg-yellow-100", color: "text-yellow-800" }
+      ],
+      starting: "Premium from ₹2 lakh",
+      coverage: "Coverage up to ₹5 crore",
+      details: [
+        "Revenue protection when startup timelines stall due to cargo issues",
+        "Global Marine Cargo link ensures delays or damage during transit are covered",
+        "Wide indemnity options – select based on project’s revenue exposure",
+        "Prompt digital claims handling with strong settlement record"
+      ]
+    },
+    {
+      title: "New India Assurance",
+      subtitle: "Public sector-backed delay cover",
+      icon: "fas fa-star",
+      iconBg: "bg-blue-100",
+      iconColor: "text-[#2D3691]",
+      tags: [
+        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+        { text: "Flexible indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
+      ],
+      starting: "Premium from ₹2.2 lakh",
+      coverage: "Coverage up to ₹5 crore",
+      details: [
+        "Covers pre-revenue and operational loss from shipment delays",
+        "Seamless integration with Marine Cargo for transit-related setbacks",
+        "Flexible indemnity periods tailored to project startup",
+        "Strong public-sector trust and robust claim settlement"
+      ]
+    },
+    {
+      title: "United India Insurance",
+      subtitle: "Delay cover for inland & overseas cargo",
+      icon: "fas fa-star",
+      iconBg: "bg-blue-100",
+      iconColor: "text-[#2D3691]",
+      tags: [
+        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+        { text: "Flexible waiting periods", bg: "bg-yellow-100", color: "text-yellow-800" }
+      ],
+      starting: "Premium from ₹1.8 lakh",
+      coverage: "Coverage up to ₹4 crore",
+      details: [
+        "Shields income loss when cargo issues delay commissioning",
+        "Marine Cargo linkage covers inland & overseas transit risks",
+        "Options for waiting-period deferral to match startup schedule",
+        "Extensive claims network backed by government assurance"
+      ]
+    },
+    {
+      title: "ICICI Lombard",
+      subtitle: "Customizable delay cover with add-ons",
+      icon: "fas fa-star",
+      iconBg: "bg-blue-100",
+      iconColor: "text-[#2D3691]",
+      tags: [
+        { text: "Daily indemnity", bg: "bg-blue-100", color: "text-[#2D3691]" },
+        { text: "Add-on options", bg: "bg-yellow-100", color: "text-yellow-800" }
+      ],
+      starting: "Premium from ₹2.5 lakh",
+      coverage: "Coverage up to ₹6 crore",
+      details: [
+        "Customizable delay cover with daily indemnity benefits",
+        "Marine Cargo link ensures coverage from port to site",
+        "Fast-track digital claims and real-time cash flow support",
+        "Add-ons available such as extra indemnity days and express settlements"
+      ]
+    },
+    {
+      title: "HDFC ERGO",
+      subtitle: "Daily loss cover from cargo delays",
+      icon: "fas fa-star",
+      iconBg: "bg-blue-100",
+      iconColor: "text-[#2D3691]",
+      tags: [
+        { text: "Flexible terms", bg: "bg-blue-100", color: "text-[#2D3691]" },
+        { text: "Digital-first", bg: "bg-yellow-100", color: "text-yellow-800" }
+      ],
+      starting: "Premium from ₹2.3 lakh",
+      coverage: "Coverage up to ₹6 crore",
+      details: [
+        "Daily loss cover from project commencement delays due to cargo",
+        "Marine Cargo integration for transit-related setbacks",
+        "Flexible indemnity period choices (30–365 days)",
+        "Digital portal simplifies claims & documentation"
+      ]
+    },
+    {
+      title: "Oriental Insurance",
+      subtitle: "Post-commissioning revenue shortfall cover",
+      icon: "fas fa-star",
+      iconBg: "bg-blue-100",
+      iconColor: "text-[#2D3691]",
+      tags: [
+        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+        { text: "Extended indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
+      ],
+      starting: "Premium from ₹2 lakh",
+      coverage: "Coverage up to ₹4 crore",
+      details: [
+        "Covers post-commissioning revenue shortfall from shipment delays",
+        "Marine Cargo add-on included for marine transit risks",
+        "Options to extend indemnity beyond physical project completion",
+        "Backed by government assurance and claim discipline"
+      ]
+    }
+  ],
+
+  faq: [
+    {
+      question: "What is Delay in Startup Insurance?",
+      answer:
+        "It covers financial loss if your project is delayed due to events like cargo damage, shipment delays, or equipment loss."
+    },
+    {
+      question: "How is it linked to Marine Cargo Insurance?",
+      answer:
+        "It can be triggered by losses covered under Marine Cargo Insurance — such as late, lost, or damaged shipments that delay project commissioning."
+    },
+    {
+      question: "Who needs this insurance?",
+      answer:
+        "Businesses relying on imported equipment, materials, or machinery for new projects — including construction, energy, and manufacturing sectors."
+    },
+    {
+      question: "What risks are typically covered?",
+      answer:
+        "Delays due to marine cargo damage, customs issues, transit accidents, or port strikes — if they lead to measurable revenue loss."
+    },
+    {
+      question: "Does Marine Cargo Insurance alone cover delay losses?",
+      answer:
+        "No. Marine Cargo covers physical loss or damage only. To protect lost profits or fixed costs from delays, you need Delay in Startup Insurance."
+    }
+  ],
+
+  resources: [
+    {
+      image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=800&auto=format&fit=crop",
+      title: "Managing Project Delays in Supply Chain",
+      description: "Best practices to reduce financial impact when critical cargo is delayed.",
+      link: "#"
+    },
+    {
+      image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=800&auto=format&fit=crop",
+      title: "Marine Cargo & Delay in Startup: How They Work Together",
+      description: "Understanding the link between cargo insurance and revenue protection.",
+      link: "#"
+    },
+    {
+      image: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800&auto=format&fit=crop",
+      title: "Claims Process for Startup Delay Losses",
+      description: "Step-by-step guide for filing and settling delay in startup claims.",
+      link: "#"
+    }
+  ],
+
+  content:
+    "Delay in Startup Insurance protects businesses from revenue loss when project commissioning is delayed due to shipment setbacks covered under Marine Cargo Insurance. It’s essential for industries dependent on timely delivery of imported equipment and materials, ensuring financial stability and project continuity."
+},
 
 
 

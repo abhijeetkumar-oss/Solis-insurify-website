@@ -1,7 +1,14 @@
 'use client';
 import React, { useState } from 'react';
 import OurPartner from './Home/OurPartner';
-import { FaStar, FaShieldAlt, FaUserShield, FaClock, FaChevronDown, FaChevronUp, FaWallet, FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp } from "react-icons/fa";
+import { FaStar, FaShieldAlt, FaUserShield,
+  FaClock, FaChevronDown, FaChevronUp, FaWallet, 
+  FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp, 
+  FaFlag, FaHandHoldingUsd, FaBusinessTime, FaUserCheck,
+  FaUmbrellaBeach, FaGlobe , FaHandshake, FaFileInvoice, FaBan, FaChartLine, FaRocket, 
+  FaDatabase, FaBolt, FaBriefcaseMedical, FaWheelchair, FaSkullCrossbones, 
+  FaTags, FaHardHat, FaProjectDiagram, FaPeace, FaFileMedical, FaShip, FaTruckLoading, 
+  FaWater, FaCoins, FaBox, FaTruckMoving, FaTools, FaSeedling, FaFireExtinguisher, FaIndustry } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import Link from 'next/link';
 import GetForm from './Form';
@@ -55,6 +62,37 @@ const iconMap: Record<string, IconType> = {
   "fas fa-car-crash": FaCarCrash,
   'fas fa-cogs': FaCogs,
   'fas fa-balance-scale': FaBalanceScale,
+  'fas fa-flag': FaFlag,
+  'fas fa-hand-holding-usd': FaHandHoldingUsd,
+  'fas fa-business-time': FaBusinessTime,
+  'fas fa-user-check': FaUserCheck,
+  'fas fa-umbrella-beach': FaUmbrellaBeach,
+  'fas fa-globe': FaGlobe,
+  'fas fa-handshake': FaHandshake,
+  'fas fa-file-invoice': FaFileInvoice,
+  'fas fa-ban': FaBan,
+  'fas fa-chart-line': FaChartLine,
+  'fas fa-rocket': FaRocket,
+  'fas fa-database': FaDatabase,
+  'fas fa-bolt': FaBolt,
+  'fas fa-briefcase-medical': FaBriefcaseMedical,
+  'fas fa-wheelchair': FaWheelchair,
+  'fas fa-skull-crossbones':FaSkullCrossbones,
+  'fas fa-tags': FaTags,
+  'fas fa-hard-hat': FaHardHat,
+  'fas fa-project-diagram': FaProjectDiagram,
+  'fas fa-file-medical': FaFileMedical,
+  'fas fa-peace': FaPeace,
+  'fas fa-ship': FaShip,
+  'fas fa-truck-loading': FaTruckLoading,
+  'fas fa-water': FaWater,
+  'fas fa-coins': FaCoins,
+  'fas fa-box': FaBox,
+  'fas fa-truck-moving': FaTruckMoving,
+  'fas fa-tools': FaTools,
+  'fas fa-seedling': FaSeedling,
+  'fas fa-fire-extinguisher': FaFireExtinguisher,
+  'fas fa-industry': FaIndustry,
   // add more as needed
 };
 
@@ -178,33 +216,46 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               >
                 {/* Header */}
                 <div className="p-6 border-b">
-                  <div className="flex flex-col md:flex-row justify-between items-start md:items-center">
-                    <div className="flex items-center mb-4 md:mb-0">
-                      <div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4`}>
-                        {item.icon && iconMap[item.icon] && (
-                          React.createElement(iconMap[item.icon], { className: `${item.iconColor ?? ''} text-2xl` })
-                        )}
+  <div className="flex flex-col md:flex-row items-start">
+    {/* Icon */}
+    <div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4`}>
+      {item.icon && iconMap[item.icon] && (
+        React.createElement(iconMap[item.icon], { className: `${item.iconColor ?? ''} text-2xl` })
+      )}
+    </div>
 
-                      </div>
-                      <div>
-                        <h3 className="text-lg font-semibold text-gray-700">{item.title}</h3>
-                        <p className="text-sm text-gray-600">{item.subtitle}</p>
-                        <div className="flex space-x-2 mt-1 flex-wrap">
-                          {/* {item.tags?.map((tag, i) => (
-                            <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
-                              {tag.text}
-                            </span>
-                          ))} */}
-                        </div>
-                      </div>
-                    </div>
-                    {item.starting && (
-                      <div className="text-sm text-gray-500">
-                        Starting at <span className="text-orange-500 font-bold">{item.starting}</span>
-                      </div>
-                    )}
-                  </div>
-                </div>
+    {/* Content */}
+    <div className="flex flex-col">
+      {/* Title */}
+      <div className="mb-1">
+        <h3 className="text-lg font-semibold text-gray-700">{item.title}</h3>
+      </div>
+
+      {/* Subtitle */}
+      <div className="pb-1">
+        <p className="text-sm text-gray-600">{item.subtitle}</p>
+      </div>
+
+      {/* Tags */}
+      <div className="flex space-x-2 mt-1 flex-wrap">
+        {/* Uncomment if tags needed */}
+        {/* {item.tags?.map((tag, i) => (
+          <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
+            {tag.text}
+          </span>
+        ))} */}
+      </div>
+
+      {/* Starting At */}
+      {item.starting && (
+        <div className="text-sm text-gray-500">
+          Starting at <span className="text-orange-500 font-bold">{item.starting}</span>
+        </div>
+      )}
+    </div>
+  </div>
+</div>
+
                 {/* Body */}
                 <div className="p-6 bg-gray-50 flex flex-col flex-grow justify-between">
                   {item.coverage && (

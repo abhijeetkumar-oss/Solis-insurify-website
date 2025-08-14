@@ -288,7 +288,40 @@ const LifeInsuranceLanding: React.FC = () => {
         </div>
       </section>
 
-      {/* Blogs */}
+
+      {/* FAQ */}
+      <section className="py-12 bg-white">
+        <div className="container mx-auto px-4">
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
+            Frequently Asked Questions
+          </h2>
+          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          <div className="max-w-5xl lg:w-2/3 mx-auto">
+            {service.faq.map((faq, index) => (
+              <div key={index} className="border-b border-gray-200 py-4">
+                <button
+                  className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
+                  onClick={() => toggleAccordion(index)}
+                >
+                  <span className="font-medium text-gray-700">{faq.question}</span>
+                  {activeAccordion === index ? (
+                    <FaChevronUp className="text-gray-500" />
+                  ) : (
+                    <FaChevronDown className="text-gray-500" />
+                  )}
+                </button>
+                {activeAccordion === index && (
+                  <div className="mt-3 text-gray-600 text-left">
+                    <p>{faq.answer}</p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+       {/* Blogs */}
       <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
@@ -330,39 +363,6 @@ const LifeInsuranceLanding: React.FC = () => {
             >
               View All
             </a>
-          </div>
-        </div>
-      </section>
-
-
-      {/* FAQ */}
-      <section className="py-12 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
-            Frequently Asked Questions
-          </h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
-          <div className="max-w-5xl lg:w-2/3 mx-auto">
-            {service.faq.map((faq, index) => (
-              <div key={index} className="border-b border-gray-200 py-4">
-                <button
-                  className="flex justify-between items-center w-full text-left focus:outline-none cursor-pointer"
-                  onClick={() => toggleAccordion(index)}
-                >
-                  <span className="font-medium text-gray-700">{faq.question}</span>
-                  {activeAccordion === index ? (
-                    <FaChevronUp className="text-gray-500" />
-                  ) : (
-                    <FaChevronDown className="text-gray-500" />
-                  )}
-                </button>
-                {activeAccordion === index && (
-                  <div className="mt-3 text-gray-600 text-left">
-                    <p>{faq.answer}</p>
-                  </div>
-                )}
-              </div>
-            ))}
           </div>
         </div>
       </section>
