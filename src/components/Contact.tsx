@@ -22,7 +22,7 @@ type FormData = {
   message: string;
 };
 
-type Errors = Record<keyof FormData, string> | Partial<Record<keyof FormData, string>>;
+type Errors = Partial<Record<keyof FormData, string>>;
 
 const initialFormData: FormData = {
   name: "",
@@ -36,11 +36,18 @@ const initialFormData: FormData = {
 const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState<FormData>(initialFormData);
   const [errors, setErrors] = useState<Errors>({});
+  const [submitting, setSubmitting] = useState(false);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
     const { name, value } = e.target;
+    // keep phone numeric
+    if (name === "phone") {
+      const onlyDigits = value.replace(/\D/g, "").slice(0, 10);
+      setFormData((prev) => ({ ...prev, [name]: onlyDigits }));
+      return;
+    }
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
@@ -54,8 +61,8 @@ const ContactSection: React.FC = () => {
       newErrors.email = "Enter a valid email";
 
     if (!formData.phone.trim()) newErrors.phone = "Phone number is required";
-    else if (!/^\d{10}$/.test(formData.phone))
-      newErrors.phone = "Please enter a valid 10-digit phone number";
+    else if (!/^[6-9]\d{9}$/.test(formData.phone))
+      newErrors.phone = "Enter a valid 10-digit Indian mobile number";
 
     if (!formData.subject.trim()) newErrors.subject = "Subject is required";
     if (!formData.message.trim()) newErrors.message = "Message is required";
@@ -70,14 +77,36 @@ const ContactSection: React.FC = () => {
     if (Object.keys(validationErrors).length > 0) return;
 
     try {
-      await axios.post("/api/contact", formData); // change to your prod URL if needed
-      alert("Message sent successfully!");
+      setSubmitting(true);
+
+      // Map contact fields -> website/lead payload
+      const payload = {
+        firstName: formData.name,
+        lastName: formData.lastName,
+        email: formData.email,
+        pincode: "", // not collected on this form
+        phone: formData.phone,
+        insuranceType: formData.subject || "General Enquiry",
+        message: formData.message,
+      };
+
+      const { data } = await axios.post(
+        "https://agent-backend.solisinsurify.com/website/lead",
+        payload,
+        { headers: { "Content-Type": "application/json", Accept: "*/*" } }
+      );
+
+      alert(`Form submitted successfully!`);
       setFormData(initialFormData);
       setErrors({});
-    } catch (error) {
-      alert("Error sending message");
-      // eslint-disable-next-line no-console
+    } catch (error: any) {
       console.error(error);
+      alert(
+        error?.response?.data?.message ||
+          "Error sending message. Please try again."
+      );
+    } finally {
+      setSubmitting(false);
     }
   };
 
@@ -301,9 +330,10 @@ const ContactSection: React.FC = () => {
 
                   <button
                     type="submit"
-                    className="w-full bg-[#F26422] text-white px-6 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 whitespace-nowrap cursor-pointer"
+                    disabled={submitting}
+                    className="w-full bg-[#F26422] text-white px-6 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 whitespace-nowrap cursor-pointer disabled:opacity-60"
                   >
-                    Send Message
+                    {submitting ? "Sending..." : "Send Message"}
                   </button>
                 </form>
               </div>

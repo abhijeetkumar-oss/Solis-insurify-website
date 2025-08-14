@@ -32,40 +32,53 @@ const GetForm: React.FC = () => {
     if (!name.trim()) newErrors.name = "First name is required";
     if (!lastname.trim()) newErrors.lastname = "Last name is required";
     if (!selectedType) newErrors.selectedType = "Insurance type is required";
-    if (!dob.trim()) newErrors.dob = "Date of birth is required";
+    // if (!dob.trim()) newErrors.dob = "Date of birth is required";
     if (!phone.trim()) newErrors.phone = "Phone number is required";
-    else if (!/^\d{10}$/.test(phone)) newErrors.phone = "Enter a valid 10-digit phone number";
+    else if (!/^[6-9]\d{9}$/.test(phone)) newErrors.phone = "Enter a valid 10-digit Indian mobile number";
     if (!email.trim()) newErrors.email = "Email is required";
     else if (!/^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$/.test(email)) newErrors.email = "Enter a valid email";
     return newErrors;
   };
 
-  // API call function (replace URL with your endpoint)
   const submitForm = async () => {
     setSubmitting(true);
     try {
-      const response = await fetch("/api/insurance", { // Use your endpoint!
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name,
-          lastname,
-          insuranceType: selectedType,
-          dob,
-          phone,
-          email,
-        }),
-      });
+      const response = await fetch(
+        "https://agent-backend.solisinsurify.com/website/lead",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "*/*",
+          },
+          body: JSON.stringify({
+            firstName: name,
+            lastName: lastname,
+            email,
+            pincode,
+            phone,
+            insuranceType: selectedType,
+            message: "", // you can add a message field if you add it to UI
+          }),
+        }
+      );
+
       if (!response.ok) throw new Error("Failed to submit");
+
+      const data = await response.json();
+      // console.log("Form submitted successfully:", data);
+
       alert("Form submitted successfully!");
-      // Optionally reset form here:
+
+      // Reset form fields
       setName("");
       setlastName("");
       setSelectedType("");
-      setDob("");
+      setPincode("");
       setPhone("");
       setEmail("");
     } catch (err) {
+      console.error(err);
       alert("Submission failed. Please try again.");
     }
     setSubmitting(false);
@@ -83,7 +96,7 @@ const GetForm: React.FC = () => {
   return (
     <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-8 bg-transparent" onSubmit={handleSubmit}>
       <h2 className="text-sm lg:text-xl font-bold text-[#2D3691] mb-4 sm:mb-6 text-center">
-       Insurance Enquiry Form
+        Insurance Enquiry Form
       </h2>
 
       {/* First Name and Last Name */}
@@ -150,44 +163,45 @@ const GetForm: React.FC = () => {
 
       {/* PinCode */}
       <div className="mb-4 sm:mb-6 relative">
-  <input
-    type="text"
-    value={pincode}
-    onChange={e => setPincode(e.target.value.replace(/\D/, ""))} // Only numbers
-    className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
-    placeholder="PINCODE"
-    maxLength={6}
-    autoComplete="off"
-    inputMode="numeric"
-    pattern="[0-9]*"
-  />
-  <span
-    className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none"
-    tabIndex={-1}
-  >
-    {/* Simple map pin SVG */}
-    <svg
-      width="20"
-      height="20"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      viewBox="0 0 24 24"
-    >
-      
-    </svg>
-  </span>
-  {errors.pincode && <div className="text-red-500 text-xs mt-1">{errors.pincode}</div>}
-</div>
+        <input
+          type="text"
+          value={pincode}
+          onChange={e => setPincode(e.target.value.replace(/\D/, ""))} // Only numbers
+          className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+          placeholder="PINCODE"
+          maxLength={6}
+          autoComplete="off"
+          inputMode="numeric"
+          pattern="[0-9]*"
+        />
+        <span
+          className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none"
+          tabIndex={-1}
+        >
+          {/* Simple map pin SVG */}
+          <svg
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth={2}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            viewBox="0 0 24 24"
+          >
+
+          </svg>
+        </span>
+        {errors.pincode && <div className="text-red-500 text-xs mt-1">{errors.pincode}</div>}
+      </div>
 
       {/* Phone Number */}
       <div className="mb-4 sm:mb-6">
         <input
           type="text"
           value={phone}
-          onChange={e => setPhone(e.target.value)}
+          onChange={e => setPhone(e.target.value.replace(/\D/, ""))}
+          maxLength={10}
           placeholder="Phone Number"
           className="w-full border border-gray-300 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
         />

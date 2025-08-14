@@ -50,11 +50,11 @@ export const lifePlansData: Record<string, PlanData> = {
     title: 'Term Plan',
     icon: Term,
     subheading:
-      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future',
     hero: {
       title: 'Protect Your Family with Affordable Term Insurance',
       subtitle:
-        'Secure high life cover at low premiums—peace of mind for life’s uncertainties.',
+        'Secure high life cover at low premiums—peace of mind for life’s uncertainties',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -213,10 +213,10 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
   },
-  ulip: {
+  "ulip": {
     title: 'ULIP (Unit Linked Insurance Plan )',
     icon: Ulip,
-    subheading: 'Invest confidently in ULIP plans that blend market growth with life protection.',
+    subheading: 'Invest confidently in ULIP plans that blend market growth with life protection',
     hero: {
       title: 'Maximize Your Wealth with ULIPs',
       subtitle: 'Invest & Insure for Smart Growth. Secure Your Future Now!',
@@ -381,8 +381,8 @@ export const lifePlansData: Record<string, PlanData> = {
     title: 'Participating Plans (Bonus Plans)',
     icon: Parti,
     hero: {
-      title: 'Invest in protection that grows your wealth.',
-      subtitle: 'Ideal for conservative investors seeking guaranteed benefits and stable savings.',
+      title: 'Invest in protection that grows your wealth',
+      subtitle: 'Ideal for conservative investors seeking guaranteed benefits and stable savings',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -550,10 +550,10 @@ export const lifePlansData: Record<string, PlanData> = {
     title: 'Child Plan',
     icon: Child,
     subheading:
-      'Invest smartly today to secure every milestone in your child’s journey.',
+      'Invest smartly today to secure every milestone in your child’s journey',
     hero: {
       title: "Secure Child’s Future with Confidence",
-      subtitle: "Build a strong financial foundation for your child’s dreams with guaranteed savings and protection.",
+      subtitle: "Build a strong financial foundation for your child’s dreams with guaranteed savings and protection",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     plans: [
@@ -733,10 +733,10 @@ export const lifePlansData: Record<string, PlanData> = {
   'retirement-plan': {
     title: 'Retirement Plan',
     icon: Retire,
-    subheading: 'Enjoy your golden years worry-free with reliable retirement plans backed by India’s leading insurers.',
+    subheading: 'Enjoy your golden years worry-free with reliable retirement plans backed by India’s leading insurers',
     hero: {
       title: 'Retire with Confidence',
-      subtitle: 'Build a steady income stream for a worry-free retirement.',
+      subtitle: 'Build a steady income stream for a worry-free retirement',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -902,10 +902,10 @@ export const lifePlansData: Record<string, PlanData> = {
   'guaranteed-plan': {
     title: 'Guaranteed plan',
     icon: Gur,
-    subheading: 'Explore top guaranteed plans with fixed returns, life cover and premium waivers—secure your child’s future today.',
+    subheading: 'Explore top guaranteed plans with fixed returns, life cover and premium waivers—secure your child’s future today',
     hero: {
       title: 'Guaranteed Returns, Assured Peace of Mind',
-      subtitle: 'A risk-free plan that ensures fixed returns and life-long protection.',
+      subtitle: 'A risk-free plan that ensures fixed returns and life-long protection',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [

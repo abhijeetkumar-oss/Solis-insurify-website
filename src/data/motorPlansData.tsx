@@ -58,11 +58,11 @@ const motorPlansData: Record<string, PlanData> = {
   title: 'Two Wheeler Insurance',
   icon: Twow,
   description:
-    'Insurance that protects your bike from accidents, theft, fire, natural disasters, and third-party liabilities.',
+    'Insurance that protects your bike from accidents, theft, fire, natural disasters, and third-party liabilities',
   hero: {
     title: "Ride Worry-Free, Stay Fully Covered",
     subtitle:
-      "Insurance that protects your bike from Accidents, Theft, and Liabilities.",
+      "Insurance that protects your bike from Accidents, Theft, and Liabilities",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   plans: [
@@ -224,7 +224,7 @@ const motorPlansData: Record<string, PlanData> = {
   title: "4 Wheeler Insurance",
   icon: Four,
   description:
-    "Protect your car with comprehensive coverage, cashless repairs, and hassle-free claims.",
+    "Protect your car with comprehensive coverage, cashless repairs, and hassle-free claims",
   hero: {
     title: "Your Car Deserves the Best Protection",
     subtitle: "Comprehensive Coverage, Cashless Repairs & Hassle-Free Claims",
@@ -407,14 +407,13 @@ const motorPlansData: Record<string, PlanData> = {
     }
   ]
 },
-
  'commercial-vehicle-insurance': {
   title: 'Commercial Vehicle Insurance',
   icon: Com,
-  description: 'Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart.',
+  description: 'Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart',
   hero: {
     title: "We’ve Got Your Business Covered",
-    subtitle: "Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart.",
+    subtitle: "Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   plans: [

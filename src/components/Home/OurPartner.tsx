@@ -64,7 +64,7 @@ const OurPartner: React.FC = () => {
         {/* Optional: keep or remove this heading */}
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-[#2D3691] mb-4 text-center">Trusted by Leading Insurance Partners</h2>
-          <p className="text-gray-600 max-w-full mx-auto text-center whitespace-nowrap">
+          <p className="text-gray-600 max-w-full mx-auto text-center">
             We work with the industry's most reputable insurance providers to bring you the best coverage options
           </p>
         </div>
@@ -73,7 +73,7 @@ const OurPartner: React.FC = () => {
             // remove px-2 here
             <div key={idx} className="px-0">
               <div
-                className="bg-white rounded-2xl flex items-center justify-center overflow-hidden"
+                className="bg-white rounded-2xl flex items-center justify-center "
                 style={{ width: CARD_WIDTH, height: CARD_HEIGHT }}
               >
                 <Image

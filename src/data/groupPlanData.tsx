@@ -103,7 +103,7 @@ const plansData: Record<string, PlanData> = {
   "health": {
     title: 'Health (New Business)',
     icon: Ulip,
-    description: 'Health (New Business) combines insurance and investment in one plan.',
+    description: 'Health (New Business) combines insurance and investment in one plan',
     hero: {
       title: "Grow & Protect Your Wealth",
       subtitle: "Investment + insurance in one plan.",

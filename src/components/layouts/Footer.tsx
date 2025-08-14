@@ -121,7 +121,7 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
-                                <a href="#" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">FAQs</a>
+                                {/* <a href="/blog" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">Blogs</a> */}
                             </li>
                         </ul>
                     </div>

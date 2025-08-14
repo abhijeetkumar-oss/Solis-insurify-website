@@ -281,7 +281,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                       rel="noopener noreferrer"
                     >
                       <button className="flex items-center gap-2 bg-[#F26422] text-white px-4 py-2 rounded-md hover:bg-[#e05315] text-sm w-full md:w-auto">
-                        <FaWhatsapp className='text-lg' /> Reach Us
+                        <FaWhatsapp className='text-lg' /> Contact Us
                       </button>
                     </a>
                   </div>

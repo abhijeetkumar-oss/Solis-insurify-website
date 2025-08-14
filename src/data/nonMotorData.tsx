@@ -261,16 +261,16 @@ export const nonMotorPages: Record<string, PlanData> = {
         icon: MarineInsurance,
         description: "Protect your goods and vessels from losses during transit over sea, air, or land.",
         hero: {
-            title: "Safeguard Your Cargo and Vessels",
-            subtitle: "Get comprehensive marine insurance for goods, ships, and related interests against transit risks.",
+            title: "Secure Your Voyage with Trusted Marine Insurance",
+            subtitle: "Coverage for cargo, vessels and maritime risks — peace of mind from port to port",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
         },
 
-        subheading: "Ensure uninterrupted trade and secure your shipments from financial risks during transit.",
+        // subheading: "Ensure uninterrupted trade and secure your shipments from financial risks during transit.",
         plans: [
             {
                 title: "IFFCO Tokio",
-                subtitle: "Marine Cargo Insurance",
+                subtitle: "Specific Voyage Marine Cargo Insurance",
                 icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
@@ -278,19 +278,20 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Single & Open Cover Options", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Custom quote",
-                coverage: "Covers cargo during transit (sea, air, land) for physical loss/damage",
+                starting: "Varies—based on cargo type, route, declared value",
+                coverage: "Single transit (value declared per shipment)",
                 details: [
-                    "Covers total loss, partial loss, and general average contributions",
-                    "Protection against perils like fire, collision, overturning, sinking",
-                    "Customizable for single voyage or annual cover",
-                    "International and domestic transit coverage",
-                    "Extensions for strikes, riots, and civil commotions",
+                    'Covers single‐voyage cargo against collision, sinking, fire, jettison, etc.',
+                    'Add‑ons available: war, strikes, riots, civil commotion',
+                    'Protects legal liability of freight forwarders (MMTO liability)',
+                    'Coverage from origin to final destination',
+                    'Customizable per cargo type, mode, geography',
+
                 ],
             },
             {
                 title: "New India Assurance",
-                subtitle: "Marine Hull Insurance",
+                subtitle: "Marine Cargo Policy",
                 icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
@@ -298,19 +299,19 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Covers Vessels & Machinery", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Tariff-based",
+                starting: "Tariff‑based—calculated using industry norms (e.g., 0.12–0.25% of cargo value)",
                 coverage: "Loss or damage to vessels, machinery, and related interests",
                 details: [
-                    "Hull & machinery cover for ocean and inland vessels",
-                    "Protection against perils of the sea, fire, explosion, piracy",
-                    "Covers collision liability and salvage charges",
-                    "Special covers for dredgers, fishing boats, tankers",
-                    "Custom premium based on vessel type, trade, and route",
+                    'Covers fire, explosion, hijack, theft, water damage, handling losses',
+                    'Applies across transportation modes (road, rail, sea, air)',
+                    'Tailored for domestic & cargo‑handling businesses',
+                    'Covers loading/unloading mishaps',
+                    'Flexible add-ons for riot/strikes and other perils',
                 ],
             },
             {
                 title: "United India Insurance",
-                subtitle: "Marine Cargo Specific & Open Policy",
+                subtitle: "Marine Open/Transit Cargo Insurance",
                 icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
@@ -318,19 +319,19 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Domestic & International", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Custom quote",
+                starting: "Tariff‑based—typically 0.10–0.30% of annual declared turnover",
                 coverage: "Loss/damage to goods in transit",
                 details: [
-                    "Coverage from warehouse to warehouse",
-                    "Covers all modes: sea, road, rail, air",
-                    "Options: Institute Cargo Clauses A/B/C",
-                    "Add-ons for war and strike risks",
-                    "Discounts for safe routes and packaging",
+                    'Covers multi-mode cargo hazards: fire, theft, accidents, water ingress',
+                    'Single annual policy with periodic voyage declarations',
+                    'Shields against loading/unloading damage and hijack',
+                    'War & strike risks available via extensions',
+                    'Ideal for regular shippers—no need per‑shipment buy',
                 ],
             },
             {
                 title: "ICICI Lombard",
-                subtitle: "Marine Transit Insurance",
+                subtitle: "Marine Transit & Marine Open Policy",
                 icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
@@ -338,19 +339,19 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Up to ₹50 Crore Sum Insured", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Flexible Cover Options", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Custom quote",
-                coverage: "Domestic & overseas transit risks for cargo",
+                starting: " Basic at tariff rates, All‑Risk slightly higher; ~0.15–0.35% of cargo value depending on risk",
+                coverage: "Specific Voyage: per‑shipment declared value",
                 details: [
-                    "Comprehensive cover against physical loss or damage",
-                    "Institute Cargo Clauses with optional add-ons",
-                    "Instant policy issuance for small consignments",
-                    "Annual turnover policies for frequent shippers",
-                    "Risk management services and survey support",
+                    ' Guards cargo during transit for fire, explosion, theft, hijack, water ingress, loading/unloading damage',
+                    'Choose between single‑transit (“Specific Voyage”) or annual “Open” policy',
+                    'Covers natural disasters including earthquake, volcanic eruption',
+                    'All‑Risk or Basic plan options tailored to needs ',
+                    '24×7 support, customizable coverage, hassle‑free claims',
                 ],
             },
             {
                 title: "HDFC Ergo",
-                subtitle: "Marine Hull & Cargo Insurance",
+                subtitle: "Marine Cargo Insurance",
                 icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
@@ -358,19 +359,18 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Hull & Cargo Combined", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tailored Premiums", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Custom quote",
-                coverage: "Loss/damage to vessels and cargo",
+                starting: "Tariff‑based—typically ~0.12–0.30% of cargo value",
+                coverage: "Up to declared value per voyage or annually",
                 details: [
-                    "Covers marine perils, collision liability, salvage charges",
-                    "Cargo cover per Institute Cargo Clauses",
-                    "Annual and voyage-specific policies",
-                    "War, strike, and terrorism extensions",
-                    "Claims assistance with global network support",
+                    'Covers fire, explosion, theft, water damage, loading/unloading errors',
+                    'Applicable for domestic and international cargo via road, rail, sea, air',
+                    'War-risk and strike extensions',
+                    'Offers annual or single-voyage coverage',
                 ],
             },
             {
                 title: "Oriental Insurance",
-                subtitle: "Marine Insurance Policy",
+                subtitle: "Standard Marine Cargo Insurance",
                 icon: "fas fa-star",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
@@ -381,25 +381,35 @@ export const nonMotorPages: Record<string, PlanData> = {
                 starting: "Tariff-based",
                 coverage: "Full marine insurance for goods, ships, and liabilities",
                 details: [
-                    "Comprehensive cover for transit goods",
-                    "Hull & machinery protection",
-                    "Legal liability for collision and salvage",
-                    "Custom covers for fishing, coastal, and inland vessels",
-                    "Nationwide presence with marine survey expertise",
+                    ' Insures cargo in transit: fire, theft, hijack, explosion, water damage',
+                    'Applicable across transport mediums in India & abroad',
+                    'Extensions available for SRCC, war, nuclear risks',
+                    'Annual open policy option—multiple voyages, single policy',
+                    'IRDAI‑regulated, trustworthy claims handling',
+
                 ],
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-umbrella-beach", title: "Transit Risk Protection", desc: "Covers cargo and vessels from multiple perils during transit." },
-            { icon: "fas fa-globe", title: "Global Trade Security", desc: "Supports importers/exporters with international coverage." },
-            { icon: "fas fa-handshake", title: "Reliable Claims", desc: "Assured claim settlement through recognized surveyors." },
+            { icon: "fas fa-umbrella-beach", title: "Cargo & Vessel Protection", desc: "Covers loss or damage at sea." },
+            { icon: "fas fa-globe", title: "Liability Coverage", desc: "Shields you from third-party risks." },
+            { icon: "fas fa-handshake", title: "Trade with Confidence", desc: "Secure global shipments, worry-free." },
         ],
         faq: [
-            { question: "What is marine insurance?", answer: "Marine insurance provides coverage for loss or damage to ships, cargo, and related interests during transit over sea, air, or land." },
-            { question: "Who needs marine insurance?", answer: "It is essential for importers, exporters, vessel owners, logistics companies, and anyone involved in goods transit." },
-            { question: "What types of marine insurance are available?", answer: "Hull Insurance, Cargo Insurance, Liability Insurance, Freight Insurance, and Open Cover Policies." },
-            { question: "What does marine cargo insurance cover?", answer: "Loss/damage due to perils of the sea, fire, collision, overturning, piracy, and more, based on chosen clauses." },
-            { question: "How is marine insurance premium calculated?", answer: "Based on value, nature of goods, voyage details, packaging, and coverage clauses." },
+            { question: "What is marine insurance?", answer: "Marine insurance covers loss or damage to ships, cargo and transport involved in moving goods from origin to destination." },
+            { question: "What does a marine insurance policy cover?", answer: "A marine insurance policy typically covers cargo loss or damage, ship damage, third-party liability and perils like fire, theft, sinking or collision." },
+            { question: "What is the difference between marine and cargo insurance?", answer: "Marine insurance covers the ship, cargo and liability, while cargo insurance specifically focuses on protecting the goods in transit." },
+            {
+                question: "What are the types of marine insurance?", answer: `Hull Insurance – covers the ship/vessel
+Cargo Insurance – covers goods in transit
+Freight Insurance – protects loss of freight revenue
+Liability Insurance (Protection & Indemnity) – covers third-party risks
+` },
+            {
+                question: "What are the main features of marine insurance?", answer: `Coverage for sea and inland transit risks",
+                Compensation for total or partial loss
+                 Customizable policies
+                     International validity` },
         ],
         resources: [
             {
@@ -3640,7 +3650,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 title: "Iffco Tokio",
                 subtitle: "Greenscape Guard Plan",
                 icon: "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
@@ -3660,7 +3670,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 title: "New India Assurance",
                 subtitle: "Garden & Green Cover",
                 icon: "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
@@ -3680,7 +3690,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 title: "United India Insurance",
                 subtitle: "Landscaper’s Lawn Insurance",
                 icon: "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
@@ -3700,7 +3710,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 title: "ICICI Lombard",
                 subtitle: "Plant & Turf Care Policy",
                 icon: "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
@@ -3720,7 +3730,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 title: "HDFC Ergo",
                 subtitle: "Greenery Protection Plan",
                 icon: "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
@@ -3740,7 +3750,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 title: "Oriental Insurance",
                 subtitle: "Plant & Lawn Insurance Scheme",
                 icon: "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 tags: [
                     { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
@@ -4331,7 +4341,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "Iffco Tokio",
                 "subtitle": "PMFBY / Weather-Based Crop Insurance",
                 "icon": "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Area & individual assessment", "bg": "bg-green-100", "color": "text-green-700" },
@@ -4369,7 +4379,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "United India",
                 "subtitle": "Field & Tree Crop Protection",
                 "icon": "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Post-harvest loss cover", "bg": "bg-green-100", "color": "text-green-700" },
@@ -4406,7 +4416,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "HDFC Ergo",
                 "subtitle": "Crop / Weather Insurance Cover",
                 "icon": "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Weather & pest cover", "bg": "bg-green-100", "color": "text-green-700" },
@@ -4424,7 +4434,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 "title": "Oriental Insurance",
                 "subtitle": "PMFBY Crop Insurance",
                 "icon": "fas fa-star",
-                 iconBg: "bg-blue-100",
+                iconBg: "bg-blue-100",
                 iconColor: "text-[#2D3691]",
                 "tags": [
                     { "text": "Govt PMFBY scheme", "bg": "bg-green-100", "color": "text-green-700" },
@@ -5347,207 +5357,207 @@ export const nonMotorPages: Record<string, PlanData> = {
             "Mutual Fund Assets Insurance is designed for Asset Management Companies to transfer non‑market operational risks—including fraud, human error, technology failures, cyber breaches, and vendor disruptions. By cushioning these exposures, it strengthens investor trust and supports uninterrupted fund operations."
     },
     "delay-startup-insurance": {
-  title: "Delay in Startup Insurance",
-  icon: DelayInStartupInsurancePolicy,
-  description:
-    "Link Marine Cargo with Delay in Startup Insurance to protect revenue from project delays caused by shipment setbacks such as cargo loss, damage, or late arrival.",
+        title: "Delay in Startup Insurance",
+        icon: DelayInStartupInsurancePolicy,
+        description:
+            "Link Marine Cargo with Delay in Startup Insurance to protect revenue from project delays caused by shipment setbacks such as cargo loss, damage, or late arrival.",
 
-  hero: {
-    title: "When Cargo Delays, Don’t Delay Your Startup",
-    subtitle: "Link Marine Cargo with Delay in Startup Insurance to keep projects on schedule.",
-    button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
-  },
+        hero: {
+            title: "When Cargo Delays, Don’t Delay Your Startup",
+            subtitle: "Link Marine Cargo with Delay in Startup Insurance to keep projects on schedule.",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
 
-  subheading:
-    "Protect your project's revenue and financial stability from delays caused by cargo-related issues. Designed for businesses relying on timely delivery of equipment, materials, or machinery for project commencement.",
+        subheading:
+            "Protect your project's revenue and financial stability from delays caused by cargo-related issues. Designed for businesses relying on timely delivery of equipment, materials, or machinery for project commencement.",
 
-  keyBenefits: [
-    {
-      icon: "fas fa-chart-line",
-      title: "Covers Revenue Loss",
-      desc: "Compensates for income lost when project timelines are disrupted due to cargo-related delays."
-    },
-    {
-      icon: "fas fa-ship",
-      title: "Linked to Marine Cargo Risks",
-      desc: "Extends protection to delays arising from damaged, lost, or late-arriving cargo."
-    },
-    {
-      icon: "fas fa-business-time",
-      title: "Keeps Projects on Track",
-      desc: "Ensures financial stability even when shipping disruptions impact your schedules."
-    }
-  ],
+        keyBenefits: [
+            {
+                icon: "fas fa-chart-line",
+                title: "Covers Revenue Loss",
+                desc: "Compensates for income lost when project timelines are disrupted due to cargo-related delays."
+            },
+            {
+                icon: "fas fa-ship",
+                title: "Linked to Marine Cargo Risks",
+                desc: "Extends protection to delays arising from damaged, lost, or late-arriving cargo."
+            },
+            {
+                icon: "fas fa-business-time",
+                title: "Keeps Projects on Track",
+                desc: "Ensures financial stability even when shipping disruptions impact your schedules."
+            }
+        ],
 
-  plans: [
-    {
-      title: "IFFCO Tokio",
-      subtitle: "Revenue protection linked to Marine Cargo delays",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
-      iconColor: "text-[#2D3691]",
-      tags: [
-        { text: "Marine-linked", bg: "bg-blue-100", color: "text-[#2D3691]" },
-        { text: "Revenue protection", bg: "bg-yellow-100", color: "text-yellow-800" }
-      ],
-      starting: "Premium from ₹2 lakh",
-      coverage: "Coverage up to ₹5 crore",
-      details: [
-        "Revenue protection when startup timelines stall due to cargo issues",
-        "Global Marine Cargo link ensures delays or damage during transit are covered",
-        "Wide indemnity options – select based on project’s revenue exposure",
-        "Prompt digital claims handling with strong settlement record"
-      ]
-    },
-    {
-      title: "New India Assurance",
-      subtitle: "Public sector-backed delay cover",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
-      iconColor: "text-[#2D3691]",
-      tags: [
-        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
-        { text: "Flexible indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
-      ],
-      starting: "Premium from ₹2.2 lakh",
-      coverage: "Coverage up to ₹5 crore",
-      details: [
-        "Covers pre-revenue and operational loss from shipment delays",
-        "Seamless integration with Marine Cargo for transit-related setbacks",
-        "Flexible indemnity periods tailored to project startup",
-        "Strong public-sector trust and robust claim settlement"
-      ]
-    },
-    {
-      title: "United India Insurance",
-      subtitle: "Delay cover for inland & overseas cargo",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
-      iconColor: "text-[#2D3691]",
-      tags: [
-        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
-        { text: "Flexible waiting periods", bg: "bg-yellow-100", color: "text-yellow-800" }
-      ],
-      starting: "Premium from ₹1.8 lakh",
-      coverage: "Coverage up to ₹4 crore",
-      details: [
-        "Shields income loss when cargo issues delay commissioning",
-        "Marine Cargo linkage covers inland & overseas transit risks",
-        "Options for waiting-period deferral to match startup schedule",
-        "Extensive claims network backed by government assurance"
-      ]
-    },
-    {
-      title: "ICICI Lombard",
-      subtitle: "Customizable delay cover with add-ons",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
-      iconColor: "text-[#2D3691]",
-      tags: [
-        { text: "Daily indemnity", bg: "bg-blue-100", color: "text-[#2D3691]" },
-        { text: "Add-on options", bg: "bg-yellow-100", color: "text-yellow-800" }
-      ],
-      starting: "Premium from ₹2.5 lakh",
-      coverage: "Coverage up to ₹6 crore",
-      details: [
-        "Customizable delay cover with daily indemnity benefits",
-        "Marine Cargo link ensures coverage from port to site",
-        "Fast-track digital claims and real-time cash flow support",
-        "Add-ons available such as extra indemnity days and express settlements"
-      ]
-    },
-    {
-      title: "HDFC ERGO",
-      subtitle: "Daily loss cover from cargo delays",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
-      iconColor: "text-[#2D3691]",
-      tags: [
-        { text: "Flexible terms", bg: "bg-blue-100", color: "text-[#2D3691]" },
-        { text: "Digital-first", bg: "bg-yellow-100", color: "text-yellow-800" }
-      ],
-      starting: "Premium from ₹2.3 lakh",
-      coverage: "Coverage up to ₹6 crore",
-      details: [
-        "Daily loss cover from project commencement delays due to cargo",
-        "Marine Cargo integration for transit-related setbacks",
-        "Flexible indemnity period choices (30–365 days)",
-        "Digital portal simplifies claims & documentation"
-      ]
-    },
-    {
-      title: "Oriental Insurance",
-      subtitle: "Post-commissioning revenue shortfall cover",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
-      iconColor: "text-[#2D3691]",
-      tags: [
-        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
-        { text: "Extended indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
-      ],
-      starting: "Premium from ₹2 lakh",
-      coverage: "Coverage up to ₹4 crore",
-      details: [
-        "Covers post-commissioning revenue shortfall from shipment delays",
-        "Marine Cargo add-on included for marine transit risks",
-        "Options to extend indemnity beyond physical project completion",
-        "Backed by government assurance and claim discipline"
-      ]
-    }
-  ],
+        plans: [
+            {
+                title: "IFFCO Tokio",
+                subtitle: "Revenue protection linked to Marine Cargo delays",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Marine-linked", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Revenue protection", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium from ₹2 lakh",
+                coverage: "Coverage up to ₹5 crore",
+                details: [
+                    "Revenue protection when startup timelines stall due to cargo issues",
+                    "Global Marine Cargo link ensures delays or damage during transit are covered",
+                    "Wide indemnity options – select based on project’s revenue exposure",
+                    "Prompt digital claims handling with strong settlement record"
+                ]
+            },
+            {
+                title: "New India Assurance",
+                subtitle: "Public sector-backed delay cover",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Flexible indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium from ₹2.2 lakh",
+                coverage: "Coverage up to ₹5 crore",
+                details: [
+                    "Covers pre-revenue and operational loss from shipment delays",
+                    "Seamless integration with Marine Cargo for transit-related setbacks",
+                    "Flexible indemnity periods tailored to project startup",
+                    "Strong public-sector trust and robust claim settlement"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Delay cover for inland & overseas cargo",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Flexible waiting periods", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium from ₹1.8 lakh",
+                coverage: "Coverage up to ₹4 crore",
+                details: [
+                    "Shields income loss when cargo issues delay commissioning",
+                    "Marine Cargo linkage covers inland & overseas transit risks",
+                    "Options for waiting-period deferral to match startup schedule",
+                    "Extensive claims network backed by government assurance"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Customizable delay cover with add-ons",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Daily indemnity", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Add-on options", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium from ₹2.5 lakh",
+                coverage: "Coverage up to ₹6 crore",
+                details: [
+                    "Customizable delay cover with daily indemnity benefits",
+                    "Marine Cargo link ensures coverage from port to site",
+                    "Fast-track digital claims and real-time cash flow support",
+                    "Add-ons available such as extra indemnity days and express settlements"
+                ]
+            },
+            {
+                title: "HDFC ERGO",
+                subtitle: "Daily loss cover from cargo delays",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Flexible terms", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Digital-first", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium from ₹2.3 lakh",
+                coverage: "Coverage up to ₹6 crore",
+                details: [
+                    "Daily loss cover from project commencement delays due to cargo",
+                    "Marine Cargo integration for transit-related setbacks",
+                    "Flexible indemnity period choices (30–365 days)",
+                    "Digital portal simplifies claims & documentation"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Post-commissioning revenue shortfall cover",
+                icon: "fas fa-star",
+                iconBg: "bg-blue-100",
+                iconColor: "text-[#2D3691]",
+                tags: [
+                    { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                    { text: "Extended indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "Premium from ₹2 lakh",
+                coverage: "Coverage up to ₹4 crore",
+                details: [
+                    "Covers post-commissioning revenue shortfall from shipment delays",
+                    "Marine Cargo add-on included for marine transit risks",
+                    "Options to extend indemnity beyond physical project completion",
+                    "Backed by government assurance and claim discipline"
+                ]
+            }
+        ],
 
-  faq: [
-    {
-      question: "What is Delay in Startup Insurance?",
-      answer:
-        "It covers financial loss if your project is delayed due to events like cargo damage, shipment delays, or equipment loss."
-    },
-    {
-      question: "How is it linked to Marine Cargo Insurance?",
-      answer:
-        "It can be triggered by losses covered under Marine Cargo Insurance — such as late, lost, or damaged shipments that delay project commissioning."
-    },
-    {
-      question: "Who needs this insurance?",
-      answer:
-        "Businesses relying on imported equipment, materials, or machinery for new projects — including construction, energy, and manufacturing sectors."
-    },
-    {
-      question: "What risks are typically covered?",
-      answer:
-        "Delays due to marine cargo damage, customs issues, transit accidents, or port strikes — if they lead to measurable revenue loss."
-    },
-    {
-      question: "Does Marine Cargo Insurance alone cover delay losses?",
-      answer:
-        "No. Marine Cargo covers physical loss or damage only. To protect lost profits or fixed costs from delays, you need Delay in Startup Insurance."
-    }
-  ],
+        faq: [
+            {
+                question: "What is Delay in Startup Insurance?",
+                answer:
+                    "It covers financial loss if your project is delayed due to events like cargo damage, shipment delays, or equipment loss."
+            },
+            {
+                question: "How is it linked to Marine Cargo Insurance?",
+                answer:
+                    "It can be triggered by losses covered under Marine Cargo Insurance — such as late, lost, or damaged shipments that delay project commissioning."
+            },
+            {
+                question: "Who needs this insurance?",
+                answer:
+                    "Businesses relying on imported equipment, materials, or machinery for new projects — including construction, energy, and manufacturing sectors."
+            },
+            {
+                question: "What risks are typically covered?",
+                answer:
+                    "Delays due to marine cargo damage, customs issues, transit accidents, or port strikes — if they lead to measurable revenue loss."
+            },
+            {
+                question: "Does Marine Cargo Insurance alone cover delay losses?",
+                answer:
+                    "No. Marine Cargo covers physical loss or damage only. To protect lost profits or fixed costs from delays, you need Delay in Startup Insurance."
+            }
+        ],
 
-  resources: [
-    {
-      image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=800&auto=format&fit=crop",
-      title: "Managing Project Delays in Supply Chain",
-      description: "Best practices to reduce financial impact when critical cargo is delayed.",
-      link: "#"
-    },
-    {
-      image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=800&auto=format&fit=crop",
-      title: "Marine Cargo & Delay in Startup: How They Work Together",
-      description: "Understanding the link between cargo insurance and revenue protection.",
-      link: "#"
-    },
-    {
-      image: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800&auto=format&fit=crop",
-      title: "Claims Process for Startup Delay Losses",
-      description: "Step-by-step guide for filing and settling delay in startup claims.",
-      link: "#"
-    }
-  ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=800&auto=format&fit=crop",
+                title: "Managing Project Delays in Supply Chain",
+                description: "Best practices to reduce financial impact when critical cargo is delayed.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=800&auto=format&fit=crop",
+                title: "Marine Cargo & Delay in Startup: How They Work Together",
+                description: "Understanding the link between cargo insurance and revenue protection.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800&auto=format&fit=crop",
+                title: "Claims Process for Startup Delay Losses",
+                description: "Step-by-step guide for filing and settling delay in startup claims.",
+                link: "#"
+            }
+        ],
 
-  content:
-    "Delay in Startup Insurance protects businesses from revenue loss when project commissioning is delayed due to shipment setbacks covered under Marine Cargo Insurance. It’s essential for industries dependent on timely delivery of imported equipment and materials, ensuring financial stability and project continuity."
-},
+        content:
+            "Delay in Startup Insurance protects businesses from revenue loss when project commissioning is delayed due to shipment setbacks covered under Marine Cargo Insurance. It’s essential for industries dependent on timely delivery of imported equipment and materials, ensuring financial stability and project continuity."
+    },
 
 
 
