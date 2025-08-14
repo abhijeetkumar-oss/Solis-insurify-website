@@ -39,7 +39,7 @@ const WhyChooseUs: React.FC = () => (
           Why Choose Solis Insurify IMF Pvt. Ltd.
         </h2>
         <p className="text-gray-600 mx-auto text-center">
-          We're committed to providing exceptional service and tailored insurance solutions that meet your unique needs.
+          We are committed to providing exceptional service and tailored insurance solutions that meet your unique needs.
         </p>
       </div>
 

@@ -23,7 +23,7 @@ const slidesData: BannerSlide[] = [
       <>
         <span>
           <span className="text-[#e05315]">STATIC ASSETS,</span><br />
-          <span className="text-[#2D3691]">SMARTLY SAFE</span>
+          <span className="text-[#2D3691]">SAFELY SECURED</span>
         </span>
       </>
     ),
@@ -86,12 +86,12 @@ const slidesData: BannerSlide[] = [
     heading: (
       <>
         <span>
-          <span className="text-[#e05315]">SMART TRAVEL BEGINS,</span><br />
+          <span className="text-[#e05315]">SMART TRAVEL BEGINS</span><br />
           <span className="text-[#2D3691]">WITH SMARTER INSURANCE</span>
         </span>
       </>
     ),
-    subheading: (<span className="text-black">Wherever you travel, your safety, comfort and coverage go with you</span>),
+    subheading: (<span className="text-black">Wherever you travel, your safety, comfort and coverage goes with you</span>),
     paraheading: (
       <>
         <span className="text-black  tracking-wide">Plans from </span>

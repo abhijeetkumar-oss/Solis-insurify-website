@@ -137,7 +137,7 @@ const UpcomingWorkshops = () => {
                                         <div className="flex justify-center items-center mb-4">
                                             <FaCalendarTimes className="text-4xl text-gray-400" />
                                         </div>
-                                        <p className="text-gray-600">No workshops scheduled for this month with the selected filters.</p>
+                                        <p className="text-gray-600">Stay tuned for updates</p>
                                         <button
                                             onClick={() => setSelectedFilters({ type: 'all', location: 'all' })}
                                             className="mt-4 text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 cursor-pointer"

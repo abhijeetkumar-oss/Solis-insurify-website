@@ -12,8 +12,8 @@ const CallToAction: React.FC = () => {
       <section className="py-16 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl font-bold text-black mb-6">
-              Ready to Simplify Your Insurance Search?
+            <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
+              Ready to Simplify Your Insurance Search
             </h2>
             <p className="text-black/80 text-lg mb-8">
               Get in touch with our insurance experts today and discover how we
@@ -30,7 +30,7 @@ const CallToAction: React.FC = () => {
                 href="/contact-us"
                 className="bg-white text-[#F26422] px-8 py-3 border border-[#F26422] rounded-lg font-medium hover:bg-gray-100 transition-colors duration-300 whitespace-nowrap cursor-pointer text-center"
               >
-                Consult with an Advisor
+                Consult an Advisor
               </Link>
             </div>
           </div>

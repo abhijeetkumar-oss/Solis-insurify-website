@@ -104,7 +104,7 @@ const InsuranceForm: React.FC = () => {
     <section className="py-16 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Find Your Perfect Insurance Plan</h2>
+          <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Insurance Enquiry Form</h2>
           <p className="text-gray-600 mx-auto text-center">
             Answer a few simple questions to discover the insurance coverage that best fits your needs and budget.
           </p>

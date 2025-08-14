@@ -23,17 +23,16 @@ const AboutSection: React.FC = () => {
               {[
                 { key: "overview", label: "Overview" },
                 { key: "approach", label: "Our Approach" },
-                { key: "vision", label: "Our Vision" },
                 { key: "mission", label: "Our Mission" },
+                { key: "vision", label: "Our Vision" },
               ].map((tab) => (
                 <button
                   key={tab.key}
                   onClick={() => setActiveTab(tab.key)}
-                  className={`pb-4 px-[4px] sm:px-6 py-1.5 sm:py-2 text-sm sm:text-md lg:text-lg font-medium transition-colors duration-300 ${
-                    activeTab === tab.key
+                  className={`pb-4 px-[4px] sm:px-6 py-1.5 sm:py-2 text-sm sm:text-md lg:text-lg font-medium transition-colors duration-300 ${activeTab === tab.key
                       ? "text-[#2D3691] border-b-2 border-[#2D3691]"
                       : "text-gray-500 hover:text-[#2D3691]"
-                  }`}
+                    }`}
                 >
                   {tab.label}
                 </button>
@@ -46,7 +45,7 @@ const AboutSection: React.FC = () => {
                 <div className="space-y-6">
                   <h2 className="text-4xl font-bold text-[#2D3691] mb-6">Who We Are</h2>
                   <p className="text-lg text-gray-700 leading-relaxed">
-                    At Solis Insurify IMF Pvt. Ltd., we believe in offering financial security to individuals, families, and businesses through trusted insurance solutions. Founded with a commitment to helping you protect what matters most, we are dedicated to serving clients with integrity, transparency, and an unwavering focus on their needs.
+                    At Solis Insurify IMF Pvt. Ltd., we believe in offering financial security to individuals, families and businesses through trusted insurance solutions. Founded with a commitment to helping you protect what matters most, we are dedicated to serving clients with integrity, transparency and an unwavering focus on their needs.
                   </p>
                   <div className="space-y-6">
                     <div className="bg-gray-50 p-6 rounded-xl">
@@ -76,7 +75,7 @@ const AboutSection: React.FC = () => {
                 <div className="space-y-6">
                   <h2 className="text-4xl font-bold text-[#2D3691] mb-6">Our Approach</h2>
                   <p className=" text-lg text-gray-700 leading-relaxed mb-8">
-                    At Solis Insurify IMF Pvt. Ltd., our approach is rooted in understanding before advising. We take the time to listen, assess, and guide you toward insurance solutions that truly fit your goals. By combining expertise with empathy, we ensure every recommendation is thoughtful, relevant, and aligned with your best interests.
+                    At Solis Insurify IMF Pvt. Ltd., our approach is rooted in understanding before advising. We take time to listen, assess and guide you toward insurance solutions that truly fit your goals. By combining expertise with empathy, we ensure every recommendation is thoughtful, relevant and aligned with your interests.
                   </p>
                   <div className="space-y-6">
                     <div className="bg-gray-50 p-6 rounded-xl">
@@ -123,7 +122,7 @@ const AboutSection: React.FC = () => {
                         <div className="w-12 h-12 rounded-full bg-[#2D3691]/10 flex items-center justify-center">
                           <FaEye className="text-[#2D3691] text-xl" />
                         </div>
-                        <h3 className="font-bold text-gray-700">Future-Focused</h3>
+                        <h3 className="font-bold text-gray-700">Future-Oriented</h3>
                       </div>
                       <p className="text-left text-gray-600">Building long-term security for generations to come.</p>
                     </div>
@@ -136,7 +135,7 @@ const AboutSection: React.FC = () => {
                 <div className="space-y-6">
                   <h2 className="text-4xl font-bold text-[#2D3691] mb-6">Our Mission</h2>
                   <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                    At Solis Insurify IMF Pvt. Ltd., our mission is to empower every individual and business with the confidence that comes from being well-protected. We strive to simplify insurance by offering personalized, reliable, and accessible solutions — always driven by ethics, efficiency, and a commitment to long-term trust.
+                    At Solis Insurify IMF Pvt. Ltd., our mission is to empower every individual and business with the confidence that comes from being well-protected. We strive to simplify insurance by offering personalised, reliable and accessible solutions — always driven by ethics, efficiency and a commitment to long-term trust.
                   </p>
                   <div className="space-y-6">
                     <div className="bg-gray-50 p-6 rounded-xl">

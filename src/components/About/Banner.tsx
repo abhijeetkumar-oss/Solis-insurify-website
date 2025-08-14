@@ -61,7 +61,7 @@ const Banner: React.FC = () => {
           </h1>
           <div className="w-24 h-1 bg-[#F26422] mb-8" />
           <p className="text-xl text-gray-600 max-w-3xl mb-12">
-            Learn about our mission, vision, and the values that drive us to provide exceptional insurance solutions.
+            Learn about our mission, vision and the values that drive us to provide exceptional insurance solutions.
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl">

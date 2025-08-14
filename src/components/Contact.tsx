@@ -121,8 +121,7 @@ const ContactSection: React.FC = () => {
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Get In Touch</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Have questions about our insurance literacy programs? Contact our education
-              team or register for an upcoming workshop.
+              Reach out to our team of experts for prompt assistance with your insurance-related queries.
             </p>
           </div>
 

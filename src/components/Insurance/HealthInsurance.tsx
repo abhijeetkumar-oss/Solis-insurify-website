@@ -76,8 +76,8 @@ export default function HealthInsuranceLanding() {
     description:
       "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
     hero: {
-      title: "Secure Your Health Future",
-      subtitle: "Get the best coverage for your health needs.",
+      title: "Protect Your Health, Secure Your Future",
+      subtitle: "Get comprehensive coverage for medical emergencies, hospital bills and peace of mind for your family.",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [

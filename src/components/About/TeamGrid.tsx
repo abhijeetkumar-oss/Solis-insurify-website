@@ -3,31 +3,31 @@
 import React from "react";
 import Image from "next/image";
 import { FaLinkedinIn, FaTwitter, FaEnvelope } from "react-icons/fa";
-import Rahul from "../../../public/images/rahull.png";
+import Rahul from "../../../public/images/rahul.jpg";
 import Sachin from '../../../public/images/sirimg.jpg';
 
 // ...imports unchanged
 
 const teamData = [
   {
-    name: "Rahul Kaul",
-    role: "CEO & Principal Officer",
-    image: Rahul,
-    description: "Rahul ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
-    linkedin: "https://linkedin.com/in/rahul-kaul",
-    twitter: "https://twitter.com/rahulkaul",
-    email: "mailto:rahul@example.com"
-  },
-  {
-    name: "Sachin Manchanda",
+    name: "Mr. Sachin Manchanda",
     role: "Chairman",
     image: Sachin,
-    description: "Visionary director Sachin Manchanda leads Solis Insurify, empowering communities through innovative insurance, education, inclusion.",
+    description: "Visionary Director, Mr. Sachin Manchanda leads Solis Insurify, empowering communities through innovative insurance, education, inclusion.",
     linkedin: "#",
     twitter: "#",
     email: "mailto:sachin@example.com"
   },
-  
+  {
+    name: "Mr. Rahul Kaul",
+    role: "CEO & Principal Officer",
+    image: Rahul,
+    description: "Mr. Rahul ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
+    linkedin: "https://linkedin.com/in/rahul-kaul",
+    twitter: "https://twitter.com/rahulkaul",
+    email: "mailto:rahul@example.com"
+  },
+
 ];
 
 const TeamGrid: React.FC = () => (

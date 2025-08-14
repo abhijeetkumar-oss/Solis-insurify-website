@@ -42,7 +42,7 @@ const services = [
     icon: "fa-home",
     title: "Property & Casualty",
     description:
-      "Comprehensive advice on protecting your valuable assets, including homes, vehicles, and personal property.",
+      "Comprehensive advice on protecting your valuable assets, including homes, vehicles and personal property.",
     points: [
       "Homeowners & renters insurance",
       "Auto & vehicle coverage",
@@ -204,7 +204,7 @@ const AdvisoryServices = () => {
                     <h3 className="text-2xl font-bold text-gray-700">Initial Consultation</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-4">
-                    We begin with a comprehensive consultation to understand your specific needs, goals, and concerns. This helps us create a foundation for personalized recommendations.
+                    We begin with a comprehensive consultation to understand your specific needs, goals and concerns. This helps us create a foundation for personalised recommendations.
                   </p>
                   <ul className="space-y-2">
                     <li className="flex items-start">
@@ -301,7 +301,7 @@ const AdvisoryServices = () => {
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Areas of Expertise</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">Our advisory team specializes in various insurance domains to provide comprehensive guidance for all your needs.</p>
+              <p className="text-gray-600 max-w-2xl mx-auto">Our adisory team specializes in various insurance domains to provide comprehensive guidance for all your needs.</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 xl:px-8 gap-8">
               {services.map((service, index) => (

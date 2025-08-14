@@ -30,7 +30,7 @@ const Footer = () => {
                         <Image src={Logo} alt="SolisInsurify Logo" width={96} height={96} className="w-24 mb-2 lg:mb-0" />
                         <br />
                         <p className="text-gray-400 text-left mb-6 text-start">
-                            Your trusted partner for comprehensive insurance solutions. We're committed to protecting what matters most to you.
+                           Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
                         </p>
                         <div className="flex space-x-4">
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
@@ -107,7 +107,7 @@ const Footer = () => {
                             </li>
                             <li>
                                 <Link href="/advisory-services" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Advisory
+                                    Advisory Services
                                 </Link>
                             </li>
                             <li>
@@ -212,7 +212,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <p className="text-gray-400 text-sm text-center">
-                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions, limitations, please refer/read policy brochure carefully before concluding sale&apos;s.
+                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer/read policy brochure carefully before concluding sale.
                     </p>
                 </div>
                 <div className="border-t border-[#374151] pt-12 mt-4">

@@ -21,12 +21,12 @@ export default function InsuranceLiteracy() {
             description: 'Interactive tools to help you compare different insurance policies and their benefits.',
             icon: 'balance-scale'
         },
-        {
-            id: 3,
-            title: 'Insurance Glossary',
-            description: 'A detailed glossary explaining common insurance terms and concepts in simple language.',
-            icon: 'info-circle'
-        },
+        // {
+        //     id: 3,
+        //     title: 'Insurance Glossary',
+        //     description: 'A detailed glossary explaining common insurance terms and concepts in simple language.',
+        //     icon: 'info-circle'
+        // },
         {
             id: 4,
             title: 'Rural Insurance Guide',
@@ -108,7 +108,7 @@ export default function InsuranceLiteracy() {
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Key Initiatives</h2>
                         <p className="text-gray-600 max-w-2xl mx-auto">
-                            Our dedicated insurance literacy campaigns aim to educate individuals and businesses about the importance of insurance and how to select the best policies.
+                            Our dedicated insurance literacy campaigns aim to educate individuals and businesses about the importance of insurance and how to select the appropriate policies.
                         </p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -130,14 +130,14 @@ export default function InsuranceLiteracy() {
                                     {item.playBadge && (
                                         <span className="flex items-center ml-1">
                                             <span className=" inline-flex items-center">
-                                                    <Image
-                                                        src={Play}
-                                                        alt="Play"
-                                                        width={12}
-                                                        height={12}
-                                                        className="w-8 h-8 object-contain"
-                                                        priority
-                                                    />
+                                                <Image
+                                                    src={Play}
+                                                    alt="Play"
+                                                    width={12}
+                                                    height={12}
+                                                    className="w-8 h-8 object-contain"
+                                                    priority
+                                                />
                                             </span>
                                         </span>
                                     )}
@@ -157,7 +157,7 @@ export default function InsuranceLiteracy() {
                         <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Educational Resources</h2>
                         <p className="text-gray-600 max-w-2xl mx-auto">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
                     </div>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                         {educationalResources.map(resource => (
                             <div key={resource.id} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
                                 <div className="p-6 flex flex-col items-center text-center">

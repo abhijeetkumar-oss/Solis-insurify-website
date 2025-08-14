@@ -11,11 +11,11 @@ import {
 const badges = [
   {
     icon: <FaShieldAlt className="text-3xl text-[#2D3691] mr-3" />,
-    label: "Trusted by 5000+ Clients",
+    label: "IRDAI Registered Agents",
   },
   {
     icon: <FaCheckCircle className="text-3xl text-[#2D3691] mr-3" />,
-    label: "99% Customer Satisfaction",
+    label: "Customer Satisfaction",
   },
   {
     icon: <FaAward className="text-4xl text-[#2D3691] mr-3" />,
@@ -23,7 +23,7 @@ const badges = [
   },
   {
     icon: <FaClock className="text-3xl text-[#2D3691] mr-3" />,
-    label: "7+ Years of Experience",
+    label: "Transparent Pricing",
   },
 ];
 

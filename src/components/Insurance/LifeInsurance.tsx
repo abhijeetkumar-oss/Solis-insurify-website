@@ -66,9 +66,9 @@ const service: Service = {
   description:
     "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
   hero: {
-    title: "Confidence for Life’s Uncertainties",
+    title: "Your Life. Their Future. Covered",
     subtitle:
-      "Secure comprehensive coverage for your family with trusted life insurance plans.",
+      "Plan today for a secure tomorrow — with life insurance that protects your loved ones",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [

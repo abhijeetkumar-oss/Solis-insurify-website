@@ -3,23 +3,23 @@ import React, { useState } from "react";
 const faqs = [
   {
     q: "What is insurance and why do I need it?",
-    a: "Insurance is a financial arrangement that provides protection against financial losses from specific risks. You need insurance to protect yourself, your family, and your assets from unexpected events that could cause significant financial hardship.",
+    a: " Insurance is a financial arrangement that provides protection against financial losses from specific risks. You need insurance to protect yourself, your family and your assets from unexpected events that could cause significant financial hardship.",
   },
   {
     q: "How do I choose the right insurance policy?",
-    a: "Choosing the right policy involves assessing your specific needs, comparing different options, understanding the coverage details, and considering factors like premium costs, deductibles, and the insurer's reputation for customer service and claims handling.",
+    a: "Choosing the right policy involves assessing your specific needs, comparing different options, understanding the coverage details and considering factors like premium costs, deductibles and the insurer's reputation for customer service and claims handling.",
   },
   {
     q: "What factors affect my insurance premium?",
-    a: "Insurance premiums are affected by various factors including your age, location, past claims history, coverage amount, deductible level, and risk factors specific to the type of insurance (such as driving record for auto insurance or health conditions for health insurance).",
+    a: "Insurance premiums are affected by various factors including your age, location, past claims history, coverage amount, deductible level and risk factors specific to the type of insurance (such as driving record for auto insurance or health conditions for health insurance).",
   },
   {
     q: "How do I file an insurance claim?",
-    a: "To file a claim, contact your insurance provider as soon as possible after the incident. Provide all required documentation, including proof of loss, police reports (if applicable), and any other supporting evidence. Follow your insurer's specific claims process and keep records of all communications.",
+    a: "To file a claim, contact your insurance provider as soon as possible after the incident. Provide all required documentation, including proof of loss, police reports (if applicable) and any other supporting evidence. Follow your insurer's specific claims process and keep records of all communications.",
   },
   {
     q: "What insurance types are essential for most people?",
-    a: "Most individuals should consider having health insurance, life insurance (especially if you have dependents), auto insurance (if you own a vehicle), and home/renters insurance to protect your property. The specific needs may vary based on your personal situation.",
+    a: "Most individuals should consider having health insurance, life insurance (especially if you have dependents), auto insurance (if you own a vehicle) and home/renters insurance to protect your property. The specific needs may vary based on your personal situation.",
   },
 ];
 

@@ -64,7 +64,7 @@ const Leadership = () => {
                 </div>
                 <div className="lg:text-left p-8 md:w-2/3">
                   <div className="border-b border-gray-200 pb-4 mb-6">
-                    <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Sachin Manchanda</h2>
+                    <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Mr. Sachin Manchanda</h2>
                     <p className="text-xl text-[#F26422] font-medium">Chairman</p>
                   </div>
                   <div className="mb-6">
@@ -112,7 +112,7 @@ const Leadership = () => {
                 </div>
                 <div className="lg:text-left p-8 md:w-2/3">
                   <div className="border-b border-gray-200 pb-4 mb-6">
-                    <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Rahul Koul</h2>
+                    <h2 className="text-2xl lg:text-3xl font-bold text-[#2D3691]">Mr. Rahul Koul</h2>
                     <p className="text-xl text-[#F26422] font-medium">CEO & Principal Officer</p>
                   </div>
                   <div className="mb-6">

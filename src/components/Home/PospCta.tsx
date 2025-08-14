@@ -15,7 +15,7 @@ const CTASection: React.FC = () => {
           {/* Left Side: Text and Button */}
           <div className="flex-1 lg:text-left">
             <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[#F26422] mb-6">
-              Join India Largest
+              Join India's Largest
             </h2>
             <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[#2D3691] mb-6">
               POSP Network

@@ -14,13 +14,13 @@ const values = [
     icon: <FaGlasses className="text-[#F26422] text-xl" />,
     title: "Transparency",
     description:
-      "Clear and understandable insurance solutions. We believe in full disclosure about policies, coverage, and costs, with no hidden fees or confusing jargon.",
+      "Clear and understandable insurance solutions. We believe in full disclosure about policies, coverage and costs, with no hidden fees or confusing jargon.",
   },
   {
     icon: <FaHandHoldingHeart className="text-[#F26422] text-xl" />,
     title: "Commitment to Client",
     description:
-      "We care about your protection, now and in the future. Our relationship doesn't end when you sign a policy—we're here for the long term to ensure your coverage evolves with your needs.",
+      "We care about your protection, now and in the future. Our relationship doesn't end when you sign a policy—we are here for the long term to ensure your coverage evolves with your needs.",
   },
   {
     icon: <FaGlobeAsia className="text-[#F26422] text-xl" />,
