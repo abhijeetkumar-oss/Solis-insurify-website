@@ -33,7 +33,7 @@ export default function ProductsAndServices() {
             Our Insurance Products
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            At Solis Insurify IMF Pvt. Ltd., we offer a range of comprehensive insurance products designed to meet the diverse needs of individuals, families, and businesses.
+            At Solis Insurify IMF Pvt. Ltd., we offer a range of comprehensive insurance products designed to meet the diverse needs of individuals, families and businesses.
           </p>
         </div>
       </div>

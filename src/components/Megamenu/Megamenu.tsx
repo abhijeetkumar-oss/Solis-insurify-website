@@ -50,9 +50,9 @@ type Category = {
 const categories: Category[] = [
   {
     title: 'Life Insurance Policy',
-    href: '/life/life-insurance',
+    href: '/life-insurance',
     icon: '/images/megafav.svg',
-    subBase: '/life',
+    subBase: '/life-insurance',
     sub: [
       'Term Plan',
       'ULIP',
@@ -82,7 +82,7 @@ const categories: Category[] = [
       'Group Term Life Insurance': 'term-life',
       'Group Health Insurance': 'top-up-health',
       'Group Personal Accident Insurance': 'personal-accidental',
-      
+
     },
     sub: ['Group Term Life Insurance', 'Group Health Insurance', 'Group Personal Accident Insurance'],
   },
@@ -321,16 +321,15 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
           {({ open: topOpen }) => (
             <div>
               <Disclosure.Button
-                className={`inline-flex items-center text-[18px] ${
-                  topOpen || productsActive ? 'text-[#F26422]' : 'text-gray-900'
-                } hover:text-[#F26422]`}
+                className={`inline-flex items-center text-[18px] ${topOpen || productsActive ? 'text-[#F26422]' : 'text-gray-900'
+                  } hover:text-[#F26422]`}
               >
                 <div className="flex items-center w-full">
-  <span>Products & Services</span>
-  <span className="ml-34">
-    <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
-  </span>
-</div>
+                  <span>Products & Services</span>
+                  <span className="ml-34">
+                    <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
+                  </span>
+                </div>
 
 
               </Disclosure.Button>
@@ -378,9 +377,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                                 <li key={sub}>
                                   <Link
                                     href={subPath}
-                                    className={`block rounded px-3 py-2 text-[16px] ${
-                                      subActive ? 'text-[#F26422]' : 'text-gray-700'
-                                    } hover:text-[#F26422]`}
+                                    className={`block rounded px-3 py-2 text-[16px] ${subActive ? 'text-[#F26422]' : 'text-gray-700'
+                                      } hover:text-[#F26422]`}
                                     onClick={handleNav}
                                   >
                                     {sub}
@@ -404,9 +402,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
       <Menu as="div" className="relative text-left hidden lg:block">
         <div onMouseEnter={openMenu} onMouseLeave={closeMenu}>
           <Menu.Button
-            className={`inline-flex items-center font-medium ${
-              open || productsActive ? 'text-[#F26422]' : 'text-gray-800'
-            } hover:text-[#F26422]`}
+            className={`inline-flex items-center font-medium ${open || productsActive ? 'text-[#F26422]' : 'text-gray-800'
+              } hover:text-[#F26422]`}
           >
             <span>Products & Services</span>
             <ChevronDownIcon className="ml-1 h-5 w-5 text-current" />
@@ -423,7 +420,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
           >
             <Menu.Items
               static
-              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-100 z-50 rounded-b-lg"
+              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-auto max-h-[80vh] overflow-y-auto z-50 rounded-b-lg"
               onMouseEnter={() => timerRef.current && clearTimeout(timerRef.current)}
               onMouseLeave={closeMenu}
             >
@@ -436,9 +433,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                       return (
                         <li
                           key={cat.title}
-                          className={`flex justify-between items-center text-left py-1 cursor-pointer ${
-                            catActive ? 'text-[#F26422]' : 'text-gray-900'
-                          }`}
+                          className={`flex justify-between items-center text-left py-1 cursor-pointer ${catActive ? 'text-[#F26422]' : 'text-gray-900'
+                            }`}
                           onMouseEnter={() => setActiveSub(cat.title)}
                           onFocus={() => setActiveSub(cat.title)}
                         >
@@ -483,9 +479,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                             return (
                               <li
                                 key={sub}
-                                className={`px-2 py-1 cursor-pointer text-[14px] whitespace-normal break-words ${
-                                  subActive ? 'text-[#F26422]' : 'text-gray-900'
-                                } hover:text-[#F26422]`}
+                                className={`px-2 py-1 cursor-pointer text-[14px] whitespace-normal break-words ${subActive ? 'text-[#F26422]' : 'text-gray-900'
+                                  } hover:text-[#F26422]`}
                               >
                                 <Link href={subPath} className="block">
                                   {sub}
@@ -497,9 +492,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
 
                         {/* Remaining items with vertical scroll only */}
                         <div
-                          className={`col-span-8 h-full min-h-0 ${
-                            restList.length ? 'overflow-y-auto overflow-x-hidden' : ''
-                          } 
+                          className={`col-span-8 h-full min-h-0 ${restList.length ? 'overflow-y-auto overflow-x-hidden' : ''
+                            } 
                           [&::-webkit-scrollbar]:w-2
                           [&::-webkit-scrollbar-thumb]:bg-gray-300
                           [&::-webkit-scrollbar-thumb]:rounded-full
@@ -515,9 +509,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                                 return (
                                   <li
                                     key={sub}
-                                    className={`px-2 py-1 cursor-pointer text-[14px] whitespace-normal break-words ${
-                                      subActive ? 'text-[#F26422]' : 'text-gray-900'
-                                    } hover:text-[#F26422]`}
+                                    className={`px-2 py-1 cursor-pointer text-[14px] whitespace-normal break-words ${subActive ? 'text-[#F26422]' : 'text-gray-900'
+                                      } hover:text-[#F26422]`}
                                   >
                                     <Link href={subPath} className="block">
                                       {sub}

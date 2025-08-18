@@ -49,14 +49,14 @@ const service = {
   title: "Motor Insurance",
   description: "Protect your vehicle with our comprehensive insurance plans tailored for all sizes and industries.",
   hero: {
-    title: "Secure Your Vehicle's Future",
-    subtitle: "Get the best coverage for your vehicle needs.",
+    title: "Protect Your Ride, Anytime, Anywhere",
+    subtitle: "Comprehensive coverage, cashless repairs & quick claims",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [
-    { icon: "fa-shield-alt", title: "Comprehensive Coverage", desc: "Wide protection for your assets and liabilities." },
-    { icon: "fa-briefcase", title: "Flexible Plans", desc: "Choose plans that fit your business size and sector." },
-    { icon: "fa-hand-holding-usd", title: "Affordable Premiums", desc: "Get the best value for your investment." }
+    { icon: "fa-shield-alt", title: "Comprehensive Protection", desc: "Covers vehicle damage, theft, personal accident & third-party liability." },
+    { icon: "fa-briefcase", title: "Cashless Repairs Nationwide", desc: "Access 7,000+ network garages with zero upfront payment." },
+    { icon: "fa-hand-holding-usd", title: "Instant Policy & Easy Claims", desc: "Quick digital issuance and seamless, paperless claim process." }
   ] as Benefit[],
   plans: [
     {
@@ -82,8 +82,12 @@ const service = {
     { icon: Comm, title: 'Commercial' },
   ] as ServiceItem[],
   faq: [
-    { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
-    { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." }
+    { question: "What is motor insurance?", answer: "Motor insurance is a financial safeguard for your vehicle. It protects you from expenses arising due to accidents, theft, natural disasters or third-party liabilities." },
+    { question: "Is motor insurance mandatory in India?", answer: "Yes, third-party motor insurance is legally mandatory for all vehicles in India under the Motor Vehicles Act." },
+    { question: "What is the difference between third-party and comprehensive insurance?", answer: "Third-party insurance covers only damages to others, while comprehensive insurance covers both third-party liabilities and damages to your own vehicle due to accidents, theft, fire or natural disasters." },
+    { question: "How can I renew my motor insurance policy?", answer: "You can renew it online or offline by providing your policy details, selecting coverage and making the payment before the expiry date." },
+    { question: " What documents are needed to file a motor insurance claim?", answer: "Generally, you need your insurance policy, vehicle registration certificate, driving license, FIR (if applicable) and claim form." },
+    { question: "Can I transfer my no-claim bonus (NCB) to a new vehicle?", answer: "Yes, NCB is linked to the policyholder, not the vehicle and can be transferred when you buy a new car or switch insurers." }
   ] as FAQ[],
   resources: [
     {
@@ -243,7 +247,7 @@ const MotorInsuranceDetail = () => {
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {service.faq.map((faq, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

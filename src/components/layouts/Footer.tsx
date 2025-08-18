@@ -51,28 +51,28 @@ const Footer = () => {
                         <h4 className="text-lg font-bold mb-6">Insurance Products</h4>
                         <ul className="space-y-3">
                             <li>
-                                <Link href="/health" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/health-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Health Insurance
                                 </Link>
                             </li>
                             <li>
-                                <Link href="life/life-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/life-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Life Insurance
                                 </Link>
                             </li>
                             <li>
                                 <Link href="/businessinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Business Insurance
+                                    Group Insurance
                                 </Link>
                             </li>
                             <li>
                                 <Link href="/autoinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Auto Insurance
+                                    Moto Insurance
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/homeinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Home Insurance
+                                <Link href="/personal-accidental" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                    Personal Accidental Insurance
                                 </Link>
                             </li>
                             {/* <li>
@@ -95,13 +95,13 @@ const Footer = () => {
                                     About Us
                                 </Link>
                             </li>
-                            <li>
+                            {/* <li>
                                 <Link href="/products&services" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Product & Service
                                 </Link>
-                            </li>
+                            </li> */}
                             <li>
-                                <Link href="/insurance&literacy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/insurance-literacy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Insurance Literacy
                                 </Link>
                             </li>

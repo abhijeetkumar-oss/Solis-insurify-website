@@ -21,7 +21,7 @@ const PrivacyPolicyPage = () => {
           <div>
             <h2 className="text-xl font-semibold mb-2">1. Scope of This Policy</h2>
             <p>
-              This policy applies to our website, communications, and services.
+              This policy applies to our website, communications and services.
               We act solely as an intermediary between clients and insurance
               companies. We do not collect or process any payments directly —
               all financial transactions are completed on the respective
@@ -95,7 +95,7 @@ const PrivacyPolicyPage = () => {
             <h2 className="text-xl font-semibold mb-2">6. Data Security</h2>
             <p>
               We take reasonable measures to protect your personal data from
-              unauthorized access, disclosure, or misuse. However, no data
+              unauthorized access, disclosure or misuse. However, no data
               transmission over the internet can be guaranteed to be completely
               secure.
             </p>

@@ -92,45 +92,40 @@ const service: Service = {
     {
       question: "What is life insurance?",
       answer:
-        "Life insurance is a financial contract between you and an insurance company, where the insurer promises to pay a lump sum (called the death benefit) to your nominee in case of your untimely demise. In return, you pay regular premiums. It serves as a safety net, ensuring your family remains financially stable and protected even when you're no longer around.",
+        "Life insurance is a financial safety net that provides a payout to your family if something happens to you. It helps cover expenses like living costs, debts or education, ensuring your loved ones are protected.",
     },
     {
       question: "Why should I buy a life insurance policy?",
       answer:
-        "Buying life insurance is a crucial step in securing your family’s financial future. It helps cover daily living expenses, repay debts, protect your children’s education and future, and even support retirement goals. Additionally, it offers tax benefits under Sections 80C and 10(10D), making it both a protective and tax-efficient financial tool.",
+        "Life insurance provides financial security for your loved ones in case of your untimely death. It helps cover expenses like daily living costs, debts and future goals—ensuring your family stays protected when you're not around.",
     },
     {
       question: "What are the types of life insurance plans available?",
       answer:
-        "The main types of life insurance plans include Term Insurance (pure protection), ULIPs (investment + protection), Participating Plans (with bonuses), Child Plans (for future goals), Retirement Plans (for post-retirement income), and Guaranteed Plans (fixed returns). Each plan serves different financial needs and life stages, offering flexibility and choice.",
+        "The main types of life insurance plans include Term Insurance (pure protection), ULIPs (investment + protection), Participating Plans (with bonuses), Child Plans (for future goals), Retirement Plans (for post-retirement income) and Guaranteed Plans (fixed returns). Each plan serves different financial needs and life stages, offering flexibility and choice.",
     },
     {
       question: "How does a life insurance policy work?",
       answer:
-        "A life insurance policy works by offering coverage for a specified term or for life. You pay premiums regularly, and in case of your death during the policy period, the insurer pays a predetermined sum to your nominee. Some policies also provide maturity or investment benefits if you survive the term, depending on the plan type.",
+        "You pay regular premiums and if you pass away during the policy term, your nominee receives a payout. Some plans also offer maturity or investment benefits if you outlive the policy.",
     },
     {
       question: "What are the benefits of a life insurance policy?",
       answer:
-        "Life insurance provides financial security for your family, helps with wealth creation (in selected plans), allows access to loans, offers tax benefits, and gives you peace of mind. It ensures your loved ones can maintain their lifestyle, fulfill important life goals, and stay protected during uncertain times.",
-    },
-    {
-      question: "Why choose Solis Insurify to buy life insurance plans?",
-      answer:
-        "Solis Insurify makes buying life insurance simple, transparent, and hassle-free. We offer curated plans from trusted insurers, expert guidance, easy comparison tools, and end-to-end digital services—from application to claim support. With a focus on high claim settlement ratios and customer-first solutions, we ensure you get the right cover, the right way.",
+        "Life insurance offers financial security for your family, tax benefits, loan access and peace of mind. Some plans also help with wealth creation, ensuring your loved ones stay protected and can achieve future goals—even in uncertain times.",
     },
   ],
   resources: [
     {
       title: "Term Insurance Guide",
-      description: "Understand coverage, riders, and how to choose sum assured.",
+      description: "Understand coverage, riders and how to choose sum assured.",
       image:
         "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop",
       link: "#",
     },
     {
       title: "ULIP vs Traditional Plans",
-      description: "Compare features, returns, and who should pick what.",
+      description: "Compare features, returns and who should pick what.",
       image:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
       link: "#",
@@ -166,7 +161,7 @@ const LifeInsuranceLanding: React.FC = () => {
   };
 
   const handleCardClick = (id: string) => {
-    router.push(`/life/${id}`);
+    router.push(`/life-insurance/${id}`);
   };
 
   return (
@@ -257,7 +252,7 @@ const LifeInsuranceLanding: React.FC = () => {
             Life Insurance Products
           </h2>
           <p className="text-gray-600 text-center mb-8">
-            Choose from a range of life insurance plans tailored to meet your protection, savings, and investment goals.
+            Choose from a range of life insurance plans tailored to meet your protection, savings and investment goals.
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
@@ -295,7 +290,7 @@ const LifeInsuranceLanding: React.FC = () => {
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {service.faq.map((faq, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

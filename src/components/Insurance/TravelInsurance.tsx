@@ -121,7 +121,7 @@ const TravelInsuranceDetail = () => {
     ],
     
     faq: [
-      { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
+      { question: "What does business insurance cover?", answer: "It covers property, liability and employee-related risks." },
       { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." }
     ],
     resources: [
@@ -291,7 +291,7 @@ const TravelInsuranceDetail = () => {
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Frequently Asked Questions</h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {service.faq.map((faq, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

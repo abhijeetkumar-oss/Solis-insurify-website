@@ -89,10 +89,10 @@ const plansData: Record<string, PlanData> = {
         coverage: '₹300/year*/member',
         details: [
          'Comprehensive group protection with flexible sum assured',
-  'Covers natural, accidental, and critical illness deaths',
+  'Covers natural, accidental and critical illness deaths',
   'Option for single or renewable annual premiums',
   'Add-on riders for enhanced protection',
-  'Ideal for MSMEs, corporates, and associations'
+  'Ideal for MSMEs, corporates and associations'
         ],
       },
       {
@@ -130,7 +130,7 @@ const plansData: Record<string, PlanData> = {
         details: [
          "Fixed benefit payout on member's death during policy term",
   "Customizable coverage structure based on salary or designation",
-  "Ideal for employers, microfinance, and informal groups",
+  "Ideal for employers, microfinance informal groups",
   "Quick issuance with minimal eligibility norms",
   "Tax-deductible premiums under Section 37(1)"
         ],
@@ -188,11 +188,11 @@ const plansData: Record<string, PlanData> = {
   },
   { 
     question: "Who can be covered under a group life policy?", 
-    answer: "Employees, members of associations, or any defined group approved by the insurer can be covered."
+    answer: "Employees, members of associations or any defined group approved by the insurer can be covered."
   },
   { 
     question: "What benefits does it offer?", 
-    answer: "It offers financial protection to the nominee in case of a member's death, tax benefits, and sometimes additional riders."
+    answer: "It offers financial protection to the nominee in case of a member's death, tax benefits and sometimes additional riders."
   },
   { 
     question: "Can family members be included?", 
@@ -261,7 +261,7 @@ const plansData: Record<string, PlanData> = {
     coverage: '₹2–10 Lakhs per employee',
     details: [
       'Wide inpatient & outpatient coverage for employees',
-      'Includes maternity, daycare, and wellness services',
+      'Includes maternity, daycare and wellness services',
       'Easy portability & top-up options for members',
       '24x7 teleconsultation and health coaching',
       'Cashless network across 7,000+ hospitals'
@@ -281,7 +281,7 @@ const plansData: Record<string, PlanData> = {
     coverage: '₹1–5 Lakhs per employee',
     details: [
       'Comprehensive hospitalization & surgery cover',
-      'Optional maternity, dental, and OPD riders',
+      'Optional maternity, dental and OPD riders',
       'Covers pre-existing diseases from day 1 (custom plans)',
       'Fast cashless claim approvals via digital onboarding',
       'Health check-ups and wellness tracking built-in'
@@ -320,8 +320,8 @@ const plansData: Record<string, PlanData> = {
     starting: '₹500/month*',
     coverage: '₹1–10 Lakhs per employee',
     details: [
-      'Hospitalization, pre/post-care, and day care expenses covered',
-      'Add maternity, newborn, and OPD options as needed',
+      'Hospitalization, pre/post-care and day care expenses covered',
+      'Add maternity, newborn and OPD options as needed',
       'Employee wellness programs & health rewards',
       'Coverage for pre-existing diseases (after short waiting)',
       'Dedicated relationship manager for HR support'
@@ -340,9 +340,9 @@ const plansData: Record<string, PlanData> = {
     starting: '₹475/month*',
     coverage: '₹2–15 Lakhs per employee',
     details: [
-      'Covers hospitalization, chronic illness, and mental wellness',
+      'Covers hospitalization, chronic illness and mental wellness',
       'Earn HealthReturns™ by staying active',
-      'Preventive care, fitness tracking, and teleconsultation',
+      'Preventive care, fitness tracking and teleconsultation',
       'Flexible sum insured and optional maternity cover',
       'Seamless onboarding and claim support for employees'
     ],
@@ -362,7 +362,7 @@ const plansData: Record<string, PlanData> = {
   },
   { 
     question: "Who is eligible for Group Insurance?", 
-    answer: "Employees of a company, members of registered groups or associations, and sometimes their dependents, are eligible for group insurance coverage."
+    answer: "Employees of a company, members of registered groups or associations and sometimes their dependents, are eligible for group insurance coverage."
   },
   { 
     question: "Can employees avail of cashless hospital services?", 
@@ -405,7 +405,7 @@ const plansData: Record<string, PlanData> = {
     description: 'Personal Accident insurance provides coverage against death or injury due to an accident.',
     hero: {
       title: "Secure Your Team with Group Personal Accident Cover",
-      subtitle: "Empower your team with financial protection that covers accidental death, disability, and more without burdening your budget.",
+      subtitle: "Empower your team with financial protection that covers accidental death, disability and more without burdening your budget.",
       button: { text: "Get Personal Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
     plans: [
@@ -422,9 +422,9 @@ const plansData: Record<string, PlanData> = {
     starting: '₹150/year*',
     coverage: ' ₹5–50 Lakhs',
     details: [
-      'Covers hospitalization, chronic illness, and mental wellness',
+      'Covers hospitalization, chronic illness and mental wellness',
       'Earn HealthReturns™ by staying active',
-      'Preventive care, fitness tracking, and teleconsultation',
+      'Preventive care, fitness tracking and teleconsultation',
       'Flexible sum insured and optional maternity cover',
       'Seamless onboarding and claim support for employees'
     ],
@@ -536,7 +536,7 @@ const plansData: Record<string, PlanData> = {
     keyBenefits: [
       { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: " It offers wide-ranging protection—including accidental death, permanent or partial disability—at affordable group rates, making it cost-effective for employers." },
       { icon: "fas fa-hand-holding-usd", title: "Financial Security", desc: " In the unfortunate event of accidental death or major disability, the insured’s family receives a lump sum payout, ensuring continued financial stability during difficulty." },
-      { icon: "fas fa-expand-arrows-alt", title: "Scalable Plans", desc: " These plans can be tailored based on employee categories, coverage needs, or add-on benefits like medical expense reimbursements or education support for dependents." }
+      { icon: "fas fa-expand-arrows-alt", title: "Scalable Plans", desc: " These plans can be tailored based on employee categories, coverage needs or add-on benefits like medical expense reimbursements or education support for dependents." }
     ],
     
     faq:[

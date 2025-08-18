@@ -61,12 +61,12 @@ const service = {
   description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
   hero: {
     title: "Health Coverage Made Collective",
-    subtitle: "Secure Your Team with Trusted Group Coverage.",
+    subtitle: "Secure Your Team with Trusted Group Coverage",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [
     { icon: "fa-shield-alt", title: "Enhanced Employee Retention", desc: "Boost hiring and loyalty with valuable insurance perks." },
-    { icon: "fa-briefcase", title: "Cost-Effective Coverage", desc: "Choose plans that fit your business size and sector." },
+    { icon: "fa-briefcase", title: "Cost-Effective Coverage", desc: "Lower premiums, broader protection with group plans." },
     { icon: "fa-hand-holding-usd", title: "Hassle-Free Claims & Administration", desc: "Simplified processes and support for HR efficiency." }
   ] as Benefit[],
   plans: [
@@ -94,8 +94,6 @@ const service = {
     { icon: Top, title: 'Top-up Health' },
   ] as ServiceItem[],
   faq: [
-  { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
-  { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." },
   { question: "What is Group Insurance?", answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs." },
   { question: "Who is eligible for group insurance policies?", answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage." },
   { question: "Can we customize group insurance plans?", answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs." },
@@ -270,7 +268,7 @@ const GroupInsuranceDetail = () => {
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {service.faq.map((faq, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

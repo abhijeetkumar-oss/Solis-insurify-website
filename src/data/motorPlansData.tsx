@@ -58,11 +58,11 @@ const motorPlansData: Record<string, PlanData> = {
   title: 'Two Wheeler Insurance',
   icon: Twow,
   description:
-    'Insurance that protects your bike from accidents, theft, fire, natural disasters, and third-party liabilities',
+    'Insurance that protects your bike from accidents, theft, fire, natural disasters and third-party liabilities',
   hero: {
     title: "Ride Worry-Free, Stay Fully Covered",
     subtitle:
-      "Insurance that protects your bike from Accidents, Theft, and Liabilities",
+      "Insurance that protects your bike from accidents, theft and liabilities",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   plans: [
@@ -193,9 +193,9 @@ const motorPlansData: Record<string, PlanData> = {
     { icon: "fas fa-user-shield", title: "Personal Accident Cover", desc: "Financial protection for you and optional cover for pillion riders." }
   ],
   faq: [
-    { question: "What is two-wheeler insurance and why do I need it?", answer: "Two-wheeler insurance protects your bike or scooter from accidents, theft, and third-party liabilities. It’s also legally mandatory in India to ride on public roads." },
-    { question: "What’s the difference between third-party and comprehensive insurance?", answer: "Third-party insurance covers only damage or injury caused to others, while comprehensive insurance also covers your own two-wheeler against accidents, theft, fire, and natural disasters." },
-    { question: "How is the premium for my two-wheeler insurance calculated?", answer: "The premium is based on factors like the vehicle's make, model, age, location, type of coverage, and the No-Claim Bonus (NCB)." },
+    { question: "What is two-wheeler insurance and why do I need it?", answer: "Two-wheeler insurance protects your bike or scooter from accidents, theft and third-party liabilities. It’s also legally mandatory in India to ride on public roads." },
+    { question: "What’s the difference between third-party and comprehensive insurance?", answer: "Third-party insurance covers only damage or injury caused to others, while comprehensive insurance also covers your own two-wheeler against accidents, theft, fire and natural disasters." },
+    { question: "How is the premium for my two-wheeler insurance calculated?", answer: "The premium is based on factors like the vehicle's make, model, age, location, type of coverage and the No-Claim Bonus (NCB)." },
     { question: "Can I transfer my existing insurance to a new owner if I sell my bike?", answer: "Yes, you can transfer your two-wheeler insurance to the new owner by submitting the required documents to your insurer and completing the transfer process." },
     { question: "What is No Claim Bonus (NCB) and how does it benefit me?", answer: "NCB is a discount on your premium for not making any claims during the policy period. It rewards safe riding by reducing the cost of your renewal premium." }
   ],
@@ -224,14 +224,14 @@ const motorPlansData: Record<string, PlanData> = {
   title: "4 Wheeler Insurance",
   icon: Four,
   description:
-    "Protect your car with comprehensive coverage, cashless repairs, and hassle-free claims",
+    "Protect your car with comprehensive coverage, cashless repairs and hassle-free claims",
   hero: {
     title: "Your Car Deserves the Best Protection",
-    subtitle: "Comprehensive Coverage, Cashless Repairs & Hassle-Free Claims",
+    subtitle: "Comprehensive coverage, cashless repairs & hassle-free claims",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
   subheading:
-    "Pick from trusted car insurance plans—easy renewals, wide garage networks, and solid claim support.",
+    "Pick from trusted car insurance plans—easy renewals, wide garage networks and solid claim support.",
   plans: [
     {
       title: "IFFCO Tokio",
@@ -363,17 +363,17 @@ const motorPlansData: Record<string, PlanData> = {
     {
       question: "What is four wheeler insurance and why is it important?",
       answer:
-        "Four-wheeler insurance protects your car against accidents, theft, fire, and third-party liabilities. It’s mandatory by law and provides financial security in case of unforeseen events."
+        "Four-wheeler insurance protects your car against accidents, theft, fire and third-party liabilities. It’s mandatory by law and provides financial security in case of unforeseen events."
     },
     {
       question: "What is the difference between third-party and comprehensive car insurance?",
       answer:
-        "Third-party insurance covers damages or injuries to others caused by your car, while comprehensive insurance covers both third-party liabilities and damages to your own car from accidents, theft, or natural disasters."
+        "Third-party insurance covers damages or injuries to others caused by your car, while comprehensive insurance covers both third-party liabilities and damages to your own car from accidents, theft or natural disasters."
     },
     {
       question: "How is the car insurance premium calculated?",
       answer:
-        "The premium is calculated based on factors like the car’s make, model, age, location, type of coverage, and your driving history."
+        "The premium is calculated based on factors like the car’s make, model, age, location, type of coverage and your driving history."
     },
     {
       question: "Can I transfer my No Claim Bonus (NCB) if I switch insurers?",
@@ -383,7 +383,7 @@ const motorPlansData: Record<string, PlanData> = {
     {
       question: "What should I do in case of an accident or claim?",
       answer:
-        "Immediately inform your insurer, file an FIR (if necessary), take photos of the damage, and submit the required documents to initiate the claim process."
+        "Immediately inform your insurer, file an FIR (if necessary), take photos of the damage and submit the required documents to initiate the claim process."
     }
   ],
   resources: [
@@ -412,7 +412,7 @@ const motorPlansData: Record<string, PlanData> = {
   icon: Com,
   description: 'Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart',
   hero: {
-    title: "We’ve Got Your Business Covered",
+    title: "We Have Got Your Business Covered",
     subtitle: "Commercial Insurance for trucks, taxis, delivery vans & more — drive safe, drive smart",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
   },
@@ -513,7 +513,7 @@ const motorPlansData: Record<string, PlanData> = {
         'Wide-ranging protection for all types of commercial vehicles',
         'Fast claim processing with AI-enabled systems',
         'Zero Depreciation and Return to Invoice add-ons available',
-        'Covers damage due to flood, fire, or accidents',
+        'Covers damage due to flood, fire or accidents',
         'Nationwide cashless network garages',
       ],
     },
@@ -539,15 +539,15 @@ const motorPlansData: Record<string, PlanData> = {
     },
   ],
   keyBenefits: [
-    { icon: "fas fa-car-crash", title: "Accident Protection", desc: "Covers vehicle damage, third-party liability, and injuries from unforeseen business accidents." },
-    { icon: "fas fa-cogs", title: "Custom Coverage", desc: "Tailor policies for single taxis or fleets with add-ons like zero depreciation, roadside help, and engine cover." },
-    { icon: "fas fa-balance-scale", title: "Legal Compliance", desc: "Stay compliant with Motor Vehicles Act to avoid fines and disruptions." }
+    { icon: "fas fa-car-crash", title: "Accident Protection", desc: "Covers vehicle damage, third-party liability and injuries from unforeseen business accidents." },
+    { icon: "fas fa-cogs", title: "Custom Coverage", desc: "Tailor policies for single taxis or fleets with add-ons like zero depreciation, roadside help and engine cover." },
+    { icon: "fas fa-balance-scale", title: "Legal Compliance", desc: "Stay compliant with the Motor Vehicles Act to avoid fines and disruptions." }
   ],
   faq: [
-    { question: "What is commercial vehicle insurance and who needs it?", answer: "Commercial vehicle insurance covers vehicles used for business purposes against damage, theft, and third-party liabilities. It's essential for business owners, transporters, and anyone using vehicles for commercial activities." },
+    { question: "What is commercial vehicle insurance and who needs it?", answer: "Commercial vehicle insurance covers vehicles used for business purposes against damage, theft and third-party liabilities. It's essential for business owners, transporters and anyone using vehicles for commercial activities." },
     { question: "What types of vehicles are covered under commercial vehicle insurance?", answer: "It covers a wide range of business vehicles, including taxis, auto-rickshaws, trucks, buses, delivery vans and other goods or passenger-carrying vehicles." },
     { question: "Is third-party insurance enough for commercial vehicles?", answer: "Third-party insurance is legally mandatory, but it only covers damage to others. For complete protection, comprehensive coverage is recommended." },
-    { question: "What factors affect the premium for commercial vehicle insurance?", answer: "Premiums depend on vehicle type, usage, age, insured declared value (IDV), location, and chosen add-ons or coverage options." },
+    { question: "What factors affect the premium for commercial vehicle insurance?", answer: "Premiums depend on vehicle type, usage, age, insured declared value (IDV), location and chosen add-ons or coverage options." },
     { question: "Can I transfer my existing commercial vehicle insurance to a new vehicle?", answer: "Yes, you can transfer the policy to a new vehicle by informing the insurer and updating the vehicle details, subject to approval." }
   ],
   resources: [

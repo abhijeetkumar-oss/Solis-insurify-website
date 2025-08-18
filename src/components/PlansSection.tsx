@@ -305,7 +305,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Frequently Asked Questions</h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {faq.map((faqItem, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

@@ -186,11 +186,10 @@ export const lifePlansData: Record<string, PlanData> = {
       { icon: 'fas fa-clock', title: 'Digital Health', desc: '24/7 virtual consultations and a smart health app to stay in control.' },
     ],
     faq: [
-      { question: 'What is a term insurance plan and how does it work?', answer: 'Term insurance is a pure life cover that provides financial protection for a fixed period (10, 20, or 30 years). If the policyholder dies during the term, the nominee gets a tax-free lump sum. No payout is made if the term ends—unless a return of premium option is chosen.' },
+      { question: 'What is a term insurance plan and how does it work?', answer: 'Term insurance is a pure life cover that provides financial protection for a fixed period (10, 20 or 30 years). If the policyholder dies during the term, the nominee gets a tax-free lump sum. No payout is made if the term ends—unless a return of premium option is chosen.' },
       { question: 'Why do term insurance premiums increase with age?', answer: 'As you age, the risk of health issues and mortality rises, leading to higher premiums. Insurers may also require medical tests, adjusting premiums accordingly. Buying term insurance early helps secure lower premiums for the entire policy term.' },
-      { question: ' What are the main benefits of buying a term insurance plan?', answer: "Term insurance offers high coverage at low premiums when purchased early, securing your family's future. As you age, the risk of health issues increases, so insurers charge higher premiums to cover the increased risk. Buying a policy earlier helps lock in lower premiums for the entire policy term, ensuring a lump sum payout for your family's needs and additional tax benefits under Sections 80C and 10(10D) of the Income Tax Act." },
-      { question: 'Who should consider buying a term insurance plan?', answer: "Term insurance is ideal for anyone with financial dependents—young professionals, parents, home loan borrowers, or sole breadwinners. It ensures your family’s financial security, especially if you're self-employed or supporting aging parents or children." },
-      { question: 'How can I buy a term insurance plan online with Solis Insurify?', answer: "Buying a term plan is easy and digital from Solis Insurify. Visit our website, compare plans from top insurers, select the best fit, upload documents and make a secure payment. Receive your e-policy instantly, with expert guidance on riders, claims and plan selection." },
+      { question: 'What are the main benefits of buying a term insurance plan?', answer: "Term insurance offers high coverage at low premiums, securing your family's future. It provides a lump sum payout for debt repayment, children's education and family support. Additionally, enjoy tax benefits under Sections 80C and 10(10D) of the Income Tax Act." },
+      { question: 'Who should consider buying a term insurance plan?', answer: "Term insurance is ideal for anyone with financial dependents—young professionals, parents, home loan borrowers or sole breadwinners. It ensures your family’s financial security, especially if you're self-employed or supporting aging parents or children." },
     ],
     resources: [
       {
@@ -219,7 +218,7 @@ export const lifePlansData: Record<string, PlanData> = {
     subheading: 'Invest confidently in ULIP plans that blend market growth with life protection',
     hero: {
       title: 'Maximize Your Wealth with ULIPs',
-      subtitle: 'Invest & Insure for Smart Growth. Secure Your Future Now!',
+      subtitle: 'Invest & insure for smart growth. Secure your future now',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -345,12 +344,12 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Dual Benefit', desc: 'ULIPs offer life cover along with investment options in equity, debt, or hybrid funds—helping you grow wealth while staying protected.' },
+      { icon: 'fas fa-shield-alt', title: 'Dual Benefit', desc: 'ULIPs offer life cover along with investment options in equity, debt or hybrid funds—helping you grow wealth while staying protected.' },
       { icon: 'fas fa-user-shield', title: 'Long-Term Tax Efficiency', desc: 'Enjoy tax-free maturity under Section 10(10D) and zero LTCG tax, perfect for long-term wealth creation.' },
       { icon: 'fas fa-clock', title: 'Flexibility & Transparency', desc: 'Switch funds, customize premium payments and track your portfolio with full transparency.' },
     ],
     faq: [
-      { question: 'What is a ULIP plan and how does it work?', answer: "A ULIP (Unit Linked Insurance Plan) is a dual-benefit financial product that combines life insurance with market-linked investments. A part of your premium goes toward life cover, while the rest is invested in equity, debt, or balanced funds based on your risk appetite. Over time, your investment grows with the market, offering potential for wealth creation along with financial protection." },
+      { question: 'What is a ULIP plan and how does it work?', answer: "A ULIP (Unit Linked Insurance Plan) is a dual-benefit financial product that combines life insurance with market-linked investments. A part of your premium goes toward life cover, while the rest is invested in equity, debt or balanced funds based on your risk appetite. Over time, your investment grows with the market, offering potential for wealth creation along with financial protection." },
       { question: 'What are the key benefits of investing in a ULIP plan?', answer: "ULIPs offer the combined advantage of insurance and investment, tax benefits under Sections 80C and 10(10D), flexible fund-switching options, goal-based savings (like child education or retirement) and long-term wealth creation through market participation. Some plans also provide loyalty additions and return of mortality charges." },
       { question: ' Are ULIP plans suitable for short-term investments?', answer: "ULIP plans are best suited for long-term goals, typically with a minimum lock-in period of 5 years. While you can make partial withdrawals after the lock-in, the true potential of ULIPs is realized over a longer duration as it allows your investments to grow and compound through market cycles." },
       { question: 'Can I switch between funds in a ULIP plan?', answer: "Yes, ULIP plans offer the flexibility to switch between equity, debt and balanced funds based on market conditions or your changing risk appetite. Most insurers allow a certain number of free switches each year, enabling you to optimize your portfolio as needed." },
@@ -381,7 +380,7 @@ export const lifePlansData: Record<string, PlanData> = {
     title: 'Participating Plans (Bonus Plans)',
     icon: Parti,
     hero: {
-      title: 'Invest in protection that grows your wealth',
+      title: 'Invest in Protection that Grows Your Wealth',
       subtitle: 'Ideal for conservative investors seeking guaranteed benefits and stable savings',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
@@ -500,7 +499,7 @@ export const lifePlansData: Record<string, PlanData> = {
         coverage: '₹8–35 Lakhs',
         details: [
           'Participating plan with annual bonuses',
-          'Customizable payment frequency (monthly/year*ly)',
+          'Customizable payment frequency (monthly/yearly)',
           'Life cover + waiver benefits for uninterrupted protection',
           'Flexible plan terms to align with your child’s age',
           'High solvency and claim settlement track record',
@@ -523,7 +522,7 @@ export const lifePlansData: Record<string, PlanData> = {
         Term Plan: Best for pure protection at a low cost, without maturity benefits.
         Each serves a different need; choose based on your financial goals and risk appetite.`
       },
-      { question: 'Are these policies suitable for retirement or children’s education planning?', answer: "Yes, participating plans can be suitable for both retirement and children’s education planning. They offer guaranteed benefits with potential bonuses, helping your savings grow steadily while providing life cover. This makes them a good option if you prefer stable, long-term growth with protection for future financial goals." },
+      { question: 'Are these policies suitable for retirement or child’s education planning?', answer: "Yes, participating plans can be suitable for both retirement and child’s education planning. They offer guaranteed benefits with potential bonuses, helping your savings grow steadily while providing life cover. This makes them a good option if you prefer stable, long-term growth with protection for future financial goals." },
     ],
     resources: [
       {
@@ -680,12 +679,12 @@ export const lifePlansData: Record<string, PlanData> = {
     ],
     keyBenefits: [
       { icon: 'fas fa-shield-alt', title: 'Financial Security', desc: 'Lump sum payouts at school and college milestones to keep your child’s dreams on track.' },
-      { icon: 'fas fa-user-shield', title: 'Protection Even in Your Absence', desc: 'If you’re no longer around, premiums are waived and your child still receives promised benefits.' },
+      { icon: 'fas fa-user-shield', title: 'Protection Even in Your Absence', desc: 'If you are no longer around, premiums are waived and your child still receives promised benefits.' },
       { icon: 'fas fa-clock', title: 'Smart Savings with Tax Perks', desc: 'Disciplined savings with tax benefits under Sections 80C and 10(10D).' },
     ],
     faq: [
-      { question: 'What is a Child Education Plan and how does it work?', answer: 'A Child Education Plan is an insurance-cum-investment policy that helps secure your child’s education. You pay premiums while your child is the beneficiary. Depending on the plan (traditional or ULIP), your money grows steadily or with the market. On maturity, it funds education, and if you pass away, future premiums are waived, ensuring continued benefits.' },
-      { question: 'Why should I invest in a Child Education Plan?', answer: 'It helps you save systematically for your child’s education while providing life cover, ensuring their dreams stay on track even if you’re not around.' },
+      { question: 'What is a Child Education Plan and how does it work?', answer: 'A Child Education Plan is an insurance-cum-investment policy that helps secure your child’s education. You pay premiums while your child is the beneficiary. Depending on the plan (traditional or ULIP), your money grows steadily or with the market. On maturity, it funds education and if you pass away, future premiums are waived, ensuring continued benefits.' },
+      { question: 'Why should I invest in a Child Education Plan?', answer: 'It helps you save systematically for your child’s education while providing life cover, ensuring their dreams stay on track even if you are not around.' },
       {
         question: ' What types of Child Education Plans are available?', answer: `There are mainly two types:
           Traditional Plans – Offer guaranteed, steady returns.
@@ -754,7 +753,7 @@ export const lifePlansData: Record<string, PlanData> = {
         coverage: '₹1 Crore+',
         details: [
           'Guaranteed lifelong income after retirement',
-          'Option to receive payouts monthly, quarterly, or annually',
+          'Option to receive payouts monthly, quarterly or annually',
           'Immediate or deferred annuity choices',
           'Return of purchase price option for loved ones',
           'Tax benefits under Section 80CCC',
@@ -814,7 +813,7 @@ export const lifePlansData: Record<string, PlanData> = {
         coverage: '₹5 Lakhs – ₹1 Cr',
         details: [
           'Regular income post-retirement for financial independence',
-          'Additional loyalty bonuses every 5 year*s',
+          'Additional loyalty bonuses every 5 years*',
           'Premium payment flexibility (limited, regular)',
           'Option to convert savings into annuity',
           'Tax benefits available',
@@ -855,7 +854,7 @@ export const lifePlansData: Record<string, PlanData> = {
         details: [
           'Immediate lifelong income post-investment',
           'Option for joint life cover',
-          'High entry age flexibility up to 75 year*s',
+          'High entry age flexibility up to 75 years*',
           'Return of purchase price on death',
           'Multiple annuity options to suit goals',
         ],
@@ -870,12 +869,12 @@ export const lifePlansData: Record<string, PlanData> = {
       { question: 'What is a retirement or pension plan and how does it help?', answer: 'A retirement or pension plan helps you save systematically to build a fund for your post-retirement years. It provides regular income after you stop working, ensuring financial independence and helping you manage medical and lifestyle expenses during retirement.' },
       {
         question: 'What are the key advantages of investing in a retirement pension plan?', answer: `The advantages are as follows-
-        Regular Income after retirement for daily needs.
-        Financial Security during medical or unexpected expenses.
-        Peace of Mind knowing your future is financially secure.
-        ` },
+Regular income after retirement for daily needs.
+Financial security during medical or unexpected expenses.
+Peace of mind knowing your future is financially secure.
+` },
       { question: ' Who should consider buying a retirement plan?', answer: "Anyone who wants financial independence and a secure lifestyle after retirement, including salaried, self-employed and business owners. Solis Insurify helps people across life stages choose the best retirement plan based on income, age and retirement goals." },
-      { question: 'What are some of the best retirement plans in India?', answer: "India offers top retirement plans like LIC Jeevan Akshay VII, HDFC Click 2 Retire, ICICI Guaranteed Pension, SBI Saral Pension and government schemes like NPS and PPF. These plans offer guaranteed or market-linked returns based on your goals. Solis Insurify helps you compare and choose the best fit." },
+      { question: 'What are some of the best retirement plans in India?', answer: "There are top retirement plans like LIC Jeevan Akshay VII, HDFC Click 2 Retire, ICICI Guaranteed Pension, SBI Saral Pension and government schemes like NPS and PPF in India. These plans offer guaranteed or market-linked returns based on your goals. Solis Insurify helps you compare and choose the best fit." },
       { question: 'Why should you choose Solis Insurify to buy your pension plan?', answer: "Solis Insurify makes retirement planning easy. Compare top plans from LIC, HDFC, ICICI and more, use smart tools, get expert guidance and enjoy seamless support—helping you secure financial freedom for tomorrow." },
     ],
     resources: [
@@ -900,7 +899,7 @@ export const lifePlansData: Record<string, PlanData> = {
     ],
   },
   'guaranteed-plan': {
-    title: 'Guaranteed plan',
+    title: 'Guaranteed Plan',
     icon: Gur,
     subheading: 'Explore top guaranteed plans with fixed returns, life cover and premium waivers—secure your child’s future today',
     hero: {
@@ -1039,7 +1038,7 @@ export const lifePlansData: Record<string, PlanData> = {
       { question: 'Who should consider buying a Guaranteed Plan?', answer: 'Anyone seeking risk-free, fixed returns with life cover should consider a Guaranteed Plan. It’s ideal for those who prefer stable, predictable growth and financial security for their family.' },
       { question: 'How is the maturity benefit calculated in a Guaranteed Plan?', answer: 'The maturity benefit in a Guaranteed Plan includes your guaranteed sum assured plus any guaranteed additions or bonuses, depending on the plan. This amount is fixed and known at the time of purchase, ensuring you know exactly what you will receive at maturity.' },
       { question: 'Are there any tax benefits associated with Guaranteed Plans?', answer: "Yes, premiums paid qualify for tax benefits under Section 80C and maturity proceeds may be tax-free under Section 10(10D), subject to prevailing tax laws." },
-      { question: 'What happens if I stop paying premiums?', answer: "If you stop paying premiums, the plan may lapse or convert to a paid-up policy with reduced benefits, depending on how long you’ve paid premiums. You may also have the option to revive the policy within a specific period as per policy terms." },
+      { question: 'What happens if I stop paying premiums?', answer: "If you stop paying premiums, the plan may lapse or convert to a paid-up policy with reduced benefits, depending on how long you have paid premiums. You may also have the option to revive the policy within a specific period as per policy terms." },
       { question: 'Can I take a loan against my Guaranteed Plan?', answer: " Yes, most Guaranteed Plans allow you to take a loan against your policy’s surrender value after a minimum premium payment period, helping you access funds when needed while keeping your plan active." },
     ],
     resources: [

@@ -77,13 +77,13 @@ export default function HealthInsuranceLanding() {
       "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
     hero: {
       title: "Protect Your Health, Secure Your Future",
-      subtitle: "Get comprehensive coverage for medical emergencies, hospital bills and peace of mind for your family.",
+      subtitle: "Get comprehensive coverage for medical emergencies, hospital bills and peace of mind for your family",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Wide protection for your assets and liabilities." },
-      { icon: "fas fa-briefcase", title: "Flexible Plans", desc: "Choose plans that fit your business size and sector." },
-      { icon: "fas fa-hand-holding-usd", title: "Affordable Premiums", desc: "Get the best value for your investment." }
+      { icon: "fas fa-shield-alt", title: "Covers Medical Bills", desc: "Protects against high hospital costs." },
+      { icon: "fas fa-briefcase", title: "Cashless Treatment", desc: "Easy, worry-free hospitalisation." },
+      { icon: "fas fa-hand-holding-usd", title: "Tax Benefits", desc: "Save under Section 80D." }
     ],
     plans: [
       {
@@ -108,8 +108,12 @@ export default function HealthInsuranceLanding() {
       { icon: "/images/PlanIcon/newbusi.png", title: 'Health (New Business)' },
     ],
     faq: [
-      { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
-      { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." }
+      { question: "What is health insurance and why do I need it?", answer: "Health insurance covers your medical and hospital expenses, protecting you from high healthcare costs. It ensures you get quality treatment without financial stress, giving peace of mind during medical emergencies." },
+      { question: "What is cashless hospitalization?", answer: "It lets you get treated at network hospitals without paying upfront, as the insurer pays directly." },
+      { question: "Can I port my current health insurance policy?", answer: "Yes, you can switch to a new insurer while keeping benefits like waiting periods, for better coverage or service." },
+      { question: "What is covered under health insurance?", answer: "Health insurance typically covers hospitalisation, surgeries, doctor fees, medicines and pre- and post-hospitalisation expenses. Some plans also cover daycare procedures and critical illnesses." },
+      { question: "Are there any tax benefits for buying health insurance?", answer: "NCB is a reward for not making any claims in a policy year, usually given as a discount on your premium or an increase in your sum insured at no extra cost." },
+      { question: "What is a No Claim Bonus (NCB)?", answer: "NCB is a reward for not making any claims in a policy year, usually given as a discount on your premium or an increase in your sum insured at no extra cost." },
     ],
     resources: [
       {
@@ -229,7 +233,7 @@ export default function HealthInsuranceLanding() {
         <div className="container w-full md:w-2/3 mx-auto px-4 lg:w-full">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Health Insurance Products</h2>
           <p className="text-gray-600 text-center mb-8">
-            Choose from our range of flexible plans tailored to meet your specific needs
+            Upgrade or begin anew our health plans are built to protect you at every stage.
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28 lg:w-1/2 mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
@@ -259,7 +263,7 @@ export default function HealthInsuranceLanding() {
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {service.faq.map((faq, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

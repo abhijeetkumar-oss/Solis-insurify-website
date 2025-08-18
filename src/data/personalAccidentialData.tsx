@@ -1007,7 +1007,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
    faq: [
   {
     question: 'What is Passenger Insurance in Personal Accident Insurance?',
-    answer: 'Passenger Insurance provides financial protection for passengers in case of accidental death, injury, or disability while traveling in the insured vehicle. It is often included as part of a Personal Accident Insurance policy.'
+    answer: 'Passenger Insurance provides financial protection for passengers in case of accidental death, injury or disability while traveling in the insured vehicle. It is often included as part of a Personal Accident Insurance policy.'
   },
   {
     question: 'Who should opt for Passenger Insurance?',
@@ -1015,7 +1015,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
   {
     question: 'What is covered under Passenger Insurance?',
-    answer: 'It covers accidental death, permanent or partial disability, and injury sustained by passengers while traveling in the insured vehicle.'
+    answer: 'It covers accidental death, permanent or partial disability and injury sustained by passengers while traveling in the insured vehicle.'
   },
   {
     question: 'Is it mandatory to have Passenger Insurance in India?',
@@ -1023,7 +1023,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
   {
     question: 'How do I file a claim under Passenger Insurance?',
-    answer: 'Notify your insurer immediately, submit the required documents (such as FIR, medical reports, and claim form), and follow their claim process for quick settlement.'
+    answer: 'Notify your insurer immediately, submit the required documents (such as FIR, medical reports and claim form) and follow their claim process for quick settlement.'
   }
 ],
 

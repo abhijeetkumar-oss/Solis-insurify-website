@@ -69,7 +69,7 @@ const Leadership = () => {
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
-                      Mr. Sachin Manchanda is the visionary Director of Solis Insurify IMF Pvt. Ltd., with over 30 years of experience in diverse sectors like technology, real estate, insurance, and philanthropy.
+                      Mr. Sachin Manchanda is the visionary Director of Solis Insurify IMF Pvt. Ltd., with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
                       Under his leadership, Solis Insurify has grown into a leading insurance broker, focusing on empowering underserved communities through education and innovative insurance solutions.
                     </p>
                   </div>
@@ -118,7 +118,7 @@ const Leadership = () => {
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
                       Mr. Rahul Koul is the CEO of Solis Insurify IMF Pvt. Ltd.,
-                      bringing extensive experience in business development, operations management, and strategic alliances. He has successfully led companies like Iribl and Turtlemint, contributing to their growth and success.
+                      bringing extensive experience in business development, operations management and strategic alliances. He has successfully led companies like Iribl and Turtlemint, contributing to their growth and success.
                     </p>
                   </div>
                   <div>

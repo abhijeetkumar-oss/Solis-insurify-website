@@ -29,7 +29,7 @@ export const calculatorsData: CalculatorData[] = [
   {
     icon: "heartbeat",
     title: "Health Insurance Estimator",
-    description: "Calculate potential health insurance costs based on your age, location, and health status.",
+    description: "Calculate potential health insurance costs based on your age, location and health status.",
     route: "/calculator/health",
   },
   {

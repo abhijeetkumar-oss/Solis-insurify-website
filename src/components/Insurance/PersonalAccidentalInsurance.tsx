@@ -93,7 +93,7 @@ const PersonalInsuranceDetail = () => {
       'Protect your personal with our comprehensive insurance plans tailored for all sizes and industries.',
     hero: {
       title: 'Every Life Deserves a Safety Net',
-      subtitle: 'Affordable accident insurance for individuals, families and employees.',
+      subtitle: 'Affordable accident insurance for individuals, families and employees',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     keyBenefits: [
@@ -318,7 +318,7 @@ const PersonalInsuranceDetail = () => {
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-600 text-center mb-8">Find answers to common questions</p>
+          {/* <p className="text-gray-600 text-center mb-8">Find answers to common questions</p> */}
           <div className="max-w-5xl lg:w-2/3 mx-auto">
             {service.faq.map((faq, index) => (
               <div key={index} className="border-b border-gray-200 py-4">

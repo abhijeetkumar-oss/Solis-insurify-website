@@ -105,7 +105,7 @@ const AboutSection: React.FC = () => {
                 <div className="space-y-6">
                   <h2 className="text-4xl font-bold text-[#2D3691] mb-6">Our Vision</h2>
                   <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                    Our vision is to be the most trusted insurance facilitator, empowering every individual and business to make informed and confident protection choices. We strive to simplify insurance, ensure accessibility, and build lasting relationships through service excellence and expert guidance.
+                    Our vision is to be the most trusted insurance facilitator, empowering every individual and business to make informed and confident protection choices. We strive to simplify insurance, ensure accessibility and build lasting relationships through service excellence and expert guidance.
                   </p>
                   <div className="space-y-6">
                     <div className="bg-gray-50 p-6 rounded-xl">

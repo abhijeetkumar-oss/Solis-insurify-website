@@ -29,7 +29,7 @@ const CookiePolicyPage = () => {
             <p>
               Cookies are small text files placed on your device (computer, smartphone or tablet) when
               you visit a website. They help us enhance your browsing experience, remember your
-              preferences, and understand how you interact with our site.
+              preferences and understand how you interact with our site.
             </p>
           </section>
 
@@ -53,7 +53,7 @@ const CookiePolicyPage = () => {
             </p>
             <p className="mb-2">
               <strong>b) Performance &amp; Analytics Cookies:</strong> Help us understand how visitors
-              use our site so we can improve content, navigation, and overall user experience (e.g.,
+              use our site so we can improve content, navigation and overall user experience (e.g.,
               Google Analytics).
             </p>
             <p>

@@ -11,7 +11,7 @@ import Health from '../../../public/images/health.png';
 import Travel from '../../../public/images/travel.png';
 
 const servicesData = [
-  { icon: Lifeicon, title: 'Life Insurance', path: '/life/life-insurance' },
+  { icon: Lifeicon, title: 'Life Insurance', path: '/life-insurance' },
   { icon: Health, title: 'Health Insurance', path: '/health' },
   { icon: Groupicon, title: 'Group Insurance', path: '/group' },
   { icon: Motoicon, title: 'Motor Insurance', path: '/motor' },

@@ -18,7 +18,7 @@ const TermsAndConditionsPage = () => {
 
         <p className="mb-6 text-gray-700 leading-relaxed">
           Welcome to <strong>Solis Insurify IMF Pvt. Ltd.</strong> By accessing or using our
-          website, services, or communication channels, you agree to comply with these Terms &amp; Conditions
+          website, services or communication channels, you agree to comply with these Terms &amp; Conditions
           (“Terms”). Please read them carefully before using our services.
         </p>
 
@@ -31,7 +31,7 @@ const TermsAndConditionsPage = () => {
               of India (IRDAI), Licence No: <strong>{IRDAI_LICENCE}</strong>.
             </p>
             <p className="mb-3">
-              Our role is to provide information, comparisons, and assistance in selecting insurance products
+              Our role is to provide information, comparisons and assistance in selecting insurance products
               offered by various insurers.
             </p>
             <p>
@@ -72,7 +72,7 @@ const TermsAndConditionsPage = () => {
               convenience.
             </p>
             <p className="mb-3">
-              We do not control, endorse, or take responsibility for the content, policies or security of these
+              We do not control, endorse or take responsibility for the content, policies or security of these
               third-party websites.
             </p>
             <p>Your interactions with these websites are governed by their respective Terms &amp; Privacy Policies.</p>
@@ -82,7 +82,7 @@ const TermsAndConditionsPage = () => {
           <section>
             <h2 className="text-xl font-semibold mb-2">5. Limitation of Liability</h2>
             <p className="mb-3">
-              We are not responsible for any direct, indirect, or consequential losses arising from your use of our
+              We are not responsible for any direct, indirect or consequential losses arising from your use of our
               services, reliance on information or dealings with insurers.
             </p>
             <p>Any disputes related to policy issuance, claims or payments must be addressed directly with the concerned insurer.</p>

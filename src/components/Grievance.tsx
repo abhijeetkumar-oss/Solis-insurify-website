@@ -31,9 +31,9 @@ export default function Grievance() {
           </h1>
           <div className="w-20 h-1 bg-[#F26422] mx-auto mb-6" />
           <p className="text-gray-600 max-w-7xl mx-auto">
-            With Solis Insurify IMF Pvt. Ltd, we believe that transparent, efficient, and
+            With Solis Insurify IMF Pvt. Ltd, we believe that transparent, efficient and
             customer-oriented service is the key to a successful insurance experience. Our
-            services, policies, and processes are designed to meet your needs, and we take
+            services, policies and processes are designed to meet your needs and we take
             complaints seriously and try to resolve them quickly.
           </p>
         </div>

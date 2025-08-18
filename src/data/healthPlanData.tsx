@@ -171,7 +171,7 @@ const healthPlansData: Record<string, PlanData> = {
   keyBenefits: [
     // Using icons that already exist in your iconMap to avoid rendering issues
     { icon: 'fas fa-clock', title: 'Seamless Porting', desc: 'Switch easily without losing waiting period benefits.' },
-    { icon: 'fas fa-shield-alt', title: 'Better Coverage', desc: 'Get higher sum insured and extra benefits.' },
+    { icon: 'fas fa-shield-alt', title: 'Better Coverage', desc: 'Get a higher sum insured and extra benefits.' },
     { icon: 'fas fa-user-shield', title: 'Expert Support', desc: 'End-to-end help for a hassle-free transition.' },
   ],
   faq: [
@@ -229,7 +229,7 @@ const healthPlansData: Record<string, PlanData> = {
   title: 'Health – New Business',
   icon: Ulip,
   description:
-    'Get comprehensive health insurance for hospital bills, cashless treatment, and peace of mind for your family',
+    'Get comprehensive health insurance for hospital bills, cashless treatment and peace of mind for your family',
   hero: {
     title: 'Protect Your Health with the Right Cover',
     subtitle:

@@ -73,7 +73,7 @@ export default function InsuranceTabsSection() {
                     <h3 className="text-2xl font-bold text-gray-700">Mediclaim Policy</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-6">
-                    Covers hospitalization expenses for individuals and families, ensuring access to quality healthcare. Our mediclaim policies provide comprehensive coverage for pre and post hospitalization expenses, day care procedures, and more.
+                    Covers hospitalization expenses for individuals and families, ensuring access to quality healthcare. Our mediclaim policies provide comprehensive coverage for pre and post hospitalization expenses, day care procedures and more.
                   </p>
                   <div className="space-y-3 mb-6">
                     <div className="flex items-start">
@@ -395,7 +395,7 @@ export default function InsuranceTabsSection() {
         <h3 className="text-2xl font-bold text-gray-700">Marine Insurance</h3>
       </div>
       <p className="text-justify text-gray-600 mb-6">
-        Covers risks related to goods in transit, providing protection from theft, damage, or loss during shipping and transportation. Our marine insurance ensures your cargo reaches its destination safely.
+        Covers risks related to goods in transit, providing protection from theft, damage or loss during shipping and transportation. Our marine insurance ensures your cargo reaches its destination safely.
       </p>
       <div className="space-y-3 mb-6">
         <div className="flex items-start">
@@ -434,7 +434,7 @@ export default function InsuranceTabsSection() {
         <h3 className="text-2xl font-bold text-gray-700">Liability Insurance</h3>
       </div>
       <p className=" text-justify text-gray-600 mb-6">
-        Protects against third-party claims arising from accidents, negligence, or other legal liabilities. Our liability insurance shields you from financial losses due to legal claims.
+        Protects against third-party claims arising from accidents, negligence or other legal liabilities. Our liability insurance shields you from financial losses due to legal claims.
       </p>
       <div className="space-y-3 mb-6">
         <div className="flex items-start">
