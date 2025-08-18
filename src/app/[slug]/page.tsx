@@ -4,17 +4,21 @@ import Layout from "@/components/layouts/Layout";
 import PlansSection from "@/components/PlansSection";
 import { nonMotorPages } from "@/data/nonMotorData";
 
-// 1) Route params type (NOT a Promise)
+// 0) Centralize your base/domain values (adjust to your real domain)
+const BASE_URL = "https://www.solisinsurify.com";
+const DEFAULT_OG = `${BASE_URL}/og-default.png`; // change to your default OG
+
+// 1) Route params type (Promise is preserved)
 interface RouteParams {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }
 
-// 2) Optionally define the shape of SEO fields on your data
+// 2) Data & SEO typing
 type NonMotorSeo = {
   title: string;
   subheading?: string;
   icon?: React.ReactNode;
-  hero?: any; // replace with your actual type
+  hero?: any;
   plans?: any;
   keyBenefits?: any;
   faq?: any;
@@ -24,12 +28,15 @@ type NonMotorSeo = {
   metaTitle?: string;
   metaDescription?: string;
   canonical?: string;
-  ogImage?: string; // optional override for OG image
+  ogImage?: string;
 };
 
-// 3) Generate per-slug metadata
-export async function generateMetadata({ params }: RouteParams): Promise<Metadata> {
-  const plan = nonMotorPages[params.slug as keyof typeof nonMotorPages] as NonMotorSeo | undefined;
+// 3) Generate per-slug metadata (await params)
+export async function generateMetadata(
+  { params }: RouteParams
+): Promise<Metadata> {
+  const { slug } = await params; // ✅ await the promise
+  const plan = nonMotorPages[slug as keyof typeof nonMotorPages] as NonMotorSeo | undefined;
 
   if (!plan) {
     return {
@@ -41,8 +48,8 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
 
   const title = plan.metaTitle || `${plan.title} | Solis Insurify`;
   const description = plan.metaDescription || plan.subheading || "";
-  const canonical = plan.canonical || `https://www.ourdomain.com/${params.slug}`;
-  const ogImage = plan.ogImage || "https://www.domain.com/path-to-logo.png"; // replace with your default OG image
+  const canonical = plan.canonical || `${BASE_URL}/${slug}`;
+  const ogImage = plan.ogImage || DEFAULT_OG;
 
   return {
     title,
@@ -59,12 +66,15 @@ export async function generateMetadata({ params }: RouteParams): Promise<Metadat
   };
 }
 
-// 4) The page component (no need for async/await here)
-export default function NonMotorPlanPage({ params }: RouteParams) {
-  const plan = nonMotorPages[params.slug as keyof typeof nonMotorPages] as NonMotorSeo | undefined;
+// 4) Page component (mark async and await params)
+export default async function NonMotorPlanPage(
+  { params }: RouteParams
+) {
+  const { slug } = await params; // ✅ await the promise
+  const plan = nonMotorPages[slug as keyof typeof nonMotorPages] as NonMotorSeo | undefined;
   if (!plan) return notFound();
 
-  const canonical = plan.canonical || `https://www.solisinsurify.com/${params.slug}`;
+  const canonical = plan.canonical || `${BASE_URL}/${slug}`;
   const titleForSchema = plan.metaTitle || plan.title;
   const descriptionForSchema = plan.metaDescription || plan.subheading || "";
 
@@ -72,6 +82,7 @@ export default function NonMotorPlanPage({ params }: RouteParams) {
     <main>
       <Layout>
         <h1 className="text-3xl font-bold text-center my-6">{plan.title}</h1>
+
         <PlansSection
           title={plan.title}
           icon={plan.icon}
@@ -87,10 +98,9 @@ export default function NonMotorPlanPage({ params }: RouteParams) {
           resources={plan.resources}
         />
 
-        {/* 5) JSON-LD (typed correctly in TSX) */}
+        {/* 5) JSON-LD */}
         <script
           type="application/ld+json"
-          // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
@@ -101,8 +111,8 @@ export default function NonMotorPlanPage({ params }: RouteParams) {
               mainEntity: {
                 "@type": "Organization",
                 name: "Solis Insurify",
-                url: "https://www.ourdomain.com",
-                logo: "https://www.domain.com/path-to-logo.png",
+                url: BASE_URL,
+                logo: `${BASE_URL}/logo.png`, // update path
                 sameAs: [
                   "https://www.facebook.com/solisinsurify",
                   "https://www.instagram.com/solisinsurify",
