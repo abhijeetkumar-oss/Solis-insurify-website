@@ -6,9 +6,9 @@ import { FaStar, FaShieldAlt, FaUserShield,
   FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp, FaFirstAid, FaHiking,
   FaFlag, FaHandHoldingUsd, FaBusinessTime, FaUserCheck, FaExpandArrowsAlt,
   FaUmbrellaBeach, FaGlobe , FaHandshake, FaFileInvoice, FaBan, FaChartLine, FaRocket, 
-  FaDatabase, FaBolt, FaBriefcaseMedical, FaWheelchair, FaSkullCrossbones,FaSlidersH, 
-  FaTags, FaHardHat, FaProjectDiagram, FaPeace, FaFileMedical, FaShip, FaTruckLoading, FaLayerGroup,
-  FaWater, FaCoins, FaBox, FaTruckMoving, FaTools, FaSeedling, FaFireExtinguisher, FaIndustry } from "react-icons/fa";
+  FaDatabase, FaBolt, FaBriefcaseMedical, FaWheelchair,  FaAmbulance,FaSkullCrossbones,FaSlidersH, 
+  FaTags, FaHardHat, FaProjectDiagram, FaPeace, FaFileMedical,FaMountain, FaShip, FaTruckLoading, FaLayerGroup,
+  FaWater, FaCoins, FaBox, FaTruckMoving, FaTools,FaBriefcase, FaSeedling,FaSuitcaseRolling, FaFireExtinguisher, FaIndustry } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import Link from 'next/link';
 import GetForm from './Form';
@@ -68,6 +68,7 @@ const iconMap: Record<string, IconType> = {
   'fas fa-user-check': FaUserCheck,
   'fas fa-umbrella-beach': FaUmbrellaBeach,
   'fas fa-globe': FaGlobe,
+  'fas fa-mountain': FaMountain,
   'fas fa-handshake': FaHandshake,
   'fas fa-file-invoice': FaFileInvoice,
   'fas fa-ban': FaBan,
@@ -75,10 +76,12 @@ const iconMap: Record<string, IconType> = {
   'fas fa-rocket': FaRocket,
   'fas fa-database': FaDatabase,
   'fas fa-bolt': FaBolt,
+  'fas fa-suitcase-rolling': FaSuitcaseRolling,
   'fas fa-briefcase-medical': FaBriefcaseMedical,
   'fas fa-wheelchair': FaWheelchair,
   'fas fa-skull-crossbones':FaSkullCrossbones,
   'fas fa-tags': FaTags,
+  'fas fa-briefcase': FaBriefcase,
   'fas fa-hard-hat': FaHardHat,
   'fas fa-project-diagram': FaProjectDiagram,
   'fas fa-file-medical': FaFileMedical,
@@ -86,6 +89,7 @@ const iconMap: Record<string, IconType> = {
   'fas fa-ship': FaShip,
   'fas fa-truck-loading': FaTruckLoading,
   'fas fa-water': FaWater,
+  'fas fa-ambulance': FaAmbulance,
   'fas fa-coins': FaCoins,
   'fas fa-box': FaBox,
   'fas fa-truck-moving': FaTruckMoving,

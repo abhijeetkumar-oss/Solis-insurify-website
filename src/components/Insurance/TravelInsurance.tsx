@@ -16,6 +16,9 @@ import {
   FaChevronDown,
   FaPhoneAlt,
   FaComments,
+  FaSuitcaseRolling,
+  FaGlobe,
+FaBoxOpen,
 } from 'react-icons/fa';
 
 // ----------------------------------------------------
@@ -25,6 +28,9 @@ const iconMap = {
   'fas fa-shield-alt': FaShieldAlt,
   'fas fa-briefcase': FaBriefcase,
   'fas fa-hand-holding-usd': FaHandHoldingUsd,
+  'fas fa-suitcase-rolling': FaSuitcaseRolling,
+  'fas fa-globe': FaGlobe,
+  'fas fa-box-open': FaBoxOpen,
 };
 type IconKey = keyof typeof iconMap;
 
@@ -92,14 +98,14 @@ const TravelInsuranceDetail = () => {
     title: "Travel Insurance",
     description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
     hero: {
-      title: "Secure Your Travel Future",
-      subtitle: "Get the best coverage for your travel needs.",
+      title: "The Safest Way to Travel the World",
+      subtitle: "Comprehensive coverage for your domestic and international journeys—because your peace of mind should travel with you.",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Wide protection for your assets and liabilities." },
-      { icon: "fas fa-briefcase", title: "Flexible Plans", desc: "Choose plans that fit your business size and sector." },
-      { icon: "fas fa-hand-holding-usd", title: "Affordable Premiums", desc: "Get the best value for your investment." }
+      { icon: "fas fa-shield-alt", title: "Global Coverage", desc: "Get protected against trip cancellations, medical emergencies and travel disruptions across the world including the UK, Canada, Schengen countries and more." },
+      { icon: "fas fa-briefcase", title: "Emergency Medical Assistance", desc: "Access 24/7 emergency support and cashless hospitalization at leading network hospitals abroad." },
+      { icon: "fas fa-hand-holding-usd", title: "Hassle-Free Claims", desc: "Quick, transparent and paperless claim process with dedicated assistance to support you throughout your journey." }
     ],
     plans: [
       {
@@ -120,10 +126,33 @@ const TravelInsuranceDetail = () => {
       }
     ],
     
-    faq: [
-      { question: "What does business insurance cover?", answer: "It covers property, liability, and employee-related risks." },
-      { question: "How do I choose the right plan?", answer: "Assess your business risks and consult our experts for guidance." }
-    ],
+faq: [
+  { 
+    question: "What is covered under a travel insurance policy?", 
+    answer: "Travel insurance typically covers medical emergencies, trip cancellations or interruptions, lost baggage, travel delays, personal accidents and passport loss. The coverage varies based on the type of plan you choose." 
+  },
+  { 
+    question: "Is travel insurance mandatory for international trips?", 
+    answer: "Yes, many countries including Schengen, USA, UK and Canada require travel insurance for visa approval. It also ensures you're not financially burdened in case of unexpected events abroad." 
+  },
+  { 
+    question: "Can I buy travel insurance after starting my trip?", 
+    answer: "No, travel insurance must be purchased before your journey begins. Buying after departure may invalidate coverage or restrict claim eligibility." 
+  },
+  { 
+    question: "Does travel insurance cover COVID-19?", 
+    answer: "Yes, most modern travel insurance policies include COVID-19 coverage, including quarantine costs, trip cancellations due to positive results and emergency medical care (subject to policy terms)." 
+  },
+  { 
+    question: "How do I file a travel insurance claim?", 
+    answer: "You can file a claim online or via the insurer’s helpline. Keep your documents—boarding pass, bills, ID proof and policy number—ready. Our team at Solis Insurify can assist you with the process end-to-end." 
+  },
+  { 
+    question: "Can I extend my travel insurance coverage during the trip?", 
+    answer: "Yes, many insurers allow policy extensions if requested before the current policy expires. However, you must not have any pending claims or ongoing emergencies." 
+  }
+],
+
     resources: [
       {
         image: "https://plus.unsplash.com/premium_photo-1684407617181-275e50374e95?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -158,7 +187,7 @@ const TravelInsuranceDetail = () => {
     }));
 
   const handleCardClick = (id: string) => {
-    router.push(`/travelinsurance/${id}`);
+    router.push(`/travel-insurance/${id}`);
   };
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
