@@ -64,12 +64,12 @@ const Banner: React.FC = () => {
             Learn about our mission, vision and the values that drive us to provide exceptional insurance solutions.
           </p>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl">
+          {/* <div className="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl">
             <StatCard label="Years Experience" value={<AnimatedCounter end={30} suffix="+" />} />
             <StatCard label="Happy Clients" value={<AnimatedCounter end={50000} suffix="+" />} />
             <StatCard label="Client Satisfaction" value={<AnimatedCounter end={98} suffix="%" />} />
             <StatCard label="Claims Settled" value={<AnimatedCounter end={50} prefix="₹" suffix="Cr+" />} />
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

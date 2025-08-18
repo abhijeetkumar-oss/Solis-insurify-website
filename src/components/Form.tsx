@@ -68,7 +68,7 @@ const GetForm: React.FC = () => {
       const data = await response.json();
       // console.log("Form submitted successfully:", data);
 
-      alert("Form submitted successfully!");
+      alert("Form submitted successfully! We’ll contact you shortly.");
 
       // Reset form fields
       setName("");

@@ -1,34 +1,36 @@
 // src/data/nonMotorData.ts
-import ShopInsurance from "../../public/images/shop.png";
-import JewelryInsurance from "../../public/images/jew.png";
-import CoverageForValuable from "../../public/images/coverage.png";
+import ShopInsurance from "../../public/images/Shop-Insurance.png";
+import JewelryInsurance from "../../public/images/Jewelry-Shop-Insurance.png";
+import CoverageForValuable from "../../public/images/Coverage-for-valuable-documents.png";
 import MarineInsurance from "../../public/images/marine.png";
 import HomeSecureInsurance from "../../public/images/homesecure.png";
-import AgricultureInsurance from "../../public/images/agri.png";
+import AgricultureInsurance from "../../public/images/Agriculture-Insurance.png";
 import CreditInsurance from "../../public/images/credit.png";
 import CyberInsurance from "../../public/images/cyber.png";
 import CattleInsurance from "../../public/images/cattle.png";
 import PumpInsurance from "../../../public/images/pump.png";
-import LegTunnelInsurance from "../../public/images/leg.png";
-import WorkmanCompensation from "../../public/images/work.png";
-import ErrorsAndOmissions from "../../public/images/errors.png";
-import PublicLiability from "../../public/images/public.png";
-import BoilersAndMachinery from "../../public/images/boiler.png";
-import BusinessSurkshaPolicy from "../../public/images/business.png";
-import CropInsurancePolicy from "../../public/images/crop.png";
-import STFIInsurance from "../../public/images/stfi.png";
-import FarmerPackageInsurance from "../../public/images/farmer.png";
-import FidelityInsurance from "../../public/images/fidelity.png";
-import PlantGlassInsurance from "../../public/images/plant.png";
+import LegTunnelInsurance from "../../public/images/Leg-Tunnel-Work.png";
+import WorkmanCompensation from "../../public/images/Workmen's-Compensation.png";
+import ErrorsAndOmissions from "../../public/images/Errors-and-Omissions.png";
+import PublicLiability from "../../public/images/Public-Liability-Insurance.png";
+import BoilersAndMachinery from "../../public/images/Boilers-and-machinery.png";
+import BusinessSurkshaPolicy from "../../public/images/Business-Suraksha-Policy.png";
+import CropInsurancePolicy from "../../public/images/Crop-Insurance.png";
+import STFIInsurance from "../../public/images/STFI-(Storm,-Tempest,-flood,-Inundation).png";
+import FarmerPackageInsurance from "../../public/images/Farmer-Package-Policy.png";
+import FidelityInsurance from "../../public/images/Fidelity-Insurance.png";
+import PlantGlassInsurance from "../../public/images/Plant-Glass-Insurance-Policy.png";
 import DelayInStartupInsurancePolicy from "../../public/images/delay.png";
-import MultimediaLiability from "../../public/images/multimedia.png";
-import ContractorInsurance from "../../public/images/contrator.png";
-import PoliticalInsurance from "../../public/images/political.png";
-import ErectionInsurance from "../../public/images/erection.png";
-import EarthquakeInsurance from "../../public/images/earth.png";
+import MultimediaLiability from "../../public/images/Multimedia-Liability-Insurance.png";
+import ContractorInsurance from "../../public/images/Contractor-Plant-in-Machinery-Insurance.png";
+import PoliticalInsurance from "../../public/images/Political-Risk-Policy.png";
+import ElectionInsurance from "../../public/images/Election-All-Risk-Insurance.png";
+import EarthquakeInsurance from "../../public/images/Earthquake,-Volcanic-activity.png";
 import MutualFundAssets from "../../public/images/mutualfun.png";
 import Kidnapransom from "../../public/images/kidnap.png";
 import Fire from "../../public/images/fire.png";
+import Professional from "../../public/images/Professional-Indemnity.png";
+import Artinsurance from "../../public/images/Art-Insurance.png"
 
 export interface InsurancePage {
     title: string;
@@ -939,7 +941,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
     },
     "professional-indemnity": {
         title: "Professional Indemnity Insurance",
-        icon: WorkmanCompensation,
+        icon: Professional,
         description: "Protect your business and personal assets from claims of negligence, errors, or omissions in professional services.",
         hero: {
             title: "Shield Your Business from Legal Risks",
@@ -3457,7 +3459,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
     },
     "erection-all-risk-ear": {
         title: "Election All Risk Insurance",
-        icon: ErectionInsurance,
+        icon: ElectionInsurance,
         description: "Comprehensive coverage for equipment, staff and liabilities during elections.",
 
         hero: {
@@ -4485,7 +4487,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
     },
     "art-insurance": {
         "title": "Art Insurance Policy",
-        icon: WorkmanCompensation,
+        icon: Artinsurance,
         "description": "Comprehensive coverage for valuable artworks against loss, theft, damage, and restoration costs, with worldwide protection whether in storage, transit, or display.",
 
         "hero": {

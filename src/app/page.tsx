@@ -27,15 +27,15 @@ const slidesData: BannerSlide[] = [
         </span>
       </>
     ),
-     subheading: (
+    subheading: (
       <span className="text-black">
         Protect your home, business and valuables from unexpected loss
       </span>
     ),
     paraheading: (
       <>
-       <span className="text-black tracking-wide">Starting at just </span>
-        <span className="text-[#2D3691]">₹50K/year*</span>
+        <span className="text-black tracking-wide">Starting at just </span>
+        <span className="text-[#2D3691]">₹50K/year*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span></span>
       </>
     ),
     button1: "Get a Quote",
@@ -54,8 +54,8 @@ const slidesData: BannerSlide[] = [
     subheading: (<span className="text-black">A plan that grows with your needs and safeguards your future</span>),
     paraheading: (
       <>
-         <span className="text-black tracking-wide">Starting at just </span>
-        <span className="text-[#2D3691]">₹475/month*</span>
+        <span className="text-black tracking-wide">Starting at just </span>
+        <span className="text-[#2D3691]">₹475/month*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span></span>
       </>
     ),
     button1: "Get a Quote",
@@ -75,7 +75,7 @@ const slidesData: BannerSlide[] = [
     paraheading: (
       <>
         <span className="text-black tracking-wide">Starts at </span>
-        <span className="text-[#2D3691]">₹999/year*</span>
+        <span className="text-[#2D3691]">₹999/year*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span></span>
       </>
     ),
     button1: "Get a Quote",
@@ -95,7 +95,10 @@ const slidesData: BannerSlide[] = [
     paraheading: (
       <>
         <span className="text-black  tracking-wide">Plans from </span>
-        <span className="text-[#2D3691]">₹2499/International Trip*</span>
+        <span className="text-[#2D3691]">
+          ₹2499/International Trip*
+          <span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span>
+        </span>
       </>
     ),
     button1: "Get a Quote",
@@ -115,7 +118,7 @@ const slidesData: BannerSlide[] = [
     paraheading: (
       <>
         <span className="text-black  tracking-wide">Premium from </span>
-        <span className="text-[#2D3691]">₹399/month*</span>
+        <span className="text-[#2D3691]">₹399/month*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span></span>
       </>
     ),
     button1: "Get a Quote",
@@ -127,7 +130,7 @@ export default function Home() {
   return (
     <Layout>
       <>
-         <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
+        <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
         <TrustBadges />
         <InsuranceForm />
         <InsuranceSolutions />

@@ -1,9 +1,19 @@
-import Term from '../../public/images/PlanIcon/term.png';
-import Ulip from '../../public/images/PlanIcon/ulip.png';
-import Gur from '../../public/images/PlanIcon/gurplan.png';
-import Parti from '../../public/images/PlanIcon/parti.png';
-import Retire from '../../public/images/PlanIcon/retirement.png';
-import Child from '../../public/images/PlanIcon/child.png';
+import IndividualInsurance from '../../public/images/Individual-Insurance.png';
+import Family from '../../public/images/Family-Insurance.png';
+import Student from '../../public/images/Student-Insurance.png';
+import Employee from '../../public/images/Employee-Insurance.png';
+import Drive from '../../public/images/Drive-&-Conductor-Insurance.png';
+import Passenger from '../../public/images/Passenger-Insurance.png';
+// import Traffic from '../../public/images/t';
+import Accident from '../../public/images/Accidental-Death-Cover.png';
+import ptd from '../../public/images/Permanent-Total-Disability-(PTD)-Cover.png';
+import ppd from '../../public/images/Permanent-Partial-Disability-(PPD)-Cover.png';
+import ttd from '../../public/images/Temporary-Total-Disability-(TTD)-Cover.png';
+import children from '../../public/images/Children-Policy.png';
+import senior from '../../public/images/Senior-Citizen-Cover.png';
+import Term from '../../public/images/PlanIcon/child.png';
+import adventure from '../../public/images/Adventure-Sports-Cover.png'
+
 import type { StaticImageData } from 'next/image';
 
 type Tag = { text: string; bg: string; color: string };
@@ -48,7 +58,7 @@ type PlanData = {
 export const personalAccidentialPlan: Record<string, PlanData> = {
   'individual-insurance': {
     title: 'Individual Insurance',
-    icon: Term,
+    icon: IndividualInsurance,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -215,7 +225,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 
    'family-insurance': {
     title: 'Family Insurance',
-    icon: Term,
+    icon: Family,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -381,7 +391,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
    'student-insurance': {
     title: 'Student Insurance',
-    icon: Term,
+    icon: Student,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -542,7 +552,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
    'employee-insurance': {
     title: 'Employee Insurance',
-    icon: Term,
+    icon: Employee,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -703,7 +713,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
    'driver-conductor-policy': {
     title: 'Driver & Conductor Policy',
-    icon: Term,
+    icon: Drive,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -863,7 +873,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
    'passenger-insurance': {
     title: 'Passenger Insurance',
-    icon: Term,
+    icon: Passenger,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1223,7 +1233,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     'accidental-death-cover': {
     title: 'Accidental Death Cover',
-    icon: Term,
+    icon: Accident,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1411,7 +1421,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     'permanent-total-disability-cover': {
     title: 'Permanent Total Disability (PTD) Cover',
-    icon: Term,
+    icon: ptd,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1598,7 +1608,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     'permanent-partial-disability-cover': {
     title: 'Permanent Partial Disability (PPD) Cover',
-    icon: Term,
+    icon: ppd,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1784,7 +1794,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     'temporary-total-disability-cover': {
     title: 'Temporary Total Disability (TTD) Cover',
-    icon: Term,
+    icon: ttd,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1966,7 +1976,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     'children-insurance': {
     title: 'Children’s Policy',
-    icon: Term,
+    icon: children,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -2154,7 +2164,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     'senior-citizen-cover': {
     title: 'Senior Citizen Cover',
-    icon: Term,
+    icon: senior,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -2337,7 +2347,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
      'adventure-sports-cover': {
     title: 'Adventure Sports Cover',
-    icon: Term,
+    icon: adventure,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {

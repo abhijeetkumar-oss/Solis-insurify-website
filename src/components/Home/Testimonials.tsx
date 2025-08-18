@@ -9,7 +9,7 @@ import { FaStar, FaStarHalfAlt } from "react-icons/fa";
 
 const testimonials = [
   {
-    img: "https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20a%20middle-aged%20businessman%20with%20a%20friendly%20smile%2C%20wearing%20a%20business%20suit.%20Clean%20studio%20background%20with%20soft%20lighting.%20The%20image%20conveys%20trust%2C%20professionalism%2C%20and%20approachability%2C%20perfect%20for%20a%20corporate%20testimonial%20or%20profile%20picture.&width=200&height=200&seq=testimonial1&orientation=squarish",
+    img: "https://plus.unsplash.com/premium_photo-1739786996022-5ed5b56834e2?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     quote:
       "I purchased life insurance through Insurify and was impressed by how quick and transparent the entire process was. Their team answered all my queries patiently. I highly recommend it!",
     name: "— Ramesh Verma, Mumbai",
@@ -17,7 +17,7 @@ const testimonials = [
     rating: 4.5,
   },
   {
-    img: "https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20a%20middle-aged%20businessman%20with%20a%20friendly%20smile%2C%20wearing%20a%20business%20suit.%20Clean%20studio%20background%20with%20soft%20lighting.%20The%20image%20conveys%20trust%2C%20professionalism%2C%20and%20approachability%2C%20perfect%20for%20a%20corporate%20testimonial%20or%20profile%20picture.&width=200&height=200&seq=testimonial2&orientation=squarish",
+    img: "https://plus.unsplash.com/premium_photo-1739786995552-0a2ccfa62ba5?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     quote:
       "When I was hospitalised unexpectedly, Insurify’s health insurance claim process was smooth and hassle-free. They settled the claim faster than expected.",
     name: "— Shruti Rao, Bengaluru",
@@ -25,7 +25,7 @@ const testimonials = [
     rating: 4.5,
   },
   {
-    img: "https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20a%20middle-aged%20businessman%20with%20a%20friendly%20smile%2C%20wearing%20a%20business%20suit.%20Clean%20studio%20background%20with%20soft%20lighting.%20The%20image%20conveys%20trust%2C%20professionalism%2C%20and%20approachability%2C%20perfect%20for%20a%20corporate%20testimonial%20or%20profile%20picture.&width=200&height=200&seq=testimonial3&orientation=squarish",
+    img: "https://plus.unsplash.com/premium_photo-1739786996022-5ed5b56834e2?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     quote:
       "I bought a travel insurance plan just before my Europe trip. One missed flight later, I was grateful I had it — they covered the expenses quickly.",
     name: "— Rahul Kapoor, Delhi",
@@ -33,7 +33,7 @@ const testimonials = [
     rating: 4.5,
   },
   {
-    img: "https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20a%20middle-aged%20businessman%20with%20a%20friendly%20smile%2C%20wearing%20a%20business%20suit.%20Clean%20studio%20background%20with%20soft%20lighting.%20The%20image%20conveys%20trust%2C%20professionalism%2C%20and%20approachability%2C%20perfect%20for%20a%20corporate%20testimonial%20or%20profile%20picture.&width=200&height=200&seq=testimonial4&orientation=squarish",
+    img: "https://plus.unsplash.com/premium_photo-1739786995552-0a2ccfa62ba5?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     quote:
       "After my accident, Insurify’s PA insurance helped me cover my medical bills and recovery time without financial strain. Grateful for their prompt service.",
     name: "— Neha Joshi, Pune",

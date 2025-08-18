@@ -1,7 +1,6 @@
 'use client';
 import React, { useState, useRef, useEffect } from "react";
-import { FaChevronDown, FaChevronUp, FaCalendarAlt, FaArrowRight } from "react-icons/fa";
-import { Toaster, toast } from 'react-hot-toast';
+import { FaChevronDown, FaChevronUp, FaArrowRight } from "react-icons/fa";
 
 const insuranceTypes: string[] = [
   "Health Insurance",
@@ -12,47 +11,53 @@ const insuranceTypes: string[] = [
   "Other Insurance",
 ];
 
+type FormAlert = { type: "success" | "error"; text: string };
+
 const InsuranceForm: React.FC = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const [selectedType, setSelectedType] = useState<string>("");
   const [name, setName] = useState<string>("");
   const [lastname, setLastName] = useState<string>("");
-  const [dob, setDob] = useState<string>("");
   const [phone, setPhone] = useState<string>("");
   const [email, setEmail] = useState<string>("");
-  const [pincode, setPincode] = useState('');
-  const dateInputRef = useRef<HTMLInputElement>(null);
-  const dropdownRef = useRef<HTMLDivElement>(null);
+  const [pincode, setPincode] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
-  // Validation function
-  const validate = (): string => {
-    if (!selectedType) return "Please select insurance type.";
-    if (!name.trim()) return "First name is required.";
-    if (!lastname.trim()) return "Last name is required.";
-    // if (!dob) return "Date of birth is required.";
-    if (!phone.match(/^\d{10}$/)) return "Enter a valid 10-digit phone number.";
-    if (!email.match(/^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$/)) return "Enter a valid email address.";
-    return "";
+  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [formAlert, setFormAlert] = useState<FormAlert | null>(null);
+
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  // Validation
+  const validate = () => {
+    const newErrors: Record<string, string> = {};
+    if (!selectedType) newErrors.selectedType = "Insurance type is required";
+    if (!name.trim()) newErrors.name = "First name is required";
+    if (!lastname.trim()) newErrors.lastname = "Last name is required";
+    if (!phone.trim()) newErrors.phone = "Phone number is required";
+    else if (!/^[6-9]\d{9}$/.test(phone)) newErrors.phone = "Enter a valid 10-digit Indian mobile number";
+    if (!email.trim()) newErrors.email = "Email is required";
+    else if (!/^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$/.test(email)) newErrors.email = "Enter a valid email";
+    if (pincode && !/^\d{6}$/.test(pincode)) newErrors.pincode = "Enter a valid 6-digit pincode";
+    return newErrors;
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const error = validate();
-    if (error) {
-      toast.error(error);
+    setFormAlert(null);
+
+    const newErrors = validate();
+    if (Object.keys(newErrors).length > 0) {
+      setErrors(newErrors);
+      setFormAlert({ type: "error", text: "Please fix the highlighted fields and try again." });
       return;
     }
 
     try {
       setSubmitting(true);
-
       const res = await fetch("https://agent-backend.solisinsurify.com/website/lead", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "*/*",
-        },
+        headers: { "Content-Type": "application/json", Accept: "*/*" },
         body: JSON.stringify({
           firstName: name,
           lastName: lastname,
@@ -60,34 +65,38 @@ const InsuranceForm: React.FC = () => {
           pincode,
           phone,
           insuranceType: selectedType,
-          message: "", // add a textarea later if you want to capture a message
+          message: "",
         }),
       });
 
+      const text = await res.text();
+      const maybeJson = (() => {
+        try { return JSON.parse(text); } catch { return null; }
+      })();
+
       if (!res.ok) {
-        const errText = await res.text().catch(() => "");
-        throw new Error(errText || "Failed to submit");
+        const serverMsg =
+          (maybeJson && (maybeJson.message || maybeJson.error)) || text || "Submission failed.";
+        throw new Error(serverMsg);
       }
 
-      const data = await res.json();
-      // Optional: show the created lead id
-      toast.success(`Form submitted successfully!`);
-
-      // Reset fields
+      // Success UI
+      setFormAlert({ type: "success", text: "Form submitted successfully! We’ll contact you shortly." });
+      setErrors({});
       setSelectedType("");
       setName("");
       setLastName("");
-      setDob("");
       setPhone("");
       setEmail("");
       setPincode("");
     } catch (err: any) {
-      toast.error(err?.message || "Submission failed. Please try again.");
+      setFormAlert({ type: "error", text: err?.message || "Submission failed. Please try again." });
     } finally {
       setSubmitting(false);
     }
   };
 
+  // Close dropdown when clicking outside
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
       if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
@@ -95,10 +104,19 @@ const InsuranceForm: React.FC = () => {
       }
     }
     document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
+    return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
+
+  // Helpers to clear an individual field error on change
+  const clearError = (field: string) => {
+    if (errors[field]) {
+      setErrors(prev => {
+        const copy = { ...prev };
+        delete copy[field];
+        return copy;
+      });
+    }
+  };
 
   return (
     <section className="py-16 bg-white">
@@ -110,36 +128,46 @@ const InsuranceForm: React.FC = () => {
           </p>
         </div>
 
-        <form onSubmit={handleSubmit}>
+        <form onSubmit={handleSubmit} noValidate>
           <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-lg p-8 border border-gray-100">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-              <div>
-                <label className="text-start block text-gray-700 font-medium mb-2">
-                  Insurance Type
-                </label>
+            {formAlert && (
+              <div
+                role="alert"
+                className={`mb-6 rounded-lg border px-4 py-3 ${
+                  formAlert.type === "error"
+                    ? "border-red-300 bg-red-50 text-red-700"
+                    : "border-green-300 bg-green-50 text-green-700"
+                }`}
+              >
+                {formAlert.text}
+              </div>
+            )}
 
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+              {/* Insurance Type */}
+              <div>
+                <label className="text-start block text-gray-700 font-medium mb-2">Insurance Type</label>
                 <div className="relative" ref={dropdownRef}>
                   <button
                     type="button"
-                    onClick={() => setIsDropdownOpen((prev) => !prev)}
-                    className="w-full bg-white border border-gray-300 rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center text-gray-400"
+                    onClick={() => setIsDropdownOpen(prev => !prev)}
+                    
+                    className={`w-full bg-white border rounded-lg px-4 py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#2D3691] cursor-pointer flex justify-between items-center ${
+                      errors.selectedType ? "border-red-500" : "border-gray-300"
+                    } ${selectedType ? "text-gray-600" : "text-gray-400"}`}
                     aria-haspopup="listbox"
                     aria-expanded={isDropdownOpen}
+                    aria-invalid={!!errors.selectedType}
+                    aria-describedby={errors.selectedType ? "insuranceType-error" : undefined}
                   >
-                    <span className={selectedType ? "text-gray-600" : ""}>
-                      {selectedType || "Select Insurance"}
-                    </span>
-                    {isDropdownOpen ? (
-                      <FaChevronUp className="text-gray-300" />
-                    ) : (
-                      <FaChevronDown className="text-gray-300" />
-                    )}
+                    <span>{selectedType || "Select Insurance"}</span>
+                    {isDropdownOpen ? <FaChevronUp className="text-gray-300" /> : <FaChevronDown className="text-gray-300" />}
                   </button>
 
                   {isDropdownOpen && (
                     <div className="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg">
                       <ul role="listbox">
-                        {insuranceTypes.map((type) => (
+                        {insuranceTypes.map(type => (
                           <li
                             key={type}
                             role="option"
@@ -147,6 +175,8 @@ const InsuranceForm: React.FC = () => {
                             className="text-gray-900 text-left px-4 py-2 hover:bg-gray-100 cursor-pointer"
                             onClick={() => {
                               setSelectedType(type);
+                              clearError("selectedType");
+                               if (formAlert?.type === "error") setFormAlert(null); // <— add
                               setIsDropdownOpen(false);
                             }}
                           >
@@ -157,80 +187,119 @@ const InsuranceForm: React.FC = () => {
                     </div>
                   )}
                 </div>
+                {errors.selectedType && (
+                  <p id="insuranceType-error" className="mt-1 text-sm text-red-600">{errors.selectedType}</p>
+                )}
               </div>
-              {/* Name */}
+
+              {/* First Name */}
               <div>
                 <label className="text-start block text-gray-700 font-medium mb-2">First Name</label>
                 <input
                   type="text"
                   value={name}
-                  onChange={e => setName(e.target.value)}
+                  onChange={e => {
+                    setName(e.target.value);
+                    clearError("name");
+                     if (formAlert?.type === "error") setFormAlert(null); // <— add
+                  }}
                   placeholder="Enter name"
-                  className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+                  className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
+                    errors.name ? "border-red-500" : "border-gray-300"
+                  }`}
+                  aria-invalid={!!errors.name}
+                  aria-describedby={errors.name ? "firstName-error" : undefined}
                 />
+                {errors.name && <p id="firstName-error" className="mt-1 text-sm text-red-600">{errors.name}</p>}
               </div>
+
+              {/* Last Name */}
               <div>
                 <label className="text-start block text-gray-700 font-medium mb-2">Last Name</label>
                 <input
                   type="text"
                   value={lastname}
-                  onChange={e => setLastName(e.target.value)}
+                  onChange={e => {
+                    setLastName(e.target.value);
+                    clearError("lastname");
+                     if (formAlert?.type === "error") setFormAlert(null); // <— add
+                  }}
                   placeholder="Enter last name"
-                  className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+                  className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
+                    errors.lastname ? "border-red-500" : "border-gray-300"
+                  }`}
+                  aria-invalid={!!errors.lastname}
+                  aria-describedby={errors.lastname ? "lastName-error" : undefined}
                 />
+                {errors.lastname && <p id="lastName-error" className="mt-1 text-sm text-red-600">{errors.lastname}</p>}
               </div>
-              {/* Pincode */}
+
+              {/* Pincode (optional) */}
               <div>
                 <label className="text-start block text-gray-700 font-medium mb-2">Pincode</label>
                 <div className="relative">
                   <input
                     type="text"
                     value={pincode}
-                    onChange={e => setPincode(e.target.value.replace(/\D/, ''))} // only numbers
+                    onChange={e => {
+                      setPincode(e.target.value.replace(/\D/g, ""));
+                      if (e.target.value.length <= 6) clearError("pincode");
+                    }}
                     maxLength={6}
                     placeholder="Enter Pincode"
-                    className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 pr-10 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+                    className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 pr-10 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
+                      errors.pincode ? "border-red-500" : "border-gray-300"
+                    }`}
                     inputMode="numeric"
                     pattern="[0-9]*"
+                    aria-invalid={!!errors.pincode}
+                    aria-describedby={errors.pincode ? "pincode-error" : undefined}
                   />
-                  <span className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">
-                    <svg
-                      width="20"
-                      height="20"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth={2}
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      viewBox="0 0 24 24"
-                    >
-                    </svg>
-                  </span>
                 </div>
+                {errors.pincode && <p id="pincode-error" className="mt-1 text-sm text-red-600">{errors.pincode}</p>}
               </div>
 
-              {/* Phone Number */}
+              {/* Phone */}
               <div>
                 <label className="text-start block text-gray-700 font-medium mb-2">Phone Number</label>
                 <input
                   type="text"
                   value={phone}
-                  onChange={e => setPhone(e.target.value.replace(/\D/, ""))}
+                  onChange={e => {
+                    setPhone(e.target.value.replace(/\D/g, ""));
+                    clearError("phone");
+                     if (formAlert?.type === "error") setFormAlert(null); // <— add
+                  }}
                   maxLength={10}
                   placeholder="Enter Phone Number"
-                  className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+                  className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
+                    errors.phone ? "border-red-500" : "border-gray-300"
+                  }`}
+                  aria-invalid={!!errors.phone}
+                  aria-describedby={errors.phone ? "phone-error" : undefined}
                 />
+                {errors.phone && <p id="phone-error" className="mt-1 text-sm text-red-600">{errors.phone}</p>}
               </div>
+
               {/* Email */}
               <div>
-                <label className="text-start block text-gray-700 font-medium mb-2">Email id</label>
+                <label className="text-start block text-gray-700 font-medium mb-2">Email ID</label>
                 <input
                   type="email"
                   value={email}
-                  onChange={e => setEmail(e.target.value)}
+                  onChange={e => {
+                    setEmail(e.target.value);
+                    clearError("email");
+                     if (formAlert?.type === "error") setFormAlert(null); // <— add
+                  }}
                   placeholder="Enter Email"
-                  className="text-gray-700 w-full bg-white border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691]"
+                  className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
+                    errors.email ? "border-red-500" : "border-gray-300"
+                  }`}
+                  aria-invalid={!!errors.email}
+                  aria-describedby={errors.email ? "email-error" : undefined}
                 />
+                {errors.email && <p id="email-error" className="mt-1 text-sm text-red-600">{errors.email}</p>}
               </div>
             </div>
 
@@ -245,8 +314,6 @@ const InsuranceForm: React.FC = () => {
             </div>
           </div>
         </form>
-        {/* Only needs to be rendered once! */}
-        <Toaster position="top-center" reverseOrder={false} />
       </div>
     </section>
   );

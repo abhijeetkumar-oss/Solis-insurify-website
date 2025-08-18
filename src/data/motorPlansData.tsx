@@ -1,6 +1,6 @@
-import Twow from '../../public/images/PlanIcon/twheeler.png';
-import Four from '../../public/images/PlanIcon/fwheeler.png';
-import Com from '../../public/images/PlanIcon/commercial.png';
+import Twow from '../../public/images/Two-Wheeler-Insurance.png';
+import Four from '../../public/images/Four-Wheeler-Insurance.png';
+import Com from '../../public/images/Commercial-Insurance.png';
 
 // Optional: Define interfaces for type safety
 export interface Plan {
