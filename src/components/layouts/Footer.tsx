@@ -61,12 +61,12 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/businessinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/group-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Group Insurance
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/autoinsurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/moto-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Moto Insurance
                                 </Link>
                             </li>
@@ -169,12 +169,12 @@ const Footer = () => {
   </li>
   <li className="flex items-start text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
     <FaIdCard className="mt-1 mr-3" />
-    <span className="text-left">IRDAI License No.: </span>
+    <span className="text-left">IRDAI License No.:&nbsp; </span>
     <span className="text-left text-white"> Applied For</span>
   </li>
   <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
     <FaUser className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
-    <span className="mr-1 text-gray-400">Principal Officer:</span>
+    <span className="mr-1 text-gray-400">Principal Officer:&nbsp;</span>
     <span className="mr-1 text-white font-medium">Mr. Rahul Koul</span>
   </li>
   <li className="flex items-center">

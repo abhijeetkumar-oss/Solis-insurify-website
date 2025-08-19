@@ -77,7 +77,7 @@ const UpcomingWorkshops = () => {
                                         <FaChevronRight />
                                     </button>
                                 </div>
-                                <div className="flex space-x-4">
+                                <div className="flex space-x-5">
                                     <select
                                         className="bg-[#F7F8FA] border border-gray-300 rounded-xl px-2 py-2 text-base text-gray-700 font-medium focus:outline-none focus:ring-2 focus:ring-[#2D3691] shadow-none transition-all duration-200"
                                         value={selectedFilters.type}
@@ -138,12 +138,12 @@ const UpcomingWorkshops = () => {
                                             <FaCalendarTimes className="text-4xl text-gray-400" />
                                         </div>
                                         <p className="text-gray-600">Stay tuned for updates</p>
-                                        <button
+                                        {/* <button
                                             onClick={() => setSelectedFilters({ type: 'all', location: 'all' })}
                                             className="mt-4 text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 cursor-pointer"
                                         >
                                             Clear filters
-                                        </button>
+                                        </button> */}
                                     </div>
                                 )}
                             </div>

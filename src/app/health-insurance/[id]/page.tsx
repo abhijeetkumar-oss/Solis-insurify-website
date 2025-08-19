@@ -28,7 +28,7 @@ export default async function HealthPlanPage({ params }: Props) {
           icon={plan.icon}
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'Health Insurance', href: '/health' },
+            { label: 'Health Insurance', href: '/health-insurance' },
             { label: plan.title },
           ]}
           hero={plan.hero}

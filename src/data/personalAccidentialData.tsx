@@ -11,7 +11,7 @@ import ppd from '../../public/images/Permanent-Partial-Disability-(PPD)-Cover.pn
 import ttd from '../../public/images/Temporary-Total-Disability-(TTD)-Cover.png';
 import children from '../../public/images/Children-Policy.png';
 import senior from '../../public/images/Senior-Citizen-Cover.png';
-import Term from '../../public/images/PlanIcon/child.png';
+import Traffic from '../../public/images/Traffic-&-Travel.png';
 import adventure from '../../public/images/Adventure-Sports-Cover.png'
 
 import type { StaticImageData } from 'next/image';
@@ -1050,7 +1050,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
    'traffic-travel-insurance': {
     title: 'Traffic/Travel Insurance',
-    icon: Term,
+    icon: Traffic,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {

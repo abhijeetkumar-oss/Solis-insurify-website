@@ -21,7 +21,7 @@ export default async function GroupPlanPage({ params }: Props) {
                     icon={plan.icon}
                     breadcrumbs={[
                         { label: 'Home', href: '/' },
-                        { label: 'Group Insurance', href: '/group' },
+                        { label: 'Group Insurance', href: '/group-insurance' },
                         { label: plan.title },
                     ]}
                     hero={plan.hero}

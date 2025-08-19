@@ -28,7 +28,7 @@ export default async function LifePlanPage({ params }: Props) {
           icon={plan.icon}
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'Motor Insurance', href: '/motor' },
+            { label: 'Motor Insurance', href: '/motor-insurance' },
             { label: plan.title },
           ]}
           hero={plan.hero}

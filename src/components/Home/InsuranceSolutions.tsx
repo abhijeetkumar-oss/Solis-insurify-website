@@ -12,9 +12,9 @@ import Travel from '../../../public/images/travel.png';
 
 const servicesData = [
   { icon: Lifeicon, title: 'Life Insurance', path: '/life-insurance' },
-  { icon: Health, title: 'Health Insurance', path: '/health' },
-  { icon: Groupicon, title: 'Group Insurance', path: '/group' },
-  { icon: Motoicon, title: 'Motor Insurance', path: '/motor' },
+  { icon: Health, title: 'Health Insurance', path: '/health-insurance' },
+  { icon: Groupicon, title: 'Group Insurance', path: '/group-insurance' },
+  { icon: Motoicon, title: 'Motor Insurance', path: '/motor-insurance' },
   { icon: Personalicon, title: 'Personal Accidental Insurance', path: '/personal-accidental' },
   { icon: Travel, title: 'Travel Insurance', path: '/travel-insurance' },
 ];

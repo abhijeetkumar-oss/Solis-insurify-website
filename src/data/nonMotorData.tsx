@@ -7,7 +7,7 @@ import HomeSecureInsurance from "../../public/images/homesecure.png";
 import AgricultureInsurance from "../../public/images/Agriculture-Insurance.png";
 import CreditInsurance from "../../public/images/credit.png";
 import CyberInsurance from "../../public/images/cyber.png";
-import CattleInsurance from "../../public/images/cattle.png";
+import CattleInsurance from "../../public/images/Cattle-Insurance.png";
 import PumpInsurance from "../../../public/images/pump.png";
 import LegTunnelInsurance from "../../public/images/Leg-Tunnel-Work.png";
 import WorkmanCompensation from "../../public/images/Workmen's-Compensation.png";

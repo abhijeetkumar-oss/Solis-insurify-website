@@ -24,13 +24,13 @@ export const calculatorsData: CalculatorData[] = [
     icon: "calculator",
     title: "Life Insurance Calculator",
     description: "Estimate how much life insurance coverage you need based on your financial situation.",
-    route: "/calculator/life",
+    route: "/calculator/life-insurance",
   },
   {
     icon: "heartbeat",
     title: "Health Insurance Estimator",
     description: "Calculate potential health insurance costs based on your age, location and health status.",
-    route: "/calculator/health",
+    route: "/calculator/health-insurance",
   },
   {
     icon: "car",

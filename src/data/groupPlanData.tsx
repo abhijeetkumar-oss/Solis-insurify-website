@@ -1,8 +1,9 @@
 // plansDataa.ts
 
-import Term from '../../public/images/PlanIcon/term.png';
-import Ulip from '../../public/images/PlanIcon/ulip.png';
-import Top from '../../public/images//PlanIcon/top.png'
+import Term from '../../public/images/Term-Life.png';
+import Personal from '../../public/images/Personal-Accidental-Insurance.png';
+import healthB from '../../public/images/Health(New-Business).png';
+import Top from '../../public/images/Top-up-Health.png'
 import type { StaticImageData } from 'next/image';
 
 type Tag = { text: string; bg: string; color: string };
@@ -52,7 +53,7 @@ const plansData: Record<string, PlanData> = {
     hero: {
       title: "Group Term Life, Real Peace of Mind",
       subtitle: "Group Term Life Insurance for Every Stage",
-      button: { text: "Get Term Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
    plans: [
       {
@@ -236,15 +237,14 @@ const plansData: Record<string, PlanData> = {
       }
     ]
   },
-
   "health": {
     title: 'Health (New Business)',
-    icon: Ulip,
+    icon: healthB,
     description: 'Health (New Business) combines insurance and investment in one plan',
     hero: {
       title: "Health Coverage That Works for Everyone",
       subtitle: "Affordable, Comprehensive Plans for Your Entire Team.",
-      button: { text: "Get ULIP Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
   plans: [
   {
@@ -401,12 +401,12 @@ const plansData: Record<string, PlanData> = {
 
   "personal-accidental": {
     title: 'Personal Accidental',
-    icon: Ulip,
+    icon: Personal,
     description: 'Personal Accident insurance provides coverage against death or injury due to an accident.',
     hero: {
       title: "Secure Your Team with Group Personal Accident Cover",
       subtitle: "Empower your team with financial protection that covers accidental death, disability and more without burdening your budget.",
-      button: { text: "Get Personal Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
     plans: [
      {
@@ -578,7 +578,7 @@ const plansData: Record<string, PlanData> = {
     hero: {
       title: "Extra Health Coverage, Extra Care",
       subtitle: "Top-Up Health Plans to Safeguard Your Team’s Health",
-      button: { text: "Get Top-up Quote", color: "bg-[#F26422]", textColor: "text-white" }
+      button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
     plans: [
       {

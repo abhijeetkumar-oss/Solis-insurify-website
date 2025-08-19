@@ -64,8 +64,8 @@ const categories: Category[] = [
   },
   {
     title: 'Health Insurance',
-    href: '/health',
-    subBase: '/health',
+    href: '/health-insurance',
+    subBase: '/health-insurance',
     icon: '/images/healthmega.svg',
     slugMap: {
       'Health Insurance – Port Business': 'port-business',
@@ -75,8 +75,8 @@ const categories: Category[] = [
   },
   {
     title: 'Group Insurance',
-    href: '/group',
-    subBase: '/group',
+    href: '/group-insurance',
+    subBase: '/group-insurance',
     icon: '/images/megagrp.svg',
     slugMap: {
       'Group Term Life Insurance': 'term-life',
@@ -89,8 +89,8 @@ const categories: Category[] = [
 
   {
     title: 'Motor Insurance',
-    href: '/motor',
-    subBase: '/motor',
+    href: '/motor-insurance',
+    subBase: '/motor-insurance',
     icon: '/images/megacar.svg',
     slugMap: {
       'Two Wheeler Insurance': '2-wheeler-insurance',
@@ -106,7 +106,7 @@ const categories: Category[] = [
     icon: '/images/personalmega.svg',
     slugMap: {
       'Individual Insurance': 'individual-insurance',
-      'Group Insurance': 'group-insurance',
+      // 'Group Insurance': 'group-insurance',
       'Family Insurance': 'family-insurance',
       'Student Insurance': 'student-insurance',
       'Employee Insurance': 'employee-insurance',
@@ -117,13 +117,13 @@ const categories: Category[] = [
       'Permanent Total Disability (PTD) Cover': 'permanent-total-disability-cover',
       'Permanent Partial Disability (PPD) Cover': 'permanent-partial-disability-cover',
       'Temporary Total Disability (TTD) Cover': 'temporary-total-disability-cover',
-      'Children’s Policy': 'children-policy',
+      'Children’s Policy': 'children-insurance',
       'Senior Citizen Cover': 'senior-citizen-cover',
       'Adventure Sports Cover': 'adventure-sports-cover',
     },
     sub: [
       'Individual Insurance',
-      'Group Insurance',
+      // 'Group Insurance',
       'Family Insurance',
       'Student Insurance',
       'Employee Insurance',
@@ -216,7 +216,7 @@ const categories: Category[] = [
   {
     title: 'Travel Insurance',
     href: '/travel-insurance',
-    subBase: '/travel',
+    subBase: '/travel-insurance',
     icon: '/images/megatravel.svg',
     slugMap: {
       'Domestic Travel ': 'domestic-travel',
@@ -227,7 +227,7 @@ const categories: Category[] = [
       'Senior Citizen Travel': 'senior-citizen-travel',
       'Family Travel': 'family-travel',
       'Business Travel': 'business-travel',
-      'Group Travel ': 'group-travel',
+      // 'Group Travel ': 'group-travel',
       'Pilgrimage Travel': 'pilgrimage-travel',
       'Adventure Travel': 'adventure-travel',
       'Cruise Travel': 'cruise-travel',
@@ -243,13 +243,13 @@ const categories: Category[] = [
     sub: [
       'Domestic Travel',
       'International Travel',
-      'Single Trip Travel',
+      'Single Trip',
       'Multi-Trip Travel',
       'Student Study Abroad',
       'Senior Citizen Travel',
       'Family Travel',
       'Business Travel',
-      'Group Travel',
+      // 'Group Travel',
       'Pilgrimage Travel',
       'Adventure Travel',
       'Cruise Travel',

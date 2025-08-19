@@ -1,4 +1,17 @@
-import Term from '../../public/images/PlanIcon/term.png';
+import Domestic from '../../public/images/Domestic-Travel-Insurance.png';
+import International from '../../public/images/International-Travel-Insurance.png';
+import Single from '../../public/images/Single-Trip-Travel-Insurance.png';
+import Multi from '../../public/images/Multi-Trip-Travel-Insurance.png';
+import Student from '../../public/images/Student-Travel-Insurance.png';
+import Senior from '../../public/images/Senior-Citizen-Travel-Insurance.png';
+import Family from '../../public/images/Family-Travel-Insurance.png';
+import Business from '../../public/images/Business-Travel-Insurance.png';
+import Pilgrimage from '../../public/images/Pilgrimage-Travel-Insurance.png';
+import Adventure from '../../public/images/Adventure-Travel-Insurance.png';
+import Cruise from '../../public/images/Cruise-Travel-Insurance.png';
+import Schengen from '../../public/images/Schengen-Travel-Insurance.png';
+import Medical from '../../public/images/Medical-Travel-Insurance.png';
+
 import type { StaticImageData } from 'next/image';
 
 type Tag = { text: string; bg: string; color: string };
@@ -41,9 +54,9 @@ type PlanData = {
 };
 
 export const travelPlansData: Record<string, PlanData> = {
-  'domestic-travel-insurance': {
+  'domestic-travel': {
     title: 'Domestic Travel Insurance',
-    icon: Term,
+    icon: Domestic,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -251,9 +264,9 @@ export const travelPlansData: Record<string, PlanData> = {
       },
     ],
   },
-   'international-travel-insurance': {
+   'international-travel': {
     title: 'International Travel Insurance',
-    icon: Term,
+    icon: International,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -441,9 +454,9 @@ export const travelPlansData: Record<string, PlanData> = {
       },
     ],
   },
-  'single-trip-travel-insurance': {
+  'single-trip': {
     title: 'Single Trip Travel Insurance',
-    icon: Term,
+    icon: Single,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -632,9 +645,9 @@ plans: [
       },
     ],
   },
-     'multi-trip-travel-insurance': {
+  'multi-trip': {
     title: 'Multi-Trip Travel Insurance',
-    icon: Term,
+    icon: Multi,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -815,9 +828,9 @@ plans: [
       },
     ],
   },
-  'student-travel-insurance': {
+  'student-study-abroad': {
     title: 'Student Travel Insurance',
-    icon: Term,
+    icon: Student,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -986,9 +999,9 @@ plans: [
       },
     ],
   },
-  'senior-citizen-travel-insurance': {
+  'senior-citizen-travel': {
     title: 'Senior Citizen Travel Insurance',
-    icon: Term,
+    icon: Senior,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1173,9 +1186,9 @@ plans: [
       },
     ],
   },
-  'family-travel-insurance': {
+  'family-travel': {
     title: 'Family Travel Insurance',
-    icon: Term,
+    icon: Family,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1356,9 +1369,9 @@ plans: [
       },
     ],
   },
-  'business-travel-insurance': {
+  'business-travel': {
     title: 'Business Travel Insurance',
-    icon: Term,
+    icon: Business,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1544,9 +1557,9 @@ plans: [
       },
     ],
   },
-  'pilgrimage-travel-insurance': {
+  'pilgrimage-travel': {
     title: 'Pilgrimage Travel Insurance',
-    icon: Term,
+    icon: Pilgrimage,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1727,9 +1740,9 @@ plans: [
       },
     ],
   },
-  'adventure-travel-insurance': {
+  'adventure-travel': {
     title: 'Adventure Travel Insurance',
-    icon: Term,
+    icon: Adventure,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -1890,9 +1903,9 @@ plans: [
       },
     ],
   },
-  'cruise-Travel-Insurance': {
+  'cruise-travel': {
     title: 'Cruise-Travel-Insurance',
-    icon: Term,
+    icon: Cruise,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -2078,9 +2091,9 @@ plans: [
       },
     ],
   },
-    'schengen-travel-insurance': {
+  'schengen-travel': {
     title: 'schengen-travel-insurance',
-    icon: Term,
+    icon: Schengen,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
@@ -2259,9 +2272,9 @@ plans: [
       },
     ],
   },
-  'medical-travel-insurance': {
+  'medical-travel': {
     title: 'medical-Travel-Insurance',
-    icon: Term,
+    icon: Medical,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {

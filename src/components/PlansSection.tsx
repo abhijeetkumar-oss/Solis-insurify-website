@@ -1,7 +1,8 @@
 'use client';
 import React, { useState } from 'react';
 import OurPartner from './Home/OurPartner';
-import { FaStar, FaShieldAlt, FaUserShield,
+import {
+  FaStar, FaShieldAlt, FaUserShield,
   FaClock, FaChevronDown, FaChevronUp, FaWallet, FaGlobeAmericas,
   FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp, FaFirstAid, FaHiking,
   FaFlag, FaHandHoldingUsd, FaBusinessTime, FaUserCheck, FaExpandArrowsAlt,
@@ -170,28 +171,28 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               >
                 {hero.button.text}
               </button>
-             {showInsuranceForm && GetForm && (
-  <div
-    className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
-    onClick={() => setShowInsuranceForm(false)} // close on outside click
-  >
-    <div
-      className="bg-white rounded-lg p-10 p-3 max-w-md md:max-w-2xl relative"
-      onClick={(e) => e.stopPropagation()} // prevent close when clicking inside
-    >
-      <button
-        className="absolute top-2 right-4 text-gray-900 hover:text-gray-700 text-3xl"
-        onClick={() => setShowInsuranceForm(false)}
-        aria-label="Close"
-      >
-        &times;
-      </button>
-      <div className="text-xs sm:text-sm">
-        <GetForm />
-      </div>
-    </div>
-  </div>
-)}
+              {showInsuranceForm && GetForm && (
+                <div
+                  className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
+                  onClick={() => setShowInsuranceForm(false)} // close on outside click
+                >
+                  <div
+                    className="bg-white rounded-lg p-10 p-3 max-w-md md:max-w-2xl relative"
+                    onClick={(e) => e.stopPropagation()} // prevent close when clicking inside
+                  >
+                    <button
+                      className="absolute top-2 right-4 text-gray-900 hover:text-gray-700 text-3xl"
+                      onClick={() => setShowInsuranceForm(false)}
+                      aria-label="Close"
+                    >
+                      &times;
+                    </button>
+                    <div className="text-xs sm:text-sm">
+                      <GetForm />
+                    </div>
+                  </div>
+                </div>
+              )}
 
             </div>
           </div>
@@ -232,45 +233,45 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               >
                 {/* Header */}
                 <div className="p-6 border-b">
-  <div className="flex flex-col md:flex-row items-start">
-    {/* Icon */}
-    <div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4`}>
-      {item.icon && iconMap[item.icon] && (
-        React.createElement(iconMap[item.icon], { className: `${item.iconColor ?? ''} text-2xl` })
-      )}
-    </div>
+                  <div className="flex flex-col md:flex-row items-start">
+                    {/* Icon */}
+                    <div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4`}>
+                      {item.icon && iconMap[item.icon] && (
+                        React.createElement(iconMap[item.icon], { className: `${item.iconColor ?? ''} text-2xl` })
+                      )}
+                    </div>
 
-    {/* Content */}
-    <div className="flex flex-col">
-      {/* Title */}
-      <div className="mb-1">
-        <h3 className="text-lg font-semibold text-gray-700">{item.title}</h3>
-      </div>
+                    {/* Content */}
+                    <div className="flex flex-col">
+                      {/* Title */}
+                      <div className="mb-1">
+                        <h3 className="text-lg font-semibold text-gray-700">{item.title}</h3>
+                      </div>
 
-      {/* Subtitle */}
-      <div className="pb-1">
-        <p className="text-sm text-gray-600">{item.subtitle}</p>
-      </div>
+                      {/* Subtitle */}
+                      <div className="pb-1">
+                        <p className="text-sm text-gray-600">{item.subtitle}</p>
+                      </div>
 
-      {/* Tags */}
-      <div className="flex space-x-2 mt-1 flex-wrap">
-        {/* Uncomment if tags needed */}
-        {/* {item.tags?.map((tag, i) => (
+                      {/* Tags */}
+                      <div className="flex space-x-2 mt-1 flex-wrap">
+                        {/* Uncomment if tags needed */}
+                        {/* {item.tags?.map((tag, i) => (
           <span key={i} className={`${tag.bg} ${tag.color} text-xs px-2 py-1 rounded`}>
             {tag.text}
           </span>
         ))} */}
-      </div>
+                      </div>
 
-      {/* Starting At */}
-      {item.starting && (
-        <div className="text-sm text-gray-500">
-          Starting at <span className="text-orange-500 font-bold">{item.starting}</span>
-        </div>
-      )}
-    </div>
-  </div>
-</div>
+                      {/* Starting At */}
+                      {item.starting && (
+                        <div className="text-sm text-gray-500">
+                          Starting at <span className="text-orange-500 font-bold">{item.starting}</span>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </div>
 
                 {/* Body */}
                 <div className="p-6 bg-gray-50 flex flex-col flex-grow justify-between">
@@ -291,15 +292,35 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                     </div>
                   )}
                   <div className="mt-auto flex justify-center md:justify-end">
-                    <a
-                      href="https://wa.me/919999999999"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <button
+                      className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
+                      onClick={() => setShowInsuranceForm(true)}
                     >
-                      <button className="flex items-center gap-2 bg-[#F26422] text-white px-4 py-2 rounded-md hover:bg-[#e05315] text-sm w-full md:w-auto">
-                        <FaWhatsapp className='text-lg' /> Contact Us
-                      </button>
-                    </a>
+                      {hero.button.text}
+                    </button>
+                    {showInsuranceForm && GetForm && (
+                      <div
+                        className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
+                        onClick={() => setShowInsuranceForm(false)} // close on outside click
+                      >
+                        <div
+                          className="bg-white rounded-lg p-10 p-3 max-w-md md:max-w-2xl relative"
+                          onClick={(e) => e.stopPropagation()} // prevent close when clicking inside
+                        >
+                          <button
+                            className="absolute top-2 right-4 text-gray-900 hover:text-gray-700 text-3xl"
+                            onClick={() => setShowInsuranceForm(false)}
+                            aria-label="Close"
+                          >
+                            &times;
+                          </button>
+                          <div className="text-xs sm:text-sm">
+                            <GetForm />
+                          </div>
+                        </div>
+                      </div>
+                    )}
+
                   </div>
                 </div>
               </div>

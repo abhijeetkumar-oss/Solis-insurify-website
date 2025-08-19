@@ -28,7 +28,7 @@ export default async function TravelPlanPage({ params }: Props) {
           icon={plan.icon}
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'Life Insurance', href: '/life-insurance' },
+            { label: 'Travel Insurance', href: '/travel-insurance' },
             { label: plan.title },
           ]}
           hero={plan.hero}

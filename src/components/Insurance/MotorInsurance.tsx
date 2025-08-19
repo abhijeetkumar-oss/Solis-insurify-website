@@ -110,7 +110,7 @@ const service = {
     }
   ] as Resource[],
   contact: {
-    phone: "(800) 123-4567",
+    phone: "+91 9899-476000",
     hours: "Monday to Friday, 9am to 6pm"
   }
 };
@@ -131,7 +131,7 @@ const MotorInsuranceDetail = () => {
   }));
 
   const handleCardClick = (id: string) => {
-    router.push(`/motor/${id}`);
+    router.push(`/motor-insurance/${id}`);
   };
 
   return (
