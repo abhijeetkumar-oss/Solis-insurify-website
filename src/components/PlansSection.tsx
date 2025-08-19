@@ -8,7 +8,8 @@ import { FaStar, FaShieldAlt, FaUserShield,
   FaUmbrellaBeach, FaGlobe , FaHandshake, FaFileInvoice, FaBan, FaChartLine, FaRocket, 
   FaDatabase, FaBolt, FaBriefcaseMedical, FaWheelchair,  FaAmbulance,FaSkullCrossbones,FaSlidersH, 
   FaTags, FaHardHat, FaProjectDiagram, FaPeace, FaFileMedical,FaMountain, FaShip, FaTruckLoading, FaLayerGroup,
-  FaWater, FaCoins, FaBox, FaTruckMoving, FaTools,FaBriefcase, FaSeedling,FaSuitcaseRolling, FaFireExtinguisher, FaIndustry } from "react-icons/fa";
+  FaWater, FaCoins, FaBox, FaTruckMoving,FaPlaneDeparture, FaTools, FaBriefcase, FaSeedling, FaSuitcaseRolling, FaFireExtinguisher, FaIndustry,
+  FaPassport} from "react-icons/fa";
 import type { IconType } from "react-icons";
 import Link from 'next/link';
 import GetForm from './Form';
@@ -63,6 +64,7 @@ const iconMap: Record<string, IconType> = {
   'fas fa-cogs': FaCogs,
   'fas fa-balance-scale': FaBalanceScale,
   'fas fa-flag': FaFlag,
+  'fas fa-passport': FaPassport,
   'fas fa-hand-holding-usd': FaHandHoldingUsd,
   'fas fa-business-time': FaBusinessTime,
   'fas fa-user-check': FaUserCheck,
@@ -79,7 +81,8 @@ const iconMap: Record<string, IconType> = {
   'fas fa-suitcase-rolling': FaSuitcaseRolling,
   'fas fa-briefcase-medical': FaBriefcaseMedical,
   'fas fa-wheelchair': FaWheelchair,
-  'fas fa-skull-crossbones':FaSkullCrossbones,
+  'fas fa-plane-departure': FaPlaneDeparture,
+  'fas fa-skull-crossbones': FaSkullCrossbones,
   'fas fa-tags': FaTags,
   'fas fa-briefcase': FaBriefcase,
   'fas fa-hard-hat': FaHardHat,
