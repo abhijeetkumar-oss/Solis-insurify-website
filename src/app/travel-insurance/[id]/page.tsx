@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import PlansSection from '../../../components/PlansSection';
 import { travelPlansData } from '@/data/travelPlanData';
 import Layout from '@/components/layouts/Layout';
+import ScrollToTop from '@/components/ScrollToTop';
 
 // Explicitly define params as a Promise
 interface Props {
@@ -38,6 +39,7 @@ export default async function TravelPlanPage({ params }: Props) {
           faq={plan.faq}
           resources={plan.resources}
         />
+         <ScrollToTop/>
       </Layout>
     </main>
   );

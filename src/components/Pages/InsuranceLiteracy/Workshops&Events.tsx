@@ -67,7 +67,7 @@ const UpcomingWorkshops = () => {
                         <div className="p-6 border-b border-gray-200">
                             <div className="flex justify-between items-center mb-6">
                                 <div className="flex items-center">
-                                    <button onClick={handlePrevMonth} className="text-gray-500 hover:text-gray-700  cursor-not-allowed">
+                                    <button onClick={handlePrevMonth} className="text-gray-500 hover:text-gray-700  ">
                                         <FaChevronLeft />
                                     </button>
                                     <h3 className="text-xl font-bold text-gray-500 mx-4">

@@ -15,6 +15,7 @@ import Testimonials from "@/components/Home/Testimonials";
 import OurPartner from "@/components/Home/OurPartner";
 import CTASection from "@/components/Home/PospCta";
 import CallToAction from "@/components/Home/CallToAction";
+import ScrollToTop from "@/components/ScrollToTop";
 
 const slidesData: BannerSlide[] = [
   {
@@ -139,6 +140,7 @@ export default function Home() {
         <OurPartner />
         <CTASection />
         <CallToAction />
+        <ScrollToTop />
       </>
     </Layout>
   );

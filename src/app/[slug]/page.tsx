@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Layout from "@/components/layouts/Layout";
 import PlansSection from "@/components/PlansSection";
 import { nonMotorPages } from "@/data/nonMotorData";
+import ScrollToTop from "@/components/ScrollToTop";
 
 // 0) Centralize your base/domain values (adjust to your real domain)
 const BASE_URL = "https://www.solisinsurify.com";
@@ -123,6 +124,7 @@ export default async function NonMotorPlanPage(
             }),
           }}
         />
+        <ScrollToTop />
       </Layout>
     </main>
   );

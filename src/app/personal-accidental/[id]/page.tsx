@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import PlansSection from '../../../components/PlansSection';
 import { personalAccidentialPlan } from '@/data/personalAccidentialData';
 import Layout from '@/components/layouts/Layout';
+import ScrollToTop from '@/components/ScrollToTop';
 
 // Explicitly define params as a Promise
 interface Props {
@@ -39,6 +40,7 @@ export default async function PersonalAccidentialPlanPage({ params }: Props) {
           resources={plan.resources}
         />
       </Layout>
+      <ScrollToTop />
     </main>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { Bold } from "lucide-react";
 import React, { useState } from "react";
 import {
   FaShieldAlt,
@@ -45,7 +46,7 @@ const AboutSection: React.FC = () => {
                 <div className="space-y-6">
                   <h2 className="text-4xl font-bold text-[#2D3691] mb-6">Who We Are</h2>
                   <p className="text-lg text-gray-700 leading-relaxed">
-                    At Solis Insurify IMF Pvt. Ltd., we believe in offering financial security to individuals, families and businesses through trusted insurance solutions. Founded with a commitment to helping you protect what matters most, we are dedicated to serving clients with integrity, transparency and an unwavering focus on their needs.
+                    At <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>, we believe in offering financial security to individuals, families and businesses through trusted insurance solutions. Founded with a commitment to helping you protect what matters most, we are dedicated to serving clients with transparency, integrity and an unwavering focus on their needs.
                   </p>
                   <div className="space-y-6">
                     <div className="bg-gray-50 p-6 rounded-xl">

@@ -7,6 +7,7 @@ import CallToAction from '@/components/Home/CallToAction';
 import OurValues from '@/components/About/ValuesGrid';
 import TeamGrid from '@/components/About/TeamGrid';
 import AboutSection from '@/components/About/OverviewSection';
+import ScrollToTop from '@/components/ScrollToTop';
 // import CTA from '../components/CTA'; // adjust path if needed
 
 // import rahulImg from '../public/assets/images/rahull.png';
@@ -65,6 +66,7 @@ const AboutPage = () => {
       <TeamGrid />
       <CallToAction />
     </div>
+    <ScrollToTop />
     </Layout>
   );
 };

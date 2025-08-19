@@ -170,7 +170,7 @@ const AdvisoryServices = () => {
                     </div>
                     <p className="text-left text-gray-600 mb-4">{resource.description}</p>
                     <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
-                      Learn More <FaArrowRight className="ml-2" />
+                      {/* Learn More <FaArrowRight className="ml-2" /> */}
                     </button>
                   </div>
                 </div>

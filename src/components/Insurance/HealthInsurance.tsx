@@ -237,7 +237,7 @@ export default function HealthInsuranceLanding() {
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28 lg:w-1/2 mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
-               {servicesData.map((serviceItem, index) => (
+              {servicesData.map((serviceItem, index) => (
                 <div
                   key={index}
                   onClick={() => handleCardClick(serviceItem.id)}
@@ -290,51 +290,6 @@ export default function HealthInsuranceLanding() {
       </section>
 
       {/* Blogs Section */}
-      <section className="py-12 bg-gray-50">
-  <div className="container mx-auto px-4">
-    <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">
-      Blogs
-    </h2>
-    <p className="text-gray-600 text-center mb-8">
-      Explore our guides and articles to learn more
-    </p>
-
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
-      {service.resources.map((res, idx) => (
-        <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden">
-          <div className="h-48 overflow-hidden">
-            <img
-              src={res.image}
-              alt={res.title}
-              className="w-full h-full object-cover object-top"
-            />
-          </div>
-          <div className="p-6">
-            <h3 className="text-lg font-semibold mb-2 text-gray-700">{res.title}</h3>
-            <p className="text-gray-600 mb-4">{res.description}</p>
-            <a
-              href={res.link}
-              className="text-blue-600 hover:text-[#2D3691] font-medium"
-            >
-              Read More
-            </a>
-          </div>
-        </div>
-      ))}
-    </div>
-
-    {/* View All Button */}
-    <div className="mt-10 text-center">
-      <a
-        href="/blogs" // replace with your actual blogs page route
-        className="inline-block px-6 py-3 bg-[#F26422] text-white rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300"
-      >
-        View All
-      </a>
-    </div>
-  </div>
-</section>
-
 
       {/* Contact Section */}
       <section className="py-12 bg-white">

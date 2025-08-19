@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import Layout from '@/components/layouts/Layout';
 import PlansSection from '../../../components/PlansSection';
 import groupPlansData from '@/data/groupPlanData';
+import ScrollToTop from '@/components/ScrollToTop';
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -32,6 +33,7 @@ export default async function GroupPlanPage({ params }: Props) {
                     resources={plan.resources}
                 />
             </Layout>
+            <ScrollToTop/>
         </main>
     );
 }

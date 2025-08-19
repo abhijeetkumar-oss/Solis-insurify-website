@@ -51,7 +51,7 @@ const OurValues: React.FC = () => (
               </div>
               <h3 className="text-xl font-bold text-gray-700">{val.title}</h3>
             </div>
-            <p className="text-left text-gray-600 leading-relaxed">{val.description}</p>
+            <p className="text-justify text-gray-600 leading-relaxed">{val.description}</p>
           </div>
         ))}
       </div>
