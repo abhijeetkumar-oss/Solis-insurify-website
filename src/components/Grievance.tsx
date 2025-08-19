@@ -126,7 +126,7 @@ export default function Grievance() {
               <h3 className="text-xl font-semibold text-center mb-3">Phone</h3>
               <p className="text-gray-600 text-center mb-2">Call our customer care:</p>
               <p className="text-[#2D3691] font-medium text-center mb-2">
-                1800-XXX-XXXX (Toll-Free)
+                +91 9899476000
               </p>
               <p className="text-gray-500 text-sm text-center">
                 Timings: 10:00 AM – 6:30 PM
@@ -211,8 +211,11 @@ export default function Grievance() {
             {/* Step 2 */}
             <div className="flex flex-col md:flex-row items-center mb-12">
               <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right order-1 md:order-1">
-                <div className="bg-white rounded-lg shadow-md p-6">
-                  <FaSearch className="text-[#2D3691] text-2xl mb-4" />
+                <div className="bg-white rounded-lg shadow-md p-6 ">
+                  <div className="flex justify-end">
+                    <FaSearch className="text-[#2D3691] text-2xl mb-4" />
+                  </div>
+
                   <p className="text-gray-600">
                     Our team will thoroughly investigate your concern and work towards finding the
                     best resolution.
@@ -281,7 +284,7 @@ export default function Grievance() {
               <div className="flex items-center">
                 <FaPhoneAlt className="mr-3 text-xl" />
                 <a href="tel:+91XXXXXXXXXX" className="hover:underline">
-                  +91-XXXXXXXXXX
+                  +91 9899476000
                 </a>
               </div>
             </div>
@@ -295,7 +298,7 @@ export default function Grievance() {
 
         {/* Commitment Section */}
         <div className="bg-white rounded-lg shadow-md p-8 text-center mt-12">
-         <FaHandshake className="text-[#2D3691] text-4xl mb-4 mx-auto block" />
+          <FaHandshake className="text-[#2D3691] text-4xl mb-4 mx-auto block" />
           <h2 className="text-2xl font-semibold text-gray-800 mb-4">
             Our Commitment to You
           </h2>

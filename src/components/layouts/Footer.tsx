@@ -135,7 +135,7 @@ const Footer = () => {
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaPhoneAlt className="mr-3" />
                                 <a href="tel:+919899476000" className="hover:underline">
-                                    +91 9899-476000
+                                    +91 9899476000
                                 </a>
                             </li>
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
@@ -181,7 +181,7 @@ const Footer = () => {
     <FaPhoneAlt className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
     <span>
       <a href="tel:+919899476000" className="hover:underline text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-        +91 9899-476000
+        +91 9899476000
       </a>
     </span>
   </li>

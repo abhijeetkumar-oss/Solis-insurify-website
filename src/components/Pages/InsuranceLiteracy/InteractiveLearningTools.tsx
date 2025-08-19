@@ -5,8 +5,8 @@ import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { calculatorsData, iconMap } from '../../../utils/Datacalc';
 
-import { 
-  FaCalculator, FaHeartbeat, FaCar, FaHome, FaArrowRight, 
+import {
+  FaCalculator, FaHeartbeat, FaCar, FaHome, FaArrowRight,
   FaFilePdf, FaDownload
 } from 'react-icons/fa';
 import { CalendarDays } from 'lucide-react';
@@ -33,13 +33,13 @@ export default function InteractiveLearningTools() {
   const router = useRouter();
 
   type ResourceFile = {
-  title: string;
-  url: string;
-};
+    title: string;
+    url: string;
+  };
 
 
   // file sharing handlers (optional: adjust for SSR as needed)
-  const handleShare = (file:ResourceFile) => {
+  const handleShare = (file: ResourceFile) => {
     const fileUrl = window.location.origin + file.url;
     if (navigator.share) {
       navigator.share({
@@ -52,8 +52,8 @@ export default function InteractiveLearningTools() {
       alert("Link copied to clipboard!");
     }
   };
-  const handleView = (file:ResourceFile) => window.open(file.url, "_blank");
-  const handleDownload = (file:ResourceFile) => {
+  const handleView = (file: ResourceFile) => window.open(file.url, "_blank");
+  const handleDownload = (file: ResourceFile) => {
     const link = document.createElement("a");
     link.href = file.url;
     link.setAttribute("download", file.title + ".pdf");
@@ -116,7 +116,7 @@ export default function InteractiveLearningTools() {
                 {/* More Example Tutorials */}
                 <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
                   <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                     <iframe
+                    <iframe
                       width="100%"
                       height="215"
                       src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
@@ -130,9 +130,9 @@ export default function InteractiveLearningTools() {
                   <h4 className="text-lg font-bold text-gray-700 mb-2">Life Insurance Planning</h4>
                   <p className="text-gray-600 text-sm">Understand how life insurance works and how to secure your family's financial future.</p>
                 </div>
-              <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
+                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
                   <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                     <iframe
+                    <iframe
                       width="100%"
                       height="215"
                       src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
@@ -148,7 +148,7 @@ export default function InteractiveLearningTools() {
                 </div>
                 <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
                   <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                     <iframe
+                    <iframe
                       width="100%"
                       height="215"
                       src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
@@ -224,15 +224,17 @@ export default function InteractiveLearningTools() {
                   {/* Header Row */}
                   <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4">
                     <p className="text-sm font-semibold">New Product PDFs</p>
-                    <div className="flex items-center gap-2 text-sm border px-3 py-1 rounded-md cursor-pointer">
+                    <div className="flex items-center gap-2 text-sm border px-1 py-1 rounded-md cursor-pointer">
                       <CalendarDays size={16} />
                       <DatePicker
                         selected={selectedDate}
                         onChange={(date: Date | null) => setSelectedDate(date)}
                         dateFormat="MMMM yyyy"
                         showMonthYearPicker
+                        placeholderText="Select Month & Year"
                         className="outline-none bg-transparent cursor-pointer text-sm"
                       />
+
                     </div>
                   </div>
                   {/* List of Files */}
@@ -259,14 +261,14 @@ export default function InteractiveLearningTools() {
                           className="w-5 h-5 cursor-pointer"
                           onClick={() => handleView(file)}
                         />
-                        <Image
+                        {/* <Image
                           src={playIcon}
                           alt="Download"
                           width={20}
                           height={20}
                           className="w-5 h-5 cursor-pointer"
                           onClick={() => handleDownload(file)}
-                        />
+                        /> */}
                       </div>
                     </div>
                   ))}
@@ -274,7 +276,7 @@ export default function InteractiveLearningTools() {
               </div>
             )}
             {/* --- FAQ --- */}
-           {activeTab === 'faq' && <FaqAccordion />}
+            {activeTab === 'faq' && <FaqAccordion />}
           </div>
         </div>
       </div>

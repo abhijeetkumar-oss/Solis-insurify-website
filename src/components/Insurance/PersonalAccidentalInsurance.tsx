@@ -159,7 +159,7 @@ const PersonalInsuranceDetail = () => {
       },
     ],
     contact: {
-      phone: '+91 9899-476000',
+      phone: '+91 9899476000',
       hours: 'Monday to Friday, 9am to 6pm',
     },
   };

@@ -5,7 +5,7 @@ import CoverageForValuable from "../../public/images/Coverage-for-valuable-docum
 import MarineInsurance from "../../public/images/marine.png";
 import HomeSecureInsurance from "../../public/images/homesecure.png";
 import AgricultureInsurance from "../../public/images/Agriculture-Insurance.png";
-import CreditInsurance from "../../public/images/credit.png";
+import CreditInsurance from "../../public/images/Credit-Insurance.png";
 import CyberInsurance from "../../public/images/cyber.png";
 import CattleInsurance from "../../public/images/Cattle-Insurance.png";
 import PumpInsurance from "../../../public/images/pump.png";
@@ -20,13 +20,13 @@ import STFIInsurance from "../../public/images/STFI-(Storm,-Tempest,-flood,-Inun
 import FarmerPackageInsurance from "../../public/images/Farmer-Package-Policy.png";
 import FidelityInsurance from "../../public/images/Fidelity-Insurance.png";
 import PlantGlassInsurance from "../../public/images/Plant-Glass-Insurance-Policy.png";
-import DelayInStartupInsurancePolicy from "../../public/images/delay.png";
+import DelayInStartupInsurancePolicy from "../../public/images/Delay-in-startup-insurance.png";
 import MultimediaLiability from "../../public/images/Multimedia-Liability-Insurance.png";
 import ContractorInsurance from "../../public/images/Contractor-Plant-in-Machinery-Insurance.png";
 import PoliticalInsurance from "../../public/images/Political-Risk-Policy.png";
 import ElectionInsurance from "../../public/images/Election-All-Risk-Insurance.png";
 import EarthquakeInsurance from "../../public/images/Earthquake,-Volcanic-activity.png";
-import MutualFundAssets from "../../public/images/mutualfun.png";
+import MutualFundAssets from "../../public/images/Mutual-Funds-Assets.png";
 import Kidnapransom from "../../public/images/kidnap.png";
 import Fire from "../../public/images/fire.png";
 import Professional from "../../public/images/Professional-Indemnity.png";
@@ -3676,7 +3676,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ]
         },
         "plant-glass-insurance": {
-            title: "Plant Glass Insurance Policy",
+            title: "Plate Glass Insurance Policy",
             icon: PlantGlassInsurance,
             description: "Coverage against accidental breakage of fixed glass in industrial and commercial premises.",
 
