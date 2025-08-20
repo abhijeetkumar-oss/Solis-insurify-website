@@ -7,7 +7,6 @@ import Logo from '../../../public/images/footerlogo.png';
 import {
   FaLinkedinIn,
   FaInstagram,
-  FaTwitter,
   FaYoutube,
   FaPinterestP,
   FaFacebookF,
@@ -36,8 +35,8 @@ const Footer = () => {
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                <FaFacebookF />
                             </a>
-                            <a href="https://twitter.com/SolisInsurify" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
-                                <FaTwitter />
+                            <a href="https://youtube.com/SolisInsurify" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
+                                <FaYoutube />
                             </a>
                             <a href="https://www.linkedin.com/company/solis-insurify?trk=public_profile_topcard-current-company" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                <FaLinkedinIn />
@@ -66,8 +65,8 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/moto-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Moto Insurance
+                                <Link href="/motor-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                    Motor Insurance
                                 </Link>
                             </li>
                             <li>

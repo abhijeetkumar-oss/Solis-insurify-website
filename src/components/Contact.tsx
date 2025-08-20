@@ -7,7 +7,7 @@ import {
   FaPhoneAlt,
   FaEnvelope,
   FaFacebookF,
-  FaTwitter,
+  FaYoutube,
   FaLinkedinIn,
   FaInstagram,
 } from "react-icons/fa";
@@ -184,13 +184,13 @@ const ContactSection: React.FC = () => {
                     <FaFacebookF size={18} />
                   </a>
                   <a
-                    href="https://twitter.com/SolisInsurify"
+                    href="https://youtube.com/SolisInsurify"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-full bg-[#2D3691] flex items-center justify-center text-white hover:bg-[#F26422] transition-colors duration-300 cursor-pointer"
-                    aria-label="Twitter"
+                    aria-label="YouTube"
                   >
-                    <FaTwitter size={18} />
+                    <FaYoutube size={18} />
                   </a>
                   <a
                     href="https://www.linkedin.com/company/solis-insurify?trk=public_profile_topcard-current-company"

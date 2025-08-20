@@ -1,5 +1,5 @@
 "use client";
-
+import Image from "next/image";
 import React, { useState, useRef } from "react";
 import { FaChevronDown, FaChevronUp, FaCalendarAlt, FaArrowRight } from "react-icons/fa";
 
@@ -17,12 +17,11 @@ const GetForm: React.FC = () => {
   const [selectedType, setSelectedType] = useState("");
   const [name, setName] = useState("");
   const [lastname, setlastName] = useState("");
-  const [dob, setDob] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
   const [errors, setErrors] = useState<{ [key: string]: string }>({});
   const [submitting, setSubmitting] = useState(false);
-  const [pincode, setPincode] = useState('');
+  const [pincode, setPincode] = useState("");
 
   const dateInputRef = useRef<HTMLInputElement>(null);
 
@@ -94,13 +93,21 @@ const GetForm: React.FC = () => {
   };
 
   return (
-    <form className="relative max-w-xl mx-auto sm:w-full rounded-xl p-4 sm:p-8 bg-transparent" onSubmit={handleSubmit}>
-      <h2 className="text-sm lg:text-xl font-bold text-[#2D3691] mb-4 sm:mb-6 text-center">
-        Insurance Enquiry Form
-      </h2>
+    <form className="relative w-full mx-auto sm:w-full rounded-xl lg:p-4" onSubmit={handleSubmit}>
+      <div>
+        <Image
+          src="/images/insurify.png"
+          alt="Solis Insurify"
+          width={120}
+          height={120}
+          priority
+          className="w-1/3 mx-auto h-auto object-contain"
+        />
+      </div>
+      <p className="mt-1 text-sm text-gray-500 text-center">Tell us a few details and we’ll get back to you shortly.</p>
 
       {/* First Name and Last Name */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-4 sm:mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mt-8 mb-6">
         <div>
           <input
             type="text"
@@ -162,7 +169,7 @@ const GetForm: React.FC = () => {
       </div>
 
       {/* PinCode */}
-      <div className="mb-4 sm:mb-6 relative">
+      <div className="mb-4 sm:mb-6">
         <input
           type="text"
           value={pincode}
@@ -188,9 +195,7 @@ const GetForm: React.FC = () => {
             strokeLinecap="round"
             strokeLinejoin="round"
             viewBox="0 0 24 24"
-          >
-
-          </svg>
+          ></svg>
         </span>
         {errors.pincode && <div className="text-red-500 text-xs mt-1">{errors.pincode}</div>}
       </div>
@@ -207,6 +212,7 @@ const GetForm: React.FC = () => {
         />
         {errors.phone && <div className="text-red-500 text-xs mt-1">{errors.phone}</div>}
       </div>
+
       {/* Email */}
       <div className="mb-4 sm:mb-6">
         <input
