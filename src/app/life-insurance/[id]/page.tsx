@@ -23,7 +23,6 @@ export default async function LifePlanPage({ params }: Props) {
   return (
     <main>
       <Layout>
-        <h1 className="text-3xl font-bold text-center my-6">{plan.title}</h1>
         <PlansSection
           title={plan.title}
           icon={plan.icon}

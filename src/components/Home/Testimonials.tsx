@@ -1,5 +1,5 @@
 "use client";
-
+import Image from "next/image";
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
@@ -7,9 +7,22 @@ import "swiper/css";
 import "swiper/css/pagination";
 import { FaStar, FaStarHalfAlt } from "react-icons/fa";
 
-const testimonials = [
+type Testimonial = {
+  img: string;        // public path or remote URL
+  quote: string;
+  name: string;
+  profession: string;
+  rating: number;
+};
+
+const LOCAL_AVATAR = "/images/rahultest.png"; // put file at /public/images/rahultest.png
+const LOCAL_AVATARtwo = "/images/shurti.png";
+const LOCAL_AVATARthree = "/images/ramesh.png";
+const LOCAL_AVATARfour = "/images/neha.png";
+
+const testimonials: Testimonial[] = [
   {
-    img: "https://plus.unsplash.com/premium_photo-1739786996022-5ed5b56834e2?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    img: LOCAL_AVATARthree,
     quote:
       "I purchased life insurance through Insurify and was impressed by how quick and transparent the entire process was. Their team answered all my queries patiently. I highly recommend it!",
     name: "— Ramesh Verma, Mumbai",
@@ -17,15 +30,15 @@ const testimonials = [
     rating: 4.5,
   },
   {
-    img: "https://plus.unsplash.com/premium_photo-1739786995552-0a2ccfa62ba5?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    img: LOCAL_AVATARtwo,
     quote:
       "When I was hospitalised unexpectedly, Insurify’s health insurance claim process was smooth and hassle-free. They settled the claim faster than expected.",
     name: "— Shruti Rao, Bengaluru",
     profession: "Logistics Business Owner",
-    rating: 4.5,
+    rating: 5,
   },
   {
-    img: "https://plus.unsplash.com/premium_photo-1739786996022-5ed5b56834e2?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    img: LOCAL_AVATAR,
     quote:
       "I bought a travel insurance plan just before my Europe trip. One missed flight later, I was grateful I had it — they covered the expenses quickly.",
     name: "— Rahul Kapoor, Delhi",
@@ -33,22 +46,26 @@ const testimonials = [
     rating: 4.5,
   },
   {
-    img: "https://plus.unsplash.com/premium_photo-1739786995552-0a2ccfa62ba5?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    img: LOCAL_AVATARfour,
     quote:
       "After my accident, Insurify’s PA insurance helped me cover my medical bills and recovery time without financial strain. Grateful for their prompt service.",
     name: "— Neha Joshi, Pune",
     profession: "Physiotherapist",
-    rating: 4.5,
+    rating: 5,
   },
 ];
 
 function renderStars(rating: number) {
-  const stars = [];
   const full = Math.floor(rating);
-  const hasHalf = rating % 1 >= 0.5;
-  for (let i = 0; i < full; i++) stars.push(<FaStar key={i} />);
-  if (hasHalf) stars.push(<FaStarHalfAlt key="half" />);
-  return stars;
+  const half = rating % 1 >= 0.5;
+  return (
+    <>
+      {Array.from({ length: full }).map((_, i) => (
+        <FaStar key={`f-${i}`} />
+      ))}
+      {half && <FaStarHalfAlt key="half" />}
+    </>
+  );
 }
 
 const Testimonials: React.FC = () => (
@@ -60,31 +77,43 @@ const Testimonials: React.FC = () => (
           Hear from our satisfied clients about their experience with Solis Insurify.
         </p>
       </div>
+
       <div className="max-w-7xl mx-auto px-4">
         <Swiper
           modules={[Pagination, Autoplay]}
           pagination={{ clickable: true }}
-          autoplay={{ delay: 5000 }}
+          autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }}
           spaceBetween={30}
           slidesPerView={1}
-          className="relative orange-swiper "
+          className="relative orange-swiper"
         >
           {testimonials.map((t, idx) => (
             <SwiperSlide key={idx}>
               <div className="bg-white rounded-xl shadow-md p-8 md:p-10 h-full">
                 <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
-                  <div className="w-24 h-24 rounded-full overflow-hidden flex-shrink-0">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={t.img} alt={t.name} className="w-full h-full object-cover" />
+                  <div className="relative w-24 h-24 rounded-full overflow-hidden flex-shrink-0">
+                    <Image
+                      src={t.img}
+                      alt={t.name}
+                      fill
+                      sizes="96px"
+                      className="object-cover"
+                      priority={idx === 0}
+                    />
                   </div>
                   <div>
-                    <div className="flex justify-center md:justify-start text-[#F26422] mb-4 text-lg">
+                    <div
+                      className="flex justify-center md:justify-start text-[#F26422] mb-4 text-lg"
+                      aria-label={`Rating ${t.rating} out of 5`}
+                    >
                       {renderStars(t.rating)}
                     </div>
                     <p className="md:text-left lg:text-start text-gray-600 text-lg italic mb-6">
                       {t.quote}
                     </p>
-                    <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-700">{t.name}</h4>
+                    <h4 className="md:text-left lg:text-start text-xl font-bold text-gray-700">
+                      {t.name}
+                    </h4>
                     {/* <p className="md:text-left lg:text-start text-gray-500">{t.profession}</p> */}
                   </div>
                 </div>
