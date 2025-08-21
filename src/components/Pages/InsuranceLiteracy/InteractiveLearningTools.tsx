@@ -21,10 +21,10 @@ import "react-datepicker/dist/react-datepicker.css";
 import FaqAccordion from './Faq';
 
 const files = [
-  { title: "Term Insurance Guide", url: "/doc/Term_Insurance_Guide.pdf" },
-  { title: "Insurance Terms Glossary", url: "/doc/Insurance_Terms_Glossary.pdf" },
-  { title: "Claims Process Handbook", url: "/doc/Claims_Process_Handbook.pdf" },
-  { title: "Rural Insurance Guide", url: "/doc/Rural_Insurance_Guide.pdf" },
+  { title: "Insurance Terms Glossary", url: "/doc/Insurance Terms Glossary.pdf" },
+  { title: "Term Insurance Guide", url: "/doc/Term Insurance Guide.pdf" },
+  { title: "Rural Insurance Guide", url: "/doc/Rural Insurance Guide.pdf" },
+  { title: "Claims Process Handbook", url: "/doc/Claim Process Handbook.pdf" },
 ];
 
 export default function InteractiveLearningTools() {
@@ -197,10 +197,10 @@ export default function InteractiveLearningTools() {
                       <h4 className="text-lg font-bold text-gray-700">{file.title}</h4>
                     </div>
                     <p className="text-left text-gray-600 mb-4">
-                      {file.title === 'Term Insurance Guide' && "A comprehensive guide covering all aspects of insurance planning for individuals and families."}
                       {file.title === 'Insurance Terms Glossary' && "An easy-to-understand glossary explaining common insurance terms and concepts."}
-                      {file.title === 'Claims Process Handbook' && "Step-by-step guide to navigating the insurance claims process efficiently."}
+                      {file.title === 'Term Insurance Guide' && "A comprehensive guide covering all aspects of insurance planning for individuals and families."}
                       {file.title === 'Rural Insurance Guide' && "Specialized guide for rural communities to understand insurance benefits and options."}
+                      {file.title === 'Claims Process Handbook' && "Step-by-step guide to navigating the insurance claims process efficiently."}
                     </p>
                     <a
                       href={file.url}
