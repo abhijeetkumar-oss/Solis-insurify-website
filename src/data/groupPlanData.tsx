@@ -55,128 +55,129 @@ const plansData: Record<string, PlanData> = {
       subtitle: "Group Term Life Insurance for Every Stage",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
-   plans: [
-      {
-        title: 'HDFC Life',
-        subtitle: 'Group Term Insurance Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: '₹250/year*',
-        coverage: '₹1–50 Lakhs/member',
-        details: [
-          'Affordable life cover for employees/members under a single policy',
-          'Immediate financial support for nominee on member’s death',
-          'Flexibility to define sum assured per employee tier or salary',
-          'Hassle-free onboarding with simplified documentation',
-          'Tax benefits for both employer and employee',
-        ],
-      },
-      {
-        title: 'Axis Max Life',
-        subtitle: 'Group Secure Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: '₹5–75 Lakhs*',
-        coverage: '₹300/year*/member',
-        details: [
-         'Comprehensive group protection with flexible sum assured',
-  'Covers natural, accidental and critical illness deaths',
-  'Option for single or renewable annual premiums',
-  'Add-on riders for enhanced protection',
-  'Ideal for MSMEs, corporates and associations'
-        ],
-      },
-      {
-        title: 'ICICI Prudential',
-        subtitle: 'Group Term Life Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: '₹2–100 Lakhs*',
-        coverage: '₹275/year*/member',
-        details: [
-        'Scalable protection plan tailored for companies and institutions',
-  'High sum assured options with minimal medical requirements',
-  'Coverage for all employees under one umbrella policy',
-  'Option to include spouse cover or accidental riders',
-  'Streamlined claim process and strong settlement record'
-        ],
-      },
-      {
-        title: 'Reliance Nippon',
-        subtitle: 'Group Term Assurance Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: ' ₹240/year*',
-        coverage: '₹1–50 Lakhs/member',
-        details: [
-         "Fixed benefit payout on member's death during policy term",
-  "Customizable coverage structure based on salary or designation",
-  "Ideal for employers, microfinance informal groups",
-  "Quick issuance with minimal eligibility norms",
-  "Tax-deductible premiums under Section 37(1)"
-        ],
-      },
-      {
-        title: 'HDFC Life',
-        subtitle: 'Group Term Insurance Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: '₹250/year*',
-        coverage: '₹1–50 Lakhs/member',
-        details: [
-          'Affordable life cover for employees/members under a single policy',
-          'Immediate financial support for nominee on member’s death',
-          'Flexibility to define sum assured per employee tier or salary',
-          'Hassle-free onboarding with simplified documentation',
-          'Tax benefits for both employer and employee',
-        ],
-      },
-      {
-        title: 'IndiaFirst Life',
-        subtitle: 'Group Protection Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: '₹260/year*',
-        coverage: '₹2–60 Lakhs/member',
-        details: [
-          'One policy to protect all members with adjustable coverage',
-  'Death benefit payable to nominee tax-free under Section 10(10D)',
-  'Flexible premium payment: single or renewable',
-  'Option to extend to family/dependents',
-  'Easy policy administration for employers'
-        ],
-      },
+ plans: [
+  {
+    title: 'HDFC Life',
+    subtitle: 'Group Term Insurance Plan',
+    icon: 'Hdfc',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
     ],
+    starting: '₹250/year*/member',
+    coverage: '₹1–50 Lakhs/member',
+    details: [
+      'Affordable life cover for employees/members under a single policy',
+      "Immediate financial support for nominee on member's death",
+      'Flexibility to define sum assured per employee tier or salary',
+      'Hassle-free onboarding with simplified documentation',
+      'Tax benefits for both employer and employee',
+    ],
+  },
+  {
+    title: 'Axis Max Life',
+    subtitle: 'Group Secure Plan',
+    icon: 'Axix',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/year*/member',
+    coverage: '₹5–75 Lakhs/member',
+    details: [
+      'Comprehensive group protection with flexible sum assured',
+      'Covers natural, accidental and critical illness deaths',
+      'Option for single or renewable annual premiums',
+      'Add-on riders for enhanced protection',
+      'Ideal for MSMEs, corporates and associations',
+    ],
+  },
+  {
+    title: 'ICICI Prudential',
+    subtitle: 'Group Term Life Plan',
+    icon: 'Icici',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹275/year*/member',
+    coverage: '₹2–100 Lakhs/member',
+    details: [
+      'Scalable protection plan tailored for companies and institutions',
+      'High sum assured options with minimal medical requirements',
+      'Coverage for all employees under one umbrella policy',
+      'Option to include spouse cover or accidental riders',
+      'Streamlined claim process and strong settlement record',
+    ],
+  },
+  {
+    title: 'Reliance Nippon',
+    subtitle: 'Group Term Assurance Plan',
+    icon: 'Relience',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹240/year*/member',
+    coverage: '₹1–50 Lakhs/member',
+    details: [
+      "Fixed benefit payout on member's death during policy term",
+      'Customizable coverage structure based on salary or designation',
+      'Ideal for employers, microfinance and informal groups',
+      'Quick issuance with minimal eligibility norms',
+      'Tax-deductible premiums under Section 37(1)',
+    ],
+  },
+  {
+    title: 'IndiaFirst Life',
+    subtitle: 'Group Protection Plan',
+    icon: 'Indiafirst',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹260/year*/member',
+    coverage: '₹2–60 Lakhs/member',
+    details: [
+      'One policy to protect all members with adjustable coverage',
+      'Death benefit payable to nominee tax-free under Section 10(10D)',
+      'Flexible premium payment: single or renewable',
+      'Option to extend to family/dependents',
+      'Easy policy administration for employers',
+    ],
+  },
+  {
+    title: 'PNB MetLife',
+    subtitle: 'Group Term Life Plus Plan',
+    icon: 'Pnb',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/year*/member',
+    coverage: '₹5–80 Lakhs/member',
+    details: [
+      'Life cover for employer-employee and affinity groups',
+      'Guaranteed payout on death during coverage period',
+      'Option to add critical illness or accidental death riders',
+      'Designed for corporates, SMEs and financial institutions',
+      'Simple issuance, renewals and member addition/removal',
+    ],
+  },
+],
+
     keyBenefits: [
       { icon: "fas fa-shield-alt", title: "Affordable Group Coverage", desc: "High protection at low premiums — cost-effective for employers and employees." },
       { icon: "fas fa-user-shield", title: "Tax-Smart Benefits", desc: "Enjoy tax savings under Sections 10(10D) & 37(1) for both employees and employers." },
@@ -250,8 +251,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'ManipalCigna',
     subtitle: 'ProHealth Group Advantage',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Manipal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -270,8 +271,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Niva Bupa',
     subtitle: 'Health Recharge for Groups',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Niva',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -290,8 +291,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Reliance General',
     subtitle: 'Group Mediclaim Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Relience',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–7 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -310,8 +311,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Care Health Insurance',
     subtitle: 'Care Group Health Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Care',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -330,8 +331,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Aditya Birla Health',
     subtitle: 'Group Activ Health Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Aditya',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -412,8 +413,8 @@ const plansData: Record<string, PlanData> = {
      {
     title: 'IFFCO Tokio',
     subtitle: 'Group Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -432,8 +433,8 @@ const plansData: Record<string, PlanData> = {
       {
     title: 'New India Assurance',
     subtitle: 'Group PA Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -452,8 +453,8 @@ const plansData: Record<string, PlanData> = {
     {
     title: 'United India ',
     subtitle: 'Group Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -472,8 +473,8 @@ const plansData: Record<string, PlanData> = {
   },  {
     title: 'ICICI Lombard ',
     subtitle: 'Group Personal Protect Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icici',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -493,8 +494,8 @@ const plansData: Record<string, PlanData> = {
     {
     title: 'HDFC ERGO',
     subtitle: 'Group Personal Accident Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfc',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -514,8 +515,8 @@ const plansData: Record<string, PlanData> = {
     {
     title: 'Oriental Insurance',
     subtitle: 'Group PA Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -584,8 +585,8 @@ const plansData: Record<string, PlanData> = {
       {
     title: 'ManipalCigna',
     subtitle: 'ProHealth Group Top-Up',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Manipal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -605,8 +606,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Niva Bupa',
     subtitle: 'Health Recharge Top-Up Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Niva',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -626,8 +627,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Reliance General ',
     subtitle: 'Group Super Top-Up Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Relience',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -647,8 +648,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Care Health Insurance',
     subtitle: 'Enhance Group Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Care',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -668,8 +669,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Aditya Birla Health',
     subtitle: 'Activ Health Group Top-Up',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Aditya',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },

@@ -61,8 +61,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'HDFC Life',
         subtitle: 'Click 2 Protect Super',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfc',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -81,8 +81,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Axis Max Life',
         subtitle: 'Smart Secure Plus',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Axix',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -102,8 +102,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'ICICI Prudential',
         subtitle: 'iProtect Smart',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icici',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -122,8 +122,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Reliance Nippon Life',
         subtitle: 'Digi-Term Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Relience',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -142,7 +142,7 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'IndiaFirst Life',
         subtitle: 'e-Term Plan',
-        icon: 'fas fa-star',
+        icon: 'Indiafirst',
         iconBg: 'bg-blue-100',
         iconColor: 'text-[#2D3691]',
         tags: [
@@ -162,8 +162,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'PNB MetLife',
         subtitle: 'Mera Term Plan Plus',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Pnb',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -225,8 +225,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'HDFC Life ULIP Plan',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfc',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -245,8 +245,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Axis Max Life ULIP Plan',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Axix',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -265,8 +265,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'ICICI Prudential ULIP Plan',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icici',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -285,8 +285,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Reliance Nippon Life ULIP Plan',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Relience',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -305,8 +305,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'IndiaFirst Life ULIP Plan',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Indiafirst',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -325,8 +325,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'PNB MetLife ULIP Plan',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Pnb',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -388,8 +388,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'HDFC Life',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfc',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -408,8 +408,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Axis Max Life',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Axix',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -428,8 +428,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'ICICI Prudential',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icici',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -448,8 +448,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Reliance Nippon Life',
         subtitle: '',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Relience',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -468,8 +468,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'IndiaFirst Life',
         subtitle: 'e-Term Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Indiafirst',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -488,8 +488,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'PNB MetLife',
         subtitle: 'Mera Term Plan Plus',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Pnb',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -559,8 +559,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'HDFC Life',
         subtitle: 'YoungStar Super Premium',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfc',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -579,8 +579,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Max Life (Axis)',
         subtitle: 'Shiksha Plus Super',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Axix',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -599,8 +599,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'ICICI Prudential',
         subtitle: 'SmartKid Solution',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icici',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -619,8 +619,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Reliance Nippon Life',
         subtitle: 'Child Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Relience',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -639,8 +639,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'IndiaFirst Life',
         subtitle: 'Little Champ Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Indiafirst',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -659,8 +659,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'PNB MetLife',
         subtitle: 'Smart Child Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Pnb',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -742,8 +742,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'HDFC Life',
         subtitle: 'Guaranteed Pension Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfc',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -762,8 +762,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Axis Max Life',
         subtitle: 'Forever Young Pension Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Axix',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -782,8 +782,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'ICICI Prudential',
         subtitle: 'Guaranteed Pension Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icici',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -802,8 +802,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'Reliance Nippon Life',
         subtitle: 'Smart Pension Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Relience',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -822,8 +822,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'IndiaFirst Life',
         subtitle: 'Guaranteed Retirement Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Indiafirst',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -842,8 +842,8 @@ export const lifePlansData: Record<string, PlanData> = {
       {
         title: 'PNB MetLife',
         subtitle: 'Immediate Annuity Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Pnb',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -911,8 +911,8 @@ Peace of mind knowing your future is financially secure.
       {
         title: 'HDFC Life',
         subtitle: 'Sanchay Plus (Guaranteed Maturity Plan)',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfc',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -931,8 +931,8 @@ Peace of mind knowing your future is financially secure.
       {
         title: 'Max Life',
         subtitle: 'Assured Wealth Plan (Axis Max Life)',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Axix',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -951,8 +951,8 @@ Peace of mind knowing your future is financially secure.
       {
         title: 'ICICI Prudential',
         subtitle: 'Guaranteed Wealth Protector',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icici',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -971,8 +971,8 @@ Peace of mind knowing your future is financially secure.
       {
         title: 'Reliance Nippon Life',
         subtitle: 'Guaranteed Money Back Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Relience',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -991,8 +991,8 @@ Peace of mind knowing your future is financially secure.
       {
         title: 'IndiaFirst Life',
         subtitle: 'Guaranteed Benefit Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Indiafirst',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1011,8 +1011,8 @@ Peace of mind knowing your future is financially secure.
       {
         title: 'PNB MetLife',
         subtitle: 'Guaranteed Future Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Pnb',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },

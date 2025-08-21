@@ -69,8 +69,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'IFFCO Tokio',
       subtitle: 'Two Wheeler Secure Plan',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Iffcotokio',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: 'Up to ₹10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -89,8 +89,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'New India Assurance',
       subtitle: 'Two Wheeler Package Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'NewIndia',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: 'Up to ₹7.5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -109,8 +109,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'United India',
       subtitle: 'Bike Secure Plan',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'United',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: 'Up to ₹10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -129,8 +129,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'ICICI Lombard',
       subtitle: 'Two Wheeler Insurance Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Icicilom',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: 'Up to ₹15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -149,8 +149,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'HDFC ERGO',
       subtitle: 'Two Wheeler Long-Term Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Hdfc',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: 'Up to ₹10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -169,8 +169,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'Oriental Insurance',
       subtitle: 'Motor Two Wheeler Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Orintal',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: 'Up to ₹7.5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -236,8 +236,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: "IFFCO Tokio",
       subtitle: "Private Car Package Policy",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
+      icon: "Iffcotokio",
+      iconBg: "bg-blue-50",
       iconColor: "text-[#2D3691]",
       tags: [
         { text: "₹2–15 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -256,8 +256,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: "New India Assurance",
       subtitle: "Motor Private Car Policy",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
+      icon: "NewIndia",
+      iconBg: "bg-blue-50",
       iconColor: "text-[#2D3691]",
       tags: [
         { text: "₹2–20 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -276,8 +276,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: "United India",
       subtitle: "Private Car Insurance Policy",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
+      icon: "United",
+      iconBg: "bg-blue-50",
       iconColor: "text-[#2D3691]",
       tags: [
         { text: "₹3–15 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -296,8 +296,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: "ICICI Lombard",
       subtitle: "Private Car Insurance",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
+      icon: "Icicilom",
+      iconBg: "bg-blue-50",
       iconColor: "text-[#2D3691]",
       tags: [
         { text: "₹2.5–25 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -316,8 +316,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: "HDFC ERGO",
       subtitle: "Comprehensive Car Insurance",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
+      icon: "Hdfc",
+      iconBg: "bg-blue-50",
       iconColor: "text-[#2D3691]",
       tags: [
         { text: "₹3–30 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -336,8 +336,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: "Oriental Insurance",
       subtitle: "Private Car Package Policy",
-      icon: "fas fa-star",
-      iconBg: "bg-blue-100",
+      icon: "Orintal",
+      iconBg: "bg-blue-50",
       iconColor: "text-[#2D3691]",
       tags: [
         { text: "₹2–18 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -420,8 +420,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'IFFCO Tokio',
       subtitle: 'Commercial Vehicle Package Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Iffcotokio',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -440,8 +440,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'New India Assurance',
       subtitle: 'Commercial Vehicle Comprehensive Plan',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'NewIndia',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: '₹7–40 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -460,8 +460,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'United India',
       subtitle: 'Motor Commercial Vehicle Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'United',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: '₹8–45 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -480,8 +480,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'ICICI Lombard',
       subtitle: 'Commercial Vehicle Insurance',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Icicilom',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: '₹10–60 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -500,8 +500,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'HDFC ERGO',
       subtitle: 'Commercial Motor Comprehensive Plan',
-      icon: 'fas fa-star',
-       iconBg: 'bg-blue-100',
+      icon: 'Hdfcergo',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: '₹12–65 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -520,8 +520,8 @@ const motorPlansData: Record<string, PlanData> = {
     {
       title: 'Oriental Insurance',
       subtitle: 'Commercial Vehicle Comprehensive Policy',
-      icon: 'fas fa-star',
-      iconBg: 'bg-blue-100',
+      icon: 'Orintal',
+      iconBg: 'bg-blue-50',
       iconColor: 'text-[#2D3691]',
       tags: [
         { text: '₹9–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },

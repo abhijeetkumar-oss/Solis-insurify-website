@@ -71,8 +71,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'IFFCO Tokio',
         subtitle: 'Personal Accident Insurance Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Iffcotokio',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -91,8 +91,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'New India Assurance',
         subtitle: 'Personal Accident Policy (Individual)',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'NewIndia',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -111,8 +111,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'United India ',
         subtitle: ' Personal Accident Individual Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'United',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -131,8 +131,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'ICICI Lombard',
         subtitle: 'Personal Protect Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icicilom',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -151,8 +151,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'HDFC ERGO',
         subtitle: 'Accident Shield',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfcergo',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -171,8 +171,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'Oriental Insurance',
         subtitle: 'Personal Accident Insurance',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Orintal',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -238,8 +238,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'IFFCO Tokio',
         subtitle: 'Personal Accident Insurance Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Iffcotokio',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -258,8 +258,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'New India Assurance',
         subtitle: 'Personal Accident Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'NewIndia',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -278,8 +278,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'United India',
         subtitle: 'Personal Accident Insurance Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'United',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -298,8 +298,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'ICICI Lombard ',
         subtitle: 'Personal Protect Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Icicilom',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -318,8 +318,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'HDFC ERGO',
         subtitle: 'e- Personal Accident Insurance Plan',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Hdfcergo',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -338,8 +338,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'Oriental Insurance',
         subtitle: 'Janata Personal Accident Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Orintal',
+        iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
         tags: [
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -404,8 +404,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
      {
     title: 'IFFCO Tokio',
     subtitle: 'Student Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -423,8 +423,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Student Safety Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -442,8 +442,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Student Personal Accident Cover',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–7 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -461,8 +461,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Student Suraksha Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -480,8 +480,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Student Personal Accident Shield',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹3–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -499,8 +499,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Pratibha Suraksha Yojana',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -565,8 +565,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Shield Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹10–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -584,8 +584,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -603,8 +603,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -622,8 +622,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -641,8 +641,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Accident Suraksha Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -660,8 +660,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -726,8 +726,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Janata Personal Accident Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -745,7 +745,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy (Individual)',
-    icon: 'fas fa-shield-alt',
+    icon: 'NewIndia',
     iconBg: 'bg-blue-100',
     iconColor: 'text-[#2D3691]',
     tags: [
@@ -764,8 +764,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance for Drivers & Conductors',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -783,8 +783,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -802,8 +802,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -821,8 +821,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -886,8 +886,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -905,8 +905,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -925,7 +925,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     title: 'United India',
     subtitle: 'Personal Accident Policy (Individual)',
     icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -943,8 +943,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -962,8 +962,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Accident Suraksha Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -981,8 +981,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' }
@@ -1063,8 +1063,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1083,8 +1083,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1103,8 +1103,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1123,8 +1123,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1143,8 +1143,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1163,8 +1163,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1246,8 +1246,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1266,8 +1266,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1286,8 +1286,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1306,8 +1306,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1326,8 +1326,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1346,8 +1346,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1434,8 +1434,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Individual Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1454,8 +1454,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1474,8 +1474,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1494,8 +1494,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1514,8 +1514,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Accident Protection Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–40 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1534,8 +1534,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1621,8 +1621,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Individual Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1641,8 +1641,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1661,8 +1661,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1681,8 +1681,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1701,8 +1701,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–40 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1721,8 +1721,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1807,8 +1807,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Individual Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1827,8 +1827,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1847,8 +1847,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹3–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1867,8 +1867,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1887,8 +1887,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–40 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1907,8 +1907,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1990,8 +1990,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       {
         title: 'IFFCO Tokio',
         subtitle: 'Individual Personal Accident Policy',
-        icon: 'fas fa-star',
-        iconBg: 'bg-blue-100',
+        icon: 'Iffcotokio',
+        iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2010,8 +2010,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2030,8 +2030,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2050,8 +2050,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2070,8 +2070,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2090,8 +2090,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2177,8 +2177,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Individual Plan',
-    icon: 'fas fa-briefcase-medical',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2197,8 +2197,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Janata Personal Accident Policy',
-    icon: 'fas fa-umbrella',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2217,8 +2217,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India',
     subtitle: 'Personal Accident Policy (Individual)',
-    icon: 'fas fa-user-injured',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2237,8 +2237,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Policy',
-    icon: 'fas fa-hospital',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2257,8 +2257,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance Plan',
-    icon: 'fas fa-first-aid',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2277,8 +2277,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2360,8 +2360,8 @@ plans: [
   {
     title: 'IFFCO Tokio',
     subtitle: 'Personal Accident Individual Policy',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2380,8 +2380,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2400,8 +2400,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Personal Accident Insurance Policy',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2420,8 +2420,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Personal Protect Policy',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2440,8 +2440,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Personal Accident Insurance',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2460,8 +2460,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Personal Accident Policy',
-    icon: 'fas fa-user-shield',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },

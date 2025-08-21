@@ -15,7 +15,6 @@ const teamData = [
     image: Sachin,
     description: "Visionary Director, Mr. Sachin Manchanda leads Solis Insurify, empowering communities through innovative insurance, education, inclusion.",
     linkedin: "#",
-    twitter: "#",
     email: "mailto:sachin@example.com"
   },
   {
@@ -24,7 +23,6 @@ const teamData = [
     image: Rahul,
     description: "Mr. Rahul ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
     linkedin: "https://linkedin.com/in/rahul-kaul",
-    twitter: "https://twitter.com/rahulkaul",
     email: "mailto:rahul@example.com"
   },
 
@@ -59,9 +57,6 @@ const TeamGrid: React.FC = () => (
               <div className="flex justify-center space-x-3">
                 <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
                   <FaLinkedinIn />
-                </a>
-                <a href={member.twitter} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
-                  <FaTwitter />
                 </a>
                 <a href={member.email} className="text-gray-400 hover:text-[#2D3691] transition-colors duration-300">
                   <FaEnvelope />

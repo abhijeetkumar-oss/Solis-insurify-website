@@ -168,55 +168,52 @@ const LifeInsuranceLanding: React.FC = () => {
     <div className="min-h-screen bg-gray-50">
       {/* Breadcrumb & Hero (remove next/head in App Router; use layout metadata instead) */}
       <section className="relative">
-        <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
-          <nav className="mx-auto px-4 py-8" aria-label="Breadcrumb">
-            <ol className="flex items-center space-x-0 text-sm text-gray-600 lg:w-2/3 lg:mx-auto">
-              <li>
-                <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <span className="mx-2 text-gray-400">/</span>
-              </li>
-              <li className="text-[#2D3691] font-semibold">{service.title}</li>
-            </ol>
-          </nav>
+       <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
+  {/* Shared container for identical width/alignment */}
+  <div className="w-full lg:w-2/3 mx-auto px-4">
+    <nav className="py-8" aria-label="Breadcrumb">
+      <ol className="flex items-center space-x-0 text-sm text-gray-600">
+        <li>
+          <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+            Home
+          </Link>
+        </li>
+        <li>
+          <span className="mx-2 text-gray-400">/</span>
+        </li>
+        <li className="text-[#2D3691] font-semibold">{service.title}</li>
+      </ol>
+    </nav>
 
-          <div className="container mx-auto px-4 flex flex-col md:flex-row md:text-left">
-            <div className="md:w-1/2 h-auto lg:w-2/3 lg:mx-auto text-white mb-8 md:mb-0 flex flex-col items-center md:items-start text-center md:text-left">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
-              </h1>
-              <p className="text-black text-lg mb-6">{service.hero.subtitle}</p>
+    {/* Title + Subtitle now aligned exactly with breadcrumbs */}
+    <div className="text-white">
+      <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+        {service.hero.title}
+      </h1>
+      <p className="text-black text-lg mb-6">
+        {service.hero.subtitle}
+      </p>
 
-              {/* Uncomment if you want the modal trigger */}
-              {/* <button
-                className={`${service.hero.button.color} ${service.hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
-                onClick={() => setShowInsuranceForm(true)}
-              >
-                {service.hero.button.text}
-              </button> */}
-
-              {showInsuranceForm && (
-                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-                  <div className="bg-white rounded-lg p-3 sm:p-2 w-11/12 max-w-md md:max-w-2xl relative">
-                    <button
-                      className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
-                      onClick={() => setShowInsuranceForm(false)}
-                      aria-label="Close"
-                    >
-                      &times;
-                    </button>
-                    <div className="text-xs sm:text-sm">
-                      <GetForm />
-                    </div>
-                  </div>
-                </div>
-              )}
+      {showInsuranceForm && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+            <button
+              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
+              onClick={() => setShowInsuranceForm(false)}
+              aria-label="Close"
+            >
+              &times;
+            </button>
+            <div className="text-xs sm:text-sm">
+              <GetForm />
             </div>
           </div>
         </div>
+      )}
+    </div>
+  </div>
+</div>
+
       </section>
 
       {/* Key Benefits */}

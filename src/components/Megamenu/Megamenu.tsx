@@ -12,6 +12,8 @@ import {
   MinusIcon,
 } from '@heroicons/react/24/solid';
 
+const VISIBLE_COUNT = 9; // show first 10; rest scroll
+
 const slugify = (s: string) =>
   s
     .toLowerCase()
@@ -68,10 +70,11 @@ const categories: Category[] = [
     subBase: '/health-insurance',
     icon: '/images/healthmega.svg',
     slugMap: {
+       'Health Insurance – New Business': 'new-business',
       'Health Insurance – Port Business': 'port-business',
-      'Health Insurance – New Business': 'new-business',
+     
     },
-    sub: ['Health Insurance – Port Business', 'Health Insurance – New Business'],
+    sub: [ 'Health Insurance – New Business','Health Insurance – Port Business'],
   },
   {
     title: 'Group Insurance',
@@ -264,8 +267,6 @@ const categories: Category[] = [
       'Travel Insurance for COVID-19',
     ],
   },
-
-
 ];
 
 // Use the first category title as the single source of truth
@@ -331,8 +332,6 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                     <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
                   </span>
                 </div>
-
-
               </Disclosure.Button>
 
               <Disclosure.Panel className="mt-3 rounded-lg bg-white shadow">
@@ -370,7 +369,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
 
                         <div id={panelId} className={`${isOpen ? 'block' : 'hidden'} pb-3`}>
                           <ul className="space-y-1">
-                            {cat.sub.map((sub) => {
+                            {cat.sub.slice(0, VISIBLE_COUNT).map((sub) => {
                               const subPath = getSubPath(cat, sub);
                               const subActive =
                                 pathname === subPath || pathname.startsWith(subPath);
@@ -388,6 +387,37 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                               );
                             })}
                           </ul>
+
+                          {cat.sub.length > VISIBLE_COUNT && (
+                            <div
+                              className="mt-2 max-h-56 overflow-y-auto rounded-md border border-gray-200
+                                         [&::-webkit-scrollbar]:w-2
+                                         [&::-webkit-scrollbar-thumb]:bg-gray-300
+                                         [&::-webkit-scrollbar-thumb]:rounded-full
+                                         [&::-webkit-scrollbar-track]:bg-transparent
+                                         [scrollbar-width:thin]"
+                            >
+                              <ul className="space-y-1 py-1">
+                                {cat.sub.slice(VISIBLE_COUNT).map((sub) => {
+                                  const subPath = getSubPath(cat, sub);
+                                  const subActive =
+                                    pathname === subPath || pathname.startsWith(subPath);
+                                  return (
+                                    <li key={sub}>
+                                      <Link
+                                        href={subPath}
+                                        className={`block px-3 py-2 text-[16px] ${subActive ? 'text-[#F26422]' : 'text-gray-700'
+                                          } hover:text-[#F26422]`}
+                                        onClick={handleNav}
+                                      >
+                                        {sub}
+                                      </Link>
+                                    </li>
+                                  );
+                                })}
+                              </ul>
+                            </div>
+                          )}
                         </div>
                       </div>
                     );
@@ -421,7 +451,8 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
           >
             <Menu.Items
               static
-              className="fixed inset-x-0 mt-7 bg-white shadow-md p-4 h-auto max-h-[80vh] overflow-y-auto z-50 rounded-b-lg"
+              className="fixed inset-x-0 mt-7 border-gray-100 bg-white shadow-md p-4 z-50 rounded-b-lg
+                         h-auto max-h-[70vh] overflow-hidden"
               onMouseEnter={() => timerRef.current && clearTimeout(timerRef.current)}
               onMouseLeave={closeMenu}
             >
@@ -468,12 +499,14 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                   {categories.map((cat) => {
                     if (activeSub !== cat.title) return null;
 
-                    const restList = cat.sub.slice(10);
+                    const firstList = cat.sub.slice(0, VISIBLE_COUNT);
+                    const restList = cat.sub.slice(VISIBLE_COUNT);
+
                     return (
                       <div key={cat.title} className="grid grid-cols-12 gap-6 h-full min-h-0">
                         {/* First 10 items, no scroll */}
-                        <ul className="col-span-4 space-y-1 self-start min-w-0">
-                          {cat.sub.slice(0, 10).map((sub) => {
+                        <ul className="col-span-5 space-y-1 self-start min-w-0">
+                          {firstList.map((sub) => {
                             const subPath = getSubPath(cat, sub);
                             const subActive =
                               pathname === subPath || pathname.startsWith(subPath);
@@ -493,13 +526,12 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
 
                         {/* Remaining items with vertical scroll only */}
                         <div
-                          className={`col-span-8 h-full min-h-0 ${restList.length ? 'overflow-y-auto overflow-x-hidden' : ''
-                            } 
-                          [&::-webkit-scrollbar]:w-2
-                          [&::-webkit-scrollbar-thumb]:bg-gray-300
-                          [&::-webkit-scrollbar-thumb]:rounded-full
-                          [&::-webkit-scrollbar-track]:bg-transparent
-                          [scrollbar-width:thin]`}
+                          className={`col-span-7 min-h-0 ${restList.length ? 'max-h-[40vh] overflow-y-auto overflow-x-hidden' : ''} 
+                            [&::-webkit-scrollbar]:w-2
+                            [&::-webkit-scrollbar-thumb]:bg-gray-300
+                            [&::-webkit-scrollbar-thumb]:rounded-full
+                            [&::-webkit-scrollbar-track]:bg-transparent
+                            [scrollbar-width:thin]`}
                         >
                           {restList.length > 0 && (
                             <ul className="space-y-1 pr-2 min-w-0">
