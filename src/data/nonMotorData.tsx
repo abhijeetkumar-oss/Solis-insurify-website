@@ -101,10 +101,10 @@ export const nonMotorPages: Record<string, PlanData> = {
     "fire-insurance": {
         title: "Fire Insurance",
         icon: Fire,
-        description: "Secure your assets against fire with comprehensive coverage for your home, office, or business.",
+        description: "Secure your assets against fire with comprehensive coverage for your home, office or business.",
         hero: {
             title: "Secure Your Assets Against Fire",
-            subtitle: "Get comprehensive coverage against fire damage for your home, office, or business.",
+            subtitle: "Get comprehensive coverage against fire damage for your home, office or business.",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
         },
 
@@ -161,7 +161,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Tariff-Based Premium", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Tariff-based",
+                starting: "Premium: Tariff-based",
                 coverage: "Based on declared building + contents value",
                 details: [
                     "Covers fire & allied perils, gas explosion, electrical risks",
@@ -221,7 +221,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Tariff-based",
+                starting: "Premium: Tariff-based",
                 coverage: "Per declared property value; All-India Fire Tariff",
                 details: [
                     "Covers fire, storm, lightning, explosion & allied perils",
@@ -238,10 +238,10 @@ export const nonMotorPages: Record<string, PlanData> = {
             { icon: "fas fa-user-shield", title: "Peace of Mind", desc: "Protection against unexpected fire losses." },
         ],
         faq: [
-            { question: "What is fire insurance?", answer: "Fire insurance refers to protection against the damage caused to assets due to fire. It helps to safeguard from losses and damages caused by fire." },
+            { question: "What is fire insurance?", answer: "Fire insurance refers to protection against the damage caused to the assets due to fire. It helps to safeguard from losses and damages caused by fire." },
             { question: "What are the benefits of fire insurance?", answer: "It offers financial protection, business continuity and peace of mind." },
             { question: "What are the various types of fire insurance?", answer: "Specific Policy, Average Policy, Floating Policy, Comprehensive Policy, Replacement Policy, Standard Fire and Allied Perils Policy." },
-            { question: "What are the steps involved in claiming fire insurance?", answer: "Inform the insurer immediately, provide documents & claim form, enclose proof of damage, cooperate with the assessor, and follow up with the insurer." },
+            { question: "What are the steps involved in claiming fire insurance?", answer: "The steps involved in claiming fire insurance are to inform the insurance company immediately after the mishap, provide necessary documents along with a detailed claim form, enclose proof(s) of damage, cooperate with the assessor at the time of assessment and follow up with the insurance company." },
             { question: "Why renew fire insurance before expiry?", answer: "Renewing at least 30 days before expiry ensures uninterrupted protection and services." },
         ],
         resources: [
@@ -264,7 +264,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 link: "#",
             },
         ],
-        content: "Comprehensive fire insurance plans to protect your home, office, or business from fire-related losses.",
+        content: "Comprehensive fire insurance plans to protect your home, office or business from fire-related losses.",
         // ✅ SEO
         metaTitle: "Fire Insurance Plans for Homes & Businesses | Solis Insurify",
         metaDescription:
@@ -308,7 +308,7 @@ export const nonMotorPages: Record<string, PlanData> = {
         "marine-insurance": {
             title: "Marine Insurance",
             icon: MarineInsurance,
-            description: "Protect your goods and vessels from losses during transit over sea, air, or land.",
+            description: "Protect your goods and vessels from losses during transit over sea, air or land.",
             hero: {
                 title: "Secure Your Voyage with Trusted Marine Insurance",
                 subtitle: "Coverage for cargo, vessels and maritime risks — peace of mind from port to port",
@@ -327,7 +327,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                         { text: "Single & Open Cover Options", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: "Varies—based on cargo type, route, declared value",
+                    starting: "Premium: Varies—based on cargo type, route, declared value",
                     coverage: "Single transit (value declared per shipment)",
                     details: [
                         'Covers single‐voyage cargo against collision, sinking, fire, jettison, etc.',
@@ -348,8 +348,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                         { text: "Covers Vessels & Machinery", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: "Tariff‑based—calculated using industry norms (e.g., 0.12–0.25% of cargo value)",
-                    coverage: "Loss or damage to vessels, machinery, and related interests",
+                    starting: "Premium: Tariff‑based—calculated using industry norms (e.g., 0.12–0.25% of cargo value)",
+                    coverage: "Loss or damage to vessels, machinery and related interests",
                     details: [
                         'Covers fire, explosion, hijack, theft, water damage, handling losses',
                         'Applies across transportation modes (road, rail, sea, air)',
@@ -368,8 +368,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                         { text: "Domestic & International", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: "Tariff‑based—typically 0.10–0.30% of annual declared turnover",
-                    coverage: "Loss/damage to goods in transit",
+                    starting: "Premium: Tariff‑based—typically 0.10–0.30% of annual declared turnover",
+                    coverage: " Up to declared annual shipment value",
                     details: [
                         'Covers multi-mode cargo hazards: fire, theft, accidents, water ingress',
                         'Single annual policy with periodic voyage declarations',
@@ -388,7 +388,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                         { text: "Up to ₹50 Crore Sum Insured", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Flexible Cover Options", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: " Basic at tariff rates, All‑Risk slightly higher; ~0.15–0.35% of cargo value depending on risk",
+                    starting: "Premium : Basic at tariff rates, All‑Risk slightly higher; ~0.15–0.35% of cargo value depending on risk",
                     coverage: "Specific Voyage: per‑shipment declared value",
                     details: [
                         ' Guards cargo during transit for fire, explosion, theft, hijack, water ingress, loading/unloading damage',
@@ -396,6 +396,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                         'Covers natural disasters including earthquake, volcanic eruption',
                         'All‑Risk or Basic plan options tailored to needs ',
                         '24×7 support, customizable coverage, hassle‑free claims',
+                        'Open Policy: annual sum, unlimited voyages until limit',
                     ],
                 },
                 {
@@ -408,7 +409,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                         { text: "Hull & Cargo Combined", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tailored Premiums", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: "Tariff‑based—typically ~0.12–0.30% of cargo value",
+                    starting: "Premium: Tariff‑based—typically ~0.12–0.30% of cargo value",
                     coverage: "Up to declared value per voyage or annually",
                     details: [
                         'Covers fire, explosion, theft, water damage, loading/unloading errors',
@@ -427,8 +428,8 @@ export const nonMotorPages: Record<string, PlanData> = {
                         { text: "Hull, Cargo, & Liability", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "IRDAI Approved", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: "Tariff-based",
-                    coverage: "Full marine insurance for goods, ships, and liabilities",
+                    starting: "Premium: Tariff-based",
+                    coverage: "Based on declared per‑voyage or annual value",
                     details: [
                         ' Insures cargo in transit: fire, theft, hijack, explosion, water damage',
                         'Applicable across transport mediums in India & abroad',
@@ -449,16 +450,16 @@ export const nonMotorPages: Record<string, PlanData> = {
                 { question: "What does a marine insurance policy cover?", answer: "A marine insurance policy typically covers cargo loss or damage, ship damage, third-party liability and perils like fire, theft, sinking or collision." },
                 { question: "What is the difference between marine and cargo insurance?", answer: "Marine insurance covers the ship, cargo and liability, while cargo insurance specifically focuses on protecting the goods in transit." },
                 {
-                    question: "What are the types of marine insurance?", answer: `Hull Insurance – covers the ship/vessel
-Cargo Insurance – covers goods in transit
-Freight Insurance – protects loss of freight revenue
-Liability Insurance (Protection & Indemnity) – covers third-party risks
+                    question: "What are the types of marine insurance?", answer: `Hull Insurance – covers the ship/vessel.
+Cargo Insurance – covers goods in transit.
+Freight Insurance – protects loss of freight revenue.
+Liability Insurance (Protection & Indemnity) – covers third-party risks.
 ` },
                 {
-                    question: "What are the main features of marine insurance?", answer: `Coverage for sea and inland transit risks",
-                Compensation for total or partial loss
-                 Customizable policies
-                     International validity` },
+                    question: "What are the main features of marine insurance?", answer: `Coverage for sea and inland transit risks.
+                Compensation for total or partial loss.
+                 Customizable policies.
+                     International validity.` },
             ],
             resources: [
                 {
@@ -480,15 +481,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Comprehensive marine insurance plans to protect your cargo, vessels, and trade operations from transit-related risks.",
+            content: "Comprehensive marine insurance plans to protect your cargo, vessels and trade operations from transit-related risks.",
         },
         "home-secure-insurance": {
             title: "Home Secure Insurance",
             icon: HomeSecureInsurance,
-            description: "Protect your home and belongings from fire, theft, natural disasters, and accidental damage with comprehensive coverage.",
+            description: "Protect your home and belongings from fire, theft, natural disasters and accidental damage with comprehensive coverage.",
             hero: {
                 title: "Protect Your Home, Safeguard Your Future",
-                subtitle: "Comprehensive coverage against fire, theft, natural disasters and more.",
+                subtitle: "Comprehensive coverage against fire, theft, natural disasters and more",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -621,10 +622,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { icon: "fas fa-file-invoice", title: "Easy Claims", desc: "Quick claims and 24/7 online access." },
             ],
             faq: [
-                { question: "What is Home Secure Insurance?", answer: "Home Secure Insurance protects your home and belongings from fire, theft, natural disasters, and accidental damage." },
+                { question: "What is Home Secure Insurance?", answer: "Home Secure Insurance protects your home and belongings from fire, theft, natural disasters and accidental damage." },
                 { question: "What does Home Secure Insurance cover?", answer: "It typically covers: damage to the building (structure), loss or damage to home contents, fire, theft, storms, floods and other natural calamities, vandalism and accidental damage (optional)." },
-                { question: "What is the difference between Home Insurance and Home Protection Insurance?", answer: "Home Insurance covers damage or loss due to specific risks, while Home Protection Insurance may include additional services like emergency repairs, legal cover, or appliances breakdown." },
-                { question: "Is there a home insurance discount for having a security system?", answer: "Yes, many insurers offer home insurance discounts if you install security systems like burglar alarms, smoke detectors, CCTV, or smart locks." },
+                { question: "What is the difference between Home Insurance and Home Protection Insurance?", answer: "Both offer protection, but Home Insurance covers damage or loss due to specific risks, while Home Protection Insurance may include additional services like emergency repairs, legal cover or appliances breakdown." },
+                { question: "Is there a home insurance discount for having a security system?", answer: "Yes, many insurers offer home insurance discounts if you install security systems like burglar alarms, smoke detectors, CCTV or smart locks." },
                 { question: "Does Allstate or other insurers offer home insurance discounts for security systems?", answer: "Yes. For example, Allstate and several other providers offer lower premiums if you have qualified home security devices installed." },
             ],
             resources: [
@@ -647,7 +648,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Comprehensive Home Secure Insurance plans to protect your property and belongings from fire, theft, natural disasters, and accidental damage.",
+            content: "Comprehensive Home Secure Insurance plans to protect your property and belongings from fire, theft, natural disasters and accidental damage.",
         },
         "credit-insurance": {
             title: "Credit Insurance",
@@ -655,7 +656,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             description: "Protect your business receivables from customer payment defaults and ensure uninterrupted cash flow.",
             hero: {
                 title: "Protect Your Business from Customer Payment Defaults",
-                subtitle: "Credit Insurance protects receivables, ensuring cash flow and growth.",
+                subtitle: "Credit Insurance protects receivables, ensuring cash flow and growth",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -671,7 +672,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         { text: "Up to 100% Turnover Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "% of Insured Turnover", bg: "bg-green-100", color: "text-green-800" },
                     ],
-                    starting: "% of insured turnover",
+                    starting: "Premium: % of insured turnover",
                     coverage: "Up to 100% of declared turnover per policy period",
                     details: [
                         "Protects against buyer insolvency or delayed payments",
@@ -788,10 +789,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { icon: "fas fa-rocket", title: "Enables Safer Growth", desc: "Expand confidently with more credit offerings." },
             ],
             faq: [
-                { question: "What is Credit Insurance?", answer: "Credit Insurance protects businesses from losses due to buyer insolvency, bankruptcy, or default." },
+                { question: "What is Credit Insurance?", answer: "Credit Insurance protects businesses from losses due to buyer insolvency, bankruptcy or default." },
                 { question: "What is Trade Credit Insurance?", answer: "Trade Credit Insurance safeguards businesses' receivables when customers fail to pay." },
                 { question: "What is Credit Life Insurance?", answer: "Credit Life Insurance pays off a borrower’s debt if they pass away, protecting their family from financial burden." },
-                { question: "What is Credit Shield Insurance?", answer: "Credit Shield Insurance covers outstanding balances on loans or credit cards in case of job loss, disability, or death." },
+                { question: "What is Credit Shield Insurance?", answer: "Credit Shield Insurance covers outstanding balances on loans or credit cards in case of job loss, disability or death." },
                 { question: "What is the difference between Credit Insurance and Credit Card Insurance?", answer: "Credit Insurance protects business receivables, while Credit Card Insurance covers cardholders' debts and provides travel/medical benefits." },
                 { question: "Does Credit Card Insurance cover travel or medical emergencies?", answer: "Yes, many premium credit cards include travel insurance, trip cancellation and medical emergency coverage as part of cardholder benefits." },
             ],
@@ -815,15 +816,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Comprehensive Credit Insurance plans to protect your receivables from defaults, improve cash flow, and enable safer business expansion.",
+            content: "Comprehensive Credit Insurance plans to protect your receivables from defaults, improve cash flow and enable safer business expansion.",
         },
         "cyber-risk-insurance": {
             title: "Cyber Risk Insurance",
             icon: CyberInsurance,
-            description: "Comprehensive protection against data breaches, cyberattacks, and online risks for individuals and businesses.",
+            description: "Comprehensive protection against data breaches, cyberattacks and online risks for individuals and businesses.",
             hero: {
                 title: "Protect Your Business from Cyber Threats",
-                subtitle: "Comprehensive coverage against data breaches, hacks and online risks.",
+                subtitle: "Comprehensive coverage against data breaches, hacks and online risks",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -957,11 +958,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
             faq: [
                 { question: "What is Cyber Risk Insurance?", answer: "Cyber Risk Insurance protects businesses from losses due to data breaches, hacking, ransomware and other digital threats." },
-                { question: "What does Cyber Risk Insurance cover?", answer: "It covers data breach and data loss costs, cyber extortion payments, business interruption losses due to cyber incidents, legal fees and regulatory fines, forensic investigation and notification costs, and third-party liabilities from data breaches." },
+                { question: "What does Cyber Risk Insurance cover?", answer: "It covers data breach and data loss costs, cyber extortion payments, business interruption losses due to cyber incidents, legal fees and regulatory fines, forensic investigation and notification costs and third-party liabilities from data breaches." },
                 { question: "What is Cyber Risk Liability Insurance?", answer: "This insurance protects businesses from third-party claims arising from cyber incidents, including lawsuits from customers or partners affected by data breaches." },
                 { question: "What is Cyber Risk Management Insurance?", answer: "It combines cyber risk insurance with proactive services like security assessments, training and incident response to reduce attack risks." },
                 { question: "Is Cyber Risk Insurance the same as Cyber Insurance?", answer: "Yes, the terms are often used interchangeably. Both refer to insurance protecting against losses from cyber threats." },
-                { question: "What is Cyber and Data Risk Insurance?", answer: "A policy covering both cyberattacks and risks related to unauthorized access, theft, or loss of sensitive data." },
+                { question: "What is Cyber and Data Risk Insurance?", answer: "A policy covering both cyberattacks and risks related to unauthorized access, theft or loss of sensitive data." },
                 { question: "What does a Cyber Insurance Policy include?", answer: "It includes coverage details, insured risks, limits, exclusions, premiums and the claim process related to cyber incidents." },
             ],
             resources: [
@@ -984,15 +985,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Comprehensive Cyber Risk Insurance plans to protect against data breaches, online fraud, ransomware, and other cyber threats for individuals and businesses.",
+            content: "Comprehensive Cyber Risk Insurance plans to protect against data breaches, online fraud, ransomware and other cyber threats for individuals and businesses.",
         },
         "professional-indemnity": {
             title: "Professional Indemnity Insurance",
             icon: Professional,
-            description: "Protect your business and personal assets from claims of negligence, errors, or omissions in professional services.",
+            description: "Protect your business and personal assets from claims of negligence, errors or omissions in professional services.",
             hero: {
                 title: "Shield Your Business from Legal Risks",
-                subtitle: "Protect against claims of negligence, errors, or omissions in your professional services.",
+                subtitle: "Protect against claims of negligence, errors or omissions in your professional services",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -1033,7 +1034,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     details: [
                         "Protects against negligence-related financial losses",
                         "Covers legal defence costs, settlements, court fees",
-                        "Suitable for consultants, IT, architects, and more",
+                        "Suitable for a wide range of professions (consultants, IT, architects)",
                         "Includes public liability for professional acts",
                         "Tariff-based simplicity and reliability",
                     ],
@@ -1121,12 +1122,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
             keyBenefits: [
                 { icon: "fas fa-balance-scale", title: "Legal Expense Coverage", desc: "Protects against costs from negligence or error claims." },
-                { icon: "fas fa-shield-alt", title: "Financial Security", desc: "Covers compensation payments to clients if you’re found liable." },
+                { icon: "fas fa-shield-alt", title: "Financial Security", desc: "Covers compensation payments to clients if you are found liable." },
                 { icon: "fas fa-handshake", title: "Reputation Protection", desc: "Helps maintain trust by handling disputes professionally." },
             ],
             faq: [
-                { question: "What is Indemnity Insurance?", answer: "Indemnity Insurance protects against claims for damages or losses due to negligence, errors, or omissions in professional work." },
-                { question: "What is Professional Indemnity Insurance?", answer: "Professional Indemnity Insurance covers professionals against claims of negligence, errors, or failure to fulfill duties." },
+                { question: "What is Indemnity Insurance?", answer: "Indemnity Insurance protects against claims for damages or losses due to negligence, errors or omissions in professional work." },
+                { question: "What is Professional Indemnity Insurance?", answer: "Professional Indemnity Insurance covers professionals against claims of negligence, errors or failure to fulfill duties." },
                 { question: "How does Indemnity Insurance work?", answer: "If a client claims financial loss due to your professional advice or services, indemnity insurance covers legal defense costs and any compensation you may owe." },
                 { question: "Why is Professional Indemnity Insurance important?", answer: "It protects your business and personal assets from costly legal claims, ensuring you can continue working without financial disruption." },
                 { question: "What are the features of a Professional Indemnity Insurance policy?", answer: "Coverage for legal fees and settlements, protection against negligence and errors, covers defense costs even if claims are false, option for tailored coverage based on profession." },
@@ -1152,15 +1153,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Comprehensive Professional Indemnity Insurance plans designed to protect professionals against negligence claims, legal costs, and liability damages while safeguarding their reputation and business continuity.",
+            content: "Comprehensive Professional Indemnity Insurance plans designed to protect professionals against negligence claims, legal costs and liability damages while safeguarding their reputation and business continuity.",
         },
         "jewelry-shop-insurance": {
             title: "Jewelry Shop Insurance",
             icon: JewelryInsurance,
-            description: "Comprehensive protection for jewelers against theft, fire, damage, and liability—covering stock, transit, and exhibitions.",
+            description: "Comprehensive protection for jewelers against theft, fire, damage and liability—covering stock, transit and exhibitions.",
             hero: {
                 title: "Secure Your Jewelry Business Today with Expert Jewelry Shop Insurance",
-                subtitle: "Tailored Coverage for Jewelers—Protecting Against Theft, Damage and Liability.",
+                subtitle: "Tailored Coverage for Jewelers—Protecting Against Theft, Damage and Liability",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -1202,7 +1203,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Covers shop stock in premises, safes, display windows, lockers",
                         "Includes items in custody of employees, contractors, agents",
                         "Protects transit via post, couriers, angadias, airfreight",
-                        "Covers trade equipment, fixtures & fittings",
+                        "Covers trade equipment, fixtures & fittings in shop",
                         "Add-ons: earthquake, STFI, terrorism, exhibition, cutter/goldsmith dishonesty",
                     ],
                 },
@@ -1220,7 +1221,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Declared value per section (stock, transit)",
                     details: [
                         "Covers stock & contents in premises for fire, burglary, allied perils",
-                        "Stocks in transit and custody covered",
+                        "Stocks in transit and custody covered (similar to merchant cover)",
                         "Includes money in premises and personal accident for staff",
                         "Optional extensions: employee dishonesty, exhibition coverage",
                         "Pan-India claim support under IRDAI tariff norms",
@@ -1288,17 +1289,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 },
             ],
             keyBenefits: [
-                { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Safeguards inventory from theft, fire, and damage, on-premises or in transit." },
+                { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Safeguards inventory from theft, fire and damage, on-premises or in transit." },
                 { icon: "fas fa-user-shield", title: "Employee Dishonesty Coverage", desc: "Protects against losses from employee theft or fraud." },
-                { icon: "fas fa-cogs", title: "Tailored Options", desc: "Customizable coverage like exhibition, public liability, and transit protection." },
+                { icon: "fas fa-cogs", title: "Tailored Options", desc: "Customizable coverage like exhibition, public liability and transit protection." },
             ],
             faq: [
                 { question: "What is jewelry shop insurance?", answer: "It protects your inventory—gold, diamonds, gemstones and more—against theft, fire, damage and losses during transport or exhibitions." },
-                { question: "What does a gold or jewelry insurance plan cover?", answer: "Damage or loss from fire, burglary, riots, or natural disasters; theft or accidental loss even during exhibitions; losses during transportation or while stored in secure vaults." },
+                { question: "What does a gold or jewelry insurance plan cover?", answer: "Damage or loss from fire, burglary, riots or natural disasters; theft or accidental loss even during exhibitions; losses during transportation or while stored in secure vaults." },
                 { question: "Does home insurance cover jewelry?", answer: "Standard home insurance typically includes low limits for jewelry—around ₹1,500 to ₹2,500. For higher-value items, a dedicated jewelry policy or rider is recommended." },
-                { question: "Who can purchase jewelry shop insurance?", answer: "Licensed jewelers, retailers, wholesalers, manufacturers, pawnshops, diamantaires, and traders involved in transporting or displaying expensive pieces." },
-                { question: "What documents are required to apply?", answer: "Certified valuation certificates, business registration and current inventory reports, details of security measures (vaults, CCTV), and transport or exhibition records." },
-                { question: "How are premiums calculated?", answer: "Premiums are typically about 1% of the declared value per year, varying by coverage options, total inventory value, and optional add-ons." },
+                { question: "Who can purchase jewelry shop insurance?", answer: "Eligibility includes licensed jewelers, retailers, wholesalers, manufacturers, pawnshops, diamantaires and traders involved in transporting or displaying expensive pieces." },
+                { question: "What documents are required to apply?", answer: "You will usually need certified valuation certificates, business registration and current inventory reports, details of security measures (vaults, CCTV) and transport or exhibition records." },
+                { question: "How are premiums calculated?", answer: "Premiums are typically about 1% of the declared value per year, varying by coverage options, total inventory value and optional add-ons." },
             ],
             resources: [
                 {
@@ -1320,19 +1321,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Jewelry Shop Insurance offers tailored protection for jewelers, covering stock, premises, transit, and exhibitions against theft, fire, and damage, with options for employee dishonesty and liability coverage.",
+            content: "Jewelry Shop Insurance offers tailored protection for jewelers, covering stock, premises, transit and exhibitions against theft, fire and damage, with options for employee dishonesty and liability coverage.",
         },
         "shop-insurance": {
             title: "Shop Insurance",
             icon: ShopInsurance,
-            description: "Flexible and comprehensive protection for shop owners against losses from theft, fire, disasters, and liability—ensuring business continuity.",
+            description: "Flexible and comprehensive protection for shop owners against losses from theft, fire, disasters and liability—ensuring business continuity.",
             hero: {
                 title: "Smart Coverage for Every Shop Owner",
-                subtitle: "Protect your shop from unexpected losses with flexible, all-in-one coverage.",
+                subtitle: "Protect your shop from unexpected losses with flexible, all-in-one coverage",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
-            subheading: "Specialized coverage for shops of all sizes—safeguarding assets, managing risks, and ensuring uninterrupted business.",
+            subheading: "Specialized coverage for shops of all sizes—safeguarding assets, managing risks and ensuring uninterrupted business.",
             plans: [
                 {
                     title: "Iffco Tokio",
@@ -1350,7 +1351,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Covers shop structure & contents, including furniture, stock & fixtures",
                         "Protection from fire, burglary, flood, earthquake, riot & more",
                         "Optional liability cover (tenant’s, employer’s liability)",
-                        "Covers neon signs, glass breakage, and cash-in-safe theft",
+                        "Covers neon signs, glass breakage and cash-in-safe theft",
                         "Fast claim settlement via mobile/app",
                     ],
                 },
@@ -1456,16 +1457,16 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 },
             ],
             keyBenefits: [
-                { icon: "fas fa-shield-alt", title: "Asset Protection", desc: "Covers inventory, property, and equipment from damage or theft." },
+                { icon: "fas fa-shield-alt", title: "Asset Protection", desc: "Covers inventory, property and equipment from damage or theft." },
                 { icon: "fas fa-shield-alt", title: "Liability Coverage", desc: "Protects against third-party claims for injuries or damages." },
                 { icon: "fas fa-clock", title: "Business Continuity", desc: "Ensures income stability in case of interruptions or unforeseen events." },
             ],
             faq: [
-                { question: "What is shop insurance?", answer: "A comprehensive policy that protects your business premises, inventory, equipment, and liabilities from risks like theft, fire, natural disasters, and third-party claims." },
-                { question: "What does a shop insurance policy typically cover?", answer: "Fire, theft, floods, and disasters; losses to inventory, equipment, and furniture; liability for third-party injuries; compensation for lost income during downtime; add-ons like cash-in-transit, electronics cover, and plate glass insurance." },
-                { question: "How do I file a shop insurance claim with Insurify?", answer: "Notify the insurer, submit claim form, photos, FIR (if needed), and proof of ownership. Inspections may follow, and approved claims are usually settled within 7–15 working days." },
-                { question: "Why do I need Shop Insurance?", answer: "It ensures financial security, business continuity, and peace of mind by covering unexpected losses that could disrupt operations." },
-                { question: "Why should I choose Solis Insurify for shop insurance?", answer: "Solis Insurify offers curated plans, affordable premiums, seamless online policy issuance, 24/7 claims support, and trusted service to over 10,000+ businesses in India." },
+                { question: "What is shop insurance?", answer: "A comprehensive policy that protects your business premises, inventory, equipment and liabilities from risks like theft, fire, natural disasters and third-party claims." },
+                { question: "What does a shop insurance policy typically cover?", answer: "A shop insurance policy covers fire, theft, floods and natural disasters, along with losses to inventory, equipment and furniture. It includes liability for third-party injuries and legal claims, as well as compensation for lost income during downtime. Add-ons like cash-in-transit, electronics protection and plate glass insurance provide extra security for high-risk retail operations." },
+                // { question: "How do I file a shop insurance claim with Insurify?", answer: "Notify the insurer, submit claim form, photos, FIR (if needed) and proof of ownership. Inspections may follow and approved claims are usually settled within 7–15 working days." },
+                { question: "Why do I need Shop Insurance?", answer: "Whether you have a small boutique or a large retail outlet, it ensures financial security, business continuity and peace of mind by covering unexpected losses that could disrupt operations." },
+                // { question: "Why should I choose Solis Insurify for shop insurance?", answer: "Solis Insurify offers curated plans, affordable premiums, seamless online policy issuance, 24/7 claims support and trusted service to over 10,000+ businesses in India." },
             ],
             resources: [
                 {
@@ -1487,19 +1488,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Shop Insurance protects your retail business from losses due to fire, theft, natural disasters, and liability claims, while ensuring business continuity through income protection and customizable add-ons.",
+            content: "Shop Insurance protects your retail business from losses due to fire, theft, natural disasters and liability claims, while ensuring business continuity through income protection and customizable add-ons.",
         },
         "boilers-machinery-insurance": {
             title: "Boilers & Machinery Insurance",
             icon: BoilersAndMachinery,
-            description: "Comprehensive protection for boilers, machinery, and critical equipment against sudden breakdowns, ensuring minimal downtime and reduced financial burden.",
+            description: "Comprehensive protection for boilers, machinery and critical equipment against sudden breakdowns, ensuring minimal downtime and reduced financial burden.",
             hero: {
                 title: "Protect Your Equipment, Protect Your Business",
-                subtitle: "Coverage for sudden breakdowns of boilers, machinery, and plant equipment to keep your operations running smoothly.",
+                subtitle: "Coverage for sudden breakdowns of boilers, machinery and plant equipment to keep your operations running smoothly",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
-            subheading: "Safeguard your boilers, machinery, and plant equipment from unexpected breakdowns with expert coverage that keeps your operations moving.",
+            subheading: "Safeguard your boilers, machinery and plant equipment from unexpected breakdowns with expert coverage that keeps your operations moving.",
             plans: [
                 {
                     title: "Iffco Tokio",
@@ -1536,7 +1537,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     details: [
                         "Protects against internal explosion, electrical and mechanical breakdown",
                         "Covers accidental damage during operation and maintenance",
-                        "Includes air-conditioning and allied plant machinery",
+                        "Includes cover for air-conditioning and allied plant machinery",
                         "Optional cover for loss due to business interruption",
                         "Nationwide claim settlement and expert survey support",
                     ],
@@ -1575,7 +1576,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Declared sum insured based on machinery values",
                     details: [
                         "Comprehensive coverage for breakdowns and accidental damage",
-                        "Includes boilers, pressure vessels, machinery, equipment",
+                        "Includes cover for boilers, pressure vessels, machinery, equipment",
                         "Protection during operation, testing, commissioning",
                         "Optional add-ons: business interruption, third-party liability",
                         "Fast claim process with expert loss assessment",
@@ -1628,11 +1629,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { icon: "fas fa-wallet", title: "Covers Repair & Replacement Costs", desc: "Reduces financial burden of expensive equipment failures." },
             ],
             faq: [
-                { question: "What is Boiler & Machinery (Equipment Breakdown) Insurance?", answer: "It covers sudden, accidental breakdowns of boilers, machinery, and electrical equipment, paying for repairs or replacements to minimise business interruptions." },
-                { question: "What does it include?", answer: "Coverage for boilers, pressure vessels, electrical systems, production machinery, and HVAC equipment against accidental breakdowns." },
+                { question: "What is Boiler & Machinery (Equipment Breakdown) Insurance?", answer: "It covers sudden, accidental breakdowns of boilers, machinery and electrical equipment, paying for repairs or replacements to minimise business interruptions." },
+                { question: "What does it include?", answer: "Coverage for boilers, pressure vessels, electrical systems, production machinery and HVAC equipment against accidental breakdowns." },
                 { question: "How is it different from standard property insurance?", answer: "Property insurance covers external damage (fire, storms), while Boiler & Machinery covers internal breakdowns of equipment." },
-                { question: "What equipment is typically covered?", answer: "Boilers, pressure vessels, generators, production machinery, HVAC, and electrical systems." },
-                { question: "Who should consider this coverage?", answer: "Manufacturers, hospitals, hotels, and businesses relying on boilers, machinery, or critical equipment." },
+                { question: "What equipment is typically covered?", answer: "Boilers, pressure vessels, generators, production machinery, HVAC and electrical systems." },
+                { question: "Who should consider this coverage?", answer: "Manufacturers, hospitals, hotels and businesses relying on boilers, machinery or critical equipment." },
             ],
             resources: [
                 {
@@ -1654,15 +1655,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Boilers & Machinery Insurance covers sudden and accidental breakdowns of boilers, machinery, and plant equipment, ensuring quick repairs, reduced downtime, and financial protection against costly failures."
+            content: "Boilers & Machinery Insurance covers sudden and accidental breakdowns of boilers, machinery and plant equipment, ensuring quick repairs, reduced downtime and financial protection against costly failures."
         },
         "errors-omissions-insurance": {
             title: "Errors & Omissions (E&O) Insurance",
             icon: ErrorsAndOmissions,
-            description: "Protects professionals and service providers against legal claims, negligence, and financial losses caused by mistakes, omissions, or professional errors.",
+            description: "Protects professionals and service providers against legal claims, negligence and financial losses caused by mistakes, omissions or professional errors.",
             hero: {
                 title: "Don’t Let Errors Drain Your Business",
-                subtitle: "Safeguard against claims and mistakes with E&O coverage.",
+                subtitle: "Safeguard against claims and mistakes with E&O coverage",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -1789,17 +1790,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
             keyBenefits: [
                 { icon: "fas fa-balance-scale", title: "Covers Legal Defence Costs", desc: "Pays for attorney fees and court expenses if a client sues." },
-                { icon: "fas fa-user-shield", title: "Protection Against Negligence Claims", desc: "Covers errors, omissions, or professional mistakes." },
+                { icon: "fas fa-user-shield", title: "Protection Against Negligence Claims", desc: "Covers errors, omissions or professional mistakes." },
                 { icon: "fas fa-wallet", title: "Financial Loss Coverage", desc: "Helps pay settlements or judgments awarded to clients." },
             ],
             faq: [
-                { question: "What is Errors & Omissions Insurance?", answer: "Protects against claims of negligence, mistakes, or failure to deliver services causing client financial loss." },
-                { question: "Who should buy it?", answer: "Consultants, IT firms, architects, accountants, marketing agencies, legal professionals, and trainers—any service provider." },
+                { question: "What is Errors & Omissions Insurance?", answer: "Protects against claims of negligence, mistakes or failure to deliver services causing client financial loss." },
+                { question: "Who should buy it?", answer: "Consultants, IT firms, architects, accountants, marketing agencies, legal professionals and trainers—any service provider." },
                 { question: "What does it cover?", answer: "Legal defence, settlements, negligent acts, certain contract breaches and client claims." },
-                { question: "What isn’t covered?", answer: "Fraud, bodily injury/property damage, employee claims, and cyberattacks (unless added separately)." },
-                { question: "Is it legally required?", answer: "Not by law, but often needed by contracts or clients, especially in IT, finance, and consulting." },
+                { question: "What isn’t covered?", answer: "Fraud, bodily injury/property damage, employee claims and cyberattacks (unless added separately)." },
+                { question: "Is it legally required?", answer: "Not by law, but often needed by contracts or clients, especially in IT, finance and consulting." },
                 { question: "How much coverage do I need?", answer: "Based on revenue and risk; small firms: ₹10 L–₹1 Cr, large firms: ₹5–₹50 Cr." },
-                { question: "Difference between E&O and Professional Indemnity?", answer: "They are the same; E&O is used in IT/media, while Professional Indemnity is used in legal, medical, and finance sectors." },
+                { question: "Difference between E&O and Professional Indemnity?", answer: "They are the same; E&O is used in IT/media, while Professional Indemnity is used in legal, medical and finance sectors." },
             ],
             resources: [
                 {
@@ -1821,12 +1822,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Errors & Omissions (E&O) Insurance provides legal and financial protection to service providers and professionals against claims of negligence, mistakes, or omissions, ensuring your business remains secure from costly disputes."
+            content: "Errors & Omissions (E&O) Insurance provides legal and financial protection to service providers and professionals against claims of negligence, mistakes or omissions, ensuring your business remains secure from costly disputes."
         },
         "workmens-compensation-policy": {
             title: "Workmen’s Compensation Insurance",
             icon: WorkmanCompensation,
-            description: "Statutory coverage for workplace injuries, disabilities, and employer liabilities, ensuring compliance and financial protection for both employees and employers.",
+            description: "Statutory coverage for workplace injuries, disabilities and employer liabilities, ensuring compliance and financial protection for both employees and employers.",
             hero: {
                 title: "Cover Workplace Injuries",
                 subtitle: "Coverage for workplace injuries and liabilities to protect your employees and your business.",
@@ -1849,7 +1850,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Statutory limits as per the Workmen’s Compensation Act",
                     details: [
                         "Covers legal liability for employee injury or death at work",
-                        "Provides compensation for medical expenses, disability, and death benefits",
+                        "Provides compensation for medical expenses, disability and death benefits",
                         "Includes coverage for contractors and subcontractors’ employees",
                         "Covers occupational diseases and accidents during work hours",
                         "Quick claim settlement with expert legal assistance",
@@ -1868,8 +1869,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "Generally 0.5%–2.5% of total payroll",
                     coverage: "As mandated by law and policy declaration",
                     details: [
-                        "Protects employers against claims from employee injury, illness, or death",
-                        "Covers permanent, temporary disability, and death compensation",
+                        "Protects employers against claims from employee injury, illness or death",
+                        "Covers permanent, temporary disability and death compensation",
                         "Includes medical expenses and rehabilitation costs",
                         "Extensions available for contractual liability and occupational diseases",
                         "Strong pan-India claim support network",
@@ -1908,8 +1909,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "Usually 0.5%–2.5% of total wages paid",
                     coverage: "Legal statutory limits as per Indian laws",
                     details: [
-                        "Covers employee injury, disability, or death during work",
-                        "Includes medical expenses, compensation, and rehabilitation",
+                        "Covers employee injury, disability or death during work",
+                        "Includes medical expenses, compensation and rehabilitation",
                         "Covers both permanent and temporary disabilities",
                         "Optional covers for contractors and subcontractors’ employees",
                         "Fast claims processing with legal support",
@@ -1929,7 +1930,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Statutory limits per Workmen’s Compensation Act",
                     details: [
                         "Protects employers against liability from employee injury or death",
-                        "Covers compensation for medical treatment, disability, and death benefits",
+                        "Covers compensation for medical treatment, disability and death benefits",
                         "Includes occupational disease coverage",
                         "Optional cover for contract and casual workers",
                         "Smooth claim settlement process",
@@ -1948,7 +1949,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "Typically 0.5%–3% of total wages",
                     coverage: "Statutory limits as per applicable laws",
                     details: [
-                        "Employer liability cover for employee injuries, disabilities, and death",
+                        "Employer liability cover for employee injuries, disabilities and death",
                         "Includes medical expenses and rehabilitation costs",
                         "Covers occupational diseases and accidental injuries",
                         "Option to cover contract and casual workers",
@@ -1962,9 +1963,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { icon: "fas fa-balance-scale", title: "Legal Liability Coverage", desc: "Protects against employee injury claims." },
             ],
             faq: [
-                { question: "What is Workmen’s Compensation Insurance?", answer: "A statutory policy covering medical expenses, lost wages, and rehabilitation for work-related injuries or illnesses." },
-                { question: "What are the benefits for employers?", answer: "Ensures legal compliance, protects against medical/legal costs, and builds employee trust." },
-                { question: "Who is eligible for coverage?", answer: "Full-time, part-time, contract, and temporary workers under the Employees’ Compensation Act, 1923." },
+                { question: "What is Workmen’s Compensation Insurance?", answer: "A statutory policy covering medical expenses, lost wages and rehabilitation for work-related injuries or illnesses." },
+                { question: "What are the benefits for employers?", answer: "Ensures legal compliance, protects against medical/legal costs and builds employee trust." },
+                { question: "Who is eligible for coverage?", answer: "Full-time, part-time, contract and temporary workers under the Employees’ Compensation Act, 1923." },
                 { question: "Is this policy mandatory?", answer: "Yes, employers must provide compensation for work-related injuries as per the Act." },
                 { question: "How is compensation calculated?", answer: "Based on the injury’s severity and the employee’s wages as per the Act." },
             ],
@@ -1988,15 +1989,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Workmen’s Compensation Insurance provides employers with statutory coverage for employee injuries, disabilities, or death caused by workplace accidents or occupational diseases, ensuring compliance and employee welfare."
+            content: "Workmen’s Compensation Insurance provides employers with statutory coverage for employee injuries, disabilities or death caused by workplace accidents or occupational diseases, ensuring compliance and employee welfare."
         },
         "cattle-insurance": {
             title: "Cattle Insurance",
             icon: CattleInsurance,
-            description: "Comprehensive livestock coverage for farmers and cattle owners, protecting against losses from death, disease, accidents, theft, and natural calamities.",
+            description: "Comprehensive livestock coverage for farmers and cattle owners, protecting against losses from death, disease, accidents, theft and natural calamities.",
             hero: {
                 title: "Protect Your Livestock Investment",
-                subtitle: "Covers loss of cattle due to accidents, diseases, and natural calamities.",
+                subtitle: "Covers loss of cattle due to accidents, diseases and natural calamities.",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
 
@@ -2129,12 +2130,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { icon: "fas fa-tags", title: "Affordable Premiums", desc: "Low-cost protection for valuable livestock." },
             ],
             faq: [
-                { question: "What is cattle insurance?", answer: "It protects livestock owners from financial loss due to cattle death, disease, accidents, or permanent disability." },
-                { question: "What does it cover?", answer: "Covers death (accidents, disease, disasters) and permanent total disability; excludes theft, intentional harm, and pre-existing conditions." },
+                { question: "What is cattle insurance?", answer: "It protects livestock owners from financial loss due to cattle death, disease, accidents or permanent disability." },
+                { question: "What does it cover?", answer: "Covers death (accidents, disease, disasters) and permanent total disability; excludes theft, intentional harm and pre-existing conditions." },
                 { question: "How is the premium calculated?", answer: "Usually ~4% of market value annually, with possible discounts under schemes." },
                 { question: "Are there government-supported schemes?", answer: "Yes, many state and central schemes subsidise premiums for farmers." },
-                { question: "Which insurers offer it in India?", answer: "New India, Oriental, United India, National, SBI General, ICICI Lombard, Bajaj Allianz, HDFC ERGO, and others." },
-                { question: "What documents are needed?", answer: "Proposal form, veterinary health certificate, cattle photos, and ear-tag ID." },
+                { question: "Which insurers offer it in India?", answer: "New India, Oriental, United India, National, SBI General, ICICI Lombard, Bajaj Allianz, HDFC ERGO and others." },
+                { question: "What documents are needed?", answer: "Proposal form, veterinary health certificate, cattle photos and ear-tag ID." },
             ],
             resources: [
                 {
@@ -2156,19 +2157,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#",
                 },
             ],
-            content: "Cattle Insurance is a vital safeguard for farmers, providing financial protection against losses from death, disease, accidents, theft, and natural disasters. With affordable premiums and multiple coverage options, it ensures stability for rural livelihoods."
+            content: "Cattle Insurance is a vital safeguard for farmers, providing financial protection against losses from death, disease, accidents, theft and natural disasters. With affordable premiums and multiple coverage options, it ensures stability for rural livelihoods."
         },
         "stfi-insurance": {
             title: "STFI (Storm, Tempest, Flood, Inundation) Insurance",
             icon: STFIInsurance,
-            description: "Protection for your assets against natural disasters such as storms, cyclones, floods, and heavy rains under Fire & Special Perils policies.",
+            description: "Protection for your assets against natural disasters such as storms, cyclones, floods and heavy rains under Fire & Special Perils policies.",
             hero: {
                 title: "Protect Your Assets from Natural Disasters",
-                subtitle: "Covers losses from storms, floods, and heavy rains to keep your business secure.",
+                subtitle: "Covers losses from storms, floods and heavy rains to keep your business secure.",
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Comprehensive STFI coverage to protect homes, businesses, and industries from severe weather-related losses.",
+            subheading: "Comprehensive STFI coverage to protect homes, businesses and industries from severe weather-related losses.",
             plans: [
                 {
                     title: "STFI Insurance Cover",
@@ -2297,11 +2298,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { icon: "fas fa-cogs", title: "Quick Recovery", desc: "Ensures faster restoration and claim support after events." }
             ],
             faq: [
-                { question: "What is STFI in insurance?", answer: "It covers Storm, Tempest, Flood, and Inundation under fire/property insurance for weather-related damages." },
+                { question: "What is STFI in insurance?", answer: "It covers Storm, Tempest, Flood and Inundation under fire/property insurance for weather-related damages." },
                 { question: "What is the full form of STFI?", answer: "Storm, Tempest, Flood, Inundation." },
-                { question: "What is STFI cover?", answer: "Protection against windstorms, cyclones, heavy rain, floods, and waterlogging damages." },
-                { question: "Which policies include STFI cover?", answer: "Included in SFSP, Bharat Griha Raksha, Bharat Sookshma/Madhyam Udyam Suraksha, and industrial fire policies." },
-                { question: "What risks are covered under STFI?", answer: "Storm (strong winds), Tempest (severe storms), Flood (overflow of water), and Inundation (water accumulation)." }
+                { question: "What is STFI cover?", answer: "Protection against windstorms, cyclones, heavy rain, floods and waterlogging damages." },
+                { question: "Which policies include STFI cover?", answer: "Included in SFSP, Bharat Griha Raksha, Bharat Sookshma/Madhyam Udyam Suraksha and industrial fire policies." },
+                { question: "What risks are covered under STFI?", answer: "Storm (strong winds), Tempest (severe storms), Flood (overflow of water) and Inundation (water accumulation)." }
             ],
             resources: [
                 {
@@ -2323,12 +2324,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#"
                 }
             ],
-            content: "STFI coverage is an essential safeguard under fire and special perils insurance, protecting against losses from storms, cyclones, floods, and waterlogging. This add-on ensures that both structure and contents are secured against nature’s most damaging events."
+            content: "STFI coverage is an essential safeguard under fire and special perils insurance, protecting against losses from storms, cyclones, floods and waterlogging. This add-on ensures that both structure and contents are secured against nature’s most damaging events."
         },
         "earthquake-volcano-insurance": {
             title: "Earthquake & Volcanic Activity Insurance",
             icon: EarthquakeInsurance,
-            description: "Protect your property, belongings, and livelihood from the devastating effects of earthquakes and volcanic eruptions with comprehensive coverage options.",
+            description: "Protect your property, belongings and livelihood from the devastating effects of earthquakes and volcanic eruptions with comprehensive coverage options.",
             hero: {
                 title: "Protect What Matters When the Ground Shakes.",
                 subtitle: "Get comprehensive coverage against Earthquakes and Volcanic Eruptions.",
@@ -2459,15 +2460,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
             keyBenefits: [
-                { icon: "fas fa-globe", title: "Property Damage Coverage", desc: "Covers repair or replacement costs for homes, buildings, and structures damaged by earthquakes or volcanic eruptions." },
-                { icon: "fas fa-shield-alt", title: "Contents Protection", desc: "Includes coverage for personal belongings, furniture, and appliances damaged due to ground shaking or ashfall." },
+                { icon: "fas fa-globe", title: "Property Damage Coverage", desc: "Covers repair or replacement costs for homes, buildings and structures damaged by earthquakes or volcanic eruptions." },
+                { icon: "fas fa-shield-alt", title: "Contents Protection", desc: "Includes coverage for personal belongings, furniture and appliances damaged due to ground shaking or ashfall." },
                 { icon: "fas fa-ban", title: "Temporary Living Expenses", desc: "Pays for alternate accommodation and essential living costs if your home becomes uninhabitable." }
             ],
             faq: [
-                { question: "What does earthquake and volcanic activity insurance cover?", answer: "Covers damage to property and belongings from earthquakes, eruptions, ash fall, lava flow, and related events." },
+                { question: "What does earthquake and volcanic activity insurance cover?", answer: "Covers damage to property and belongings from earthquakes, eruptions, ash fall, lava flow and related events." },
                 { question: "Is this coverage included in standard home insurance?", answer: "Usually not. It is often an add-on or a separate policy because these risks are specialized." },
-                { question: "Who should consider purchasing this insurance?", answer: "Homeowners, business owners, and investors in high-risk zones." },
-                { question: "How are premiums calculated for this insurance?", answer: "Based on location, construction type, property value, and regional risk level." },
+                { question: "Who should consider purchasing this insurance?", answer: "Homeowners, business owners and investors in high-risk zones." },
+                { question: "How are premiums calculated for this insurance?", answer: "Based on location, construction type, property value and regional risk level." },
                 { question: "What steps should I take after an earthquake or volcanic event?", answer: "Ensure safety first, document damages with photos/videos, notify your insurer promptly and file a claim with all necessary details." },
                 { question: "Does this insurance cover temporary living expenses if my home is uninhabitable?", answer: "Some policies include this—check your policy for details." }
             ],
@@ -2496,14 +2497,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
         "tunnel-work-insurance": {
             title: "Leg Tunnel Work Insurance",
             icon: LegTunnelInsurance,
-            description: "Specialized coverage designed to protect workers, equipment, and projects in tunnel construction, ensuring safety and minimizing financial risk during underground works.",
+            description: "Specialized coverage designed to protect workers, equipment and projects in tunnel construction, ensuring safety and minimizing financial risk during underground works.",
             hero: {
                 title: "Secure Your Leg Tunnel Project with Comprehensive Insurance",
                 subtitle: "Protect Workers and Projects with Specialized Tunnel Work Insurance",
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Comprehensive engineering risk coverage for tunnel construction, boiler equipment, and high-pressure underground works.",
+            subheading: "Comprehensive engineering risk coverage for tunnel construction, boiler equipment and high-pressure underground works.",
             plans: [
                 {
                     title: "Iffco Tokio",
@@ -2520,7 +2521,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     details: [
                         "Covers sudden breakdown of boilers, pressure vessels, tunnel equipment",
                         "Protection against fire, explosion, electrical faults",
-                        "Includes cover during construction, testing, or commissioning",
+                        "Includes cover during construction, testing or commissioning",
                         "Covers damage to surrounding works (e.g., tunnel lining)",
                         "24×7 technical support & fast claim handling"
                     ]
@@ -2629,17 +2630,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             keyBenefits: [
                 { icon: "fas fa-hard-hat", title: "Efficient Underground Access", desc: "Enables safe and direct access to deep construction or mining areas." },
                 { icon: "fas fa-user-shield", title: "Improved Worker Safety", desc: "Designed to reduce risk in confined and high-pressure environments." },
-                { icon: "fas fa-project-diagram", title: "Supports Critical Infrastructure", desc: "Essential for laying utilities, transportation tunnels, and structural foundations." }
+                { icon: "fas fa-project-diagram", title: "Supports Critical Infrastructure", desc: "Essential for laying utilities, transportation tunnels and structural foundations." }
             ],
             faq: [
-                { question: "What is Leg Tunnel Work Insurance?", answer: "It’s specialized insurance coverage for workers and projects involved in tunnel construction, including protection for accidents, injuries, and property damage." },
-                { question: "What risks does this insurance cover?", answer: "Covers worker injuries, equipment damage, structural failures, and project delays specific to tunnel construction." },
-                { question: "Who should buy Leg Tunnel Work Insurance?", answer: "Contractors, construction companies, and workers involved in underground tunnel projects." },
+                { question: "What is Leg Tunnel Work Insurance?", answer: "It’s specialized insurance coverage for workers and projects involved in tunnel construction, including protection for accidents, injuries and property damage." },
+                { question: "What risks does this insurance cover?", answer: "Covers worker injuries, equipment damage, structural failures and project delays specific to tunnel construction." },
+                { question: "Who should buy Leg Tunnel Work Insurance?", answer: "Contractors, construction companies and workers involved in underground tunnel projects." },
                 { question: "Does it cover delays in construction?", answer: "Yes, Delay in Start-Up (DSU) coverage compensates for financial losses due to insured delays." },
                 { question: "Is third-party liability included?", answer: "Typically, yes. It covers claims from injuries or damages to third parties during tunnel work." },
-                { question: "Can the coverage be customized?", answer: "Yes, policies can be tailored to the project size, location, duration, and specific risks." },
-                { question: "How is the premium determined?", answer: "Premiums depend on project value, location, construction method, coverage, and claims history." },
-                { question: "How to file a claim in case of damage?", answer: "Notify your insurer, document the damages, and cooperate with surveyors for assessment." }
+                { question: "Can the coverage be customized?", answer: "Yes, policies can be tailored to the project size, location, duration and specific risks." },
+                { question: "How is the premium determined?", answer: "Premiums depend on project value, location, construction method, coverage and claims history." },
+                { question: "How to file a claim in case of damage?", answer: "Notify your insurer, document the damages and cooperate with surveyors for assessment." }
             ],
             resources: [
                 {
@@ -2651,7 +2652,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     image: "https://images.unsplash.com/photo-1601037787080-6cedae31a95c?q=80&w=708&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                     title: "Engineering Risk Coverage Explained",
-                    description: "Understand all-risk policies for boilers, tunnels, and civil works.",
+                    description: "Understand all-risk policies for boilers, tunnels and civil works.",
                     link: "#"
                 },
                 {
@@ -2661,19 +2662,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     link: "#"
                 }
             ],
-            content: "Leg Tunnel Work Insurance is a highly specialized form of engineering risk cover that safeguards both the workforce and critical infrastructure during tunnel construction projects. This insurance typically covers mechanical failures, structural collapse, worker injury, project delays, and third-party liabilities. It’s essential for contractors working in confined, high-pressure, and high-risk underground environments."
+            content: "Leg Tunnel Work Insurance is a highly specialized form of engineering risk cover that safeguards both the workforce and critical infrastructure during tunnel construction projects. This insurance typically covers mechanical failures, structural collapse, worker injury, project delays and third-party liabilities. It’s essential for contractors working in confined, high-pressure and high-risk underground environments."
         },
-        "coverage-for-valuable-documents": {
+        "valuable-documents-insurance": {
             title: "Coverage for valuable documents",
             icon: CoverageForValuable,
-            description: "Specialized insurance that safeguards important legal, financial, and personal records from loss, theft, or damage, ensuring recovery and peace of mind.",
+            description: "Specialized insurance that safeguards important legal, financial and personal records from loss, theft or damage, ensuring recovery and peace of mind.",
             hero: {
                 title: "Protect Your Priceless Documents",
                 subtitle: "Secure Legal, Financial and Personal Records with Comprehensive Coverage",
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Comprehensive coverage for irreplaceable documents, protecting against loss, theft, damage, and providing restoration or replacement support.",
+            subheading: "Comprehensive coverage for irreplaceable documents, protecting against loss, theft, damage and providing restoration or replacement support.",
 
             plans: [
                 {
@@ -2799,18 +2800,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             keyBenefits: [
-                { icon: "fas fa-shield-alt", title: "Protection Against Loss or Damage", desc: "Safeguards important documents from fire, theft, or natural disasters." },
+                { icon: "fas fa-shield-alt", title: "Protection Against Loss or Damage", desc: "Safeguards important documents from fire, theft or natural disasters." },
                 { icon: "fas fa-file-medical", title: "Restoration and Recovery", desc: "Covers the cost of restoring or replacing lost or damaged documents." },
-                { icon: "fas fa-peace", title: "Peace of Mind", desc: "Ensures legal, financial, and personal records are secured and protected." }
+                { icon: "fas fa-peace", title: "Peace of Mind", desc: "Ensures legal, financial and personal records are secured and protected." }
             ],
 
             faq: [
                 { question: "What is Valuable Documents Insurance?", answer: "A specialized policy that protects against loss, theft or damage to important documents like deeds, contracts and certificates." },
-                { question: "What types of documents are covered?", answer: "Property deeds and titles, business contracts, certificates, legal documents, financial records, blueprints, and architectural plans." },
-                { question: "What risks are covered under this policy?", answer: "Fire, theft, accidental damage, water damage, vandalism, and sabotage." },
-                { question: "Who should consider this insurance?", answer: "Individuals with irreplaceable documents, businesses, law firms, architects, educational institutions, and medical offices." },
-                { question: "Is digital data or media covered?", answer: "Some policies may include coverage for digital files, hard drives, and storage media—check specific terms." },
-                { question: "Does this insurance cover document recovery costs?", answer: "Yes, most policies include restoration, duplication, notarization, or reissue costs." }
+                { question: "What types of documents are covered?", answer: "Property deeds and titles, business contracts, certificates, legal documents, financial records, blueprints and architectural plans." },
+                { question: "What risks are covered under this policy?", answer: "Fire, theft, accidental damage, water damage, vandalism and sabotage." },
+                { question: "Who should consider this insurance?", answer: "Individuals with irreplaceable documents, businesses, law firms, architects, educational institutions and medical offices." },
+                { question: "Is digital data or media covered?", answer: "Some policies may include coverage for digital files, hard drives and storage media—check specific terms." },
+                { question: "Does this insurance cover document recovery costs?", answer: "Yes, most policies include restoration, duplication, notarization or reissue costs." }
             ],
 
             resources: [
@@ -2834,12 +2835,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            content: "Valuable Documents Insurance protects irreplaceable legal, financial, and personal records from loss, theft, or damage. It offers coverage for restoration or replacement costs, including professional and legal fees. Essential for individuals and businesses that rely on physical records, this insurance provides peace of mind by ensuring important documents remain protected in any situation."
+            content: "Valuable Documents Insurance protects irreplaceable legal, financial and personal records from loss, theft or damage. It offers coverage for restoration or replacement costs, including professional and legal fees. Essential for individuals and businesses that rely on physical records, this insurance provides peace of mind by ensuring important documents remain protected in any situation."
         },
         "contractor-plant-machinery-insurance": {
             title: "Contractor's Plant & Machinery Insurance",
             icon: ContractorInsurance,
-            description: "Specialized coverage for construction equipment, protecting against damage, theft, breakdowns, and operational risks both on-site and in transit.",
+            description: "Specialized coverage for construction equipment, protecting against damage, theft, breakdowns and operational risks both on-site and in transit.",
 
             hero: {
                 title: "Safeguard Your Site Assets",
@@ -2850,7 +2851,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             subheading: "Comprehensive protection for contractor-owned or leased machinery, ensuring minimal downtime and financial security in case of damage or loss.",
 
             keyBenefits: [
-                { icon: "fas fa-shield-alt", title: "All-Risk Protection", desc: "Covers damage, theft, fire, and breakdowns." },
+                { icon: "fas fa-shield-alt", title: "All-Risk Protection", desc: "Covers damage, theft, fire and breakdowns." },
                 { icon: "fas fa-truck-loading", title: "On-Site & Transit Coverage", desc: "Ensures equipment is protected wherever it operates." },
                 { icon: "fas fa-business-time", title: "Minimized Downtime", desc: "Fast claims help reduce project delays and losses." }
             ],
@@ -2910,7 +2911,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Insured as per machinery replacement cost",
                     details: [
                         "Covers breakdown of boilers, cranes, pumps, compressors, etc.",
-                        "Protection against mechanical, electrical, or accidental damage",
+                        "Protection against mechanical, electrical or accidental damage",
                         "Includes transportation, erection and commissioning risks",
                         "Suitable add-ons: hire charges, dismantling cover",
                         "Dedicated support for quick claim handling"
@@ -2979,13 +2980,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             faq: [
-                { question: "What is Contractor’s Plant and Machinery Insurance?", answer: "It’s a policy that covers loss or damage to construction equipment like cranes, excavators, and machinery—whether on-site or in transit." },
-                { question: "What types of machinery are covered?", answer: "Excavators, cranes, loaders, bulldozers, concrete mixers, compressors, and other contractor-owned or leased equipment." },
-                { question: "What risks are covered under CPM Insurance?", answer: "Fire, explosion, accidental damage, theft, natural disasters (flood, storm, earthquake), and collision or overturning during use or transit." },
+                { question: "What is Contractor’s Plant and Machinery Insurance?", answer: "It’s a policy that covers loss or damage to construction equipment like cranes, excavators and machinery—whether on-site or in transit." },
+                { question: "What types of machinery are covered?", answer: "Excavators, cranes, loaders, bulldozers, concrete mixers, compressors and other contractor-owned or leased equipment." },
+                { question: "What risks are covered under CPM Insurance?", answer: "Fire, explosion, accidental damage, theft, natural disasters (flood, storm, earthquake) and collision or overturning during use or transit." },
                 { question: "Is breakdown or wear and tear covered?", answer: "Normal wear and tear and gradual deterioration are excluded unless specifically added via endorsements." },
-                { question: "Where is the coverage applicable?", answer: "At the construction site, during operation or rest, while dismantling, overhauling, or in transit (within India)." },
-                { question: "Who should buy CPM insurance?", answer: "Civil contractors, infrastructure companies, equipment rental firms, and developers using heavy machinery." },
-                { question: "How is the premium calculated?", answer: "Premium depends on type and age of machinery, sum insured, site risk profile, duration of coverage, and add-ons." }
+                { question: "Where is the coverage applicable?", answer: "At the construction site, during operation or rest, while dismantling, overhauling or in transit (within India)." },
+                { question: "Who should buy CPM insurance?", answer: "Civil contractors, infrastructure companies, equipment rental firms and developers using heavy machinery." },
+                { question: "How is the premium calculated?", answer: "Premium depends on type and age of machinery, sum insured, site risk profile, duration of coverage and add-ons." }
             ],
             resources: [
                 {
@@ -3008,20 +3009,20 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            content: "Contractor's Plant & Machinery Insurance protects valuable construction and infrastructure equipment from risks like damage, theft, breakdowns, and accidents. It ensures minimal downtime, covers both on-site and transit risks, and supports contractors with fast claim settlements. Essential for contractors, builders, and rental companies to safeguard their operational assets."
+            content: "Contractor's Plant & Machinery Insurance protects valuable construction and infrastructure equipment from risks like damage, theft, breakdowns and accidents. It ensures minimal downtime, covers both on-site and transit risks and supports contractors with fast claim settlements. Essential for contractors, builders and rental companies to safeguard their operational assets."
         },
         "public-liability-insurance": {
             title: "Public Liability Insurance",
             icon: PublicLiability,
-            description: "Protects businesses from legal and financial liabilities arising from third-party bodily injury, property damage, and associated legal costs.",
+            description: "Protects businesses from legal and financial liabilities arising from third-party bodily injury, property damage and associated legal costs.",
 
             hero: {
                 title: "Protect Your Business from Third-Party Risks",
-                subtitle: "Coverage for injury, property damage, and legal costs — stay secure, stay compliant.",
+                subtitle: "Coverage for injury, property damage and legal costs — stay secure, stay compliant.",
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death, or property damage.",
+            subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death or property damage.",
 
             keyBenefits: [
                 { icon: "fas fa-user-shield", title: "Covers Third-Party Injuries", desc: "Protects against legal claims for bodily harm." },
@@ -3146,10 +3147,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
 
             faq: [
                 { question: "What is Public Liability Insurance?", answer: "It covers legal liability for bodily injury or property damage caused to third parties due to your business operations." },
-                { question: "Who needs Public Liability Insurance?", answer: "Any business interacting with clients, customers, vendors, or the public—such as retailers, contractors, manufacturers, consultants, and event organizers." },
-                { question: "What does Public Liability Insurance typically cover?", answer: "Third-party bodily injury or death, property damage, legal fees, court costs, and compensation awarded." },
-                { question: "What is not covered under Public Liability Insurance?", answer: "Employee injuries, intentional damage, illegal activities, professional errors, and contractual liabilities unless included." },
-                { question: "How is the premium calculated?", answer: "Based on nature of business, annual turnover, risk exposure, coverage amount, and number of business locations." },
+                { question: "Who needs Public Liability Insurance?", answer: "Any business interacting with clients, customers, vendors or the public—such as retailers, contractors, manufacturers, consultants and event organizers." },
+                { question: "What does Public Liability Insurance typically cover?", answer: "Third-party bodily injury or death, property damage, legal fees, court costs and compensation awarded." },
+                { question: "What is not covered under Public Liability Insurance?", answer: "Employee injuries, intentional damage, illegal activities, professional errors and contractual liabilities unless included." },
+                { question: "How is the premium calculated?", answer: "Based on nature of business, annual turnover, risk exposure, coverage amount and number of business locations." },
                 { question: "What is AOA and AOY?", answer: "AOA (Any One Accident) is the maximum per claim payout; AOY (Any One Year) is the maximum payout in a policy year." },
                 { question: "Is it mandatory?", answer: "Mandatory under the Public Liability Insurance Act, 1991 for businesses handling hazardous substances; optional but recommended for others." }
             ],
@@ -3175,7 +3176,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            content: "Public Liability Insurance safeguards businesses from unexpected legal and financial liabilities arising from third-party claims for injury, death, or property damage. It covers legal defense, settlement costs, and compensations, helping businesses remain compliant and financially secure."
+            content: "Public Liability Insurance safeguards businesses from unexpected legal and financial liabilities arising from third-party claims for injury, death or property damage. It covers legal defense, settlement costs and compensations, helping businesses remain compliant and financially secure."
         },
         "agriculture-pump-set-insurance": {
             title: "Agriculture Pump Set Policy",
@@ -3188,7 +3189,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Comprehensive insurance for agricultural pump sets, ensuring uninterrupted irrigation and protection against theft, fire, lightning, and breakdowns.",
+            subheading: "Comprehensive insurance for agricultural pump sets, ensuring uninterrupted irrigation and protection against theft, fire, lightning and breakdowns.",
 
             keyBenefits: [
                 { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Protects against theft, fire, lightning and breakdowns." },
@@ -3307,7 +3308,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { question: "Is theft covered under the policy?", answer: "Yes, theft is covered under the Agriculture Pump Set Policy, provided it is specifically included in the coverage and supported by necessary documentation such as an FIR." }
             ],
 
-            content: "Agriculture Pump Set Insurance protects farmers' essential irrigation equipment against fire, theft, lightning, breakdowns, and natural disasters. With affordable premiums and quick claims settlement, it ensures uninterrupted farming operations.",
+            content: "Agriculture Pump Set Insurance protects farmers' essential irrigation equipment against fire, theft, lightning, breakdowns and natural disasters. With affordable premiums and quick claims settlement, it ensures uninterrupted farming operations.",
 
             resources: [
                 {
@@ -3341,7 +3342,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Comprehensive insurance for construction projects, covering accidental damage, material loss, and third-party liabilities from initiation to completion.",
+            subheading: "Comprehensive insurance for construction projects, covering accidental damage, material loss and third-party liabilities from initiation to completion.",
 
             keyBenefits: [
                 { icon: "fas fa-hard-hat", title: "Comprehensive Project Coverage", desc: "Protects construction works, materials and on-site equipment against accidental damage." },
@@ -3481,7 +3482,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 { question: "Does it cover damage caused by natural disasters?", answer: "Yes, with relevant add-ons for earthquakes, floods and storms." }
             ],
 
-            content: "Contractor All Risk Insurance safeguards construction projects from accidental damage, equipment loss, and third-party liabilities, ensuring uninterrupted progress until completion.",
+            content: "Contractor All Risk Insurance safeguards construction projects from accidental damage, equipment loss and third-party liabilities, ensuring uninterrupted progress until completion.",
 
             resources: [
                 {
@@ -3515,10 +3516,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities, and unforeseen incidents from setup to result day.",
+            subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities and unforeseen incidents from setup to result day.",
 
             keyBenefits: [
-                { icon: "fas fa-box", title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths, and other essential assets." },
+                { icon: "fas fa-box", title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths and other essential assets." },
                 { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
                 { icon: "fas fa-truck-moving", title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
             ],
@@ -3580,7 +3581,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Covers assets, sites, temporary setups during election unrest",
                         "Includes third-party liability for injury/property damage",
                         "Add-ons: strikes, riots, terrorism, political violence",
-                        "Joint coverage for contractor, principal, or event manager"
+                        "Joint coverage for contractor, principal or event manager"
                     ]
                 },
                 {
@@ -3645,14 +3646,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             faq: [
-                { question: "What is Election All Risk Insurance?", answer: "A specialized policy covering risks related to conducting elections, including equipment, personnel, and liabilities." },
-                { question: "What does the policy cover?", answer: "Covers EVMs, polling booths, transit risks, accidental damage, third-party liability, and employee injury." },
-                { question: "Who can buy this policy?", answer: "Election commissions, government bodies, and authorized agencies involved in election operations." },
+                { question: "What is Election All Risk Insurance?", answer: "A specialized policy covering risks related to conducting elections, including equipment, personnel and liabilities." },
+                { question: "What does the policy cover?", answer: "Covers EVMs, polling booths, transit risks, accidental damage, third-party liability and employee injury." },
+                { question: "Who can buy this policy?", answer: "Election commissions, government bodies and authorized agencies involved in election operations." },
                 { question: "Is transit of election materials covered?", answer: "Yes, the policy includes coverage for loss or damage during transit." },
                 { question: "Are temporary polling stations covered?", answer: "Yes, damage to or loss from temporary setups like booths or storage units is typically covered." }
             ],
 
-            content: "Election All Risk Insurance ensures comprehensive protection for election operations, covering critical assets, liabilities, and transit risks to maintain smooth, secure polling processes.",
+            content: "Election All Risk Insurance ensures comprehensive protection for election operations, covering critical assets, liabilities and transit risks to maintain smooth, secure polling processes.",
 
             resources: [
                 {
@@ -3686,11 +3687,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Specialized insurance to protect fixed glass installations from unexpected breakage, vandalism, and natural perils, ensuring minimal downtime and cost-effective repairs.",
+            subheading: "Specialized insurance to protect fixed glass installations from unexpected breakage, vandalism and natural perils, ensuring minimal downtime and cost-effective repairs.",
 
             keyBenefits: [
                 { icon: "fas fa-bolt", title: "Accidental Breakage Cover", desc: "Protection against unexpected damage to fixed glass panels." },
-                { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Covers glass in windows, doors, partitions, and display areas." },
+                { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Covers glass in windows, doors, partitions and display areas." },
                 { icon: "fas fa-tools", title: "Cost-Effective Repairs", desc: "Includes replacement and installation costs, minimizing financial loss." }
             ],
 
@@ -3819,15 +3820,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
 
             faq: [
                 { question: "What is Public Glass Insurance?", answer: "Public Glass Insurance covers accidental breakage or damage to fixed glass installations in public or commercial spaces, such as storefronts, office buildings and showrooms." },
-                { question: "Who should buy this insurance?", answer: "Business owners, retailers, commercial property managers, and anyone with large glass installations in public-facing areas should consider this coverage." },
-                { question: "What does the policy typically cover?", answer: "It usually covers accidental breakage of fixed internal and external glass, vandalism/riot damage, temporary boarding and installation costs, and frames/signage if included as an add-on." },
-                { question: "Is damage from natural disasters covered?", answer: "Yes, if opted for. Add-ons are available to cover breakage due to earthquakes, floods, or storms." },
+                { question: "Who should buy this insurance?", answer: "Business owners, retailers, commercial property managers and anyone with large glass installations in public-facing areas should consider this coverage." },
+                { question: "What does the policy typically cover?", answer: "It usually covers accidental breakage of fixed internal and external glass, vandalism/riot damage, temporary boarding and installation costs and frames/signage if included as an add-on." },
+                { question: "Is damage from natural disasters covered?", answer: "Yes, if opted for. Add-ons are available to cover breakage due to earthquakes, floods or storms." },
                 { question: "Does it cover glass in transit or during installation?", answer: "No. Standard policies usually cover only fixed glass. For in-transit or under-installation coverage, a separate policy or extension is required." },
-                { question: "How is the premium calculated?", answer: "Premium depends on type & size of glass, location, risk exposure, and chosen add-ons. Typically calculated per square foot or per ₹1,000 of sum insured." },
+                { question: "How is the premium calculated?", answer: "Premium depends on type & size of glass, location, risk exposure and chosen add-ons. Typically calculated per square foot or per ₹1,000 of sum insured." },
                 { question: "What documents are needed to file a claim?", answer: "Usually: claim form, damage photographs, cost estimates/invoices, FIR (if due to vandalism/riot)." }
             ],
 
-            content: "Plant Glass Insurance Policy ensures your fixed glass installations remain protected against breakage, vandalism, and natural calamities, reducing downtime and unexpected expenses.",
+            content: "Plant Glass Insurance Policy ensures your fixed glass installations remain protected against breakage, vandalism and natural calamities, reducing downtime and unexpected expenses.",
 
             resources: [
                 {
@@ -3853,18 +3854,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
         "fidelity-insurance": {
             "title": "Fidelity Insurance",
             "icon": FidelityInsurance,
-            "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud, and embezzlement.",
+            "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud and embezzlement.",
 
             "hero": {
                 "title": "Safeguard Your Business from Employee Dishonesty",
-                "subtitle": "Shield your business against employee theft, fraud, and embezzlement with comprehensive fidelity coverage.",
+                "subtitle": "Shield your business against employee theft, fraud and embezzlement with comprehensive fidelity coverage.",
                 "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
             },
 
-            "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust, and safeguard your reputation.",
+            "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust and safeguard your reputation.",
 
             "keyBenefits": [
-                { "icon": "fas fa-shield-alt", "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud, or embezzlement." },
+                { "icon": "fas fa-shield-alt", "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud or embezzlement." },
                 { "icon": "fas fa-handshake", "title": "Peace of Mind", "desc": "Safeguards your business assets and reputation." },
                 { "icon": "fas fa-cogs", "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
             ],
@@ -3883,9 +3884,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.1–0.5% of sum insured annually",
                     "coverage": "Up to the specified limit per employee or role",
                     "details": [
-                        "Covers direct financial loss due to employee theft, fraud, or embezzlement",
-                        "Flexible coverage: individual, position-based, or floater",
-                        "Ideal for high-risk roles like cashiers, accountants, and storekeepers",
+                        "Covers direct financial loss due to employee theft, fraud or embezzlement",
+                        "Flexible coverage: individual, position-based or floater",
+                        "Ideal for high-risk roles like cashiers, accountants and storekeepers",
                         "Designed for businesses with weak internal controls",
                         "Quick claims processing to reduce financial impact"
                     ]
@@ -3962,8 +3963,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.1–0.5% annually",
                     "coverage": "Custom per employee or position",
                     "details": [
-                        "Covers financial loss from employee theft, fraud, or dishonesty",
-                        "Includes collateral, money, and assets mishandled by staff",
+                        "Covers financial loss from employee theft, fraud or dishonesty",
+                        "Includes collateral, money and assets mishandled by staff",
                         "Optional terrorism-related dishonesty coverage",
                         "Covers acts during tenure and up to 12 months post-termination",
                         "24/7 claims support"
@@ -3982,7 +3983,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.1–0.5% of sum insured",
                     "coverage": "₹1 L to ₹10 Cr+",
                     "details": [
-                        "Covers direct loss due to employee larceny, embezzlement, or fraud",
+                        "Covers direct loss due to employee larceny, embezzlement or fraud",
                         "Named or position-based coverage",
                         "Ideal for cash-handling roles",
                         "Loss covered only during service period",
@@ -3992,11 +3993,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             "faq": [
-                { "question": "What is Fidelity Insurance?", "answer": "Fidelity Insurance protects businesses from financial losses caused by employee dishonesty, including theft, fraud, or embezzlement." },
-                { "question": "Who should buy Fidelity Insurance?", "answer": "Any business with employees handling cash, assets, or sensitive data should consider Fidelity Insurance." },
-                { "question": "What does it typically cover?", "answer": "Covers theft of cash/goods, embezzlement, forgery, and fraudulent accounting." },
-                { "question": "Can all employees be covered under one policy?", "answer": "Yes. You can choose named, position, or floater basis." },
-                { "question": "How is the premium calculated?", "answer": "Based on number of employees, type of roles, internal controls, and sum insured (generally 0.1–0.5%)." },
+                { "question": "What is Fidelity Insurance?", "answer": "Fidelity Insurance protects businesses from financial losses caused by employee dishonesty, including theft, fraud or embezzlement." },
+                { "question": "Who should buy Fidelity Insurance?", "answer": "Any business with employees handling cash, assets or sensitive data should consider Fidelity Insurance." },
+                { "question": "What does it typically cover?", "answer": "Covers theft of cash/goods, embezzlement, forgery and fraudulent accounting." },
+                { "question": "Can all employees be covered under one policy?", "answer": "Yes. You can choose named, position or floater basis." },
+                { "question": "How is the premium calculated?", "answer": "Based on number of employees, type of roles, internal controls and sum insured (generally 0.1–0.5%)." },
                 { "question": "Does it cover fraud discovered after the employee leaves?", "answer": "Yes, within 12 months post-termination if loss occurred during employment." }
             ],
 
@@ -4026,20 +4027,20 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
         "multimedia-liability-insurance": {
             "title": "Multimedia Liability Insurance",
             icon: MultimediaLiability,
-            "description": "Coverage for defamation, copyright infringement, and other media-related liabilities.",
+            "description": "Coverage for defamation, copyright infringement and other media-related liabilities.",
 
             "hero": {
                 "title": "Protect Your Business from Multimedia Risks",
-                "subtitle": "Comprehensive coverage for defamation, intellectual property infringement, and other media-related liabilities.",
+                "subtitle": "Comprehensive coverage for defamation, intellectual property infringement and other media-related liabilities.",
                 "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
             },
 
-            "subheading": "Specialized protection for businesses, agencies, and content creators against legal liabilities from print, digital, and broadcast media operations.",
+            "subheading": "Specialized protection for businesses, agencies and content creators against legal liabilities from print, digital and broadcast media operations.",
 
             "keyBenefits": [
-                { "icon": "fas fa-cogs", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel, and slander claims." },
+                { "icon": "fas fa-cogs", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel and slander claims." },
                 { "icon": "fas fa-globe", "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
-                { "icon": "fas fa-shield-alt", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast, and social media." }
+                { "icon": "fas fa-shield-alt", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast and social media." }
             ],
 
             "plans": [
@@ -4056,9 +4057,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "From ₹15,000/year*",
                     "coverage": "₹10 L – ₹5 Cr",
                     "details": [
-                        "Covers copyright infringement, defamation, and privacy violations",
-                        "Includes legal defense costs, settlements, and court awards",
-                        "Ideal for agencies, content creators, and digital marketers",
+                        "Covers copyright infringement, defamation and privacy violations",
+                        "Includes legal defense costs, settlements and court awards",
+                        "Ideal for agencies, content creators and digital marketers",
                         "Optional add-ons for advertising injury and content claims"
                     ]
                 },
@@ -4075,8 +4076,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "Approx. ₹12,000 – ₹50,000/year*",
                     "coverage": "₹10 L – ₹5 Cr",
                     "details": [
-                        "Covers libel, slander, defamation, and image rights",
-                        "Protection for print, digital, broadcast, and social media projects",
+                        "Covers libel, slander, defamation and image rights",
+                        "Protection for print, digital, broadcast and social media projects",
                         "Optional extension for data privacy and cyber liabilities",
                         "Includes legal defense and claim settlement costs"
                     ]
@@ -4095,9 +4096,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "coverage": "₹10 L – ₹5 Cr",
                     "details": [
                         "Protects against intellectual property infringement and reputational risks",
-                        "Includes legal expenses, settlements, and third-party claims",
+                        "Includes legal expenses, settlements and third-party claims",
                         "Add-ons for privacy breaches and product disparagement",
-                        "Suitable for agencies, influencers, and publishers"
+                        "Suitable for agencies, influencers and publishers"
                     ]
                 },
                 {
@@ -4113,9 +4114,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "₹20,000 – ₹60,000/year*",
                     "coverage": "₹10 L – ₹10 Cr",
                     "details": [
-                        "Covers copyright, trademark, defamation, and privacy breaches",
+                        "Covers copyright, trademark, defamation and privacy breaches",
                         "Part of ICICI's cyber liability suite",
-                        "Tailored for agencies, app developers, and publishers",
+                        "Tailored for agencies, app developers and publishers",
                         "Optional extensions for advertising and social media campaigns"
                     ]
                 },
@@ -4135,7 +4136,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Covers defamation, privacy invasion, copyright/trademark infringement",
                         "Includes legal defense and claim payment",
                         "Optional add-ons for advertising injury and data breaches",
-                        "Ideal for production houses, PR agencies, and digital media"
+                        "Ideal for production houses, PR agencies and digital media"
                     ]
                 },
                 {
@@ -4151,8 +4152,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "₹12,000 – ₹50,000/year*",
                     "coverage": "₹10 L – ₹5 Cr",
                     "details": [
-                        "Covers defamation, IP violations, and media negligence",
-                        "Suitable for print, digital, broadcast, and event media",
+                        "Covers defamation, IP violations and media negligence",
+                        "Suitable for print, digital, broadcast and event media",
                         "Extensions for privacy breaches and advertising content",
                         "Includes defense costs and third-party claims"
                     ]
@@ -4160,15 +4161,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             "faq": [
-                { "question": "What is Multimedia Liability Insurance?", "answer": "It covers businesses against defamation, copyright infringement, and other media-related legal liabilities." },
-                { "question": "Who needs this insurance?", "answer": "Businesses, content creators, agencies, and media professionals in print, digital, or broadcast sectors." },
-                { "question": "What does it cover?", "answer": "Defamation, intellectual property infringement, advertising errors, and other legal claims." },
+                { "question": "What is Multimedia Liability Insurance?", "answer": "It covers businesses against defamation, copyright infringement and other media-related legal liabilities." },
+                { "question": "Who needs this insurance?", "answer": "Businesses, content creators, agencies and media professionals in print, digital or broadcast sectors." },
+                { "question": "What does it cover?", "answer": "Defamation, intellectual property infringement, advertising errors and other legal claims." },
                 { "question": "Why is it important?", "answer": "It protects against expensive lawsuits and legal costs from media-related issues." },
                 { "question": "Does it cover social media risks?", "answer": "Yes, it can include coverage for social media content risks like defamation and IP infringement." },
                 { "question": "Is legal defense included?", "answer": "Yes, policies typically cover legal defense costs for covered claims." }
             ],
 
-            "content": "Multimedia Liability Insurance offers comprehensive protection against legal liabilities in the creation and distribution of media content—covering print, digital, broadcast, and social channels.",
+            "content": "Multimedia Liability Insurance offers comprehensive protection against legal liabilities in the creation and distribution of media content—covering print, digital, broadcast and social channels.",
 
             "resources": [
                 {
@@ -4194,19 +4195,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
         "kidnap-ransom-extortion-policy": {
             "title": "Kidnap, Ransom & Extortion Policy",
             icon: Kidnapransom,
-            "description": "Coverage for detention, ransom demands, and extortion events with expert crisis response support.",
+            "description": "Coverage for detention, ransom demands and extortion events with expert crisis response support.",
 
             "hero": {
                 "title": "Protect Against Kidnap, Ransom & Extortion Threats",
-                "subtitle": "Comprehensive financial protection, crisis management, and global coverage for individuals and businesses.",
+                "subtitle": "Comprehensive financial protection, crisis management and global coverage for individuals and businesses.",
                 "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
             },
 
-            "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats, and wrongful detention, with 24/7 crisis response and worldwide protection.",
+            "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats and wrongful detention, with 24/7 crisis response and worldwide protection.",
 
             "keyBenefits": [
-                { "icon": "fas fa-hand-holding-usd", "title": "Financial Protection", "desc": "Covers ransom payments, loss of income, and related expenses." },
-                { "icon": "fas fa-user-shield", "title": "Crisis Response Support", "desc": "Access to expert negotiators, consultants, and legal advisors." },
+                { "icon": "fas fa-hand-holding-usd", "title": "Financial Protection", "desc": "Covers ransom payments, loss of income and related expenses." },
+                { "icon": "fas fa-user-shield", "title": "Crisis Response Support", "desc": "Access to expert negotiators, consultants and legal advisors." },
                 { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protection for individuals and employees anywhere in the world." }
             ],
 
@@ -4226,8 +4227,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "details": [
                         "Covers ransom/extortion payments, medical & personal accident",
                         "Loss of ransom in transit and wrongful detention",
-                        "Includes negotiator fees, legal expenses, and crisis consultants",
-                        "Covers product, cyber, and criminal extortion events",
+                        "Includes negotiator fees, legal expenses and crisis consultants",
+                        "Covers product, cyber and criminal extortion events",
                         "24/7 emergency response and global support"
                     ]
                 },
@@ -4247,8 +4248,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Covers ransom/extortion, delivery loss, wrongful detention",
                         "Includes political violence and threat-only events",
                         "Crisis response consultancy and legal defense",
-                        "Options for trauma, PR expenses, and evacuation",
-                        "Customizable limits for employees, families, and assets"
+                        "Options for trauma, PR expenses and evacuation",
+                        "Customizable limits for employees, families and assets"
                     ]
                 },
                 {
@@ -4264,7 +4265,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "₹4.29–₹12.87 Lakh/year*",
                     "coverage": "₹40 Cr*",
                     "details": [
-                        "Comprehensive cover for ransom, extortion, detention, and hijack",
+                        "Comprehensive cover for ransom, extortion, detention and hijack",
                         "Covers ransom in transit and delivery failures",
                         "Includes crisis management consulting and negotiation",
                         "Legal liability and personal accident coverage",
@@ -4284,10 +4285,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "₹3–10 Lakh/year* per executive",
                     "coverage": "₹8–40 Cr",
                     "details": [
-                        "Covers ransom, extortion, and cyber extortion threats",
-                        "Includes negotiators, crisis consultants, and legal costs",
+                        "Covers ransom, extortion and cyber extortion threats",
+                        "Includes negotiators, crisis consultants and legal costs",
                         "Wrongful detention and hostage crisis coverage",
-                        "Additional expenses for medical, travel, PR, and salary continuation",
+                        "Additional expenses for medical, travel, PR and salary continuation",
                         "Popular with contractors and executives in high-risk zones"
                     ]
                 },
@@ -4307,8 +4308,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Reimburses ransom/extortion payments and transit losses",
                         "Provides negotiators and crisis consultants",
                         "Covers wrongful detention and legal liabilities",
-                        "Medical, delivery, and personal accident expenses included",
-                        "Optional terrorism, evacuation, and reputational injury cover"
+                        "Medical, delivery and personal accident expenses included",
+                        "Optional terrorism, evacuation and reputational injury cover"
                     ]
                 },
                 {
@@ -4324,26 +4325,26 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "₹3–10 Lakh/year* per person",
                     "coverage": "Up to ₹40 Cr*",
                     "details": [
-                        "Covers ransom, extortion, and wrongful detention",
-                        "Includes ransom delivery/transit, personal accident, and legal fees",
-                        "Crisis management, medical, and evacuation costs covered",
-                        "Optional PR, business interruption, and political violence cover",
+                        "Covers ransom, extortion and wrongful detention",
+                        "Includes ransom delivery/transit, personal accident and legal fees",
+                        "Crisis management, medical and evacuation costs covered",
+                        "Optional PR, business interruption and political violence cover",
                         "Confidential issuance with code names for insured individuals"
                     ]
                 }
             ],
 
             "faq": [
-                { "question": "What is Kidnap, Ransom & Extortion (K&R) Insurance?", "answer": "Provides financial protection and expert support in cases of kidnapping, ransom demands, extortion, and unlawful detention." },
-                { "question": "Who should consider this policy?", "answer": "Corporate executives, high-net-worth individuals, journalists, NGO workers, diplomats, and companies with global or remote operations." },
-                { "question": "What does it typically cover?", "answer": "Ransom/extortion payments, ransom delivery loss, crisis consultants, legal expenses, personal accident, trauma counseling, and evacuation." },
+                { "question": "What is Kidnap, Ransom & Extortion (K&R) Insurance?", "answer": "Provides financial protection and expert support in cases of kidnapping, ransom demands, extortion and unlawful detention." },
+                { "question": "Who should consider this policy?", "answer": "Corporate executives, high-net-worth individuals, journalists, NGO workers, diplomats and companies with global or remote operations." },
+                { "question": "What does it typically cover?", "answer": "Ransom/extortion payments, ransom delivery loss, crisis consultants, legal expenses, personal accident, trauma counseling and evacuation." },
                 { "question": "Is ransom reimbursed or paid directly?", "answer": "Insurers reimburse after the insured pays and submits a claim with verification—direct payment by insurers is rare." },
                 { "question": "Does it cover threats or attempted extortion?", "answer": "Yes, it covers credible threats and attempted extortion, including security and crisis management costs." },
                 { "question": "Is coverage worldwide?", "answer": "Yes, most policies offer global coverage, with some exclusions like active war zones." },
                 { "question": "Is identity kept confidential?", "answer": "Yes, with discreet handling of all claims and policy details to protect privacy and security." }
             ],
 
-            "content": "Kidnap, Ransom & Extortion (K&R) Insurance safeguards individuals and businesses from the severe financial and operational risks of kidnapping, ransom demands, and extortion events—backed by expert crisis management and global support.",
+            "content": "Kidnap, Ransom & Extortion (K&R) Insurance safeguards individuals and businesses from the severe financial and operational risks of kidnapping, ransom demands and extortion events—backed by expert crisis management and global support.",
 
             "resources": [
                 {
@@ -4369,18 +4370,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
         "crop-insurance": {
             "title": "Crop Insurance Policy",
             "icon": CropInsurancePolicy,
-            "description": "Comprehensive coverage to protect farmers from financial losses caused by natural disasters, pests, and crop failure, ensuring income stability and food security.",
+            "description": "Comprehensive coverage to protect farmers from financial losses caused by natural disasters, pests and crop failure, ensuring income stability and food security.",
 
             "hero": {
                 "title": "Protect Your Crop, Secure Your Future",
-                "subtitle": "Coverage against natural disasters, pests, and crop failure.",
+                "subtitle": "Coverage against natural disasters, pests and crop failure.",
                 "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
             },
 
-            "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks, and unpredictable weather conditions—tailored for farmers of all scales.",
+            "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks and unpredictable weather conditions—tailored for farmers of all scales.",
 
             "keyBenefits": [
-                { "icon": "fas fa-seedling", "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests, and crop failure." },
+                { "icon": "fas fa-seedling", "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests and crop failure." },
                 { "icon": "fas fa-hand-holding-usd", "title": "Risk Mitigation", "desc": "Helps stabilize income during unpredictable farming conditions." },
                 { "icon": "fas fa-peace", "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
             ],
@@ -4402,7 +4403,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "Protects against drought, floods, hailstorms, pests, diseases",
                         "Supports area-based and individual loss models",
                         "Covers post-harvest losses within two weeks of harvest",
-                        "Available for food grains, oilseeds, and horticultural crops",
+                        "Available for food grains, oilseeds and horticultural crops",
                         "Fast, government-supported claim process"
                     ]
                 },
@@ -4419,9 +4420,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "Actuarial (2%–5% of sum insured)",
                     "coverage": "Based on input cost (manure, labor, seedlings, etc.)",
                     "details": [
-                        "Covers plants, trees, fruits, and field crops from fire, flood, and riots",
+                        "Covers plants, trees, fruits and field crops from fire, flood and riots",
                         "Protection against natural disasters and standing crop losses",
-                        "Optional theft, pest damage, or irrigation mishap cover"
+                        "Optional theft, pest damage or irrigation mishap cover"
                     ]
                 },
                 {
@@ -4439,7 +4440,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "details": [
                         "Shields field crops & plantations from natural perils",
                         "Covers post-harvest losses due to weather",
-                        "Customizable for pests, diseases, flood, and storms"
+                        "Customizable for pests, diseases, flood and storms"
                     ]
                 },
                 {
@@ -4474,7 +4475,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "Actuarial (based on crop & location)",
                     "coverage": "Based on crop input cost/value",
                     "details": [
-                        "Covers yield loss due to weather, pests, or diseases",
+                        "Covers yield loss due to weather, pests or diseases",
                         "Payouts aligned with area or farm-level assessments",
                         "Premiums based on historical weather data"
                     ]
@@ -4500,12 +4501,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             "faq": [
-                { "question": "What is Crop Insurance?", "answer": "Crop insurance protects farmers from financial losses due to crop damage caused by natural disasters, pests, and diseases." },
-                { "question": "Which crops are covered?", "answer": "Food grains, oilseeds, commercial crops like cotton and sugarcane, and horticultural crops like fruits and vegetables." },
-                { "question": "What risks are covered?", "answer": "Drought, flood, hail, cyclone, unseasonal rain, pests, plant diseases, fire, and storm damage. Some plans also cover post-harvest losses." },
-                { "question": "Who can buy crop insurance?", "answer": "Farmers, cooperatives, agribusinesses, and agricultural producers of all scales." },
-                { "question": "How is the premium calculated?", "answer": "Based on crop type, risk level, coverage amount, and historical yield data." },
-                { "question": "What is the claim process?", "answer": "Claims are processed via weather data, crop-cutting experiments, or area-based assessments; some policies offer fast weather-index payouts." },
+                { "question": "What is Crop Insurance?", "answer": "Crop insurance protects farmers from financial losses due to crop damage caused by natural disasters, pests and diseases." },
+                { "question": "Which crops are covered?", "answer": "Food grains, oilseeds, commercial crops like cotton and sugarcane and horticultural crops like fruits and vegetables." },
+                { "question": "What risks are covered?", "answer": "Drought, flood, hail, cyclone, unseasonal rain, pests, plant diseases, fire and storm damage. Some plans also cover post-harvest losses." },
+                { "question": "Who can buy crop insurance?", "answer": "Farmers, cooperatives, agribusinesses and agricultural producers of all scales." },
+                { "question": "How is the premium calculated?", "answer": "Based on crop type, risk level, coverage amount and historical yield data." },
+                { "question": "What is the claim process?", "answer": "Claims are processed via weather data, crop-cutting experiments or area-based assessments; some policies offer fast weather-index payouts." },
                 { "question": "Is there a deadline to apply?", "answer": "Yes, usually before the planting season or a cut-off date set by the insurer." }
             ],
 
@@ -4530,25 +4531,25 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            "content": "Crop Insurance provides farmers with financial protection against losses from natural disasters, pests, and crop failure. It ensures income stability, supports post-harvest damage claims, and offers quick payouts under weather-indexed schemes. Suitable for all types of farmers, agribusinesses, and cooperatives, these policies reduce financial risks in agriculture."
+            "content": "Crop Insurance provides farmers with financial protection against losses from natural disasters, pests and crop failure. It ensures income stability, supports post-harvest damage claims and offers quick payouts under weather-indexed schemes. Suitable for all types of farmers, agribusinesses and cooperatives, these policies reduce financial risks in agriculture."
         },
         "art-insurance": {
             "title": "Art Insurance Policy",
             icon: Artinsurance,
-            "description": "Comprehensive coverage for valuable artworks against loss, theft, damage, and restoration costs, with worldwide protection whether in storage, transit, or display.",
+            "description": "Comprehensive coverage for valuable artworks against loss, theft, damage and restoration costs, with worldwide protection whether in storage, transit or display.",
 
             "hero": {
                 "title": "Protect Your Priceless Art Collection",
-                "subtitle": "Comprehensive coverage for loss, theft, damage, and restoration of artworks.",
+                "subtitle": "Comprehensive coverage for loss, theft, damage and restoration of artworks.",
                 "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
             },
 
-            "subheading": "Tailored insurance solutions for fine art collectors, galleries, and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",
+            "subheading": "Tailored insurance solutions for fine art collectors, galleries and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",
 
             "keyBenefits": [
-                { "icon": "fas fa-shield-alt", "title": "Loss & Theft Protection", "desc": "Covers theft, loss, or accidental damage to artworks." },
+                { "icon": "fas fa-shield-alt", "title": "Loss & Theft Protection", "desc": "Covers theft, loss or accidental damage to artworks." },
                 { "icon": "fas fa-tools", "title": "Restoration Coverage", "desc": "Includes costs for repair and restoration of damaged pieces." },
-                { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protects your art whether at home, in transit, or on display worldwide." }
+                { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protects your art whether at home, in transit or on display worldwide." }
             ],
 
             "plans": [
@@ -4565,8 +4566,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.2%–0.5% of insured value/year",
                     "coverage": "Customized; up to agreed market value",
                     "details": [
-                        "Covers accidental loss or damage to art, collectibles, and antiques",
-                        "Insures artworks in transit, display, or storage—including exhibitions",
+                        "Covers accidental loss or damage to art, collectibles and antiques",
+                        "Insures artworks in transit, display or storage—including exhibitions",
                         "Agreed-value basis ensures full payout without depreciation",
                         "Worldwide territorial coverage (within policy schedule)",
                         "Simple claims process tailored for high-value pieces"
@@ -4585,7 +4586,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.2%–0.6% of sum insured/year",
                     "coverage": "Up to market value of the collection",
                     "details": [
-                        "Protects against fire, theft, accidental breakage, and natural disasters",
+                        "Protects against fire, theft, accidental breakage and natural disasters",
                         "Covers artworks during movement—transit insurance included",
                         "Agreed-value settlement ensures complete valuation support",
                         "Extension options: display coverage, packing/unpacking"
@@ -4604,8 +4605,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.2%–0.5% of insured amount/year",
                     "coverage": "Up to full agreed market value",
                     "details": [
-                        "Insures fine art, antiques, and collectibles in homes, offices, or galleries",
-                        "Covers risks including burglary, fire, and vandalism",
+                        "Insures fine art, antiques and collectibles in homes, offices or galleries",
+                        "Covers risks including burglary, fire and vandalism",
                         "Optional transit and exhibition extension",
                         "PSU-backed reliability and claims processing"
                     ]
@@ -4623,7 +4624,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~₹20,000–₹50,000/year for ₹1 Cr value",
                     "coverage": "Up to ₹10 Cr+ depending on appraised value",
                     "details": [
-                        "Covers art pieces, antiques, and collectibles against accidental damage, theft, fire, and natural perils",
+                        "Covers art pieces, antiques and collectibles against accidental damage, theft, fire and natural perils",
                         "Includes transit to/from exhibitions",
                         "Global coverage on agreed-value basis",
                         "Easy claims handling with art-valuation expertise"
@@ -4642,8 +4643,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.25%–0.6% of insured value/year",
                     "coverage": "Up to market value as agreed",
                     "details": [
-                        "Protects against loss or damage at home, gallery, transit, or exhibition",
-                        "Covers fire, breakage, theft, storm, and water damage",
+                        "Protects against loss or damage at home, gallery, transit or exhibition",
+                        "Covers fire, breakage, theft, storm and water damage",
                         "Offers agreed-value settlement—no depreciation involved",
                         "Extensions available for packing and display setups"
                     ]
@@ -4661,7 +4662,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     "starting": "~0.2%–0.5% of insured value/year",
                     "coverage": "Custom up to market value",
                     "details": [
-                        "Covers accidental damage, theft, fire, and natural perils for artwork and antiques",
+                        "Covers accidental damage, theft, fire and natural perils for artwork and antiques",
                         "Transit/exhibition coverage available as add-on",
                         "Agreed-value payouts—peace of mind for collectors",
                         "PSU reliability with simplified claim procedure"
@@ -4670,13 +4671,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             "faq": [
-                { "question": "What is Art Insurance?", "answer": "Art insurance provides coverage for valuable artworks against risks like theft, damage, loss, and accidental destruction, ensuring protection for collectors and galleries." },
-                { "question": "What types of art are covered under the policy?", "answer": "Paintings, sculptures, photographs, antiques, and other valuable artwork, including those on display, in storage or in transit." },
+                { "question": "What is Art Insurance?", "answer": "Art insurance provides coverage for valuable artworks against risks like theft, damage, loss and accidental destruction, ensuring protection for collectors and galleries." },
+                { "question": "What types of art are covered under the policy?", "answer": "Paintings, sculptures, photographs, antiques and other valuable artwork, including those on display, in storage or in transit." },
                 { "question": "Do I need an appraisal to get my artwork insured?", "answer": "Yes, an appraisal is usually required to determine the value of the artwork and set the appropriate coverage amount." },
                 { "question": "Does the policy cover art during transit or exhibition?", "answer": "Yes, most art insurance policies cover artworks during transit and while on display at exhibitions or galleries." },
                 { "question": "Is theft covered under art insurance?", "answer": "Yes, art insurance covers theft, including stolen artwork from galleries, private collections or while in transit." },
-                { "question": "How is the value of my art determined?", "answer": "The value is typically determined through an appraisal by a certified expert, considering factors like market value, provenance, condition, and rarity." },
-                { "question": "What is the claims process like for art insurance?", "answer": "To file a claim, report the loss or damage to the insurer, provide necessary documentation, and allow for an assessment. The insurer will review the claim and determine compensation based on the policy terms." }
+                { "question": "How is the value of my art determined?", "answer": "The value is typically determined through an appraisal by a certified expert, considering factors like market value, provenance, condition and rarity." },
+                { "question": "What is the claims process like for art insurance?", "answer": "To file a claim, report the loss or damage to the insurer, provide necessary documentation and allow for an assessment. The insurer will review the claim and determine compensation based on the policy terms." }
             ],
 
             "resources": [
@@ -4700,15 +4701,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            "content": "Art Insurance Policy offers financial protection for valuable artworks, antiques, and collectibles against loss, theft, accidental damage, and restoration expenses. It provides worldwide coverage, agreed-value settlements, and options for transit or exhibition protection, making it essential for collectors, galleries, and institutions."
+            "content": "Art Insurance Policy offers financial protection for valuable artworks, antiques and collectibles against loss, theft, accidental damage and restoration expenses. It provides worldwide coverage, agreed-value settlements and options for transit or exhibition protection, making it essential for collectors, galleries and institutions."
         },
         "farmer-package-policy": {
             title: "Farmer Package Policy",
             icon: FarmerPackageInsurance,
-            description: "Comprehensive protection for farmers covering crops, livestock, equipment, property, and personal accidents under one convenient policy.",
+            description: "Comprehensive protection for farmers covering crops, livestock, equipment, property and personal accidents under one convenient policy.",
             hero: {
                 title: "Comprehensive Protection for Your Farming Business",
-                subtitle: "Coverage for crops, livestock, equipment, and more, all in one policy.",
+                subtitle: "Coverage for crops, livestock, equipment and more, all in one policy.",
                 button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
             },
             subheading: "Safeguard your farming livelihood with all-in-one coverage tailored to your specific agricultural needs.",
@@ -4726,8 +4727,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "Varies by selected sections and sum insured",
                     coverage: "Up to ₹50,000 for property damage in Plan I",
                     details: [
-                        "Covers farm assets, livestock, and personal accidents",
-                        "Insures pumpsets, animal-driven carts, and household contents",
+                        "Covers farm assets, livestock and personal accidents",
+                        "Insures pumpsets, animal-driven carts and household contents",
                         "Optional tractor and farm equipment coverage",
                         "Personal accident cover for insured and family",
                         "Flexible sum insured options for each section",
@@ -4746,7 +4747,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "Varies by section and sum insured",
                     coverage: "₹50,000 for household contents",
                     details: [
-                        "Covers household contents against fire, burglary, and perils",
+                        "Covers household contents against fire, burglary and perils",
                         "Farm produce coverage against fire and burglary",
                         "Includes tractor insurance",
                         "Personal accident & critical illness cover",
@@ -4768,7 +4769,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     details: [
                         "Fire and allied peril cover for buildings and contents",
                         "Farm produce protection (excluding open storage)",
-                        "Covers burglary, livestock, and pumpsets",
+                        "Covers burglary, livestock and pumpsets",
                         "Optional animal-driven cart and tractor coverage",
                         "Extras like pedal cycles & TV/VCR coverage",
                     ],
@@ -4786,7 +4787,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "Based on selected sections and sum insured",
                     coverage: "Flexible sum insured options",
                     details: [
-                        "Covers crops, livestock, and farm assets",
+                        "Covers crops, livestock and farm assets",
                         "Personal accident cover for insured and family",
                         "Optional tractor & farm equipment cover",
                         "Residential structures & household contents protection",
@@ -4815,18 +4816,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 },
             ],
             keyBenefits: [
-                { icon: "fas fa-seedling", title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment, and property." },
-                { icon: "fas fa-shield-alt", title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft, and accidents." },
+                { icon: "fas fa-seedling", title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment and property." },
+                { icon: "fas fa-shield-alt", title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft and accidents." },
                 { icon: "fas fa-cogs", title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
             ],
             faq: [
-                { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery, and property under one policy." },
-                { question: "Who can buy this policy?", answer: "Farmers, farm owners, tenant farmers, and agricultural businesses." },
-                { question: "What does the policy typically cover?", answer: "Crops, livestock, equipment, residential & farm structures, personal accident, and liability risks." },
-                { question: "Is crop damage due to weather included?", answer: "Yes, damage from drought, floods, storms, and hail is typically covered." },
+                { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery and property under one policy." },
+                { question: "Who can buy this policy?", answer: "Farmers, farm owners, tenant farmers and agricultural businesses." },
+                { question: "What does the policy typically cover?", answer: "Crops, livestock, equipment, residential & farm structures, personal accident and liability risks." },
+                { question: "Is crop damage due to weather included?", answer: "Yes, damage from drought, floods, storms and hail is typically covered." },
                 { question: "Can I customize my policy?", answer: "Yes, coverage can be tailored to your farm’s specific risks and needs." },
                 { question: "What is the policy duration?", answer: "Typically one year, renewable annually." },
-                { question: "How do I file a claim?", answer: "Notify the insurer, submit a claim form with documents, and allow inspection for assessment." },
+                { question: "How do I file a claim?", answer: "Notify the insurer, submit a claim form with documents and allow inspection for assessment." },
             ],
             resources: [
                 {
@@ -4853,7 +4854,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
         "business-suraksha-policy": {
             title: "Business Suraksha Policy",
             icon: BusinessSurkshaPolicy,
-            description: "Comprehensive insurance coverage for businesses against fire, theft, natural calamities, and liabilities—ideal for protecting premises, stock, equipment, and operations.",
+            description: "Comprehensive insurance coverage for businesses against fire, theft, natural calamities and liabilities—ideal for protecting premises, stock, equipment and operations.",
 
             hero: {
                 title: "Protect Your Business, Secure Your Future",
@@ -4861,7 +4862,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
             },
 
-            subheading: "Safeguard your physical assets, stock, machinery, and legal liabilities with customizable all-in-one protection plans tailored for small to medium enterprises.",
+            subheading: "Safeguard your physical assets, stock, machinery and legal liabilities with customizable all-in-one protection plans tailored for small to medium enterprises.",
 
             keyBenefits: [
                 { icon: "fas fa-fire-extinguisher", title: "Covers Fire, Theft & Natural Calamities", desc: "Safeguards physical assets from major risks" },
@@ -4884,7 +4885,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Based on value of business assets",
                     details: [
                         "Covers fire, burglary, natural disasters & electronic equipment damage",
-                        "Includes personal accident, fidelity, burglary, and money-in-transit cover",
+                        "Includes personal accident, fidelity, burglary and money-in-transit cover",
                         "Optional add-ons: cash in safe, public liability, glass breakage"
                     ]
                 },
@@ -4901,8 +4902,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "~0.1%–0.3% of sum insured",
                     coverage: "Up to ₹5 Cr",
                     details: [
-                        "Protection for building, machinery, stock, and plant against fire and perils",
-                        "Includes additions, temporary removals, debris removal, and outside stocks",
+                        "Protection for building, machinery, stock and plant against fire and perils",
+                        "Includes additions, temporary removals, debris removal and outside stocks",
                         "24/7 support with claims processed within 10 days"
                     ]
                 },
@@ -4920,7 +4921,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "₹5–50 Cr",
                     details: [
                         "Covers large business assets—buildings, plant, machinery, stock up to ₹50 Cr",
-                        "Includes temporary stocks, start-up expenses, and debris removal",
+                        "Includes temporary stocks, start-up expenses and debris removal",
                         "Tailored for medium-scale enterprises"
                     ]
                 },
@@ -4937,7 +4938,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     starting: "~0.1%–0.4% of sum insured",
                     coverage: "Custom by asset value",
                     details: [
-                        "Covers fire, burglary, all-risk, legal liability, data restoration, and in-transit cash",
+                        "Covers fire, burglary, all-risk, legal liability, data restoration and in-transit cash",
                         "Includes personal accident, fidelity, cheque forgery, glass damage",
                         "Add-ons: earthquake, terrorism, loss of rent, tenant’s liability"
                     ]
@@ -4956,7 +4957,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     coverage: "Based on insured assets",
                     details: [
                         "Comprehensive protection: fire, theft, all-risk equipment cover, liability",
-                        "Covers money, fidelity, personal accident, and more",
+                        "Covers money, fidelity, personal accident and more",
                         "Modular add-ons: terrorism, earthquake, loss of rent, transit"
                     ]
                 },
@@ -4999,8 +5000,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             faq: [
-                { question: "What is a Business Suraksha Policy?", answer: "It's a comprehensive insurance policy that protects your business premises, assets, and liabilities against risks like fire, theft, natural disasters and third-party claims. Ideal for small to medium enterprises." },
-                { question: "Who should buy a Business Suraksha Policy?", answer: "Business owners, shopkeepers, manufacturers, and service providers looking to protect their premises, stock, equipment and liabilities should consider this policy." },
+                { question: "What is a Business Suraksha Policy?", answer: "It's a comprehensive insurance policy that protects your business premises, assets and liabilities against risks like fire, theft, natural disasters and third-party claims. Ideal for small to medium enterprises." },
+                { question: "Who should buy a Business Suraksha Policy?", answer: "Business owners, shopkeepers, manufacturers and service providers looking to protect their premises, stock, equipment and liabilities should consider this policy." },
                 { question: "What is typically covered under this policy?", answer: "The policy usually covers fire, burglary, natural calamities, machinery and stock damage, business interruption and third-party liability." },
                 { question: "Can I customize the coverage based on my business needs?", answer: "Yes, the policy offers flexible add-ons and optional covers to tailor protection as per your specific business requirements." },
                 { question: "Is stock-in-trade covered under the policy?", answer: "Yes, stock-in-trade is covered against risks like fire, theft and natural calamities, subject to policy terms." },
@@ -5029,12 +5030,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            content: "Business Suraksha Policy provides complete protection for business premises, assets, and liabilities against fire, theft, natural calamities, and legal risks. Ideal for MSMEs, it offers modular coverage options, fast claims, and flexible add-ons tailored to your industry needs."
+            content: "Business Suraksha Policy provides complete protection for business premises, assets and liabilities against fire, theft, natural calamities and legal risks. Ideal for MSMEs, it offers modular coverage options, fast claims and flexible add-ons tailored to your industry needs."
         },
         "political-risk-policy": {
             title: "Political Risk Policy",
             icon: PoliticalInsurance,
-            description: "Insurance coverage that protects businesses from financial losses caused by political events such as war, terrorism, expropriation, civil unrest, or currency inconvertibility in foreign or unstable markets.",
+            description: "Insurance coverage that protects businesses from financial losses caused by political events such as war, terrorism, expropriation, civil unrest or currency inconvertibility in foreign or unstable markets.",
 
             hero: {
                 title: "Protect Your Business from Political Uncertainty",
@@ -5045,7 +5046,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             subheading: "Safeguard your investments and overseas operations from losses caused by political instability, ensuring minimal disruption to your business.",
 
             keyBenefits: [
-                { icon: "fas fa-flag", title: "Protection Against Political Instability", desc: "Covers losses from events like war, terrorism, and civil unrest." },
+                { icon: "fas fa-flag", title: "Protection Against Political Instability", desc: "Covers losses from events like war, terrorism and civil unrest." },
                 { icon: "fas fa-hand-holding-usd", title: "Safeguards Investments", desc: "Provides coverage for expropriation or nationalization of assets." },
                 { icon: "fas fa-business-time", title: "Minimizes Business Interruptions", desc: "Protects against disruptions due to political events in foreign markets." }
             ],
@@ -5085,7 +5086,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     details: [
                         "Shields businesses from political events impacting foreign receivables",
                         "Covers political violence, expropriation, currency inconvertibility",
-                        "Suited for exporters, overseas projects, and international lenders"
+                        "Suited for exporters, overseas projects and international lenders"
                     ]
                 },
                 {
@@ -5165,13 +5166,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             faq: [
-                { question: "What is Political Risk Insurance?", answer: "Political Risk Insurance protects businesses against financial losses caused by political events like war, terrorism, expropriation, civil unrest, or currency inconvertibility in foreign or unstable regions." },
-                { question: " Who should consider buying Political Risk Insurance?", answer: "Businesses investing or operating in politically unstable or foreign countries—such as exporters, manufacturers, and multinational companies—should consider this insurance." },
-                { question: "What types of risks are covered under this policy?", answer: "The policy covers risks like war, terrorism, civil unrest, expropriation, political violence, and currency inconvertibility." },
+                { question: "What is Political Risk Insurance?", answer: "Political Risk Insurance protects businesses against financial losses caused by political events like war, terrorism, expropriation, civil unrest or currency inconvertibility in foreign or unstable regions." },
+                { question: " Who should consider buying Political Risk Insurance?", answer: "Businesses investing or operating in politically unstable or foreign countries—such as exporters, manufacturers and multinational companies—should consider this insurance." },
+                { question: "What types of risks are covered under this policy?", answer: "The policy covers risks like war, terrorism, civil unrest, expropriation, political violence and currency inconvertibility." },
                 { question: "Does this policy cover contract frustration or payment default?", answer: "Yes, it can cover contract frustration and payment default due to political events, subject to policy terms and conditions." },
-                { question: "What’s not covered under this insurance?", answer: "It typically excludes losses from commercial disputes, poor business decisions, non-political causes of default, and pre-existing conditions not disclosed." },
-                { question: "How is the premium calculated?", answer: "The premium is based on factors like country risk, type of coverage, investment size, duration of the policy, and industry sector." },
-                { question: "How do I file a claim for a political risk loss?", answer: "Notify your insurer immediately, provide detailed documentation of the loss and political event, and follow the insurer’s claims process as outlined in the policy." }
+                { question: "What’s not covered under this insurance?", answer: "It typically excludes losses from commercial disputes, poor business decisions, non-political causes of default and pre-existing conditions not disclosed." },
+                { question: "How is the premium calculated?", answer: "The premium is based on factors like country risk, type of coverage, investment size, duration of the policy and industry sector." },
+                { question: "How do I file a claim for a political risk loss?", answer: "Notify your insurer immediately, provide detailed documentation of the loss and political event and follow the insurer’s claims process as outlined in the policy." }
             ],
 
             resources: [
@@ -5195,13 +5196,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 }
             ],
 
-            content: "Political Risk Insurance shields businesses from losses caused by political instability, violence, expropriation, and currency controls in foreign markets. Essential for exporters, investors, and multinational companies, it ensures financial protection and operational continuity during geopolitical disruptions."
+            content: "Political Risk Insurance shields businesses from losses caused by political instability, violence, expropriation and currency controls in foreign markets. Essential for exporters, investors and multinational companies, it ensures financial protection and operational continuity during geopolitical disruptions."
         },
         "mutual-fund-assets-insurance": {
             title: "Mutual Fund Assets Insurance",
             icon: MutualFundAssets,
             description:
-                "Protect mutual fund assets from non‑market operational risks such as fraud, errors, cyber breaches, and vendor failures—enhancing investor confidence and business continuity.",
+                "Protect mutual fund assets from non‑market operational risks such as fraud, errors, cyber breaches and vendor failures—enhancing investor confidence and business continuity.",
 
             hero: {
                 title: "Because Even Funds Need a Safety Net",
@@ -5210,13 +5211,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             },
 
             subheading:
-                "Comprehensive protection for Asset Management Companies against non‑market risks—covering fraud, human/operational errors, cyber threats, and third‑party failures—so your fund operations stay resilient and trusted.",
+                "Comprehensive protection for Asset Management Companies against non‑market risks—covering fraud, human/operational errors, cyber threats and third‑party failures—so your fund operations stay resilient and trusted.",
 
             keyBenefits: [
                 {
                     icon: "fas fa-shield-alt",
                     title: "Covers Non‑Market Risks",
-                    desc: "Protects against fraud, operational errors, cyber threats, and vendor failures."
+                    desc: "Protects against fraud, operational errors, cyber threats and vendor failures."
                 },
                 {
                     icon: "fas fa-user-check",
@@ -5351,7 +5352,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     question: "What is Mutual Fund Assets Insurance?",
                     answer:
-                        "It protects mutual fund assets from operational risks like fraud, errors, system failures, cyber threats, and vendor‑related disruptions. It does not cover market movements."
+                        "It protects mutual fund assets from operational risks like fraud, errors, system failures, cyber threats and vendor‑related disruptions. It does not cover market movements."
                 },
                 {
                     question: "Who should buy this insurance?",
@@ -5361,7 +5362,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     question: "What risks does it cover?",
                     answer:
-                        "Employee dishonesty, operational errors, cyberattacks on asset data, system failures, and third‑party/vendor risks."
+                        "Employee dishonesty, operational errors, cyberattacks on asset data, system failures and third‑party/vendor risks."
                 },
                 {
                     question: "Does it cover market losses?",
@@ -5371,7 +5372,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     question: "How is the premium determined?",
                     answer:
-                        "Premium depends on coverage amount, fund size, risk appetite, controls in place, and selected extensions."
+                        "Premium depends on coverage amount, fund size, risk appetite, controls in place and selected extensions."
                 }
             ],
 
@@ -5381,7 +5382,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                         "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=800&auto=format&fit=crop",
                     title: "Operational Risk Management for AMCs",
                     description:
-                        "Best practices to reduce fraud, error, and technology risks in fund operations.",
+                        "Best practices to reduce fraud, error and technology risks in fund operations.",
                     link: "#"
                 },
                 {
@@ -5403,13 +5404,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             ],
 
             content:
-                "Mutual Fund Assets Insurance is designed for Asset Management Companies to transfer non‑market operational risks—including fraud, human error, technology failures, cyber breaches, and vendor disruptions. By cushioning these exposures, it strengthens investor trust and supports uninterrupted fund operations."
+                "Mutual Fund Assets Insurance is designed for Asset Management Companies to transfer non‑market operational risks—including fraud, human error, technology failures, cyber breaches and vendor disruptions. By cushioning these exposures, it strengthens investor trust and supports uninterrupted fund operations."
         },
         "delay-startup-insurance": {
             title: "Delay in Startup Insurance",
             icon: DelayInStartupInsurancePolicy,
             description:
-                "Link Marine Cargo with Delay in Startup Insurance to protect revenue from project delays caused by shipment setbacks such as cargo loss, damage, or late arrival.",
+                "Link Marine Cargo with Delay in Startup Insurance to protect revenue from project delays caused by shipment setbacks such as cargo loss, damage or late arrival.",
 
             hero: {
                 title: "When Cargo Delays, Don’t Delay Your Startup",
@@ -5418,7 +5419,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             },
 
             subheading:
-                "Protect your project's revenue and financial stability from delays caused by cargo-related issues. Designed for businesses relying on timely delivery of equipment, materials, or machinery for project commencement.",
+                "Protect your project's revenue and financial stability from delays caused by cargo-related issues. Designed for businesses relying on timely delivery of equipment, materials or machinery for project commencement.",
 
             keyBenefits: [
                 {
@@ -5429,7 +5430,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     icon: "fas fa-ship",
                     title: "Linked to Marine Cargo Risks",
-                    desc: "Extends protection to delays arising from damaged, lost, or late-arriving cargo."
+                    desc: "Extends protection to delays arising from damaged, lost or late-arriving cargo."
                 },
                 {
                     icon: "fas fa-business-time",
@@ -5559,22 +5560,22 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     question: "What is Delay in Startup Insurance?",
                     answer:
-                        "It covers financial loss if your project is delayed due to events like cargo damage, shipment delays, or equipment loss."
+                        "It covers financial loss if your project is delayed due to events like cargo damage, shipment delays or equipment loss."
                 },
                 {
                     question: "How is it linked to Marine Cargo Insurance?",
                     answer:
-                        "It can be triggered by losses covered under Marine Cargo Insurance — such as late, lost, or damaged shipments that delay project commissioning."
+                        "It can be triggered by losses covered under Marine Cargo Insurance — such as late, lost or damaged shipments that delay project commissioning."
                 },
                 {
                     question: "Who needs this insurance?",
                     answer:
-                        "Businesses relying on imported equipment, materials, or machinery for new projects — including construction, energy, and manufacturing sectors."
+                        "Businesses relying on imported equipment, materials or machinery for new projects — including construction, energy and manufacturing sectors."
                 },
                 {
                     question: "What risks are typically covered?",
                     answer:
-                        "Delays due to marine cargo damage, customs issues, transit accidents, or port strikes — if they lead to measurable revenue loss."
+                        "Delays due to marine cargo damage, customs issues, transit accidents or port strikes — if they lead to measurable revenue loss."
                 },
                 {
                     question: "Does Marine Cargo Insurance alone cover delay losses?",

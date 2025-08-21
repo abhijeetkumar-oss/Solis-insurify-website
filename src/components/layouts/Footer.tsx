@@ -66,8 +66,8 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/moto-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Moto Insurance
+                                <Link href="/motor-insurance" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                    Motor Insurance
                                 </Link>
                             </li>
                             <li>

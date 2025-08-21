@@ -803,7 +803,7 @@ plans: [
   },
   {
     question: 'What documents do I need to make a claim?',
-    answer: 'Usually you will need proof of travel (tickets/boarding passes), policy details, receipts, medical or police reports, and any documents related to the incident.'
+    answer: 'Usually you will need proof of travel (tickets/boarding passes), policy details, receipts, medical or police reports and any documents related to the incident.'
   }
 ],
 
@@ -1328,7 +1328,7 @@ plans: [
    faq: [
   {
     question: "What does Family Travel Insurance cover?",
-    answer: "It usually covers medical emergencies, trip cancellations, baggage loss, travel delays, and personal liability—for all insured family members under one policy.",
+    answer: "It usually covers medical emergencies, trip cancellations, baggage loss, travel delays and personal liability—for all insured family members under one policy.",
   },
   {
     question: "Is it better to buy a group family policy instead of individual plans?",

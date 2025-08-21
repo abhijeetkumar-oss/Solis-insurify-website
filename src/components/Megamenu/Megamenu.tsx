@@ -80,11 +80,12 @@ const categories: Category[] = [
     icon: '/images/megagrp.svg',
     slugMap: {
       'Group Term Life Insurance': 'term-life',
-      'Group Health Insurance': 'top-up-health',
+      'Group Health Insurance': 'health',
       'Group Personal Accident Insurance': 'personal-accidental',
+      'Group Top-up Health Insurance': 'top-up-health',
 
     },
-    sub: ['Group Term Life Insurance', 'Group Health Insurance', 'Group Personal Accident Insurance'],
+    sub: ['Group Term Life Insurance', 'Group Health Insurance', 'Group Personal Accident Insurance' , 'Group Top-up Health Insurance'],
   },
 
   {
@@ -160,7 +161,7 @@ const categories: Category[] = [
       'Storm, Tempest, Flood & Inundation (STFI) Insurance': 'stfi-insurance',
       'Earthquake & Volcanic Activity Insurance': 'earthquake-volcano-insurance',
       'Leg Tunnel Work Insurance': 'tunnel-work-insurance',
-      'Coverage for Valuable Documents Insurance': 'coverage-for-valuable-documents',
+      'Coverage for Valuable Documents Insurance': 'valuable-documents-insurance',
       'Contractor’s Plant & Machinery Insurance': 'contractor-plant-machinery-insurance',
       'Public Liability Insurance': 'public-liability-insurance',
       'Agriculture Pump Set Insurance': 'agriculture-pump-set-insurance',
