@@ -59,8 +59,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'HDFC Life',
     subtitle: 'Group Term Insurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfc',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -79,8 +79,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Axis Max Life',
     subtitle: 'Group Secure Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Axix',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -99,8 +99,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'ICICI Prudential',
     subtitle: 'Group Term Life Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icici',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -119,8 +119,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Reliance Nippon',
     subtitle: 'Group Term Assurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Relience',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -139,8 +139,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'IndiaFirst Life',
     subtitle: 'Group Protection Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Indiafirst',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -159,8 +159,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'PNB MetLife',
     subtitle: 'Group Term Life Plus Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Pnb',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -251,8 +251,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'ManipalCigna',
     subtitle: 'ProHealth Group Advantage',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Manipal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -271,8 +271,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Niva Bupa',
     subtitle: 'Health Recharge for Groups',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Niva',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–5 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -291,8 +291,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Reliance General',
     subtitle: 'Group Mediclaim Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Relience',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–7 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -311,8 +311,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Care Health Insurance',
     subtitle: 'Care Group Health Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Care',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1–10 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -331,8 +331,8 @@ const plansData: Record<string, PlanData> = {
   {
     title: 'Aditya Birla Health',
     subtitle: 'Group Activ Health Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Aditya',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -413,8 +413,8 @@ const plansData: Record<string, PlanData> = {
      {
     title: 'IFFCO Tokio',
     subtitle: 'Group Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -433,8 +433,8 @@ const plansData: Record<string, PlanData> = {
       {
     title: 'New India Assurance',
     subtitle: 'Group PA Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -453,8 +453,8 @@ const plansData: Record<string, PlanData> = {
     {
     title: 'United India ',
     subtitle: 'Group Personal Accident Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -473,8 +473,8 @@ const plansData: Record<string, PlanData> = {
   },  {
     title: 'ICICI Lombard ',
     subtitle: 'Group Personal Protect Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icici',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -494,8 +494,8 @@ const plansData: Record<string, PlanData> = {
     {
     title: 'HDFC ERGO',
     subtitle: 'Group Personal Accident Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfc',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -515,8 +515,8 @@ const plansData: Record<string, PlanData> = {
     {
     title: 'Oriental Insurance',
     subtitle: 'Group PA Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -585,8 +585,8 @@ const plansData: Record<string, PlanData> = {
       {
     title: 'ManipalCigna',
     subtitle: 'ProHealth Group Top-Up',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Manipal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -606,8 +606,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Niva Bupa',
     subtitle: 'Health Recharge Top-Up Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Niva',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -627,8 +627,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Reliance General ',
     subtitle: 'Group Super Top-Up Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Relience',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -648,8 +648,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Care Health Insurance',
     subtitle: 'Enhance Group Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Care',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -669,8 +669,8 @@ const plansData: Record<string, PlanData> = {
    {
     title: 'Aditya Birla Health',
     subtitle: 'Activ Health Group Top-Up',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Aditya',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2–15 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },

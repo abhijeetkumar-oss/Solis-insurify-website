@@ -7,6 +7,20 @@ import Manipal from '../../public/images/PlanIcon/manipalcigna.png';
 import Niva from '../../public/images/PlanIcon/niva.png';
 import Relience from '../../public/images/PlanIcon/relience.png';
 import Care from '../../public/images/PlanIcon/care.png';
+import Bajaj from '../../public/images/PlanIcon/bajaj.png';
+import Carehealth from '../../public/images/PlanIcon/carehealth.png';
+import Hdfc from '../../public/images/PlanIcon/hdfclife.png';
+import Icici from '../../public/images/PlanIcon/icic.png';
+// import Icicipro from '../../public/images/PlanIcon/icicipro.png';
+import Hdfcergo from '../../public/images/PlanIcon/hdfcergo.png';
+import United from '../../public/images/PlanIcon/unitedindia.png';
+import Pnb from '../../public/images/PlanIcon/pnbmetlife.png';
+import NewIndia from '../../public/images/PlanIcon/newindia.png';
+import Orintal from '../../public/images/PlanIcon/oriental.png';
+import Iffcotokio from '../../public/images/PlanIcon/iffcotokio.png';
+import Axix from '../../public/images/PlanIcon/axismaxlife.png';
+import Indiafirst from '../../public/images/PlanIcon/indiafirst.png';
+import Icicilom from '../../public/images/PlanIcon/icicilombard.png';
 import {
   FaStar, FaShieldAlt, FaUserShield, FaClock, FaChevronDown, FaChevronUp, FaWallet,
   FaGlobeAmericas, FaCarCrash, FaCogs, FaBalanceScale, FaWhatsapp, FaFirstAid, FaHiking,
@@ -108,7 +122,7 @@ const iconMap: Record<string, IconType> = {
 
 // map string token -> imported image
 const imageIconMap: Record<string, any> = {
-  Aditya, Manipal, Niva,Relience,Care // use icon: 'Aditya' in data to show this PNG
+  Aditya, Manipal, Niva,Relience,Care,Indiafirst,Hdfc,Icici,NewIndia,Orintal,Axix,Icicilom,Pnb,Hdfcergo,Iffcotokio,United // use icon: 'Aditya' in data to show this PNG
 };
 
 const PlansSection: React.FC<PlansSectionProps> = ({

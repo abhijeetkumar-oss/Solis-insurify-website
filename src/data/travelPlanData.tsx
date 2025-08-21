@@ -69,8 +69,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'Iffco-Tokio',
     subtitle: 'Domestic Travel Guard',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50,000–₹5,00,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -89,8 +89,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'GBCA Iffco-Tokio',
     subtitle: 'Travel Protector Platinum',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹85.8L–₹4.29Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -109,8 +109,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Travel Ease (Plan B-2)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹42L–₹4Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -129,8 +129,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'United India Insurance',
     subtitle: 'Global Travel Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹68 Lakh', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -149,8 +149,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'Global Single or Multi-Trip Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹42L–₹4.29Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -169,8 +169,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Worldwide Travel Cover Elite',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹85.8L–₹2.15Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -189,8 +189,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'International Travel Protector',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹68.64 Lakh', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -279,8 +279,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'Iffco-Tokio',
     subtitle: 'Travel Protector (Gold 100)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹85.8 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -299,8 +299,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Travel Ease (Plan B-2)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹42.9L–₹4.29Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -319,8 +319,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'United India Insurance',
     subtitle: 'Global Travel Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹68.64 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -339,8 +339,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'ICICI Lombard',
     subtitle: 'International Travel Plans (Platinum/Gold/Silver)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹42.9L–₹4.29Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -359,8 +359,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'HDFC ERGO',
     subtitle: 'Worldwide Travel Cover Elite',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹85.8L–₹2.15Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -379,8 +379,8 @@ export const travelPlansData: Record<string, PlanData> = {
   {
     title: 'Oriental Insurance',
     subtitle: 'International Travel Protector',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹68.64 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -469,8 +469,8 @@ plans: [
   {
     title: 'Iffco-Tokio',
     subtitle: 'Travel Protector (Gold 100)',
-    icon: 'fas fa-plane',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹85.8 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -489,8 +489,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Single-Trip International (Platinum/Gold/Silver)',
-    icon: 'fas fa-globe',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹43L–₹5Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -509,8 +509,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Travel Ease (Plan B-2)',
-    icon: 'fas fa-plane-departure',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹42L–₹4.29Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -529,8 +529,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Global Travel Plan',
-    icon: 'fas fa-suitcase-rolling',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Up to ₹69 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -549,8 +549,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Worldwide Elite Single Trip',
-    icon: 'fas fa-passport',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹85.8L–₹2.15Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -569,8 +569,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'International Travel Protector',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Up to ₹69 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -660,8 +660,8 @@ plans: [
   {
     title: 'IFFCO Tokio',
     subtitle: 'Travel Protector Plus (Multi-Trip)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Coverage ₹50L', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -680,8 +680,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Mediclaim Business & Holiday Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Coverage ₹75L', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -700,8 +700,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Gold Multi-Trip Travel Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Coverage ₹60L', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -720,8 +720,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Annual Multi-Trip Travel Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Coverage ₹50L', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -740,8 +740,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Annual Multi-Trip Travel Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Coverage ₹75L', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -760,8 +760,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Overseas Mediclaim (Multi-Trip Plan)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: 'Coverage ₹50L', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -843,8 +843,8 @@ plans: [
   {
     title: 'IFFCO Tokio',
     subtitle: 'Student Travel Protector Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -861,8 +861,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Student Travel Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -879,8 +879,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Overseas Student Travel Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -897,8 +897,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Student Overseas Travel Insurance',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -915,8 +915,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Student Suraksha Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹60 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -933,8 +933,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Overseas Mediclaim (Students)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1014,8 +1014,8 @@ plans: [
   {
     title: "IFFCO Tokio",
     subtitle: "Travel Protector Senior Citizen Plan",
-    icon: "fas fa-user-shield",
-    iconBg: "bg-yellow-100",
+    icon: "Iffcotokio",
+    iconBg: "bg-blue-50",
     iconColor: "text-yellow-700",
     tags: [
       { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1034,8 +1034,8 @@ plans: [
   {
     title: "New India Assurance",
     subtitle: "Overseas Mediclaim (Senior Citizen)",
-    icon: "fas fa-briefcase-medical",
-    iconBg: "bg-red-100",
+    icon: "NewIndia",
+    iconBg: "bg-blue-50",
     iconColor: "text-red-700",
     tags: [
       { text: "₹75 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1054,8 +1054,8 @@ plans: [
   {
     title: "United India",
     subtitle: "Travel Insurance for Senior Citizens",
-    icon: "fas fa-plane-departure",
-    iconBg: "bg-indigo-100",
+    icon: "United",
+    iconBg: "bg-blue-50",
     iconColor: "text-indigo-700",
     tags: [
       { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1074,8 +1074,8 @@ plans: [
   {
     title: "ICICI Lombard",
     subtitle: "Travel Secure Senior Plan",
-    icon: "fas fa-hospital-user",
-    iconBg: "bg-blue-100",
+    icon: "Icicilom",
+    iconBg: "bg-blue-50",
     iconColor: "text-blue-800",
     tags: [
       { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1094,8 +1094,8 @@ plans: [
   {
     title: "HDFC ERGO",
     subtitle: "Travel Insurance for Senior Citizens",
-    icon: "fas fa-ambulance",
-    iconBg: "bg-teal-100",
+    icon: "Hdfcergo",
+    iconBg: "bg-blue-50",
     iconColor: "text-teal-700",
     tags: [
       { text: "₹60 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1114,8 +1114,8 @@ plans: [
   {
     title: "Oriental Insurance",
     subtitle: "Overseas Travel Insurance (Senior)",
-    icon: "fas fa-globe",
-    iconBg: "bg-purple-100",
+    icon: "Orintal",
+    iconBg: "bg-blue-50",
     iconColor: "text-purple-700",
     tags: [
       { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1201,8 +1201,8 @@ plans: [
   {
     title: 'IFFCO Tokio',
     subtitle: 'Travel Protector Family Plan',
-    icon: 'fas fa-suitcase-rolling',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1221,8 +1221,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Mediclaim Policy (Family Floater)',
-    icon: 'fas fa-passport',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1241,8 +1241,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Family Overseas Travel Policy',
-    icon: 'fas fa-plane-departure',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1261,8 +1261,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Family Travel Insurance Plan',
-    icon: 'fas fa-globe',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1281,8 +1281,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Family Travel Suraksha Plan',
-    icon: 'fas fa-shield-alt',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1301,8 +1301,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Overseas Family Travel Insurance',
-    icon: 'fas fa-umbrella-beach',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1384,8 +1384,8 @@ plans: [
   {
     title: "IFFCO Tokio",
     subtitle: "Travel Protector Plan",
-    icon: "fas fa-plane-departure",
-    iconBg: "bg-blue-100",
+    icon: "Iffcotokio",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1404,8 +1404,8 @@ plans: [
   {
     title: "New India Assurance",
     subtitle: "Overseas Mediclaim Policy",
-    icon: "fas fa-briefcase-medical",
-    iconBg: "bg-blue-100",
+    icon: "NewIndia",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹75 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1424,8 +1424,8 @@ plans: [
   {
     title: "United India",
     subtitle: "Overseas Travel Insurance Plan",
-    icon: "fas fa-globe-americas",
-    iconBg: "bg-blue-100",
+    icon: "United",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹60 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1444,8 +1444,8 @@ plans: [
   {
     title: "ICICI Lombard",
     subtitle: "Travel Insurance Plan",
-    icon: "fas fa-passport",
-    iconBg: "bg-blue-100",
+    icon: "Icicilom",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1464,8 +1464,8 @@ plans: [
   {
     title: "HDFC ERGO",
     subtitle: "Travel Protect Plan",
-    icon: "fas fa-suitcase-rolling",
-    iconBg: "bg-blue-100",
+    icon: "Hdfcergo",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1484,8 +1484,8 @@ plans: [
   {
     title: "Oriental Insurance",
     subtitle: "Overseas Mediclaim Business & Holiday Plan",
-    icon: "fas fa-plane",
-    iconBg: "bg-blue-100",
+    icon: "Orintal",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1572,8 +1572,8 @@ plans: [
   {
     title: "IFFCO Tokio",
     subtitle: "Travel Protector Pilgrimage Plan",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Iffcotokio",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1592,8 +1592,8 @@ plans: [
   {
     title: "New India Assurance",
     subtitle: "Pilgrimage Travel Cover",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "NewIndia",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹15 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1612,8 +1612,8 @@ plans: [
   {
     title: "United India",
     subtitle: "Domestic Yatra Suraksha Plan",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "United",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹5 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1632,8 +1632,8 @@ plans: [
   {
     title: "ICICI Lombard",
     subtitle: "Travel Secure Pilgrimage Plan",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Icicilombard",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹20 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1652,8 +1652,8 @@ plans: [
   {
     title: "HDFC ERGO",
     subtitle: "Pilgrimage Suraksha Plan",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Hdfcergo",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹25 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1672,8 +1672,8 @@ plans: [
   {
     title: "Oriental Insurance",
     subtitle: "Sacred Journey Insurance Plan",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Orintal",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     tags: [
       { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
@@ -1755,8 +1755,8 @@ plans: [
   {
     title: "IFFCO Tokio",
     subtitle: "Travel Protector Policy",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Iffcotokio",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     details: [
       "Covers high-risk adventure activities like trekking, paragliding, skiing",
@@ -1771,8 +1771,8 @@ plans: [
   {
     title: "New India Assurance",
     subtitle: "Overseas Mediclaim Policy (Adventure Add-on)",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "NewIndia",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     details: [
       "Custom cover for adventure sports under leisure travel",
@@ -1787,8 +1787,8 @@ plans: [
   {
     title: "United India",
     subtitle: "Overseas Travel Insurance Policy",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "United",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     details: [
       "Adventure sports covered under special travel rider",
@@ -1803,8 +1803,8 @@ plans: [
   {
     title: "ICICI Lombard",
     subtitle: "International Travel Insurance (Adventure Cover)",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Icicilom",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     details: [
       "Comprehensive protection for adventure sports mishaps",
@@ -1819,8 +1819,8 @@ plans: [
   {
     title: "HDFC ERGO",
     subtitle: "Travel Insurance Explore Plan",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Hdfcergo",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     details: [
       "Dedicated adventure sports rider with medical coverage",
@@ -1835,8 +1835,8 @@ plans: [
   {
     title: "Oriental Insurance",
     subtitle: "Overseas Travel Policy (Adventure Extension)",
-    icon: "fas fa-star",
-    iconBg: "bg-blue-100",
+    icon: "Orintal",
+    iconBg: "bg-blue-50",
     iconColor: "text-[#2D3691]",
     details: [
       "Add-on coverage for high-risk activities and extreme sports",
@@ -1918,8 +1918,8 @@ plans: [
   {
     title: 'Iffco Tokio',
     subtitle: 'Travel Protector International',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1938,8 +1938,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Mediclaim (Holiday Travel)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1958,8 +1958,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Overseas Travel Insurance Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1978,8 +1978,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Travel Secure Cruise Cover',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -1998,8 +1998,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'International Cruise Insurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2018,8 +2018,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Overseas Travel Insurance (Leisure)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹60 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2106,8 +2106,8 @@ plans: [
   {
     title: 'IFFCO Tokio',
     subtitle: 'Travel Protector International Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2126,8 +2126,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Mediclaim Policy (Business & Holiday)',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '€75,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2146,8 +2146,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Overseas Travel Insurance Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2166,8 +2166,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Travel Insurance – Schengen Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2186,8 +2186,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Travel Insurance – Schengen Delight Plan',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2206,8 +2206,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Overseas Mediclaim (Schengen) Policy',
-    icon: 'fas fa-star',
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '€75,000', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2287,8 +2287,8 @@ plans: [
   {
     title: 'IFFCO Tokio',
     subtitle: 'Travel Protector Policy',
-    icon: 'fas fa-star', // Global coverage
-    iconBg: 'bg-blue-100',
+    icon: 'Iffcotokio', // Global coverage
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2307,8 +2307,8 @@ plans: [
   {
     title: 'New India Assurance',
     subtitle: 'Overseas Mediclaim Policy',
-    icon: 'fas fa-star', // Medical + travel
-    iconBg: 'bg-blue-100',
+    icon: 'NewIndia', // Medical + travel
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2327,8 +2327,8 @@ plans: [
   {
     title: 'United India',
     subtitle: 'Overseas Travel Insurance',
-    icon: 'fas fa-star', // Travel luggage
-    iconBg: 'bg-blue-100',
+    icon: 'United', // Travel luggage
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹5 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2347,8 +2347,8 @@ plans: [
   {
     title: 'ICICI Lombard',
     subtitle: 'Travel Insurance Plan',
-    icon: 'fas fa-star', // Passport + visa
-    iconBg: 'bg-blue-100',
+    icon: 'Icicilom', // Passport + visa
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹50 Lakhs – ₹2 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2367,8 +2367,8 @@ plans: [
   {
     title: 'HDFC ERGO',
     subtitle: 'Travel Insurance Plan',
-    icon: 'fas fa-star', // Health & support
-    iconBg: 'bg-blue-100',
+    icon: 'Hdfcergo', // Health & support
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹10 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
@@ -2387,8 +2387,8 @@ plans: [
   {
     title: 'Oriental Insurance',
     subtitle: 'Overseas Mediclaim Policy',
-    icon: 'fas fa-star', // Travel flight
-    iconBg: 'bg-blue-100',
+    icon: 'Orintal', // Travel flight
+    iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹2 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },

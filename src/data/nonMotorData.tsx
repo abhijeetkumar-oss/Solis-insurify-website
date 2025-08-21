@@ -114,9 +114,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "IFFCO Tokio",
                 subtitle: "Bharat Griha Raksha / Home Protector Plans",
-                icon: "fas fa-star",
-                iconBg: "bg-blue-100",
-                iconColor: "text-[#2D3691]",
+                icon: "Iffcotokio",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Up to ₹3–10 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Starts ~₹2,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -134,9 +134,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "New India Assurance",
                 subtitle: "Bharat Flexi Griha Raksha",
-                icon: "fas fa-star",
-                iconBg: "bg-blue-100",
-                iconColor: "text-[#2D3691]",
+                icon: "NewIndia",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Up to ₹10 Lakh + Structure", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Starts ~₹7,175", bg: "bg-green-100", color: "text-green-800" },
@@ -154,9 +154,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "United India Insurance",
                 subtitle: 'Householder’s Fire Policy',
-                icon: "fas fa-star",
-                iconBg: "bg-blue-100",
-                iconColor: "text-[#2D3691]",
+                icon: "United",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Tariff-Based Premium", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
@@ -174,9 +174,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "ICICI Lombard",
                 subtitle: 'Home Protector (Fire & Allied Perils)',
-                icon: "fas fa-star",
-                iconBg: "bg-blue-100",
-                iconColor: "text-[#2D3691]",
+                icon: "Icicilom",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Up to ₹2 Crore Structure", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Starts ~₹956/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -194,9 +194,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "HDFC Ergo",
                 subtitle: "Standard Fire & Special Perils (Home Protector)",
-                icon: "fas fa-star",
+                icon: "Hdfcergo",
                 iconBg: "bg-blue-100",
-                iconColor: "text-[#2D3691]",
+                iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Up to ₹10 Crore Structure", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Starts ~₹956/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -214,9 +214,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             {
                 title: "Oriental Insurance",
                 subtitle: "Standard Fire & Special Perils Policy",
-                icon: "fas fa-shield-alt",
-                iconBg: "bg-blue-100",
-                iconColor: "text-[#2D3691]",
+                icon: "Orintal",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
@@ -320,9 +320,9 @@ export const nonMotorPages: Record<string, PlanData> = {
                 {
                     title: "IFFCO Tokio",
                     subtitle: "Specific Voyage Marine Cargo Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Single & Open Cover Options", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
@@ -341,9 +341,9 @@ export const nonMotorPages: Record<string, PlanData> = {
                 {
                     title: "New India Assurance",
                     subtitle: "Marine Cargo Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Vessels & Machinery", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
@@ -361,9 +361,9 @@ export const nonMotorPages: Record<string, PlanData> = {
                 {
                     title: "United India Insurance",
                     subtitle: "Marine Open/Transit Cargo Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Domestic & International", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
@@ -381,9 +381,9 @@ export const nonMotorPages: Record<string, PlanData> = {
                 {
                     title: "ICICI Lombard",
                     subtitle: "Marine Transit & Marine Open Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Up to ₹50 Crore Sum Insured", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Flexible Cover Options", bg: "bg-green-100", color: "text-green-800" },
@@ -401,9 +401,9 @@ export const nonMotorPages: Record<string, PlanData> = {
                 {
                     title: "HDFC Ergo",
                     subtitle: "Marine Cargo Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Hull & Cargo Combined", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tailored Premiums", bg: "bg-green-100", color: "text-green-800" },
@@ -420,9 +420,9 @@ export const nonMotorPages: Record<string, PlanData> = {
                 {
                     title: "Oriental Insurance",
                     subtitle: "Standard Marine Cargo Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Hull, Cargo, & Liability", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "IRDAI Approved", bg: "bg-green-100", color: "text-green-800" },
@@ -497,9 +497,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "All-in-One Home Protector / Bharat Griha Raksha",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Up to ₹3–10 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Starts ~₹2,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -517,9 +517,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Griha Suvidha / Bharat Flexi Griha Raksha",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Contents ₹1–10 Lakh", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Starts ~₹7,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -537,9 +537,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Householder’s Fire & Allied Perils Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Tariff-Based Premium", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
@@ -557,9 +557,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Home Secure (Fire & Allied Perils)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Up to ₹2 Crore Structure", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Starts ~₹956/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -577,9 +577,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Home Secure (Fire & Special Perils)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Up to ₹10 Crore Structure", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Starts ~₹956/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -597,9 +597,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Standard Fire & Special Perils Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
@@ -664,9 +664,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Credit Insurance (Export & Domestic)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Up to 100% Turnover Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "% of Insured Turnover", bg: "bg-green-100", color: "text-green-800" },
@@ -684,9 +684,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Trade Credit Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Domestic & Export Receivables", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tariff-Based Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -704,9 +704,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Credit & Trade Receivables Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Annual Open Policy", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
@@ -724,9 +724,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Globalliance Credit Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Up to 90% Invoice Value", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "% of Insured Turnover", bg: "bg-green-100", color: "text-green-800" },
@@ -744,9 +744,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Credit Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Domestic & Export Credit Sales", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
@@ -764,9 +764,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Credit/Receivables Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Domestic & Export Portfolios", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
@@ -832,9 +832,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Cyber Risk Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹0.5 Lakh to ₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹3,000–₹12,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -852,9 +852,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Standard Cyber Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹1 Lakh to ₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹5,000–₹20,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -872,9 +872,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Cyber Liability Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹1 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹10,000–₹50,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -892,9 +892,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Cyber Protect (Retail & Enterprise)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹50,000 to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹2,500–₹65,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -912,9 +912,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Cyber Secure Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹1 Lakh to ₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹4,000–₹25,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -932,9 +932,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Standard Cyber Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹1 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹8,000–₹40,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -1001,9 +1001,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Professional Indemnity Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Starts ~₹10,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -1021,9 +1021,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Professional Indemnity Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% of Fees", bg: "bg-green-100", color: "text-green-800" },
@@ -1041,9 +1041,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Professional Indemnity Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% of Turnover", bg: "bg-green-100", color: "text-green-800" },
@@ -1061,9 +1061,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Professional Indemnity Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹10 Lakh to ₹5 Crore+", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Special Pricing for Doctors", bg: "bg-green-100", color: "text-green-800" },
@@ -1081,9 +1081,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Specialty Professional Liability",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹5,000–₹30,000/year*", bg: "bg-green-100", color: "text-green-800" },
@@ -1101,9 +1101,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Professional Indemnity Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% of Fees/Turnover", bg: "bg-green-100", color: "text-green-800" },
@@ -1169,9 +1169,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Jewellers Block Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Stock & Transit", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% of Value", bg: "bg-green-100", color: "text-green-800" },
@@ -1189,9 +1189,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Jewellers Block Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Shop & Transit Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.15–0.35% of Value", bg: "bg-green-100", color: "text-green-800" },
@@ -1209,9 +1209,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Jewellers Shop Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "IRDAI-Regulated", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% of Value", bg: "bg-green-100", color: "text-green-800" },
@@ -1229,9 +1229,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Jewellers Block (Shop) Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Stock & Fixtures Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% of Value", bg: "bg-green-100", color: "text-green-800" },
@@ -1249,9 +1249,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Jewellers Block Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "0.12–0.30% of Value", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Flexible Add-ons", bg: "bg-green-100", color: "text-green-800" },
@@ -1269,9 +1269,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Jewellers Block Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "0.1–0.3% of Value", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Strong Regional Support", bg: "bg-green-100", color: "text-green-800" },
@@ -1337,9 +1337,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Shop Insurance (Business-Protector Plan)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Structure & Contents", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1357,9 +1357,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Shop Insurance Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Pan-India Support", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1377,9 +1377,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Shopkeeper’s Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Sectional Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1397,9 +1397,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Shop Insurance",
-                    icon: "fas fa-star",
+                    icon: "Icicilom",
                     iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Liability Included", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.15–0.35% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1417,9 +1417,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Shop Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "0.12–0.30% Premium", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "Flexible Add-ons", bg: "bg-green-100", color: "text-green-800" },
@@ -1437,9 +1437,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Shop Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Regional Support", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1504,9 +1504,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Boilers & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "24/7 Claim Support", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.5% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1524,9 +1524,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Boiler & Machinery Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Nationwide Support", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.4% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1544,9 +1544,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Boiler & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Optional Liability", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.5% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1564,9 +1564,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Boiler & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Comprehensive Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.12–0.45% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1584,9 +1584,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Boiler & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Flexible Add-ons", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.4% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1604,9 +1604,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Boiler & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Nationwide Claims", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "0.1–0.4% Premium", bg: "bg-green-100", color: "text-green-800" },
@@ -1671,9 +1671,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Tech E&O Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Global Liability Cover", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹20K–₹1L/year", bg: "bg-green-100", color: "text-green-800" },
@@ -1691,9 +1691,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Professional Indemnity Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Retroactive Cover Option", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹10K–₹2.5L+/year", bg: "bg-green-100", color: "text-green-800" },
@@ -1711,9 +1711,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Professional Indemnity Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Civil Liability Extension", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
@@ -1731,9 +1731,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Professional Indemnity & E&O Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Media Liability Add-on", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹15K–₹3L+/year", bg: "bg-green-100", color: "text-green-800" },
@@ -1751,9 +1751,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Professional Indemnity & E&O Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Healthcare & Legal", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹15K–₹3L/year", bg: "bg-green-100", color: "text-green-800" },
@@ -1770,9 +1770,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Professional Indemnity Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
                         { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
@@ -1838,9 +1838,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Workmen’s Compensation Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Contractors & Subcontractors", bg: "bg-yellow-100", color: "text-yellow-800" },
                         { text: "0.5%–3% of Wages", bg: "bg-green-100", color: "text-green-800" },
@@ -1858,9 +1858,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Workmen’s Compensation Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Pan-India Support", bg: "bg-yellow-100", color: "text-yellow-800" },
                         { text: "0.5%–2.5% Payroll", bg: "bg-green-100", color: "text-green-800" },
@@ -1878,9 +1878,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Workmen’s Compensation Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Contract Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
                         { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
@@ -1898,9 +1898,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Workmen’s Compensation Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers All Worker Types", bg: "bg-yellow-100", color: "text-yellow-800" },
                         { text: "0.5%–2.5% Wages", bg: "bg-green-100", color: "text-green-800" },
@@ -1918,9 +1918,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Workmen’s Compensation Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Occupational Disease Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
                         { text: "0.5%–3% Payroll", bg: "bg-green-100", color: "text-green-800" },
@@ -1938,9 +1938,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Workmen’s Compensation Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Casual Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
                         { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
@@ -2005,9 +2005,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Cattle Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "IffcoTokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Calf Insurance", bg: "bg-green-100", color: "text-green-800" },
                         { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -2025,9 +2025,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Livestock Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Disaster & Theft Cover", bg: "bg-green-100", color: "text-green-800" },
                         { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -2045,9 +2045,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Cattle Insurance Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Straying Loss", bg: "bg-green-100", color: "text-green-800" },
                         { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -2065,9 +2065,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Livestock Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Grazing Risk", bg: "bg-green-100", color: "text-green-800" },
                         { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -2085,9 +2085,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Cattle Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Transit Risk Cover", bg: "bg-green-100", color: "text-green-800" },
                         { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -2105,9 +2105,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Cattle Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Calves & Adults", bg: "bg-green-100", color: "text-green-800" },
                         { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -2165,7 +2165,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Assets from Natural Disasters",
                 subtitle: "Covers losses from storms, floods, and heavy rains to keep your business secure.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive STFI coverage to protect homes, businesses, and industries from severe weather-related losses.",
@@ -2175,9 +2175,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                     subtitle: "Under Fire & Special Perils Policy",
                     icon: "fas fa-star",
                     iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹5 lakh to ₹50+ crore Cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹5 lakh to ₹50+ crore Cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.75 – ₹3.5 per ₹1,000 sum insured",
@@ -2193,11 +2193,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "STFI Coverage (Standard Fire & Special Perils)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹2 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹2 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.60 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.60 – ₹3.2 per ₹1,000 sum insured",
@@ -2213,11 +2213,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "STFI Protection (Fire & Allied Perils Policy)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.75 – ₹3.5 per ₹1,000 insured amount",
@@ -2233,11 +2233,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "STFI Risk Cover (Part of Fire Insurance Policy)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.85 – ₹3.0 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.85 – ₹3.0 per ₹1,000 insured value",
@@ -2253,11 +2253,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "STFI Add-on Cover (Standard Fire Policy)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹2 lakh to ₹50 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹2 lakh to ₹50 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.70 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.70 – ₹3.2 per ₹1,000 sum insured",
@@ -2273,11 +2273,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "STFI Coverage (Fire & Special Perils Insurance)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.65 – ₹3.25 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.65 – ₹3.25 per ₹1,000 sum insured",
@@ -2332,7 +2332,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect What Matters When the Ground Shakes.",
                 subtitle: "Get comprehensive coverage against Earthquakes and Volcanic Eruptions.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive add-on coverage under fire and special perils policies for seismic and volcanic risks.",
@@ -2340,11 +2340,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Earthquake & Volcanic Add-On (Fire & Special Perils Policy)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹5 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹5 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.50 – ₹2.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.50 – ₹2.5 per ₹1,000 sum insured",
@@ -2360,11 +2360,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "EQ & Volcanic Activity Cover (SFSP Add-On)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹2 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹2 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.45 – ₹2.75 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.45 – ₹2.75 per ₹1,000 insured value",
@@ -2380,11 +2380,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Earthquake Extension (Fire & Allied Perils)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.55 – ₹2.65 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.55 – ₹2.65 per ₹1,000 sum insured",
@@ -2400,11 +2400,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Earthquake & Volcanic Risk Cover (Fire Policy Add-on)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.60 – ₹2.80 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.60 – ₹2.80 per ₹1,000 insured amount",
@@ -2420,11 +2420,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Earthquake & Volcanic Activity Cover (Standard Fire Policy Add-on)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹2 lakh to ₹50 crore+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹2 lakh to ₹50 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.50 – ₹2.70 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.50 – ₹2.70 per ₹1,000 sum insured",
@@ -2440,11 +2440,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Earthquake/Volcanic Risk Add-on (Fire & Special Perils)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹0.45 – ₹2.60 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹0.45 – ₹2.60 per ₹1,000 sum insured",
@@ -2500,7 +2500,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Secure Your Leg Tunnel Project with Comprehensive Insurance",
                 subtitle: "Protect Workers and Projects with Specialized Tunnel Work Insurance",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive engineering risk coverage for tunnel construction, boiler equipment, and high-pressure underground works.",
@@ -2508,11 +2508,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Contractors’ Engineering Insurance (Boiler & Tunnel Cover)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Full replacement value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Full replacement value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.15 %–0.5 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "0.15 %–0.5 % of sum insured",
@@ -2528,11 +2528,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Engineering Contractors’ All-Risk Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Declared project value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Declared project value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "0.2 %–0.6 % of insured amount",
@@ -2548,11 +2548,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Erection/Contractors’ Risk (Boiler & Tunnel)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per equipment & structure", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per equipment & structure", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.55 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "0.2 %–0.55 % of insured sum",
@@ -2568,11 +2568,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Engineering Contractors’ All-Risk (Including Boiler & Tunnel Works)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Declared project/manufacturing value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Declared project/manufacturing value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.25 %–0.7 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "0.25 %–0.7 % of sum insured",
@@ -2588,11 +2588,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Boiler & Tunnel Engineering Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Declared asset value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Declared asset value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "0.2 %–0.6 % of insured value",
@@ -2608,11 +2608,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Engineering All-Risk (Boiler & Tunnel Projects)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "0.2 %–0.6 % of total insured value",
@@ -2670,7 +2670,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Priceless Documents",
                 subtitle: "Secure Legal, Financial and Personal Records with Comprehensive Coverage",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive coverage for irreplaceable documents, protecting against loss, theft, damage, and providing restoration or replacement support.",
@@ -2679,11 +2679,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Value Documents Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Up to ₹10 lakh cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Up to ₹10 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹2,000–₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹2,000–₹6,000/year",
@@ -2699,11 +2699,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Valuable Documents Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹5–25 lakh cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹5–25 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹1,500–₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,500–₹7,000/year",
@@ -2719,11 +2719,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India",
                     subtitle: "Valuable Documents Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1–20 lakh cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1–20 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹1,200–₹5,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,200–₹5,500/year",
@@ -2739,11 +2739,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Valuable Paper Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1–30 lakh cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1–30 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹1,800–₹8,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,800–₹8,000/year",
@@ -2759,11 +2759,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Valuable Documents Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1–25 lakh cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1–25 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹1,500–₹7,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,500–₹7,500/year",
@@ -2779,11 +2779,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Valuable Documents Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹1–25 lakh cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹1–25 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹1,200–₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,200–₹7,000/year",
@@ -2844,7 +2844,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Safeguard Your Site Assets",
                 subtitle: "Covers equipment damage, theft and breakdowns.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive protection for contractor-owned or leased machinery, ensuring minimal downtime and financial security in case of damage or loss.",
@@ -2859,11 +2859,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Contractor’s Plant & Machinery Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2%–0.6% of insured value/year",
@@ -2879,11 +2879,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Contractor’s Plant & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2%–0.7% of declared value/year",
@@ -2899,11 +2899,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India",
                     subtitle: "Contractors’ Plant & Machinery Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.25%–0.65% of insured sum/year",
@@ -2919,11 +2919,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Contractor’s Plant & Machinery Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.3%–0.8% of sum insured/year",
@@ -2939,11 +2939,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Plant & Machinery Insurance (Contractor)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.25%–0.7% of insured amount/year",
@@ -2959,11 +2959,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Contractor’s Plant & Machinery Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2%–0.75% of sum insured/year",
@@ -3018,7 +3018,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Business from Third-Party Risks",
                 subtitle: "Coverage for injury, property damage, and legal costs — stay secure, stay compliant.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death, or property damage.",
@@ -3033,11 +3033,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Public Liability Non-Industrial Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10L – ₹35Cr coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10L – ₹35Cr coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹10K–₹40K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Approx. ₹10,000 – ₹40,000/year",
@@ -3053,11 +3053,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Public Liability Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10L – ₹5Cr coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10L – ₹5Cr coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "0.05%–0.2% premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ₹5,000 – ₹50,000+/year",
@@ -3072,11 +3072,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Public Liability Plans",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹6K–₹50K+/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Approx. ₹6,000 – ₹50,000+ annually",
@@ -3090,11 +3090,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Public Liability Insurance (Industrial & Non-Industrial)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10L – ₹50Cr coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10L – ₹50Cr coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹10K–₹60K+/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ₹10,000 – ₹60,000+/year",
@@ -3109,11 +3109,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Public Liability Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10L – ₹50Cr+ coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10L – ₹50Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹10K–₹60K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ₹10,000 – ₹60,000/year",
@@ -3127,11 +3127,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Public Liability Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹6K–₹50K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Approx. ₹6,000 – ₹50,000+ annually",
@@ -3185,7 +3185,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Safeguard Your Farming Operations",
                 subtitle: "Comprehensive cover for pump sets—protecting against fire, theft, breakdowns and more.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive insurance for agricultural pump sets, ensuring uninterrupted irrigation and protection against theft, fire, lightning, and breakdowns.",
@@ -3200,11 +3200,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Agriculture Pump Set Protection Plan",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Starting ₹1,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,500 annually (subject to pump value & location)",
@@ -3220,11 +3220,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Agriculture Pump Set Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹15,000 – ₹10 L coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹15,000 – ₹10 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹2,000 – ₹5,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Approx ₹2,000 – ₹5,000/year",
@@ -3240,11 +3240,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Agriculture Pump Set & Irrigation Protection",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹20,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹20,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹2,000 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹2,000 – ₹6,000/year",
@@ -3260,11 +3260,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Agriculture Pump Set Protection",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹10,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹10,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹1,800 – ₹4,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹1,800 – ₹4,500/year",
@@ -3280,11 +3280,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Agriculture Pump Set Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "₹15,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "₹15,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "₹2,000 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "₹2,000 – ₹6,000/year",
@@ -3338,7 +3338,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Secure every step of your construction journey.",
                 subtitle: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive insurance for construction projects, covering accidental damage, material loss, and third-party liabilities from initiation to completion.",
@@ -3353,11 +3353,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Contractors All Risk Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ~0.1–0.3% of contract value",
@@ -3373,11 +3373,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Contractors All Risks Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Contract/work value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Contract/work value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ~0.1–0.3% of sum insured",
@@ -3393,11 +3393,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Contractors All Risk Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Based on project cost", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Based on project cost", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Generally ~0.1–0.3% of contract value",
@@ -3412,11 +3412,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Contractors All Risk Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to project value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to project value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ~0.1–0.3% of contract value",
@@ -3432,11 +3432,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Contractor’s All Risk Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Full contract/project valuation", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Full contract/project valuation", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Generally ~0.1–0.3% of insured value",
@@ -3452,11 +3452,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Contractor’s All Risk Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Equal to contract value", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Equal to contract value", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Typically ~0.1–0.3% of contract value",
@@ -3512,7 +3512,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Business from the Uncertainty of Election Season.",
                 subtitle: "Comprehensive coverage for equipment, staff and liabilities during elections.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities, and unforeseen incidents from setup to result day.",
@@ -3527,11 +3527,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Election Cover – All Risks Policy",
-                    icon: "fas fa-shield-alt",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to ₹50 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to ₹50 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.05–0.15% of sum insured annually",
@@ -3547,11 +3547,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Election Risk Insurance Policy",
-                    icon: "fas fa-shield-alt",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.05–0.15% per year",
@@ -3567,11 +3567,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Election All Risk Policy",
-                    icon: "fas fa-shield-alt",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.05–0.15% annually",
@@ -3586,11 +3586,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "All Risks Election & Political Violence Cover",
-                    icon: "fas fa-shield-alt",
+                    icon: "Icicilom",
                     iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to ₹200 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to ₹200 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.05–0.2% of insured value",
@@ -3606,11 +3606,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Election Risk All–Risk Insurance",
-                    icon: "fas fa-shield-alt",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Approx 0.05–0.2% of sum insured annually",
@@ -3625,11 +3625,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Election All Risk Insurance",
-                    icon: "fas fa-shield-alt",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.05–0.15% per year",
@@ -3683,7 +3683,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Green Investments from Nature’s Uncertainty.",
                 subtitle: "Coverage against accidental breakage of fixed glass in industrial and commercial premises.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Specialized insurance to protect fixed glass installations from unexpected breakage, vandalism, and natural perils, ensuring minimal downtime and cost-effective repairs.",
@@ -3698,9 +3698,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Greenscape Guard Plan",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
                         { text: "Premium: ₹1,500 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3718,9 +3718,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Garden & Green Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
                         { text: "Premium: ₹1,800 – ₹8,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3738,9 +3738,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Landscaper’s Lawn Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Coverage: ₹50,000 – ₹5 L", bg: "bg-green-100", color: "text-green-700" },
                         { text: "Premium: ₹1,500 – ₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3758,9 +3758,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Plant & Turf Care Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "IciciLom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
                         { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3778,9 +3778,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Greenery Protection Plan",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Coverage: ₹50,000 – ₹10 L", bg: "bg-green-100", color: "text-green-700" },
                         { text: "Premium: ₹2,000 – ₹10,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3798,9 +3798,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Plant & Lawn Insurance Scheme",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Coverage: ₹50,000 – ₹7 L", bg: "bg-green-100", color: "text-green-700" },
                         { text: "Premium: ₹1,800 – ₹9,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
@@ -3858,7 +3858,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             "hero": {
                 "title": "Safeguard Your Business from Employee Dishonesty",
                 "subtitle": "Shield your business against employee theft, fraud, and embezzlement with comprehensive fidelity coverage.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust, and safeguard your reputation.",
@@ -3873,11 +3873,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Iffco Tokio",
                     "subtitle": "Employee Dishonesty Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Iffcotokio",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: Custom per employee/position", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: Custom per employee/position", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.1–0.5% of sum insured annually",
@@ -3893,11 +3893,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "New India Assurance",
                     "subtitle": "Fidelity Guarantee Policy",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "NewIndia",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.1–0.5% of sum insured",
@@ -3913,11 +3913,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "United India Insurance",
                     "subtitle": "Fidelity Guarantee Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "United",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "Approx 0.1–0.5% annually",
@@ -3933,11 +3933,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "ICICI Lombard",
                     "subtitle": "Fidelity Guarantee Insurance Policy",
-                    "icon": "fas fa-star",
+                    "icon": "Icicilom",
                     "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: Up to ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: Up to ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.1–0.5% of sum insured",
@@ -3952,11 +3952,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "HDFC Ergo",
                     "subtitle": "Fidelity Guarantee Insurance Policy",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Hdfcergo",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: Custom", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: Custom", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.1–0.5% annually",
@@ -3972,11 +3972,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Oriental Insurance",
                     "subtitle": "Fidelity Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Orintal",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.1–0.5% of sum insured",
@@ -4031,7 +4031,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             "hero": {
                 "title": "Protect Your Business from Multimedia Risks",
                 "subtitle": "Comprehensive coverage for defamation, intellectual property infringement, and other media-related liabilities.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Specialized protection for businesses, agencies, and content creators against legal liabilities from print, digital, and broadcast media operations.",
@@ -4046,11 +4046,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Iffco Tokio",
                     "subtitle": "Creative Media Liability Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "IffcoTokio",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: From ₹15,000/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "From ₹15,000/year*",
@@ -4065,11 +4065,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "New India Assurance",
                     "subtitle": "Multimedia Liability Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "NewIndia",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "Approx. ₹12,000 – ₹50,000/year*",
@@ -4084,11 +4084,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "United India Insurance",
                     "subtitle": "Media & Content Liability Plan",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "United",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹12k – ₹45k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹12,000 – ₹45,000/year*",
@@ -4103,11 +4103,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "ICICI Lombard",
                     "subtitle": "Media Liability Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Icicilom",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹20k – ₹60k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹20,000 – ₹60,000/year*",
@@ -4122,11 +4122,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "HDFC Ergo",
                     "subtitle": "Media & Privacy Liability Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Hdfcergo",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹18k – ₹55k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹18,000 – ₹55,000/year*",
@@ -4141,11 +4141,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Oriental Insurance",
                     "subtitle": "Multimedia Liability Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Oriental",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹12,000 – ₹50,000/year*",
@@ -4199,7 +4199,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             "hero": {
                 "title": "Protect Against Kidnap, Ransom & Extortion Threats",
                 "subtitle": "Comprehensive financial protection, crisis management, and global coverage for individuals and businesses.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats, and wrongful detention, with 24/7 crisis response and worldwide protection.",
@@ -4214,11 +4214,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Iffco Tokio",
                     "subtitle": "Kidnap, Ransom & Extortion Cover",
-                    "icon": "fas fa-star",
+                    "icon": "Iffcotokio",
                     "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹4–12 Lakh*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹4–12 Lakh*",
@@ -4234,11 +4234,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "New India Assurance",
                     "subtitle": "K&R All Risk Policy",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "NewIndia",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹8–40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹8–40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: 3.3–10.5k/employee/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "3.3k–10.5k per employee/year*",
@@ -4254,11 +4254,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "United India Insurance",
                     "subtitle": "Kidnap & Ransom Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "United",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹4.29–₹12.87 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹4.29–₹12.87 Lakh/year*",
@@ -4274,11 +4274,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "ICICI Lombard",
                     "subtitle": "Kidnap, Ransom & Extortion Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Icicilom",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹3–10 Lakh/year* per executive",
@@ -4294,11 +4294,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "HDFC Ergo",
                     "subtitle": "Kidnap, Ransom & Extortion Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Hdfcergo",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹3–13 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹3–13 Lakh/year*",
@@ -4314,11 +4314,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Oriental Insurance",
                     "subtitle": "Kidnap & Ransom Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Orintal",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "₹3–10 Lakh/year* per person",
@@ -4374,7 +4374,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             "hero": {
                 "title": "Protect Your Crop, Secure Your Future",
                 "subtitle": "Coverage against natural disasters, pests, and crop failure.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks, and unpredictable weather conditions—tailored for farmers of all scales.",
@@ -4389,9 +4389,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Iffco Tokio",
                     "subtitle": "PMFBY / Weather-Based Crop Insurance",
-                    "icon": "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    "icon": "Iffcotokio",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
                         { "text": "Area & individual assessment", "bg": "bg-green-100", "color": "text-green-700" },
                         { "text": "Govt-supported claims", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4409,9 +4409,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "New India Assurance",
                     "subtitle": "Horticulture & Field Crop Insurance",
-                    "icon": "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    "icon": "NewIndia",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
                         { "text": "Horticulture & plantation focus", "bg": "bg-green-100", "color": "text-green-700" },
                         { "text": "Optional theft & pest cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4427,9 +4427,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "United India",
                     "subtitle": "Field & Tree Crop Protection",
-                    "icon": "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    "icon": "United",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
                         { "text": "Post-harvest loss cover", "bg": "bg-green-100", "color": "text-green-700" },
                         { "text": "Customizable risk cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4445,9 +4445,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "ICICI Lombard",
                     "subtitle": "Weather-Indexed Crop Insurance",
-                    "icon": "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    "icon": "Icici",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
                         { "text": "Weather index payouts", "bg": "bg-green-100", "color": "text-green-700" },
                         { "text": "Quick claim settlement", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4464,9 +4464,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "HDFC Ergo",
                     "subtitle": "Crop / Weather Insurance Cover",
-                    "icon": "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    "icon": "Hdfc",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
                         { "text": "Weather & pest cover", "bg": "bg-green-100", "color": "text-green-700" },
                         { "text": "Area or farm level", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4482,9 +4482,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Oriental Insurance",
                     "subtitle": "PMFBY Crop Insurance",
-                    "icon": "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    "icon": "Orintal",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
                         { "text": "Govt PMFBY scheme", "bg": "bg-green-100", "color": "text-green-700" },
                         { "text": "Full crop value cover", "bg": "bg-yellow-100", "color": "text-yellow-800" }
@@ -4540,7 +4540,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             "hero": {
                 "title": "Protect Your Priceless Art Collection",
                 "subtitle": "Comprehensive coverage for loss, theft, damage, and restoration of artworks.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Tailored insurance solutions for fine art collectors, galleries, and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",
@@ -4555,11 +4555,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Iffco Tokio",
                     "subtitle": "Fine Arts Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Iffcotokio",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Worldwide coverage", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Worldwide coverage", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.2%–0.5% of insured value/year",
@@ -4575,11 +4575,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "New India Assurance",
                     "subtitle": "Fine Art & Antique Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "NewIndia",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Transit coverage included", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Transit coverage included", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "0.2%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.2%–0.6% of sum insured/year",
@@ -4594,11 +4594,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "United India",
                     "subtitle": "Artwork and Antique Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "United",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "PSU-backed reliability", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "PSU-backed reliability", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.2%–0.5% of insured amount/year",
@@ -4613,11 +4613,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "ICICI Lombard",
                     "subtitle": "Fine Arts & Collectibles Cover",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Icicilom",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Agreed-value basis", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Agreed-value basis", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "₹20k–₹50k/year for ₹1 Cr value", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~₹20,000–₹50,000/year for ₹1 Cr value",
@@ -4632,11 +4632,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "HDFC Ergo",
                     "subtitle": "Fine Art Insurance Policy",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Hdfcergo",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "Display & transit cover", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "Display & transit cover", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "0.25%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.25%–0.6% of insured value/year",
@@ -4651,11 +4651,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     "title": "Oriental Insurance",
                     "subtitle": "Artwork & Antique Insurance",
-                    "icon": "fas fa-star",
-                    "iconBg": "bg-blue-100",
-                    "iconColor": "text-[#2D3691]",
+                    "icon": "Orintal",
+                    "iconBg": "bg-blue-50",
+                    "iconColor": "text-[#F26422]",
                     "tags": [
-                        { "text": "PSU-backed claims", "bg": "bg-blue-100", "color": "text-[#2D3691]" },
+                        { "text": "PSU-backed claims", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                         { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                     ],
                     "starting": "~0.2%–0.5% of insured value/year",
@@ -4716,9 +4716,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC ERGO",
                     subtitle: "Kisan Sarva Suraksha Kawach",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Covers Livestock & Equipment", bg: "bg-green-100", color: "text-green-800" },
                         { text: "Flexible Sum Insured", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -4736,9 +4736,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "IFFCO Tokio",
                     subtitle: "Kisan Suvidha Bima",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Household & Produce Cover", bg: "bg-green-100", color: "text-green-800" },
                         { text: "Includes Tractor Insurance", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -4756,9 +4756,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Farmers Package Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Fire & Allied Perils", bg: "bg-green-100", color: "text-green-800" },
                         { text: "Optional Equipment Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -4776,9 +4776,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Farmer Package Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Crops & Livestock", bg: "bg-green-100", color: "text-green-800" },
                         { text: "Household Protection", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -4796,9 +4796,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC ERGO",
                     subtitle: "Agriculture Crop Insurance Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
                         { text: "Yield-Based Protection", bg: "bg-green-100", color: "text-green-800" },
                         { text: "Weather Index Option", bg: "bg-yellow-100", color: "text-yellow-800" },
@@ -4858,7 +4858,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Business, Secure Your Future",
                 subtitle: "Comprehensive Coverage for Fire, Theft, Liability and Natural Calamities",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Safeguard your physical assets, stock, machinery, and legal liabilities with customizable all-in-one protection plans tailored for small to medium enterprises.",
@@ -4873,11 +4873,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Trade Suvidha Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Business asset-based coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Business asset-based coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Affordable premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Affordable; instant issuance",
@@ -4891,11 +4891,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Bharat Sookshma Udyam Suraksha Policy (≤ ₹5 Cr risk)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "MSME Focused", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "MSME Focused", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Quick claims", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.1%–0.3% of sum insured",
@@ -4909,11 +4909,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Bharat Laghu Udyam Suraksha Policy (₹5–50 Cr risk)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Medium-scale businesses", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Medium-scale businesses", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Custom cover", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.1%–0.3% of sum insured",
@@ -4927,11 +4927,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Corporate–Office Package",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Custom coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Custom coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Wide protection", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.1%–0.4% of sum insured",
@@ -4945,11 +4945,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Corporate/Office Package Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "UnitedIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Modular add-ons", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Modular add-ons", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Comprehensive cover", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.1%–0.4% of sum insured",
@@ -4963,11 +4963,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Business Shield / Corporate Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Flexible protection", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Flexible protection", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Fast claim", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "From ₹10,000+ for ₹1 Cr asset value",
@@ -4981,11 +4981,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Business Package Policy",
-                    icon: "fas fa-star",
+                    icon: "Orinted",
                     iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "All-in-one cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "All-in-one cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Tailored for SMEs", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.1%–0.4% of sum insured",
@@ -5039,7 +5039,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Protect Your Business from Political Uncertainty",
                 subtitle: "Coverage for War, Terrorism, Expropriation and Civil Unrest",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Safeguard your investments and overseas operations from losses caused by political instability, ensuring minimal disruption to your business.",
@@ -5054,11 +5054,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Iffco Tokio",
                     subtitle: "Export Credit (Political Risk) Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Export-focused", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Export-focused", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Global co-insurance", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2–0.5% of turnover",
@@ -5073,11 +5073,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Political Risk Insurance (PRI)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Global claim processing", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2–0.6% of insured amount",
@@ -5091,11 +5091,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Export Credit & Political Risk Cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Combined coverage", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Combined coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2–0.6% of turnover",
@@ -5110,11 +5110,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Credit Insurance (Political Risk Extension)",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "High-risk country cover", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "High-risk country cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Receivables protection", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.3–0.7% of turnover",
@@ -5129,11 +5129,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Political Risk & Credit Protection",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Customizable by industry", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Customizable by industry", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Cross-border projects", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.3–0.7% of exposure",
@@ -5147,11 +5147,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Export Credit & Political Risk Insurance",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Risk-geography tailored", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Risk-geography tailored", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Flexible contract basis", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "~0.2–0.6% of coverage",
@@ -5206,7 +5206,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "Because Even Funds Need a Safety Net",
                 subtitle: "Protect your mutual fund assets from fraud, error and disruption",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading:
@@ -5234,11 +5234,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "IFFCO Tokio",
                     subtitle: "Comprehensive non‑market risk cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Cyber + Fraud", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Cyber + Fraud", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Regulatory support", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium starting at ₹2 lakh",
@@ -5253,11 +5253,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Operational & cyber risk protection",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium starting at ₹1.8 lakh",
@@ -5272,11 +5272,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Fraud, cyber & vendor risk cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Vendor failures", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Vendor failures", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Institutional focus", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium starting at ₹1.7 lakh",
@@ -5291,11 +5291,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Operational & technology risk program",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Icicilom",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Tech risks", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Tech risks", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Add‑ons", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium starting at ₹2.5 lakh",
@@ -5310,11 +5310,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC Ergo",
                     subtitle: "Integrated asset & cyber protection",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Hdfcergo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "AMC‑tailored", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "AMC‑tailored", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Digital‑first", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium starting at ₹2.2 lakh",
@@ -5329,11 +5329,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Employee dishonesty & cyber breach cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "PSU trust", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "PSU trust", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Vendor extensions", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium starting at ₹1.9 lakh",
@@ -5414,7 +5414,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
             hero: {
                 title: "When Cargo Delays, Don’t Delay Your Startup",
                 subtitle: "Link Marine Cargo with Delay in Startup Insurance to keep projects on schedule.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading:
@@ -5442,11 +5442,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "IFFCO Tokio",
                     subtitle: "Revenue protection linked to Marine Cargo delays",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Iffcotokio",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Marine-linked", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Marine-linked", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Revenue protection", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium from ₹2 lakh",
@@ -5461,11 +5461,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "New India Assurance",
                     subtitle: "Public sector-backed delay cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "NewIndia",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Flexible indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium from ₹2.2 lakh",
@@ -5480,11 +5480,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "United India Insurance",
                     subtitle: "Delay cover for inland & overseas cargo",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "United",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Flexible waiting periods", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium from ₹1.8 lakh",
@@ -5499,11 +5499,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "ICICI Lombard",
                     subtitle: "Customizable delay cover with add-ons",
-                    icon: "fas fa-star",
+                    icon: "Icicilom",
                     iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Daily indemnity", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Daily indemnity", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Add-on options", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium from ₹2.5 lakh",
@@ -5518,11 +5518,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "HDFC ERGO",
                     subtitle: "Daily loss cover from cargo delays",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "HdfcErgo",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Flexible terms", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Flexible terms", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Digital-first", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium from ₹2.3 lakh",
@@ -5537,11 +5537,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks
                 {
                     title: "Oriental Insurance",
                     subtitle: "Post-commissioning revenue shortfall cover",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
-                    iconColor: "text-[#2D3691]",
+                    icon: "Orintal",
+                    iconBg: "bg-blue-50",
+                    iconColor: "text-[#F26422]",
                     tags: [
-                        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#2D3691]" },
+                        { text: "Government-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                         { text: "Extended indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
                     ],
                     starting: "Premium from ₹2 lakh",
