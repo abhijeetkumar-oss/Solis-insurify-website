@@ -111,11 +111,7 @@ const ContactSection: React.FC = () => {
   };
 
   return (
-    <>
-      <Head>
-        <title>Contact Us - solis</title>
-      </Head>
-
+    <>    
       <section className="py-16 bg-white mt-16">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">

@@ -52,7 +52,7 @@ const plansData: Record<string, PlanData> = {
     description: 'Term Life insurance provides life cover for a specified period at affordable rates.',
     hero: {
       title: "Group Term Life, Real Peace of Mind",
-      subtitle: "Group Term Life Insurance for Every Stage",
+      subtitle: "Group term life insurance for every stage",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
  plans: [
@@ -183,40 +183,29 @@ const plansData: Record<string, PlanData> = {
       { icon: "fas fa-user-shield", title: "Tax-Smart Benefits", desc: "Enjoy tax savings under Sections 10(10D) & 37(1) for both employees and employers." },
       { icon: "fas fa-clock", title: "Family Financial Security", desc: "Lump sum payout to nominees ensures loved ones stay financially protected." }
     ],
-   faq: [
+faq: [
   { 
-    question: "What is group life insurance?", 
-    answer: "It is a single policy covering multiple members, typically employees or members of an organization, under one contract."
+    question: "What is Group Term Life Insurance and how does it work?", 
+    answer: "Group Term Life Insurance is a life insurance policy offered by an employer or organization to its employees or members. It provides life cover for a specified term. If a covered member passes away during the term, their nominee receives a lump sum benefit. Coverage is usually offered at lower premiums and may be fully or partially paid by the employer." 
   },
   { 
-    question: "Who can be covered under a group life policy?", 
-    answer: "Employees, members of associations or any defined group approved by the insurer can be covered."
+    question: "Who can be covered under Group Term Insurance?", 
+    answer: "Employees of a company, members of a registered group or organization (such as professional associations or unions) and in some cases, their dependents, can be covered under a Group Term Insurance policy." 
   },
   { 
-    question: "What benefits does it offer?", 
-    answer: "It offers financial protection to the nominee in case of a member's death, tax benefits and sometimes additional riders."
+    question: "Is medical testing required for Group Term Insurance?", 
+    answer: "Usually, no medical tests are required for basic coverage up to a certain limit. However, higher coverage amounts or certain age groups may need medical screening." 
   },
   { 
-    question: "Can family members be included?", 
-    answer: "Yes, some plans allow extending coverage to dependents or spouses."
+    question: "Can employees continue coverage if they leave the organization?", 
+    answer: "Generally, group term coverage ends when an employee leaves the organization. Some plans may offer a conversion option to individual policies, subject to terms." 
   },
   { 
-    question: "How are premiums paid?", 
-    answer: "Premiums can be paid as a single lump sum or on a renewable annual basis, depending on the plan."
-  },
-  { 
-    question: "Are premiums tax deductible?", 
-    answer: "Yes, for employers, premiums may be deductible as a business expense under Section 37(1)."
-  },
-  { 
-    question: "Is medical examination required?", 
-    answer: "Usually, minimal or no medical checks are required for group life insurance."
-  },
-  { 
-    question: "What happens if a member leaves the organization?", 
-    answer: "The member’s coverage typically ends, but some plans offer conversion to an individual policy."
+    question: "What riders are available with Group Term Life plans?", 
+    answer: "Common riders include accidental death benefit, critical illness cover, permanent disability and waiver of premium, offering added protection beyond basic life cover." 
   }
 ],
+
   resources: [
       {
         image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
@@ -244,7 +233,7 @@ const plansData: Record<string, PlanData> = {
     description: 'Health (New Business) combines insurance and investment in one plan',
     hero: {
       title: "Health Coverage That Works for Everyone",
-      subtitle: "Affordable, Comprehensive Plans for Your Entire Team.",
+      subtitle: "Affordable, comprehensive plans for your entire team",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
   plans: [
@@ -406,7 +395,7 @@ const plansData: Record<string, PlanData> = {
     description: 'Personal Accident insurance provides coverage against death or injury due to an accident.',
     hero: {
       title: "Secure Your Team with Group Personal Accident Cover",
-      subtitle: "Empower your team with financial protection that covers accidental death, disability and more without burdening your budget.",
+      subtitle: "Empower your team with financial protection that covers accidental death, disability and more without burdening your budget",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
     plans: [
@@ -423,11 +412,11 @@ const plansData: Record<string, PlanData> = {
     starting: '₹150/year*',
     coverage: ' ₹5–50 Lakhs',
     details: [
-      'Covers hospitalization, chronic illness and mental wellness',
-      'Earn HealthReturns™ by staying active',
-      'Preventive care, fitness tracking and teleconsultation',
-      'Flexible sum insured and optional maternity cover',
-      'Seamless onboarding and claim support for employees'
+      "Covers accidental death and permanent total/partial disability",
+  "Education allowance for dependent children",
+  "Funeral expenses covered up to limit",
+  "Optional add-ons like hospital cash and ambulance cover",
+  "Seamless claims and fast approvals"
     ],
   },
       {
@@ -540,14 +529,27 @@ const plansData: Record<string, PlanData> = {
       { icon: "fas fa-expand-arrows-alt", title: "Scalable Plans", desc: " These plans can be tailored based on employee categories, coverage needs or add-on benefits like medical expense reimbursements or education support for dependents." }
     ],
     
-    faq:[
-  { question: "What does accidental insurance cover?", answer: "It covers death or disability due to an accident." },
-  { question: "Do I need this if I already have health insurance?", answer: "It provides added protection focused only on accidents." },
-  { question: "What is Group Personal Accident Insurance?", answer: "Group Personal Accident Insurance is a policy taken by employers or organizations to provide accident coverage to a group of individuals, typically employees. It offers financial protection in case of accidental death, disability or injury, ensuring the well-being of employees and their families during emergencies." },
-  { question: "Who can be covered under this policy?", answer: "Any organization—corporate, NGO, educational institute or association—can purchase this policy for its members or employees. Coverage is available for permanent, contractual or even temporary staff, depending on the insurer's terms and the organization's requirements." },
-  { question: "What does the policy typically cover?", answer: "The standard coverage includes Accidental Death, Permanent Total Disability (PTD), Permanent Partial Disability (PPD) and Temporary Total Disability (TTD). Some insurers may also offer additional covers like medical expense reimbursement, ambulance charges and education benefit for children of the insured." },
-  { question: "Is there a medical check-up required to avail the policy?", answer: "Generally, no pre-policy medical check-up is required for Group Personal Accident Insurance, especially for younger employees or lower sum insured categories. However, insurers may evaluate the health condition or occupation type in high-risk professions before offering coverage." },
-  { question: "Can the policy be customized for different employee grades?", answer: "Yes, one of the advantages of Group Personal Accident Insurance is its flexibility. Employers can structure the policy with different coverage amounts or benefits based on employee levels, job roles or risk exposure—making it both fair and efficient." }
+faq: [
+  { 
+    question: "What is Group Personal Accident Insurance?", 
+    answer: "Group Personal Accident Insurance is a policy taken by employers or organizations to provide accident coverage to a group of individuals, typically employees. It offers financial protection in case of accidental death, disability or injury, ensuring the well-being of employees and their families during emergencies." 
+  },
+  { 
+    question: "Who can be covered under this policy?", 
+    answer: "Any organization—corporate, NGO, educational institute or association—can purchase this policy for its members or employees. Coverage is available for permanent, contractual or even temporary staff, depending on the insurer's terms and the organization's requirements." 
+  },
+  { 
+    question: "What does the policy typically cover?", 
+    answer: "The standard coverage includes Accidental Death, Permanent Total Disability (PTD), Permanent Partial Disability (PPD) and Temporary Total Disability (TTD). Some insurers may also offer additional covers like medical expense reimbursement, ambulance charges and education benefit for children of the insured." 
+  },
+  { 
+    question: "Is there a medical check-up required to avail the policy?", 
+    answer: "Generally, no pre-policy medical check-up is required for Group Personal Accident Insurance, especially for younger employees or lower sum insured categories. However, insurers may evaluate the health condition or occupation type in high-risk professions before offering coverage." 
+  },
+  { 
+    question: "Can the policy be customized for different employee grades?", 
+    answer: "Yes, one of the advantages of Group Personal Accident Insurance is its flexibility. Employers can structure the policy with different coverage amounts or benefits based on employee levels, job roles or risk exposure—making it both fair and efficient." 
+  }
 ],
 
     resources: [
@@ -578,7 +580,7 @@ const plansData: Record<string, PlanData> = {
     description: 'Top-up Health insurance gives you additional coverage above your base plan.',
     hero: {
       title: "Extra Health Coverage, Extra Care",
-      subtitle: "Top-Up Health Plans to Safeguard Your Team’s Health",
+      subtitle: "Top-Up health plans to safeguard your team’s health",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
     },
     plans: [
@@ -694,16 +696,24 @@ const plansData: Record<string, PlanData> = {
       { icon: "fas fa-wallet", title: "Ideal for High Medical Bills", desc: "Covers costs beyond your base plan after a deductible is met." },
       { icon: "fas fa-sliders-h", title: "Flexible Deductible Options", desc: "Customize your plan with various deductible options to suit your needs." }
     ],
-    faq:[
-  { question: "What is a Top-up Health plan?", answer: "It is an additional policy that covers expenses after a deductible amount from your base policy." },
-  { question: "Who should buy a top-up?", answer: "Anyone who wants more health coverage without increasing base policy premium." },
-  { question: "What is a top-up health insurance plan in group insurance?", answer: "A top-up health insurance plan provides additional coverage beyond your base group health policy, offering extra protection at an affordable premium." },
-  { question: "Who should opt for a top-up health insurance plan in group insurance?", answer: "Employees seeking more coverage for major medical expenses or those with a high deductible in their base plan should consider opting for a top-up." },
-  { question: "How does the deductible work in a top-up plan of group insurance?", answer: "A deductible is the amount you must pay out of pocket before the top-up policy begins to cover additional medical expenses." },
-  { question: "Can I use the top-up policy if my base policy is exhausted in group insurance?", answer: "Yes, the top-up policy kicks in once your base health insurance policy limit is exhausted, after the deductible is met." },
-  { question: "Is the premium for top-up plans tax-deductible in group insurance?", answer: "Yes, the premium paid for top-up health plans may be eligible for tax deductions, depending on local tax laws." }
-]
-,
+   faq: [
+  { 
+    question: "What is a top-up health insurance plan in group insurance?", 
+    answer: "A top-up health insurance plan provides additional coverage beyond your base group health policy, offering extra protection at an affordable premium." 
+  },
+  { 
+    question: "Who should opt for a top-up health insurance plan in group insurance?", 
+    answer: "Employees seeking more coverage for major medical expenses or those with a high deductible in their base plan should consider opting for a top-up." 
+  },
+  { 
+    question: "How does the deductible work in a top-up plan of group insurance?", 
+    answer: "A deductible is the amount you must pay out of pocket before the top-up policy begins to cover additional medical expenses." 
+  },
+  { 
+    question: "Can I use the top-up policy if my base policy is exhausted in group insurance?", 
+    answer: "Yes, the top-up policy kicks in once your base health insurance policy limit is exhausted, after the deductible is met." 
+  }
+],
     resources: [
       {
         image: "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop",

@@ -226,8 +226,8 @@ const PlansSection: React.FC<PlansSectionProps> = ({
       {/* Plans */}
       <section className="py-12 bg-gray-50">
         <div className="container w-full md:w-2/3 mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Plans</h2>
-          {subheading && <p className="text-gray-600 text-center mb-8">{subheading}</p>}
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-8">Plans</h2>
+          {/* {subheading && <p className="text-gray-600 text-center mb-8">{subheading}</p>} */}
 
           <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 text-left">
             {plans.map((item, idx) => {

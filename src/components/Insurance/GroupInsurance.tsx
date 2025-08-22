@@ -61,7 +61,7 @@ const service = {
   description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
   hero: {
     title: "Health Coverage Made Collective",
-    subtitle: "Secure Your Team with Trusted Group Coverage",
+    subtitle: "Secure your team with trusted group coverage",
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [
@@ -93,15 +93,32 @@ const service = {
     { icon: Personal, title: 'Personal Accidental' },
     { icon: Top, title: 'Top-up Health' },
   ] as ServiceItem[],
-  faq: [
-  { question: "What is Group Insurance?", answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs." },
-  { question: "Who is eligible for group insurance policies?", answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage." },
-  { question: "Can we customize group insurance plans?", answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs." },
-  { question: "What are the tax benefits of group insurance for employers?", answer: "Premiums paid for group insurance are usually considered a business expense and may be eligible for tax deductions." },
-  { question: "How is the premium calculated in group insurance?", answer: "Premiums are based on group size, age distribution, coverage type and claim history, often resulting in lower per-person costs." },
-  { question: "How do claims work under group insurance?", answer: "Employees can file claims directly with the insurer or through a TPA, with support from the employer for documentation and processing." }
-
-  ] as FAQ[],
+faq: [
+  { 
+    question: "What is Group Insurance?", 
+    answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs." 
+  },
+  { 
+    question: "Who is eligible for group insurance policies?", 
+    answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage." 
+  },
+  { 
+    question: "Can we customize group insurance plans?", 
+    answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs." 
+  },
+  { 
+    question: "What are the tax benefits of group insurance for employers?", 
+    answer: "Premiums paid for group insurance are usually considered a business expense and may be eligible for tax deductions." 
+  },
+  { 
+    question: "How is the premium calculated in group insurance?", 
+    answer: "Premiums are based on group size, age distribution, coverage type and claim history, often resulting in lower per-person costs." 
+  },
+  { 
+    question: "How do claims work under group insurance?", 
+    answer: "Employees can file claims directly with the insurer or through a TPA, with support from the employer for documentation and processing." 
+  }
+] as FAQ[],
   resources: [
     {
       image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
