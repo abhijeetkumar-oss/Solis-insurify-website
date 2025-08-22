@@ -29,6 +29,7 @@ const files = [
 
 export default function InteractiveLearningTools() {
   const [activeTab, setActiveTab] = useState('workshops');
+  const [play, setPlay] = useState(false);
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
   const router = useRouter();
 
@@ -101,31 +102,33 @@ export default function InteractiveLearningTools() {
                   <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
                     <iframe
                       width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
+                      height="100%"
+                      src="https://www.youtube.com/embed/nTdCQ6B4XKQ?autoplay=1"
+                      title="HDFC Health Insurance"
+                    // frameBorder="0"
+                    // allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    // allowFullScreen
+                    // className="w-full h-full object-cover"
                     />
                   </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Insurance Video Tutorial</h4>
-                  <p className="text-gray-600 text-sm">Watch this educational video to understand the basics of insurance in simple terms.</p>
+                  <h4 className="text-lg font-bold text-gray-700 mb-2">HDFC Health Insurance</h4>
+                  <p className="text-gray-600 text-sm"> Watch this short video to understand the benefits of HDFC health insurance.</p>
                 </div>
                 {/* More Example Tutorials */}
                 <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
                   <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
                     <iframe
                       width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
+                      height="100%"
+                      src="https://www.youtube.com/embed/gk2cwcYWD5c"
+                       title="HDFC Health Insurance"
+                    // frameBorder="0"
+                    // allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    // allowFullScreen
+                    // className="w-full h-full object-cover"
+                    
+                    ></iframe>
+
                   </div>
                   <h4 className="text-lg font-bold text-gray-700 mb-2">Life Insurance Planning</h4>
                   <p className="text-gray-600 text-sm">Understand how life insurance works and how to secure your family's financial future.</p>

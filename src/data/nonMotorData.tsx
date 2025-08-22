@@ -2844,7 +2844,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         hero: {
             title: "Safeguard Your Site Assets",
-            subtitle: "Covers equipment damage, theft and breakdowns.",
+            subtitle: "Covers equipment damage, theft and breakdowns",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
@@ -2870,10 +2870,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.2%–0.6% of insured value/year",
                 coverage: "Declared value per plant/equipment",
                 details: [
-                    "Covers sudden breakdown of plant, equipment, tools during operation",
-                    "Includes fire, explosion, impact and electrical faults",
+                    "Covers accidental physical damage to construction works, buildings, bridges, tunnels during the contract",
+                    "Includes legal liability for third-party bodily injury and property damage on-site",
                     "Covers dismantling, transportation and re-erection damage",
-                    "Option for hire charges during repair period",
+                    "Policy term aligns with construction schedule—from material landing to commissioning",
                     "24×7 technical support & speedy claim settlement"
                 ]
             },
@@ -2890,10 +2890,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.2%–0.7% of declared value/year",
                 coverage: "Based on agreed replacement value",
                 details: [
-                    "Comprehensive protection for static & mobile machinery",
+                    "Section I: covers material damage to works-in-progress from accidental perils",
                     "Covers mechanical breakdown, centrifugal, electrical failure",
-                    "Includes damage during testing, erection and commissioning",
-                    "Optional business interruption/hire charges cover",
+                    "Optional add-ons: debris removal, earthquake cover, terrorism, maintenance, surrounding property",
+                    "Flexible premium payments—quarterly, with structured instalments",
                     "Nationwide surveyor network ensures fast claims"
                 ]
             },
@@ -3066,6 +3066,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Third-party injury, accidental death, property damage covered",
                     "Legal defense & retroactive protection on renewals",
+                    "Available for non-industrial, industrial & statutory PL Act risks",
                     "Multi-location coverage under one premium",
                     "Add-ons: pollution risk, transport liability, natural calamity exposures"
                 ]
@@ -3083,10 +3084,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Approx. ₹6,000 – ₹50,000+ annually",
                 coverage: "Industrial and non-industrial liability coverage",
                 details: [
-                    "Covers bodily injury, property damage, legal costs",
-                    "Multi-site coverage & customizable extensions",
-                    "Add-ons: pollution, tenancy, events"
-                ]
+                    " PSU-backed core protection: bodily injury, property damage, legal costs",
+                    "Options for industrial and non-industrial operations",
+                    "Multi-site coverage & customizable extensions (pollution, tenancy, events)"]
             },
             {
                 title: "ICICI Lombard",
@@ -3103,6 +3103,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Covers third-party injury, death & property damage",
                     "Includes legal defense, investigation & settlement costs",
+                    "Flexible structure with limits for “Any One Accident” (AOA) & “Any One Year” (AOY)",
                     "Add-ons: goods in custody, food & beverage, sports facilities, pollution, act of God",
                     "Discounts for higher excess"
                 ]
@@ -3117,12 +3118,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹50Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹10K–₹60K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ₹10,000 – ₹60,000/year",
+                starting: "Typically ₹10,000 – ₹60,000/year based on exposure profile",
                 coverage: "Industrial, non-industrial & event-based exposures",
                 details: [
-                    "Protects against third-party injury, death, property damage",
+                    "Protects against third-party injury, death, property damage from operations",
                     "Legal costs, settlements, court expenses covered",
-                    "Add-ons: pollution liability, tenant’s liability, product liability, professional cover"
+                    "Optional add-ons: pollution liability, tenant’s liability, product liability, professional cover",
+                    "Suitable for industrial, non-industrial & event-based exposures",
                 ]
             },
             {
@@ -3135,12 +3137,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹6K–₹50K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Approx. ₹6,000 – ₹50,000+ annually",
+                starting: "Approx. ₹6,000 – ₹50,000+ annually, depending on risk & scale",
                 coverage: "PSU-level third-party liability coverage",
                 details: [
-                    "Covers bodily injury & property damage",
+                    " PSU-level cover for third-party bodily injury & property damage",
+                    "Legal defense & compensation costs included",
                     "Multi-premises coverage & industrial risk endorsements",
-                    "Add-ons: pollution, tenant’s, natural calamities, transport liability"
+                    "Add-on options: pollution, tenant’s, natural calamities, transport liability",
                 ]
             }
         ],
@@ -3151,8 +3154,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             { question: "What does Public Liability Insurance typically cover?", answer: "Third-party bodily injury or death, property damage, legal fees, court costs and compensation awarded." },
             { question: "What is not covered under Public Liability Insurance?", answer: "Employee injuries, intentional damage, illegal activities, professional errors and contractual liabilities unless included." },
             { question: "How is the premium calculated?", answer: "Based on nature of business, annual turnover, risk exposure, coverage amount and number of business locations." },
-            { question: "What is AOA and AOY?", answer: "AOA (Any One Accident) is the maximum per claim payout; AOY (Any One Year) is the maximum payout in a policy year." },
-            { question: "Is it mandatory?", answer: "Mandatory under the Public Liability Insurance Act, 1991 for businesses handling hazardous substances; optional but recommended for others." }
+            { question: "What is AOA and AOY?", answer: "AOA (Any One Accident) is the maximum per claim payout whereas AOY (Any One Year) is the maximum payout in a policy year." },
+            { question: "Is it mandatory?", answer: "It is mandatory under the Public Liability Insurance Act, 1991 for businesses handling hazardous substances. For others, it’s not legally required but strongly recommended." }
         ],
 
         resources: [
@@ -3181,11 +3184,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
     "agriculture-pump-set-insurance": {
         title: "Agriculture Pump Set Policy",
         icon: AgricultureInsurance,
-        description: "Comprehensive cover for pump sets—protecting against fire, theft, breakdowns and more.",
+        description: "Comprehensive cover for pump sets—protecting against fire, theft, breakdowns and more",
 
         hero: {
             title: "Safeguard Your Farming Operations",
-            subtitle: "Comprehensive cover for pump sets—protecting against fire, theft, breakdowns and more.",
+            subtitle: "Comprehensive cover for pump sets—protecting against fire, theft, breakdowns and more",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
@@ -3233,7 +3236,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Covers pump set, motor and electrical panel against fire and theft",
                     "Includes damage caused by natural calamities and electrical failure",
-                    "Quick claims process for minimal downtime",
+                    "Quick claims process to ensure minimal downtime for farmers",
                     "Flexible coverage for single or multiple pump sets",
                     "Optional add-on for water damage protection"
                 ]
@@ -3251,10 +3254,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "₹2,000 – ₹6,000/year",
                 coverage: "₹20,000 – ₹5 L",
                 details: [
-                    "Covers theft, fire, lightning and breakdowns",
+                    "Comprehensive cover against theft, fire, lightning and breakdowns",
                     "Covers both the irrigation system and pump set components",
                     "Options for extended coverage including water damage and accidents",
-                    "Affordable premiums for small and medium-scale farmers",
+                    "Quick claims settlement to ensure business continuity",
                     "Fast and easy claims process"
                 ]
             },
@@ -3291,10 +3294,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "₹2,000 – ₹6,000/year",
                 coverage: "₹15,000 – ₹5 L",
                 details: [
-                    "Covers theft, fire, lightning and accidental damage",
+                    "Covers all risks related to theft, fire, lightning and accidental damage",
                     "Protection for pump, motor and associated parts",
                     "Flexible coverage options for multiple pump sets",
-                    "Fast and hassle-free claims process",
+                    "Fast and hassle-free claims process to avoid downtime",
                     "Add-ons for electrical surges and water damage"
                 ]
             }
@@ -3845,7 +3848,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         resources: []
     },
 
-        "fidelity-insurance": {
+    "fidelity-insurance": {
         "title": "Fidelity Insurance",
         "icon": FidelityInsurance,
         "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud and embezzlement.",
