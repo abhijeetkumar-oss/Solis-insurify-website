@@ -55,8 +55,8 @@ const healthPlansData: Record<string, PlanData> = {
           { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹8,000/year*',
-        coverage: '₹10–50 Lakhs',
+        starting: '₹14,915/year*',
+        coverage: '₹5 Lakhs-1 Crores',
         details: [
           'Comprehensive cover with no room rent limit',
           'Unlimited reinstatement of sum insured',
@@ -75,8 +75,8 @@ const healthPlansData: Record<string, PlanData> = {
           { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹7,500/year*',
-        coverage: '₹5–50 Lakhs',
+        starting: '₹6,600/year*',
+        coverage: '₹5 Lakhs-1 Crores',
         details: [
           'ReAssure benefit: unlimited cover reuse for future claims',
           'Lock your entry age premium for life',
@@ -95,8 +95,8 @@ const healthPlansData: Record<string, PlanData> = {
           { text: '₹3–30 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹6,500/year*',
-        coverage: '₹3–30 Lakhs',
+        starting: '₹7,472/year*',
+        coverage: '₹3 Lakhs–5 Crores',
         details: [
           'Unlimited sum insured restoration',
           'Wellness rewards and fitness-based discounts',
@@ -115,8 +115,8 @@ const healthPlansData: Record<string, PlanData> = {
           { text: '₹5–40 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹7,000/year*',
-        coverage: '₹5–40 Lakhs',
+        starting: '₹7,800/year*',
+        coverage: '₹5 Lakhs– 1 Crore ',
         details: [
           'No claim-based loading, even after multiple claims',
           'Free annual health check-up',
@@ -135,8 +135,8 @@ const healthPlansData: Record<string, PlanData> = {
           { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹6,800/year*',
-        coverage: '₹5–25 Lakhs',
+        starting: '₹₹8,215/year*',
+        coverage: '₹2 Lakhs–2 Crores',
         details: [
           'Chronic care management with day 1 cover',
           '150% booster on sum insured for claim-free years',
@@ -149,7 +149,7 @@ const healthPlansData: Record<string, PlanData> = {
     keyBenefits: [
       { icon: 'fas fa-shield-alt', title: 'Wide Coverage', desc: 'Hospitalisation, pre/post-treatment and more.' },
       { icon: 'fas fa-user-shield', title: 'Cashless Access', desc: '10,000+ hospitals across India.' },
-      { icon: 'fas fa-clock', title: 'Tax Savings', desc: 'Save up to ₹75,000 under Section 80D.' },
+      { icon: 'fas fa-clock', title: 'Tax Savings', desc: 'Save up to ₹50,000+₹20,000 under Section 80D.' },
     ],
     faq: [
       { question: 'What is health insurance and why do I need it?', answer: 'Health insurance covers medical and hospital expenses, protecting you from high healthcare costs. It ensures cashless treatment and financial security for your family during medical emergencies.' },
@@ -190,8 +190,8 @@ const healthPlansData: Record<string, PlanData> = {
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
       { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
     ],
-    starting: '₹7,000/year*',
-    coverage: '₹5–25 Lakhs',
+    starting: ' ₹12,010/year*',
+    coverage: '₹2.50–50 Lakhs',
     details: [
       'Comprehensive hospitalization coverage including daycare procedures',
       'Free annual health check-up for all insured members',
@@ -210,8 +210,8 @@ const healthPlansData: Record<string, PlanData> = {
       { text: '₹10–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
       { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
     ],
-    starting: '₹9,000/year*',
-    coverage: '₹10–50 Lakhs',
+    starting: '₹10,000/year*',
+    coverage: '₹5 Lakhs- ₹1 crore',
     details: [
       'Unlimited reinstatement of sum insured post every claim',
       'No capping on room rent or disease-specific limits',
@@ -223,15 +223,15 @@ const healthPlansData: Record<string, PlanData> = {
   {
     title: 'Reliance General Health',
     subtitle: 'Care Plus Plan',
-    icon: 'Reliance',
+    icon: 'Relience',
     iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
       { text: '₹3–20 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
       { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
     ],
-    starting: '₹6,500/year*',
-    coverage: '₹3–20 Lakhs',
+    starting: ' ₹3,000/year*',
+    coverage: '₹3–100 Lakhs ',
     details: [
       'Quick policy issuance with minimal paperwork',
       'OPD consultations and diagnostics included',
@@ -250,8 +250,8 @@ const healthPlansData: Record<string, PlanData> = {
       { text: '₹5–50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
       { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
     ],
-    starting: '₹8,500/year*',
-    coverage: '₹5–50 Lakhs',
+    starting: ' ₹7,380/year*',
+    coverage: '₹5 Lakhs–1 Crores ',
     details: [
       'No sub-limits on ICU or disease-specific treatments',
       'Multiple wellness benefits and annual health check-ups',
@@ -270,8 +270,8 @@ const healthPlansData: Record<string, PlanData> = {
       { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
       { text: 'Port-ready', bg: 'bg-green-100', color: 'text-green-800' },
     ],
-    starting: '₹7,200/year*',
-    coverage: '₹5–25 Lakhs',
+    starting: '₹6,863/year*',
+    coverage: '₹5 Lakhs–1 Crores ',
     details: [
       'Tailored for young and active individuals',
       'Up to 100% HealthReturns (cashback) for staying fit',
@@ -285,7 +285,7 @@ const healthPlansData: Record<string, PlanData> = {
     keyBenefits: [
       { icon: 'fas fa-clock', title: 'Seamless Porting', desc: 'Switch easily without losing waiting period benefits.' },
       { icon: 'fas fa-shield-alt', title: 'Better Coverage', desc: 'Get a higher sum insured and extra benefits.' },
-      { icon: 'fas fa-user-shield', title: 'Expert Support', desc: 'End-to-end help for a hassle-free transition.' },
+      { icon: 'fas fa-user-shield', title: 'Flexibility & Choice', desc: 'Freedom to move to an insurer that better suits your healthcare and service needs.' },
     ],
     faq: [],
     resources: [],

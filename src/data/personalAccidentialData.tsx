@@ -231,7 +231,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Comprehensive Family Protection, Anytime, Anywhere',
       subtitle:
-        '24/7 accident coverage for your loved ones, wherever they are.',
+        '24/7 accident coverage for your loved ones, wherever they are',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -362,7 +362,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       { icon: 'fas fa-clock', title: 'Global Protection', desc: 'Get worldwide coverage and flexible options for protection wherever life takes you.' },
     ],
     faq:[
-  { question: "What is Family Personal Accident Insurance and how is it different from individual cover?", answer: "Family Personal Accident Insurance provides accident coverage for all family members—spouse, children and dependent parents—under one policy. It offers financial protection in case of accidental injuries, death or disabilities. While Individual Cover protects only one person, Family Personal Accident Insurance covers multiple family members in a single plan, providing broader protection and often at a more affordable rate." },
+  { question: "What is Family Personal Accident Insurance and how is it different from individual cover?", answer: "Family personal accident insurance provides accident coverage for all family members—spouse, children and dependent parents—under one policy. It offers financial protection in case of accidental injuries, death or disabilities while individual cover protects only one person, Family Personal Accident Insurance covers multiple family members in a single plan, providing broader protection and often at a more affordable rate." },
   { question: "Who can be covered under a family accident insurance policy?", answer: "A family accident insurance policy typically covers the policyholder, spouse, dependent children and in some cases, dependent parents, all under a single plan." },
   { question: "Does the policy cover medical expenses for minor injuries like fractures or burns?", answer: "Yes, most Personal Accident Insurance policies cover medical expenses for minor injuries such as fractures, burns or sprains, depending on the policy terms. Always check if outpatient or hospitalization costs are included in your plan." },
   { question: "What happens in case of permanent disability of the insured?", answer: "In case of permanent disability, the insured receives a lump sum payout based on the severity of the disability, as specified in the policy. This financial support helps cover long-term care, rehabilitation and loss of income." },
@@ -397,7 +397,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Secure Every Step of Your Learning Journey',
       subtitle:
-        'Protect students against unforeseen accidents with comprehensive personal accident coverage – peace of mind for parents, safety for students.',
+        'Protect students against unforeseen accidents with comprehensive personal accident coverage – peace of mind for parents, safety for students',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -679,9 +679,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Extensive Network', desc: 'Access 10,000+ hospitals and clinics for quality care, anytime.' },
-      { icon: 'fas fa-user-shield', title: 'Preventive Care', desc: '100% cover on check-ups, screenings and vaccines—early detection saves lives.' },
-      { icon: 'fas fa-clock', title: 'Digital Health', desc: '24/7 virtual consultations and a smart health app to stay in control.' },
+      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'Protects employees against accidents, including death, injury and disability, both on and off the job.' },
+      { icon: 'fas fa-user-shield', title: 'Increased Productivity ', desc: 'Promotes a safer work environment and boosts employee morale with added security.' },
+      { icon: 'fas fa-clock', title: 'Cost-Effective ', desc: 'Provides valuable protection at affordable premiums, reducing business liability and healthcare costs.' },
     ],
     faq:[
   { question: "What is Employee Personal Accidental Insurance?", answer: "It is a policy that provides financial protection to employees in case of accidental death, injury or disability during or outside of work hours." },
@@ -839,7 +839,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   }
 ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'AProtects drivers and conductors against accidental death, injury or disability while on duty.' },
+      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'Protects drivers and conductors against accidental death, injury or disability while on duty.' },
       { icon: 'fas fa-user-shield', title: 'Financial Security', desc: 'Provides financial support to cover medical expenses and loss of income due to accidents.' },
       { icon: 'fas fa-clock', title: 'Peace of Mind', desc: 'Ensures quick claims processing and hassle-free coverage for those in essential transport roles.' },
     ],
@@ -1052,11 +1052,11 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     title: 'Traffic/Travel Insurance',
     icon: Traffic,
     subheading:
-      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future',
     hero: {
       title: 'Stay Protected on Every Journey',
       subtitle:
-        'City Streets or Highways—You are Covered.',
+        'City streets or highways—you are covered',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
  plans: [
@@ -1183,9 +1183,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Accident Coverage While Commuting or Traveling', desc: 'Stay protected against injuries or death caused by road or travel-related accidents.' },
+      { icon: 'fas fa-shield-alt', title: 'Accident Coverage ', desc: 'Stay protected against injuries/death caused by road or travel-related accidents.' },
       { icon: 'fas fa-user-shield', title: 'Worldwide Protection', desc: 'Enjoy coverage during both domestic and international travel, subject to policy terms.' },
-      { icon: 'fas fa-clock', title: 'Financial Support in Emergencies', desc: 'Receive compensation for accidental injuries, hospitalisation or death during travel—offering peace of mind for you and your family.' },
+      { icon: 'fas fa-clock', title: 'Financial Support', desc: 'Receive compensation for accidental injuries, hospitalisation or death during travel.' },
     ],
    faq: [
   {
@@ -1239,7 +1239,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Comprehensive Protection for Life’s Uncertainties',
       subtitle:
-        'Accidental Death Cover that ensures your family stays protected.',
+        'Accidental death cover that ensures your family stays protected',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
  plans: [
@@ -1367,8 +1367,8 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 
     keyBenefits: [
       { icon: 'fas fa-shield-alt', title: 'Lump Sum Payout', desc: 'Provides a fixed financial benefit to your family in case of accidental death.' },
-      { icon: 'fas fa-user-shield', title: 'Financial Security for Loved Ones', desc: 'Helps cover living expenses, debts or future goals after your absence.' },
-      { icon: 'fas fa-clock', title: 'Affordable & Hassle-Free Coverage', desc: 'High-value protection at a low premium with easy claims processing.' },
+      { icon: 'fas fa-user-shield', title: 'Financial Security', desc: 'Helps cover living expenses, debts or future goals after your absence.' },
+      { icon: 'fas fa-clock', title: 'High-value Protection', desc: 'High-value protection at a low premium with easy claims processing.' },
     ],
     faq: [
   {
@@ -1427,7 +1427,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Secure Your Future with Permanent Total Disability Cover',
       subtitle:
-        'Comprehensive Protection as Part of Your Personal Accident Insurance',
+        'Comprehensive protection as part of your personal accident insurance',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
   plans: [
@@ -1614,7 +1614,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Protect Yourself with Permanent Partial Disability Coverage',
       subtitle:
-        'Comprehensive Financial Protection for Life After an Accident.',
+        'Comprehensive financial protection for life after an accident',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -1740,9 +1740,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Extensive Network', desc: 'Access 10,000+ hospitals and clinics for quality care, anytime.' },
-      { icon: 'fas fa-user-shield', title: 'Preventive Care', desc: '100% cover on check-ups, screenings and vaccines—early detection saves lives.' },
-      { icon: 'fas fa-clock', title: 'Digital Health', desc: '24/7 virtual consultations and a smart health app to stay in control.' },
+      { icon: 'fas fa-shield-alt', title: 'Long-Term Financial Support', desc: 'Provides compensation for permanent partial disabilities that affect your ability to work.' },
+      { icon: 'fas fa-user-shield', title: 'Income Replacement', desc: 'Helps replace lost income due to reduced work capacity.' },
+      { icon: 'fas fa-clock', title: 'Comprehensive Coverage', desc: 'Covers various types of partial disabilities, offering protection for a range of impairments.' },
     ],
     faq: [
        {
@@ -1800,7 +1800,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Stay Protected with Temporary Total Disability Coverage',
       subtitle:
-        'Comprehensive Accident Insurance for Income Replacement During Disability',
+        'Comprehensive accident insurance for income replacement during disability',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
  plans: [
@@ -1928,7 +1928,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 
     keyBenefits: [
       { icon: 'fas fa-shield-alt', title: 'Income Replacement', desc: 'Provides financial support if you are unable to work due to an accident.' },
-      { icon: 'fas fa-user-shield', title: 'Expense Coverage', desc: 'Helps cover medical bills and daily living expenses during recovery' },
+      { icon: 'fas fa-user-shield', title: 'Expense Coverage', desc: 'Helps cover medical bills and daily living expenses during recovery.' },
       { icon: 'fas fa-clock', title: 'Peace of Mind', desc: 'Ensures financial stability during temporary disability, reducing stress and worry.' },
     ],
     faq: [
@@ -1975,14 +1975,14 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
     'children-insurance': {
-    title: 'Children’s Policy',
+    title: 'Children Policy',
     icon: children,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
     hero: {
       title: 'Protect Your Child’s Future with Accident Coverage',
       subtitle:
-        'Comprehensive Personal Accident Insurance for Children',
+        'Comprehensive personal accident insurance for children',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
   
@@ -2116,7 +2116,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
     faq: [
        {
-    question: "What is a Children’s Personal Accidental Insurance policy?",
+    question: "What is a Children Personal Accidental Insurance policy?",
     answer:
       "It’s an insurance policy that provides financial protection for children in case of accidents, covering medical expenses, hospitalizations and in some cases, a lump sum for education if the policyholder is disabled or passes away.",
   },
@@ -2170,7 +2170,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Secure Your Golden Years with Senior Citizen Coverage',
       subtitle:
-        'Comprehensive Accident Coverage for Your Golden Years',
+        'Comprehensive accident coverage for your golden years',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
  plans: [
@@ -2353,7 +2353,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     hero: {
       title: 'Protect Your Adventure, Secure Your Journey',
       subtitle:
-        'Comprehensive Personal Accident Insurance for Thrill Seekers',
+        'Comprehensive personal accident insurance for thrill seekers',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
 plans: [

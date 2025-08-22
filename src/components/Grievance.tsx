@@ -112,7 +112,7 @@ export default function Grievance() {
               <p className="text-gray-600 text-center mb-4">Send your complaint to:</p>
               <a
                 href="mailto:grievance@solisinsurify.com"
-                className="text-[#2D3691] font-medium block text-center hover:underline"
+                className="text-[#2D3691] font-[14px] block text-center hover:underline"
               >
                 grievance@solisinsurify.com
               </a>
@@ -128,7 +128,7 @@ export default function Grievance() {
               <p className="text-[#2D3691] font-medium text-center mb-2">
                 +91 9899476000
               </p>
-              <p className="text-gray-500 text-sm text-center">
+              <p className="text-gray-500 text-[14px] text-center">
                 Timings: 10:00 AM – 6:30 PM
                 <br />
                 (Monday to Saturday)
@@ -148,7 +148,7 @@ export default function Grievance() {
                 href="https://www.solisinsurify.com/grievance"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#2D3691] font-medium block text-center hover:underline"
+                className="text-[#2D3691] text-[14px] block text-center hover:underline"
               >
                 www.solisinsurify.com/grievance
               </a>
@@ -163,7 +163,7 @@ export default function Grievance() {
               <p className="text-gray-600 text-center mb-4">
                 Address your complaint to:
               </p>
-              <address className="text-gray-600 text-center not-italic">
+              <address className="text-gray-600 text-[14px] text-center not-italic">
                 <strong>Grievance Redressal Officer</strong>
                 <br />
                 Solis Insurify IMF Pvt. Ltd
