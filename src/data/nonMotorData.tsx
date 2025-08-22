@@ -2174,8 +2174,8 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 {
                     title: "STFI Insurance Cover",
                     subtitle: "Under Fire & Special Perils Policy",
-                    icon: "fas fa-star",
-                    iconBg: "bg-blue-100",
+                    icon: "Fire",
+                    iconBg: "bg-blue-50",
                     iconColor: "text-[#F26422]",
                     tags: [
                         { text: "₹5 lakh to ₹50+ crore Cover", bg: "bg-blue-100", color: "text-[#F26422]" },

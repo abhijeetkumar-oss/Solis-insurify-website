@@ -2456,4 +2456,1114 @@ faq: [
       },
     ],
   },
+    'trip-cancellation-interruption': {
+    title: 'Trip Cancellation and Interruption Insurance',
+    icon: Medical,
+    subheading:
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+    hero: {
+      title: 'Travel Plans May Change. Your Protection Shouldn’t.',
+      subtitle:
+        'Secure your journey with trip cancellation insurance',
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    },
+plans: [
+  {
+    title: 'IFFCO Tokio',
+    subtitle: 'Travel Protector Policy',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹320/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Trip cancellation & interruption cover',
+      'Baggage loss/delay & passport loss protection',
+      'Emergency medical and hospitalisation support',
+      'Hijack distress allowance',
+      '24x7 worldwide assistance',
+    ],
+  },
+  {
+    title: 'New India Assurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/7 days*',
+    coverage: 'Up to ₹3.5 Crores',
+    details: [
+      'Trip cancellation/interruption up to plan limit',
+      'Loss/delay of baggage, passport, documents',
+      'Personal accident & liability cover abroad',
+      'Emergency medical, evacuation & repatriation',
+      'Hijack allowance under select plans',
+    ],
+  },
+  {
+    title: 'United India Insurance',
+    subtitle: 'Overseas Travel Insurance',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Trip cancellation & curtailment cover',
+      'Medical emergency expenses abroad',
+      'Loss of baggage & personal belongings',
+      'Passport loss assistance',
+      'Emergency cash & repatriation support',
+    ],
+  },
+  {
+    title: 'ICICI Lombard',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹350/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Trip cancellation, missed flight & delay cover',
+      'Baggage, passport and document loss protection',
+      'Global medical cover with hospitalisation',
+      'Adventure sports & cruise cover (optional)',
+      'Fast claims & 24x7 assistance worldwide',
+    ],
+  },
+  {
+    title: 'HDFC ERGO',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹552/7 days*',
+    coverage: 'Up to ₹1 Crore',
+    details: [
+      'Trip cancellation & flight delay compensation',
+      'Hotel/flight rebooking expense cover',
+      'Overseas medical expenses up to USD 1M',
+      'Loss of passport, baggage and personal accident cover',
+      'Emergency cash assistance abroad',
+    ],
+  },
+  {
+    title: 'Oriental Insurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Trip cancellation & interruption cover',
+      'Medical treatment expenses abroad',
+      'Loss of baggage, passport & personal belongings',
+      'Repatriation and emergency assistance',
+      'Personal accident benefits',
+    ],
+  },
+],
+
+faq: [
+  {
+    question: 'What is Trip Cancellation Insurance?',
+    answer: 'It protects you financially if you have to cancel your trip due to covered reasons like illness, injury or emergencies.',
+  },
+  {
+    question: 'What expenses are covered?',
+    answer: 'Non-retundable costs such as flights, hotels, tours and prepaid bookings.',
+  },
+  {
+    question: 'When can I claim?',
+    answer: 'If your trip is cancelled before departure due to valid, documented reasons listed in the policy.',
+  },
+  {
+    question: 'Is COVID-19 covered?',
+    answer: 'Coverage depends on the insurer’s terms — some policies include COVID-related cancellations.',
+  },
+  {
+    question: 'Who should buy it?',
+    answer: 'Anyone booking non-refundable travel or seeking peace of mind against unexpected disruptions.',
+  },
+],
+
+
+    keyBenefits: [
+      { icon: 'fas fa-shield-alt', title: 'Coverage for Non-Refundable Bookings', desc: 'Safeguard your prepaid flights, hotels and tours.' },
+      { icon: 'fas fa-user-shield', title: 'Compensation for Emergencies ', desc: 'Be protected against cancellations due to illness, injury or unforeseen events.' },
+      { icon: 'fas fa-ambulance', title: 'Peace of Mind on Every Journey ', desc: 'Travel with confidence, knowing you’re shielded from last-minute disruptions.' },
+    ],
+   
+    resources: [
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Business Insurance Basics',
+        description: 'Learn the fundamentals of business insurance.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'How to File a Claim',
+        description: 'Step-by-step guide to filing your insurance claim.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Risk Management Tips',
+        description: 'Reduce your business risks with these tips.',
+        link: '#',
+      },
+    ],
+  },
+     'baggage-loss-delay-cover': {
+    title: 'Baggage Loss & Delay Cover',
+    icon: Medical,
+    subheading:
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+    hero: {
+      title: 'Travel Insurance for Baggage Loss & Delay',
+      subtitle:
+        'Protect your journey from unexpected baggage troubles with Solis Insurify’s trusted insurance partners.',
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    },
+plans: [
+  {
+    title: 'IFFCO Tokio',
+    subtitle: 'Travel Protector Policy',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹320/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Covers total loss of checked-in baggage',
+      'Compensation for delay of more than 6 hours',
+      'Includes personal belongings & essential items',
+      'Emergency assistance worldwide',
+      'Quick settlement support',
+    ],
+  },
+  {
+    title: 'New India Assurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/7 days*',
+    coverage: 'Up to ₹3.5 Crores',
+    details: [
+      'Baggage loss, theft or damage covered',
+      'Compensation for delay beyond 12 hours',
+      'Protection for important documents & valuables',
+      '24x7 global support assistance',
+      'Optional higher sum insured plans',
+    ],
+  },
+  {
+    title: 'United India Insurance',
+    subtitle: 'Overseas Travel Insurance',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Coverage for loss/damage of baggage',
+      'Delay compensation for checked-in baggage',
+      'Emergency purchase of essentials reimbursed',
+      'Passport/document cover included',
+      'Assistance services worldwide',
+    ],
+  },
+  {
+    title: 'ICICI Lombard',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹350/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Baggage loss & delay up to plan limit',
+      'Coverage for essentials if baggage is delayed',
+      'Passport & document loss protection',
+      'Cruise & adventure travel coverage (add-on)',
+      'Hassle-free digital claims process',
+    ],
+  },
+  {
+    title: 'HDFC ERGO',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹552/7 days*',
+    coverage: 'Up to ₹1 Crore',
+    details: [
+      'Compensation for baggage loss & delay',
+      'Flight delay + rebooking cost cover',
+      'Personal belongings & documents insured',
+      'Emergency cash assistance abroad',
+      'Global cashless support',
+    ],
+  },
+  {
+    title: 'Oriental Insurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Baggage loss/delay coverage worldwide',
+      'Personal belongings & valuables insured',
+      'Assistance for lost passport/documents',
+      'Medical & travel emergency support included',
+      'Simple claim settlement',
+    ],
+  },
+],
+
+
+faq: [
+  {
+    question: 'Does travel insurance really cover trip cancellations?',
+    answer: 'Yes, if your trip is cancelled due to medical emergencies, accidents or other covered reasons, you’ll be reimbursed for non-refundable expenses.',
+  },
+  {
+    question: 'What if my baggage is delayed?',
+    answer: 'You’ll receive compensation to cover essential purchases like clothes and toiletries until your bags arrive.',
+  },
+  {
+    question: 'Can I claim for both baggage loss and delay?',
+    answer: 'Yes, depending on your plan, both are covered separately with defined limits.',
+  },
+  {
+    question: 'Are pre-existing medical conditions covered?',
+    answer: 'Most policies exclude pre-existing illnesses unless specifically opted for as an add-on.',
+  },
+],
+
+
+    keyBenefits: [
+      { icon: 'fas fa-shield-alt', title: 'Trip Security', desc: 'Get reimbursed for trip cancellations, delays or interruptions.' },
+      { icon: 'fas fa-user-shield', title: 'Baggage Cover', desc: 'Compensation for baggage loss, theft or flight delays.' },
+      { icon: 'fas fa-ambulance', title: 'Medical Support', desc: 'Emergency hospitalisation and medical expenses abroad.' },
+    ],
+   
+    resources: [
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Business Insurance Basics',
+        description: 'Learn the fundamentals of business insurance.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'How to File a Claim',
+        description: 'Step-by-step guide to filing your insurance claim.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Risk Management Tips',
+        description: 'Reduce your business risks with these tips.',
+        link: '#',
+      },
+    ],
+  },
+      'flight-delay-missed-connection-cover': {
+    title: 'Flight Delay & Missed Connection Cover',
+    icon: Medical,
+    subheading:
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+    hero: {
+      title: ' Don’t Let Delays Derail Your Journey',
+      subtitle:
+        'With Solis Insurify, your trip stays protected—get compensated for delays, cancellations and missed connections',
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    },
+plans: [
+  {
+    title: 'IFFCO Tokio',
+    subtitle: 'Travel Protector Policy',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹320/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Covers flight delays & missed connections',
+      'Baggage loss/delay protection',
+      'Passport loss & emergency assistance',
+      'Hijack distress allowance',
+      'Cashless hospitalisation worldwide',
+    ],
+  },
+  {
+    title: 'New India Assurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/7 days*',
+    coverage: 'Up to ₹3.5 Crores',
+    details: [
+      'Delay & missed flight connection reimbursement',
+      'Baggage delay/loss & passport cover',
+      'Personal accident & liability included',
+      'Medical expenses & evacuation cover abroad',
+      'Hijack allowance on select plans',
+    ],
+  },
+  {
+    title: 'United India Insurance',
+    subtitle: 'Overseas Travel Insurance',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Flight delays & missed connection expenses',
+      'Emergency medical treatment overseas',
+      'Loss of baggage & passport cover',
+      'Trip cancellation/curtailment protection',
+      '24x7 assistance worldwide',
+    ],
+  },
+  {
+    title: 'ICICI Lombard',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹350/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Flight delay & missed connection coverage',
+      'Compensation for rebooking & hotel stay',
+      'Baggage/passport/document loss protection',
+      'Medical cover & cruise/adventure add-ons',
+      'Hassle-free global claims support',
+    ],
+  },
+  {
+    title: 'HDFC ERGO',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹552/7 days*',
+    coverage: 'Up to ₹1 Crore',
+    details: [
+      'Flight delay & missed connection cover',
+      'Hotel/meal reimbursement for delays',
+      'Worldwide medical expenses up to USD 1M',
+      'Loss of baggage, passport & personal accident cover',
+      'Emergency cash support abroad',
+    ],
+  },
+  {
+    title: 'Oriental Insurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Compensation for flight delays & missed connections',
+      'Baggage loss/delay & passport cover',
+      'Medical emergencies abroad',
+      'Emergency cash & repatriation',
+      'Personal accident benefits included',
+    ],
+  },
+],
+
+
+faq: [
+  {
+    question: 'Does travel insurance cover all flight delays?',
+    answer: 'Not all delays—coverage usually applies if the delay exceeds a minimum threshold (e.g., 6+ hours), as per the chosen plan.',
+  },
+  {
+    question: 'What costs are reimbursed under missed connection cover?',
+    answer: 'Expenses like new flight booking, accommodation and meals during the waiting period are covered.',
+  },
+  {
+    question: 'Do I need to provide proof of flight delay?',
+    answer: 'Yes, airlines provide official delay/cancellation certificates which are required for claims.',
+  },
+  {
+    question: 'Can I get both flight delay and trip cancellation cover in one plan?',
+    answer: 'Yes, most comprehensive travel insurance policies include both under the same plan.',
+  },
+  {
+    question: 'How soon should I buy travel insurance?',
+    answer: 'It’s best to buy it right after booking your trip to ensure you’re covered against last-minute cancellations or schedule changes.',
+  },
+],
+
+
+    keyBenefits: [
+      { icon: 'fas fa-shield-alt', title: 'Flight Delays', desc: 'Compensation for extended delays causing extra travel expenses.' },
+      { icon: 'fas fa-user-shield', title: 'Missed Connections', desc: 'Cover for rebooking costs and unplanned accommodation needs.' },
+      { icon: 'fas fa-ambulance', title: 'Baggage Cover ', desc: 'Protection against delayed delivery or permanent baggage loss.' },
+    ],
+   
+    resources: [
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Business Insurance Basics',
+        description: 'Learn the fundamentals of business insurance.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'How to File a Claim',
+        description: 'Step-by-step guide to filing your insurance claim.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Risk Management Tips',
+        description: 'Reduce your business risks with these tips.',
+        link: '#',
+      },
+    ],
+  },
+       'personal-liability-during-travel': {
+    title: 'Personal Liability During Travel',
+    icon: Medical,
+    subheading:
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+    hero: {
+      title: 'Secure Yourself Against Unforeseen Liabilities Abroad',
+      subtitle:
+        'Personal Liability cover that shields you from unexpected expenses abroad',
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    },
+plans: [
+  {
+    title: 'IFFCO Tokio',
+    subtitle: 'Travel Protector Policy',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹320/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Personal liability cover against third-party injury/damage',
+      'Includes legal defense costs abroad',
+      'Baggage, passport and trip delay benefits bundled',
+      '24/7 international assistance',
+      'Easy claims with global tie-ups',
+    ],
+  },
+  {
+    title: 'New India Assurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/7 days*',
+    coverage: 'Up to ₹3.5 Crores',
+    details: [
+      'Liability protection for accidental third-party injury/damage',
+      'Covers compensation & legal defense expenses',
+      'Emergency medical, evacuation & repatriation included',
+      'Baggage/passport protection',
+      'Hijack allowance under select plans',
+    ],
+  },
+  {
+    title: 'United India Insurance',
+    subtitle: 'Overseas Travel Insurance',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Personal liability coverage for accidents abroad',
+      'Legal cost reimbursement for covered incidents',
+      'Medical emergencies and hospitalization',
+      'Loss of baggage and travel documents covered',
+      'Assistance with emergency cash',
+    ],
+  },
+  {
+    title: 'ICICI Lombard',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹350/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Third-party liability for injury, property damage, legal claims',
+      'Wide international acceptance with 24x7 assistance',
+      'Optional covers: adventure sports, cruise, childcare',
+      'Baggage & passport loss cover included',
+      'Hassle-free digital claims',
+    ],
+  },
+  {
+    title: 'HDFC ERGO',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹552/7 days*',
+    coverage: 'Up to ₹1 Crore',
+    details: [
+      'Personal liability protection against third-party claims',
+      'Covers flight cancellation, delay & hotel rebooking too',
+      'Global medical expenses up to USD 1M',
+      'Emergency cash & document replacement assistance',
+      'No health check-up required for most plans',
+    ],
+  },
+  {
+    title: 'Oriental Insurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Personal liability for third-party damage/injury',
+      'Covers legal expenses during international travel',
+      'Medical treatment & evacuation benefits',
+      'Baggage and passport loss cover',
+      'Repatriation support in emergencies',
+    ],
+  },
+],
+
+
+faq: [
+  {
+    question: 'What is Personal Liability in travel insurance?',
+    answer: 'It protects you financially if you accidentally cause injury or damage to someone else’s property while travelling abroad.',
+  },
+  {
+    question: 'Does personal liability cover legal expenses?',
+    answer: 'Yes, most plans include legal defense and compensation costs.',
+  },
+  {
+    question: 'Is personal liability cover mandatory for all travellers?',
+    answer: 'It is not mandatory, but highly recommended as liabilities abroad can be very expensive.',
+  },
+  {
+    question: 'Does the cover apply worldwide?',
+    answer: 'Yes, it is valid internationally as per your chosen plan and destination.',
+  },
+  {
+    question: 'Can I buy this cover for a short trip?',
+    answer: 'Yes, plans start from as little as 7 days and can be extended based on your travel duration.',
+  },
+],
+
+
+    keyBenefits: [
+      { icon: 'fas fa-shield-alt', title: 'Accident Shield', desc: 'Protects you from unexpected third-party injury or damage.' },
+      { icon: 'fas fa-user-shield', title: 'Legal Cover', desc: 'Covers legal expenses if liability claims arise abroad.' },
+      { icon: 'fas fa-ambulance', title: 'Global Support ', desc: ' Round-the-clock worldwide assistance for emergencies and claims.' },
+    ],
+   
+    resources: [
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Business Insurance Basics',
+        description: 'Learn the fundamentals of business insurance.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'How to File a Claim',
+        description: 'Step-by-step guide to filing your insurance claim.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Risk Management Tips',
+        description: 'Reduce your business risks with these tips.',
+        link: '#',
+      },
+    ],
+  },
+         'accidental-death-repatriation-cover': {
+    title: 'Accidental Death & Repatriation Cover',
+    icon: Medical,
+    subheading:
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+    hero: {
+      title: 'Secure Journeys, Protected Returns',
+      subtitle:
+        'Comprehensive coverage for accidental death and repatriation across the globe.',
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    },
+plans: [
+  {
+    title: 'IFFCO Tokio',
+    subtitle: 'Travel Protector Policy',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹320/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Accidental death cover during travel abroad',
+      'Complete repatriation of mortal remains expenses',
+      'Loss of checked baggage & passport assistance',
+      'Worldwide medical and emergency support',
+      'Quick claim settlement process',
+    ],
+  },
+  {
+    title: 'New India Assurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/7 days*',
+    coverage: 'Up to ₹3.5 Crores',
+    details: [
+      'Accidental death benefit up to plan limit',
+      'Cost of repatriation of mortal remains included',
+      'Personal liability & hijack distress allowance',
+      'Baggage loss, passport loss and trip interruption covered',
+      'Emergency medical expenses abroad',
+    ],
+  },
+  {
+    title: 'United India Insurance',
+    subtitle: 'Overseas Travel Insurance',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Accidental death & repatriation expenses covered',
+      'Emergency medical and evacuation support',
+      'Loss of baggage, passport and personal belongings',
+      'Financial protection for dependents',
+      'Round-the-clock assistance worldwide',
+    ],
+  },
+  {
+    title: 'ICICI Lombard',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹350/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Accidental death coverage with high sum assured',
+      'Complete repatriation assistance worldwide',
+      'Optional add-ons: adventure sports & cruise cover',
+      'Covers trip delay, cancellation and baggage loss',
+      '24x7 global assistance with fast claims',
+    ],
+  },
+  {
+    title: 'HDFC ERGO',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹552/7 days*',
+    coverage: 'Up to ₹1 Crore',
+    details: [
+      'Accidental death benefit with global coverage',
+      'Repatriation and funeral expenses covered',
+      'Overseas hospitalisation up to USD 1M',
+      'Loss of passport, baggage, personal accident cover',
+      'Emergency cash advance abroad',
+    ],
+  },
+  {
+    title: 'Oriental Insurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'Accidental death & repatriation cover',
+      'Medical emergency expenses abroad',
+      'Loss of baggage, passport and documents',
+      'Personal accident benefit with financial security',
+      'Assistance & support across destinations',
+    ],
+  },
+],
+
+faq: [
+  {
+    question: 'What does accidental death & repatriation cover mean?',
+    answer: 'It provides financial compensation in case of accidental death during travel and covers the cost of transporting mortal remains back home.',
+  },
+  {
+    question: 'Is repatriation included in all travel insurance plans?',
+    answer: 'Yes, all major insurers like ICICI Lombard, HDFC ERGO, New India Assurance and others include repatriation under accidental death cover.',
+  },
+  {
+    question: 'Can I get higher coverage beyond ₹50 Lakhs?',
+    answer: 'Yes, insurers like New India Assurance and HDFC ERGO offer coverage up to ₹1 Crore or more, depending on the plan.',
+  },
+  {
+    question: 'Does the cover include domestic as well as international travel?',
+    answer: 'Primarily international travel, but some insurers provide domestic cover as well. Always check policy details.',
+  },
+  {
+    question: 'How is the premium calculated?',
+    answer: 'Premium depends on age, destination, travel duration and coverage amount chosen.',
+  },
+],
+
+
+    keyBenefits: [
+      { icon: 'fas fa-shield-alt', title: 'Global Protection', desc: ' Ensure your loved ones are financially secured worldwide.' },
+      { icon: 'fas fa-user-shield', title: 'Repatriation Support', desc: 'Covers all expenses for mortal remains transportation home.' },
+      { icon: 'fas fa-clock', title: '24x7 Assistance', desc: 'Round-the-clock emergency help anywhere in the world.' },
+    ],
+   
+    resources: [
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Business Insurance Basics',
+        description: 'Learn the fundamentals of business insurance.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'How to File a Claim',
+        description: 'Step-by-step guide to filing your insurance claim.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Risk Management Tips',
+        description: 'Reduce your business risks with these tips.',
+        link: '#',
+      },
+    ],
+  },
+           'travel-insurance-covid-19': {
+    title: 'Travel Insurance for COVID-19',
+    icon: Medical,
+    subheading:
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+    hero: {
+      title: 'COVID-19 Protection, Wherever You Go',
+      subtitle:
+        'Stay covered against COVID-19 risks, wherever your journey takes you',
+      button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
+    },
+plans: [
+  {
+    title: 'IFFCO Tokio',
+    subtitle: 'Travel Protector Policy',
+    icon: 'Iffcotokio',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹320/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'COVID-19 hospitalization & treatment cover abroad',
+      'Trip cancellation & interruption due to COVID diagnosis',
+      'Quarantine expense support if medically required',
+      'Baggage loss & delay included',
+      '24x7 global medical assistance',
+    ],
+  },
+  {
+    title: 'New India Assurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'NewIndia',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹280/7 days*',
+    coverage: 'Up to ₹3.5 Crores',
+    details: [
+      'COVID-19 medical treatment expenses overseas',
+      'Trip cancellation/interruption cover due to infection',
+      'Emergency evacuation & repatriation',
+      'Loss of baggage & passport included',
+      'Hijack distress allowance under select plans',
+    ],
+  },
+  {
+    title: 'United India Insurance',
+    subtitle: 'Overseas Travel Insurance',
+    icon: 'United',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'COVID-19 hospitalization & medical expenses',
+      'Covers trip cancellation and curtailment due to COVID',
+      'Passport loss and baggage cover included',
+      'Emergency evacuation & repatriation',
+      'Personal accident cover during travel',
+    ],
+  },
+  {
+    title: 'ICICI Lombard',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Icicilom',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹350/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'COVID-19 medical & quarantine expenses abroad',
+      'Trip cancellation, missed flight and hotel rebooking cover',
+      'Baggage & passport loss included',
+      'Optional add-ons: adventure sports, cruise travel cover',
+      '24x7 assistance & fast claim settlement',
+    ],
+  },
+  {
+    title: 'HDFC ERGO',
+    subtitle: 'Travel Insurance Plan',
+    icon: 'Hdfcergo',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹552/7 days*',
+    coverage: 'Up to ₹1 Crore',
+    details: [
+      'COVID-19 hospitalization expenses covered up to USD 1M',
+      'Trip cancellation/delay cover due to positive test results',
+      'Quarantine & hotel extension reimbursement',
+      'Emergency cash allowance abroad',
+      'Worldwide assistance network for claims & support',
+    ],
+  },
+  {
+    title: 'Oriental Insurance',
+    subtitle: 'Overseas Mediclaim Policy',
+    icon: 'Orintal',
+    iconBg: 'bg-blue-50',
+    iconColor: 'text-[#2D3691]',
+    tags: [
+      { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
+      { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
+    ],
+    starting: '₹300/7 days*',
+    coverage: 'Up to ₹50 Lakhs',
+    details: [
+      'COVID-19 treatment & medical expense cover',
+      'Trip cancellation/curtailment due to COVID infection',
+      'Emergency evacuation & repatriation',
+      'Baggage, passport loss and personal accident cover',
+      'Assistance during quarantine situations',
+    ],
+  },
+],
+
+
+faq: [
+  {
+    question: 'Does travel insurance cover COVID-19 hospitalization abroad?',
+    answer: 'Yes, all our partner plans cover COVID-19 medical expenses during travel.',
+  },
+  {
+    question: 'Will trip cancellation be covered if I test positive before departure?',
+    answer: 'Yes, trip cancellation due to a COVID-19 positive report is covered.',
+  },
+  {
+    question: 'Are quarantine and hotel stay expenses included?',
+    answer: 'Yes, selected plans reimburse additional accommodation or quarantine costs.',
+  },
+  {
+    question: 'Can I get COVID coverage for both domestic & international trips?',
+    answer: 'Most policies apply to international travel; select plans also cover domestic.',
+  },
+  {
+    question: 'What documents are needed to claim COVID-19 coverage?',
+    answer: 'A COVID-19 test report, medical bills and related travel documents are required.',
+  },
+],
+
+
+    keyBenefits: [
+      { icon: 'fas fa-shield-alt', title: 'Covid Cover ', desc: ' Get protection for COVID-19 medical expenses during international travel.' },
+      { icon: 'fas fa-user-shield', title: 'Trip Safety', desc: ' Covers trip cancellation, delays and quarantine costs due to COVID-19.' },
+      { icon: 'fas fa-ambulance', title: 'Global Support', desc: ' 24x7 worldwide medical & travel assistance for emergencies abroad.' },
+    ],
+   
+    resources: [
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Business Insurance Basics',
+        description: 'Learn the fundamentals of business insurance.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'How to File a Claim',
+        description: 'Step-by-step guide to filing your insurance claim.',
+        link: '#',
+      },
+      {
+        image: 'https://images.cnbctv18.com/wp-content/uploads/2022/05/life-insurance.jpg?impolicy=website&width=1200&height=900',
+        title: 'Risk Management Tips',
+        description: 'Reduce your business risks with these tips.',
+        link: '#',
+      },
+    ],
+  },
 };

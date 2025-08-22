@@ -7,8 +7,7 @@ import Manipal from '../../public/images/PlanIcon/manipalcigna.png';
 import Niva from '../../public/images/PlanIcon/niva.png';
 import Relience from '../../public/images/PlanIcon/relience.png';
 import Care from '../../public/images/PlanIcon/care.png';
-import Bajaj from '../../public/images/PlanIcon/bajaj.png';
-import Carehealth from '../../public/images/PlanIcon/carehealth.png';
+import Fire from '../../public/images/PlanIcon/fire.png';
 import Hdfc from '../../public/images/PlanIcon/hdfclife.png';
 import Icici from '../../public/images/PlanIcon/icic.png';
 // import Icicipro from '../../public/images/PlanIcon/icicipro.png';
@@ -122,7 +121,7 @@ const iconMap: Record<string, IconType> = {
 
 // map string token -> imported image
 const imageIconMap: Record<string, any> = {
-  Aditya, Manipal, Niva,Relience,Care,Indiafirst,Hdfc,Icici,NewIndia,Orintal,Axix,Icicilom,Pnb,Hdfcergo,Iffcotokio,United // use icon: 'Aditya' in data to show this PNG
+  Aditya, Manipal, Niva,Relience,Care,Indiafirst,Hdfc,Icici,NewIndia,Orintal,Axix,Icicilom,Pnb,Hdfcergo,Iffcotokio,United,Fire // use icon: 'Aditya' in data to show this PNG
 };
 
 const PlansSection: React.FC<PlansSectionProps> = ({
