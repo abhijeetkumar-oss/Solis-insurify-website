@@ -80,9 +80,9 @@ export default async function NonMotorPlanPage(
   const descriptionForSchema = plan.metaDescription || plan.subheading || "";
 
   return (
-    <main>
+    <main className="mt-14">
       <Layout>
-        <h1 className="text-3xl font-bold text-center my-6">{plan.title}</h1>
+        {/* <h1 className="text-3xl font-bold text-center my-6">{plan.title}</h1> */}
 
         <PlansSection
           title={plan.title}

@@ -44,7 +44,7 @@ const CTASection: React.FC = () => {
           {/* Right Side: Image */}
           <div className="mt-2 md:mt-0">
             <Image
-              src="/images/posimg.png"  // file should be in /public/images/posimg.png
+              src="/images/Join-India-Largest-POSP-Network.png"  // file should be in /public/images/posimg.png
               alt="POSP Network"
               width={272}  // ~w-68
               height={288} // ~h-72

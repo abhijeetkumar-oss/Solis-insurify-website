@@ -1,5 +1,7 @@
 'use client';
 import React, { useEffect, useState } from 'react';
+import Image from 'next/image';
+import AboutImg from '../../../public/images/About_banner.svg';
 
 type AnimatedCounterProps = {
   end: number;
@@ -44,35 +46,33 @@ const AnimatedCounter: React.FC<AnimatedCounterProps> = ({
 
 const Banner: React.FC = () => {
   return (
-    <section className="relative pt-28 pb-16 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-r from-[#2D3691]/5 to-transparent" />
-      <div className="absolute inset-0">
-        <img
-          src="https://readdy.ai/api/search-image?query=Modern%20abstract%20geometric%20pattern%20with%20subtle%20blue%20and%20orange%20gradient%20shapes%20creating%20a%20professional%20corporate%20background.%20Clean%20minimalist%20design%20with%20flowing%20curves%20and%20soft%20transitions.%20The%20composition%20suggests%20trust%2C%20innovation%2C%20and%20forward%20thinking%20in%20the%20insurance%20industry.%20Light%20and%20airy%20feel%20with%20professional%20sophistication.&amp;width=1440&amp;height=400&amp;seq=hero-bg1&amp;orientation=landscape"
-          alt="Corporate abstract background pattern"
-          className="w-full h-full object-cover opacity-10"
-        />
-      </div>
+    <div className='mt-14'>
+      <section className="relative bg-[#FFF4E7] py-12">
+        <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center md:items-center justify-between gap-8">
 
-      <div className="container relative mx-auto px-6">
-        <div className="flex flex-col items-center text-center">
-          <h1 className="text-5xl md:text-6xl font-bold text-[#2D3691] mb-6">
-            About Us
-          </h1>
-          <div className="w-24 h-1 bg-[#F26422] mb-8" />
-          <p className="text-xl text-gray-600 max-w-3xl mb-12">
-            Learn about our mission, vision and the values that drive us to provide exceptional insurance solutions.
-          </p>
+          {/* Text Column */}
+         <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 leading-snug">
+  Our <span className="text-[#F26422]">mission</span>,<span className="text-[#F26422]"> vision</span> <br />
+  and <span className="text-[#F26422]">values</span> fuel exceptional insurance.
+</h1>
 
-          {/* <div className="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-4xl">
-            <StatCard label="Years Experience" value={<AnimatedCounter end={30} suffix="+" />} />
-            <StatCard label="Happy Clients" value={<AnimatedCounter end={50000} suffix="+" />} />
-            <StatCard label="Client Satisfaction" value={<AnimatedCounter end={98} suffix="%" />} />
-            <StatCard label="Claims Settled" value={<AnimatedCounter end={50} prefix="₹" suffix="Cr+" />} />
-          </div> */}
+
+
+          {/* Image Column */}
+          <div className="w-full md:w-1/2 flex justify-center md:justify-end">
+            <Image
+              src={AboutImg}
+              alt="Literacy Hero"
+              width={600}   // large size
+              height={600}
+              className="h-auto w-auto"  // keep proportions
+              priority
+            />
+          </div>
+
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
   );
 };
 

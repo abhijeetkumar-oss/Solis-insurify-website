@@ -1,6 +1,5 @@
 "use client";
-
-import { Bold } from "lucide-react";
+import Image from "next/image";
 import React, { useState } from "react";
 import {
   FaShieldAlt,
@@ -10,6 +9,7 @@ import {
   FaBullseye,
   FaEye,
 } from "react-icons/fa";
+import aboutimg from '../../../public/images/About us/Our-Mission.png'
 
 const AboutSection: React.FC = () => {
   const [activeTab, setActiveTab] = useState("overview");
@@ -31,8 +31,8 @@ const AboutSection: React.FC = () => {
                   key={tab.key}
                   onClick={() => setActiveTab(tab.key)}
                   className={`pb-4 px-[4px] sm:px-6 py-1.5 sm:py-2 text-sm sm:text-md lg:text-lg font-medium transition-colors duration-300 ${activeTab === tab.key
-                      ? "text-[#2D3691] border-b-2 border-[#2D3691]"
-                      : "text-gray-500 hover:text-[#2D3691]"
+                    ? "text-[#2D3691] border-b-2 border-[#2D3691]"
+                    : "text-gray-500 hover:text-[#2D3691]"
                     }`}
                 >
                   {tab.label}
@@ -168,14 +168,16 @@ const AboutSection: React.FC = () => {
             <div className="relative">
               <div className="absolute -inset-4 rounded-xl transform rotate-3"></div>
               <div className="relative rounded-xl overflow-hidden shadow-lg">
-                <img
-                  src="https://readdy.ai/api/search-image?query=Modern%20corporate%20office%20interior%20with%20diverse%20team%20of%20insurance%20professionals%20collaborating%20in%20an%20open%20workspace.%20Contemporary%20design%20with%20glass%20walls%2C%20natural%20lighting%2C%20and%20subtle%20blue%20accents%20matching%20company%20branding.%20The%20scene%20shows%20digital%20displays%20and%20interactive%20technology%20integration%2C%20representing%20innovation%20in%20insurance%20solutions.&width=600&height=700&seq=aboutus2&orientation=portrait"
+                <Image
+                  src={aboutimg}
                   alt="Solis Insurify Team"
-                  className="w-full h-72 md:h-[420px] lg:h-auto  md:w-full lg:object-cover object-top"
+                  className="w-full h-72 md:h-[420px] lg:h-auto md:w-full lg:object-cover object-top"
+                  priority
                 />
               </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>

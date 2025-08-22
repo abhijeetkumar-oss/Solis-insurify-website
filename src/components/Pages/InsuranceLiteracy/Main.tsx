@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import LitImg from '../../../../public/images/literacy.jpg';
+import LitImg from '../../../../public/images/Insurance-Literacy.png';
 import Play from '../../../../public/images/play.gif';
 import InteractiveLearningTools from './InteractiveLearningTools';
 import UpcomingWorkshops from './Workshops&Events';
@@ -71,19 +71,31 @@ export default function InsuranceLiteracy() {
     ];
 
     return (
-        <div className="min-h-screen bg-white">
-            {/* Header */}
+        <div className="min-h-screen bg-white mt-14">
             {/* Hero Section */}
-            <section className="relative pt-20 overflow-hidden" style={{
-                height: '400px'
-            }}>
-                <Image
-                    src={LitImg}
-                    alt="Literacy Hero"
-                    fill
-                    style={{ objectFit: 'cover', objectPosition: 'bottom' }}
-                    priority
-                />
+            <section className="relative bg-[#FFF4E7] py-12">
+                <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center md:items-center justify-between gap-8">
+
+                    {/* Text Column */}
+                    <div className="w-full md:w-1/2 text-center md:text-left">
+                        <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 whitespace-nowrap">
+                            Know insurance, <span className="text-[#F26422]">grow secure</span>
+                        </h1>
+                    </div>
+
+                    {/* Image Column */}
+                    <div className="w-full md:w-1/2 flex justify-center md:justify-end">
+                        <Image
+                            src={LitImg}
+                            alt="Literacy Hero"
+                            width={600}   // large size
+                            height={600}
+                            className="h-auto w-auto"  // keep proportions
+                            priority
+                        />
+                    </div>
+
+                </div>
             </section>
 
             {/* Insurance Literacy Programs Section */}

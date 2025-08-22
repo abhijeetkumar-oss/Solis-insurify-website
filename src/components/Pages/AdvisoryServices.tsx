@@ -4,16 +4,17 @@ import React from "react";
 import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
-import { 
-  FaHeartbeat, 
-  FaHome, 
-  FaBuilding, 
-  FaChartLine, 
-  FaShieldAlt, 
-  FaGlobe, 
-  FaArrowRight, 
-  FaCheckCircle, 
-  FaCheck 
+import Advisory from "../../../public/images/Advisory-services.png";
+import {
+  FaHeartbeat,
+  FaHome,
+  FaBuilding,
+  FaChartLine,
+  FaShieldAlt,
+  FaGlobe,
+  FaArrowRight,
+  FaCheckCircle,
+  FaCheck
 } from "react-icons/fa";
 
 // Map string icon to react-icon
@@ -118,24 +119,36 @@ const ducationalResources = [
 
 const AdvisoryServices = () => {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white mt-14">
       <Head>
         <title>Advisory - solis</title>
       </Head>
 
       {/* Banner */}
-      <section className="relative pt-20 overflow-hidden h-[400px]">
-        <Image
-          src="/images/advisory.jpg"
-          alt="Advisory Banner"
-          fill
-          style={{
-            objectFit: "cover",
-            objectPosition: "bottom",
-          }}
-          className="z-0"
-          priority
-        />
+      <section className="relative bg-[#FFF4E7] py-12">
+        <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center md:items-center justify-between gap-8">
+
+          {/* Text Column */}
+          <div className="w-full md:w-1/2 text-center md:text-left">
+            <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 leading-snug">
+              Guiding you to <span className="text-[#F26422]">smarter</span> <br />
+              <span className="pt-4">insurance decisions</span>
+            </h1>
+          </div>
+
+          {/* Image Column */}
+          <div className="w-full md:w-1/2 flex justify-center md:justify-end">
+            <Image
+              src={Advisory}
+              alt="Literacy Hero"
+              width={600}   // large size
+              height={600}
+              className="h-auto w-auto"  // keep proportions
+              priority
+            />
+          </div>
+
+        </div>
       </section>
 
       <main className="min-h-[1024px]">

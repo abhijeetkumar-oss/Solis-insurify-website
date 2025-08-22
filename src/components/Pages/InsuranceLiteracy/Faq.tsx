@@ -40,7 +40,7 @@ const FaqAccordion = () => {
             aria-expanded={openIdx === idx}
             aria-controls={`faq-panel-${idx}`}
           >
-            <h4 className="text-lg font-bold text-gray-700 text-left">{faq.q}</h4>
+            <h4 className="text-lg text-gray-700 text-left">{faq.q}</h4>
             <span className={`transform transition-transform duration-200 ${openIdx === idx ? "rotate-180" : ""}`}>
               <svg className="w-5 h-5 text-[#2D3691]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />

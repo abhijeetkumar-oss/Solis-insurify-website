@@ -2166,7 +2166,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             hero: {
                 title: "Protect Your Assets from Natural Disasters",
                 subtitle: "Covers losses from storms, floods and heavy rains to keep your business secure.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive STFI coverage to protect homes, businesses and industries from severe weather-related losses.",
@@ -3019,7 +3019,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             hero: {
                 title: "Protect Your Business from Third-Party Risks",
                 subtitle: "Coverage for injury, property damage and legal costs — stay secure, stay compliant.",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
             },
 
             subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death or property damage.",
@@ -3859,7 +3859,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             "hero": {
                 "title": "Safeguard Your Business from Employee Dishonesty",
                 "subtitle": "Shield your business against employee theft, fraud and embezzlement with comprehensive fidelity coverage.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust and safeguard your reputation.",
@@ -4032,7 +4032,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             "hero": {
                 "title": "Protect Your Business from Multimedia Risks",
                 "subtitle": "Comprehensive coverage for defamation, intellectual property infringement and other media-related liabilities.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Specialized protection for businesses, agencies and content creators against legal liabilities from print, digital and broadcast media operations.",
@@ -4200,7 +4200,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             "hero": {
                 "title": "Protect Against Kidnap, Ransom & Extortion Threats",
                 "subtitle": "Comprehensive financial protection, crisis management and global coverage for individuals and businesses.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats and wrongful detention, with 24/7 crisis response and worldwide protection.",
@@ -4375,7 +4375,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             "hero": {
                 "title": "Protect Your Crop, Secure Your Future",
                 "subtitle": "Coverage against natural disasters, pests and crop failure.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks and unpredictable weather conditions—tailored for farmers of all scales.",
@@ -4541,7 +4541,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             "hero": {
                 "title": "Protect Your Priceless Art Collection",
                 "subtitle": "Comprehensive coverage for loss, theft, damage and restoration of artworks.",
-                "button": { "text": "Get a Quote", "color": "bg-[#2D3691]", "textColor": "text-white" }
+                "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
             },
 
             "subheading": "Tailored insurance solutions for fine art collectors, galleries and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",

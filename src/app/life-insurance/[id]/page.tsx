@@ -105,7 +105,7 @@ export default async function LifePlanPage({ params }: Props) {
   // console.log("plansData keys =", Object.keys(plansData));
   // console.log("Selected plan =", plan);
   return (
-    <main>
+    <main className='mt-14'>
       <Layout>
         <PlansSection
           title={plan.title}

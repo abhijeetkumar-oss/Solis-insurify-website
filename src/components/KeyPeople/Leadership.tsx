@@ -6,7 +6,7 @@ import Image from "next/image";
 import CTA from "../Home/CallToAction";
 import Sir from "../../../public/images/sirimg.jpg";
 import Rahul from "../../../public/images/rahul.jpg";
-import KeyImg from "../../../public/images/key.jpg";
+import KeyImg from "../../../public/images/Key-People.png";
 
 const Leadership = () => {
   return (
@@ -16,22 +16,32 @@ const Leadership = () => {
       </Head>
 
       <main>
-        <div className="min-h-[1024px]">
+        <div className="min-h-[1024px] mt-14">
           {/* Hero Section */}
-          <section
-            className="relative overflow-hidden w-full h-[250px] sm:h-[350px] md:h-[400px]"
-          >
-            <Image
-              src={KeyImg}
-              alt="Key People"
-              fill
-              style={{
-                objectFit: "cover",
-                objectPosition: "bottom",
-              }}
-              className="z-0"
-              priority
-            />
+          <section className="relative bg-[#FFF4E7] py-12">
+            <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center md:items-center justify-between gap-8">
+
+              {/* Text Column */}
+              <div className="w-full md:w-1/2 text-center md:text-left">
+                <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 leading-snug">
+                  The People Powering <br />
+                  <span className="text-[#F26422]">Our Vision</span>
+                </h1>
+              </div>
+
+              {/* Image Column */}
+              <div className="w-full md:w-1/2 flex justify-center md:justify-end">
+                <Image
+                  src={KeyImg}
+                  alt="Literacy Hero"
+                  width={600}   // large size
+                  height={600}
+                  className="h-auto w-auto"  // keep proportions
+                  priority
+                />
+              </div>
+
+            </div>
           </section>
 
           {/* Title */}
