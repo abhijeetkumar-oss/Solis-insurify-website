@@ -3679,11 +3679,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
     "plate-glass-insurance": {
         title: "Plate Glass Insurance Policy",
         icon: PlantGlassInsurance,
-        description: "Safeguard your storefront glass from costly accidental breakages.",
+        description: "Safeguard your storefront glass from costly accidental breakages",
 
         hero: {
             title: "Crystal Clear Protection",
-            subtitle: "Safeguard your storefront glass from costly accidental breakages.",
+            subtitle: "Safeguard your storefront glass from costly accidental breakages",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 

@@ -1,11 +1,14 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
+import Image, { StaticImageData } from "next/image";
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
 import { useRouter } from 'next/navigation';
 import healthPlansData from '../../data/healthPlanData';
+import Medical from '../../../public/images/Health Insurance/Covers-Medical-Bills.png'
+import Cashless from '../../../public/images/Health Insurance/Cashless-Treatment.png'
+import Tax from '../../../public/images/Health Insurance/Tax-Benefits.png'
 import {
   FaShieldAlt,
   FaBriefcase,
@@ -39,7 +42,8 @@ type Service = {
     button: { text: string; color: string; textColor: string };
   };
   keyBenefits: {
-    icon: string; // fixed to string for mapping
+    // icon: IconKey;
+    image: StaticImageData;
     title: string;
     desc: string;
   }[];
@@ -81,9 +85,9 @@ export default function HealthInsuranceLanding() {
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Covers Medical Bills", desc: "Protects against high hospital costs." },
-      { icon: "fas fa-briefcase", title: "Cashless Treatment", desc: "Easy, worry-free hospitalisation." },
-      { icon: "fas fa-hand-holding-usd", title: "Tax Benefits", desc: "Save under Section 80D." }
+      { image: Medical, title: "Covers Medical Bills", desc: "Protects against high hospital costs." },
+      { image: Cashless, title: "Cashless Treatment", desc: "Easy, worry-free hospitalisation." },
+      { image: Tax, title: "Tax Benefits", desc: "Save under Section 80D." }
     ],
     plans: [
       {
@@ -159,51 +163,51 @@ export default function HealthInsuranceLanding() {
     <div className="min-h-screen bg-gray-50">
       {/* Hero/Breadcrumb */}
       <section className="relative">
-       <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
-  {/* Shared container for identical width/alignment */}
-  <div className="w-full lg:w-2/3 mx-auto px-4">
-    <nav className="py-8" aria-label="Breadcrumb">
-      <ol className="flex items-center space-x-0 text-sm text-gray-600">
-        <li>
-          <a href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
-            Home
-          </a>
-        </li>
-        <li>
-          <span className="mx-2 text-gray-400">/</span>
-        </li>
-        <li className="text-[#2D3691] font-semibold">{service.title}</li>
-      </ol>
-    </nav>
+        <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
+          {/* Shared container for identical width/alignment */}
+          <div className="w-full lg:w-2/3 mx-auto px-4">
+            <nav className="py-8" aria-label="Breadcrumb">
+              <ol className="flex items-center space-x-0 text-sm text-gray-600">
+                <li>
+                  <a href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <span className="mx-2 text-gray-400">/</span>
+                </li>
+                <li className="text-[#2D3691] font-semibold">{service.title}</li>
+              </ol>
+            </nav>
 
-    {/* Title + Subtitle now aligned exactly with breadcrumbs */}
-    <div className="text-white">
-      <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-        {service.hero.title}
-      </h1>
-      <p className="text-black text-lg mb-6">
-        {service.hero.subtitle}
-      </p>
+            {/* Title + Subtitle now aligned exactly with breadcrumbs */}
+            <div className="text-white">
+              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h1>
+              <p className="text-black text-lg mb-6">
+                {service.hero.subtitle}
+              </p>
 
-      {showInsuranceForm && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
-            <button
-              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
-            >
-              &times;
-            </button>
-            <div className="text-xs sm:text-sm">
-              <GetForm />
+              {showInsuranceForm && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+                  <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+                    <button
+                      className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
+                      onClick={() => setShowInsuranceForm(false)}
+                      aria-label="Close"
+                    >
+                      &times;
+                    </button>
+                    <div className="text-xs sm:text-sm">
+                      <GetForm />
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </div>
-      )}
-    </div>
-  </div>
-</div>
 
       </section>
 
@@ -214,21 +218,24 @@ export default function HealthInsuranceLanding() {
             Key Benefits
           </h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
-            {service.keyBenefits.map((benefit, idx) => {
-              const Icon = iconMap[benefit.icon];
-              return (
-                <div
-                  key={idx}
-                  className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
-                >
-                  <div className="flex justify-center mb-4">
-                    {Icon && <Icon className="text-4xl text-[#2D3691]" />}
-                  </div>
-                  <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.desc}</p>
+            {service.keyBenefits.map((benefit, idx) => (
+              <div
+                key={idx}
+                className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
+              >
+                <div className="flex justify-center mb-4">
+                  <Image
+                    src={benefit.image}
+                    alt={benefit.title}
+                    width={60}
+                    height={60}
+                    className="object-contain"
+                  />
                 </div>
-              );
-            })}
+                <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
+                <p className="text-gray-600">{benefit.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

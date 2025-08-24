@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
+import Link from "next/link";
 import { calculatorsData, iconMap } from '../../../utils/Datacalc';
 
 import {
@@ -19,6 +20,11 @@ import playIcon from '../../../../public/images/play.png';
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import FaqAccordion from './Faq';
+import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfc health thumbnail.png'
+import hdfcLife from '../../../../public/images/Video Thumbnails/hdfc life thumbnail.png'
+import credit from '../../../../public/images/Video Thumbnails/indusind bank credit card humbnail.jpg'
+import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
+
 
 const files = [
   { title: "Insurance Terms Glossary", url: "/doc/Insurance Terms Glossary.pdf" },
@@ -98,72 +104,127 @@ export default function InteractiveLearningTools() {
             {activeTab === 'workshops' && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {/* YouTube Video Card */}
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="100%"
-                      src="https://www.youtube.com/embed/nTdCQ6B4XKQ?autoplay=1"
-                      title="HDFC Health Insurance"
-                    // frameBorder="0"
-                    // allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    // allowFullScreen
-                    // className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">HDFC Health Insurance</h4>
-                  <p className="text-gray-600 text-sm"> Watch this short video to understand the benefits of HDFC health insurance.</p>
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  {/* Image Section */}
+                  <Link
+                    href="https://www.youtube.com/shorts/nTdCQ6B4XKQ"
+                    target="_blank"
+                    className="block"
+                  >
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      {/* Image Section */}
+                      <div className="w-full h-58 relative">
+                        <Image
+                          src={hdfcHealth}
+                          alt="HDFC Health"
+                          fill
+                          className="object-cover p-4"
+                        />
+                      </div>
+                      {/* Text Section */}
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">
+                          HDFC Health Insurance
+                        </h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC health
+                          insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                {/* More Example Tutorials */}
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="100%"
-                      src="https://www.youtube.com/embed/gk2cwcYWD5c"
-                       title="HDFC Health Insurance"
-                    // frameBorder="0"
-                    // allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    // allowFullScreen
-                    // className="w-full h-full object-cover"
-                    
-                    ></iframe>
 
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Life Insurance Planning</h4>
-                  <p className="text-gray-600 text-sm">Understand how life insurance works and how to secure your family's financial future.</p>
+                {/* More Example Tutorials */}
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  {/* Image Section */}
+                  <Link
+                    href="https://www.youtube.com/shorts/l1onR-ZqWWo"
+                    target="_blank"
+                    className="block"
+                  >
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      {/* Image Section */}
+                      <div className="w-full h-58 relative">
+                        <Image
+                          src={hdfcLife}
+                          alt="HDFC Life"
+                          fill
+                          className="object-cover p-4"
+                        />
+                      </div>
+                      {/* Text Section */}
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">
+                          HDFC Life Insurance
+                        </h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC life
+                          insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Auto Insurance Coverage</h4>
-                  <p className="text-gray-600 text-sm">Learn about different types of auto insurance coverage and what's right for you.</p>
+                 <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  {/* Image Section */}
+                  <Link
+                    href="https://www.youtube.com/shorts/EgXLa7_yvQs"
+                    target="_blank"
+                    className="block"
+                  >
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      {/* Image Section */}
+                      <div className="w-full h-58 relative">
+                        <Image
+                          src={credit}
+                          alt="HDFC Health"
+                          fill
+                          className="object-cover p-4"
+                        />
+                      </div>
+                      {/* Text Section */}
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">
+                          HDFC Health Insurance
+                        </h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC health
+                          insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Home Insurance Guide</h4>
-                  <p className="text-gray-600 text-sm">Discover how to protect your home and belongings with the right insurance coverage.</p>
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  {/* Image Section */}
+                  <Link
+                    href="https://www.youtube.com/shorts/kXcNRh8EgCc"
+                    target="_blank"
+                    className="block"
+                  >
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      {/* Image Section */}
+                      <div className="w-full h-58 relative">
+                        <Image
+                          src={india}
+                          alt="HDFC Health"
+                          fill
+                          className="object-cover p-4"
+                        />
+                      </div>
+                      {/* Text Section */}
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">
+                          HDFC Health Insurance
+                        </h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC health
+                          insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
               </div>
             )}

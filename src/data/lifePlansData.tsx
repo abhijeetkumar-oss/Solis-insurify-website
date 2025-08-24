@@ -5,7 +5,24 @@ import Parti from '../../public/images/PlanIcon/parti.png';
 import Retire from '../../public/images/PlanIcon/retirement.png';
 import Child from '../../public/images/PlanIcon/child.png';
 import type { StaticImageData } from 'next/image';
-
+import Digital from '../../public/images/Life Insurance/Term Plan/Digital-Health.png'
+import Extensive from '../../public/images/Life Insurance/Term Plan/Extensive-Network.png'
+import Care from '../../public/images/Life Insurance/Term Plan/Preventive-Care.png'
+import Dual from '../../public/images/Life Insurance/ULIP (Unit Linked Insurance Plan)/Dual-Benefit.png'
+import Flexi from '../../public/images/Life Insurance/ULIP (Unit Linked Insurance Plan)/Flexibility-&-Transparency.png'
+import Long from '../../public/images/Life Insurance/ULIP (Unit Linked Insurance Plan)/Long-Term-Tax-Efficiency.png'
+import Gurante from '../../public/images/Life Insurance/Participating Plans (Bonus Plans)/Guaranteed-Returns.png'
+import Profit from '../../public/images/Life Insurance/Participating Plans (Bonus Plans)/Profit-Bonuses.png'
+import Wealth from '../../public/images/Life Insurance/Participating Plans (Bonus Plans)/Wealth-Growth-with-Protection.png'
+import Financial from '../../public/images/Life Insurance/Child Plan/Financial-Security.png'
+import Protection from '../../public/images/Life Insurance/Child Plan/Protection-Even-in-Your-Absence.png'
+import Savings from '../../public/images/Life Insurance/Child Plan/Smart-Savings-with-Tax-Perks.png'
+import Steady from '../../public/images/Life Insurance/Retirement Plan/Steady-Income.png'
+import Ind from '../../public/images/Life Insurance/Retirement Plan/Financial-Independence.png'
+import Peace from '../../public/images/Life Insurance/Retirement Plan/Peace-of-Mind.png'
+import Assured from '../../public/images/Life Insurance/Guaranteed Plan/Assured-Returns.png'
+import Extra from '../../public/images/Life Insurance/Guaranteed Plan/Extra-Income.png'
+import Cover from '../../public/images/Life Insurance/Guaranteed Plan/Life-Cover.png'
 type Tag = { text: string; bg: string; color: string };
 type Plan = {
   title: string;
@@ -19,7 +36,12 @@ type Plan = {
   premium?: string;
   details?: string[];
 };
-type KeyBenefit = { icon: string; title: string; desc: string };
+type KeyBenefit = { 
+  icon?: string;              // keep this if you still want to use font-awesome strings
+  image?: StaticImageData;    // add this for local images
+  title: string; 
+  desc: string; 
+};
 type FAQ = { question: string; answer: string };
 type Resource = {
   image: string;
@@ -182,9 +204,9 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'High Coverage at Low Premiums', desc: 'Secure a large life cover (e.g., ₹1 crore) at an affordable cost.' },
-      { icon: 'fas fa-user-shield', title: 'Financial Protection for Family', desc: 'Ensures your loved ones are financially secure in case of your absence.' },
-      { icon: 'fas fa-clock', title: 'Customizable with Add-ons', desc: 'Enhance protection with riders like Critical Illness, Accidental Death or Disability cover.' },
+      { image: Digital, title: 'High Coverage at Low Premiums', desc: 'Secure a large life cover (e.g., ₹1 crore) at an affordable cost.' },
+      { image: Extensive, title: 'Financial Protection for Family', desc: 'Ensures your loved ones are financially secure in case of your absence.' },
+      { image: Care, title: 'Customizable with Add-ons', desc: 'Enhance protection with riders like Critical Illness, Accidental Death or Disability cover.' },
     ],
     faq: [
       { question: 'What is a term insurance plan and how does it work?', answer: 'Term insurance is a pure life cover that provides financial protection for a fixed period (10, 20 or 30 years). If the policyholder dies during the term, the nominee gets a tax-free lump sum. No payout is made if the term ends—unless a return of premium option is chosen.' },
@@ -345,9 +367,9 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Dual Benefit', desc: 'ULIPs offer life cover along with investment options in equity, debt or hybrid funds—helping you grow wealth while staying protected.' },
-      { icon: 'fas fa-user-shield', title: 'Long-Term Tax Efficiency', desc: 'Enjoy tax-free maturity under Section 10(10D), perfect for long-term wealth creation.' },
-      { icon: 'fas fa-clock', title: 'Flexibility & Transparency', desc: 'Switch funds, customize premium payments and track your portfolio with full transparency.' },
+      { image: Dual, title: 'Dual Benefit', desc: 'ULIPs offer life cover along with investment options in equity, debt or hybrid funds—helping you grow wealth while staying protected.' },
+      { image: Long, title: 'Long-Term Tax Efficiency', desc: 'Enjoy tax-free maturity under Section 10(10D), perfect for long-term wealth creation.' },
+      { image: Flexi, title: 'Flexibility & Transparency', desc: 'Switch funds, customize premium payments and track your portfolio with full transparency.' },
     ],
     faq: [
       { question: 'What is a ULIP plan and how does it work?', answer: "A ULIP (Unit Linked Insurance Plan) is a dual-benefit financial product that combines life insurance with market-linked investments. A part of your premium goes toward life cover, while the rest is invested in equity, debt or balanced funds based on your risk appetite. Over time, your investment grows with the market, offering potential for wealth creation along with financial protection." },
@@ -508,9 +530,9 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Guaranteed Returns', desc: 'Secure your future with steady, guaranteed payouts.' },
-      { icon: 'fas fa-user-shield', title: 'Profit Bonuses', desc: 'Earn additional returns through your share of the plan’s profits.' },
-      { icon: 'fas fa-clock', title: 'Wealth Growth with Protection ', desc: 'Grow your savings while securing your family’s future.' },
+      { image: Gurante, title: 'Guaranteed Returns', desc: 'Secure your future with steady, guaranteed payouts.' },
+      { image: Profit, title: 'Profit Bonuses', desc: 'Earn additional returns through your share of the plan’s profits.' },
+      { image: Wealth, title: 'Wealth Growth with Protection ', desc: 'Grow your savings while securing your family’s future.' },
     ],
     faq: [
       { question: 'What does “participating” mean in an insurance policy?', answer: 'A participating insurance policy lets you share in the insurance company’s profits in the form of bonuses or dividends in addition to your guaranteed benefits.' },
@@ -679,9 +701,9 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Financial Security', desc: 'Lump sum payouts at school and college milestones to keep your child’s dreams on track.' },
-      { icon: 'fas fa-user-shield', title: 'Protection Even in Your Absence', desc: 'If you are no longer around, premiums are waived and your child still receives promised benefits.' },
-      { icon: 'fas fa-clock', title: 'Smart Savings with Tax Perks', desc: 'Disciplined savings with tax benefits under Sections 80C and 10(10D).' },
+      { image: Financial, title: 'Financial Security', desc: 'Lump sum payouts at school and college milestones to keep your child’s dreams on track.' },
+      { image: Protection, title: 'Protection Even in Your Absence', desc: 'If you are no longer around, premiums are waived and your child still receives promised benefits.' },
+      { image: Savings, title: 'Smart Savings with Tax Perks', desc: 'Disciplined savings with tax benefits under Sections 80C and 10(10D).' },
     ],
     faq: [
       { question: 'What is a Child Education Plan and how does it work?', answer: 'A Child Education Plan is an insurance-cum-investment policy that helps secure your child’s education. You pay premiums while your child is the beneficiary. Depending on the plan (traditional or ULIP), your money grows steadily or with the market. On maturity, it funds education and if you pass away, future premiums are waived, ensuring continued benefits.' },
@@ -862,9 +884,9 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Steady Income', desc: 'Guarantees regular payouts after retirement for financial independence.' },
-      { icon: 'fas fa-user-shield', title: 'Financial Independence', desc: 'Live life on your terms without worry.' },
-      { icon: 'fas fa-clock', title: 'Peace of Mind ', desc: 'Be prepared for medical and lifestyle needs.' },
+      { image: Steady, title: 'Steady Income', desc: 'Guarantees regular payouts after retirement for financial independence.' },
+      {image: Ind, title: 'Financial Independence', desc: 'Live life on your terms without worry.' },
+      { image: Peace, title: 'Peace of Mind ', desc: 'Be prepared for medical and lifestyle needs.' },
     ],
     faq: [
       { question: 'What is a retirement or pension plan and how does it help?', answer: 'A retirement or pension plan helps you save systematically to build a fund for your post-retirement years. It provides regular income after you stop working, ensuring financial independence and helping you manage medical and lifestyle expenses during retirement.' },
@@ -1031,9 +1053,9 @@ Peace of mind knowing your future is financially secure.
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Guaranteed Returns', desc: 'Enjoy predictable, risk-free returns from day one.' },
-      { icon: 'fas fa-user-shield', title: 'Life Protection', desc: 'Get life cover to secure your family’s financial future.' },
-      { icon: 'fas fa-clock', title: 'Market-Proof Payouts', desc: ' Guaranteed benefits, unaffected by market volatility.' },
+      { image: Assured, title: 'Guaranteed Returns', desc: 'Enjoy predictable, risk-free returns from day one.' },
+      { image: Cover, title: 'Life Protection', desc: 'Get life cover to secure your family’s financial future.' },
+      { image: Extra, title: 'Market-Proof Payouts', desc: ' Guaranteed benefits, unaffected by market volatility.' },
     ],
     faq: [
       { question: 'Who should consider buying a Guaranteed Plan?', answer: 'Anyone seeking risk-free, fixed returns with life cover should consider a Guaranteed Plan. It’s ideal for those who prefer stable, predictable growth and financial security for their family.' },

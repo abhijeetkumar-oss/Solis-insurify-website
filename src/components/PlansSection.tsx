@@ -46,7 +46,12 @@ type Plan = {
   coverage?: string;
   details?: string[];
 };
-type KeyBenefit = { icon: string; title: string; desc: string };
+type KeyBenefit = {
+  icon?: string;
+  image?: any;
+  title: string;
+  desc: string;
+};
 type FAQ = { question: string; answer: string };
 type Resource = { image: string; title: string; description: string; link: string; };
 type HeroSection = { title: string; subtitle: string; button: { text: string; color: string; textColor: string } };
@@ -121,7 +126,7 @@ const iconMap: Record<string, IconType> = {
 
 // map string token -> imported image
 const imageIconMap: Record<string, any> = {
-  Aditya, Manipal, Niva,Relience,Care,Indiafirst,Hdfc,Icici,NewIndia,Orintal,Axix,Icicilom,Pnb,Hdfcergo,Iffcotokio,United,Fire // use icon: 'Aditya' in data to show this PNG
+  Aditya, Manipal, Niva, Relience, Care, Indiafirst, Hdfc, Icici, NewIndia, Orintal, Axix, Icicilom, Pnb, Hdfcergo, Iffcotokio, United, Fire // use icon: 'Aditya' in data to show this PNG
 };
 
 const PlansSection: React.FC<PlansSectionProps> = ({
@@ -212,8 +217,17 @@ const PlansSection: React.FC<PlansSectionProps> = ({
             {keyBenefits.map((benefit, idx) => (
               <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 shadow-lg">
                 <div className="flex justify-center mb-4">
-                  {benefit.icon && iconMap[benefit.icon] &&
-                    React.createElement(iconMap[benefit.icon], { className: "text-4xl text-[#2D3691]" })}
+                  {benefit.image ? (
+                    <Image
+                      src={benefit.image}
+                      alt={benefit.title}
+                      width={60}
+                      height={60}
+                      className="object-contain"
+                    />
+                  ) : benefit.icon && iconMap[benefit.icon] ? (
+                    React.createElement(iconMap[benefit.icon], { className: "text-4xl text-[#2D3691]" })
+                  ) : null}
                 </div>
                 <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
                 <p className="text-gray-600">{benefit.desc}</p>

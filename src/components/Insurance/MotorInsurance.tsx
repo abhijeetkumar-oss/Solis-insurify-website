@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
+import Image, { StaticImageData } from "next/image";
 import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -15,13 +15,19 @@ import Two from '../../../public/images/PlanIcon/twheeler.png';
 import Four from '../../../public/images/PlanIcon/fwheeler.png';
 import Comm from '../../../public/images/PlanIcon/commercial.png';
 
+//keybenefit icons
+import Protection from '../../../public/images//Motor Insurance/Comprehensive-Protection.png';
+import Cashless from '../../../public/images//Motor Insurance/Cashless-Repairs-Nationwide.png';
+import Instant from '../../../public/images//Motor Insurance/Instant-Policy-&-Easy-Claims.png'; 
+
 // react-icons for benefit and contact/FAQ icons
 import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown, FaPhoneAlt, FaComments, FaWallet } from 'react-icons/fa';
 
 type Benefit = {
-  icon: keyof typeof iconMap;
+  // icon: keyof typeof iconMap;
   title: string;
   desc: string;
+  image: StaticImageData;
 };
 type ServiceItem = {
   icon: any; // StaticImageData
@@ -54,9 +60,9 @@ const service = {
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [
-    { icon: "fa-shield-alt", title: "Comprehensive Protection", desc: "Covers vehicle damage, theft, personal accident & third-party liability." },
-    { icon: "fa-briefcase", title: "Cashless Repairs Nationwide", desc: "Access 7,000+ network garages with zero upfront payment." },
-    { icon: "fa-hand-holding-usd", title: "Instant Policy & Easy Claims", desc: "Quick digital issuance and seamless, paperless claim process." }
+    { image: Protection, title: "Comprehensive Protection", desc: "Covers vehicle damage, theft, personal accident & third-party liability." },
+    {image: Cashless, title: "Cashless Repairs Nationwide", desc: "Access 7,000+ network garages with zero upfront payment." },
+    { image: Instant, title: "Instant Policy & Easy Claims", desc: "Quick digital issuance and seamless, paperless claim process." }
   ] as Benefit[],
   plans: [
     {
@@ -143,74 +149,82 @@ const MotorInsuranceDetail = () => {
       </Head>
       {/* Breadcrumb */}
       <section className="relative">
-      <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
-  {/* Shared container for identical width/alignment */}
-  <div className="w-full lg:w-2/3 mx-auto px-4">
-    <nav className="py-8" aria-label="Breadcrumb">
-      <ol className="flex items-center space-x-0 text-sm text-gray-600">
-        <li>
-          <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
-            Home
-          </Link>
-        </li>
-        <li>
-          <span className="mx-2 text-gray-400">/</span>
-        </li>
-        <li className="text-[#2D3691] font-semibold">{service.title}</li>
-      </ol>
-    </nav>
+        <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
+          {/* Shared container for identical width/alignment */}
+          <div className="w-full lg:w-2/3 mx-auto px-4">
+            <nav className="py-8" aria-label="Breadcrumb">
+              <ol className="flex items-center space-x-0 text-sm text-gray-600">
+                <li>
+                  <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <span className="mx-2 text-gray-400">/</span>
+                </li>
+                <li className="text-[#2D3691] font-semibold">{service.title}</li>
+              </ol>
+            </nav>
 
-    {/* Title + Subtitle now aligned exactly with breadcrumbs */}
-    <div className="text-white">
-      <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-        {service.hero.title}
-      </h1>
-      <p className="text-black text-lg mb-6">
-        {service.hero.subtitle}
-      </p>
+            {/* Title + Subtitle now aligned exactly with breadcrumbs */}
+            <div className="text-white">
+              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h1>
+              <p className="text-black text-lg mb-6">
+                {service.hero.subtitle}
+              </p>
 
-      {showInsuranceForm && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
-            <button
-              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
-            >
-              &times;
-            </button>
-            <div className="text-xs sm:text-sm">
-              <GetForm />
+              {showInsuranceForm && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+                  <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+                    <button
+                      className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
+                      onClick={() => setShowInsuranceForm(false)}
+                      aria-label="Close"
+                    >
+                      &times;
+                    </button>
+                    <div className="text-xs sm:text-sm">
+                      <GetForm />
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </div>
-      )}
-    </div>
-  </div>
-</div>
 
       </section>
 
       {/* Key Benefits Section */}
-      <section className="py-12 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">Key Benefits</h2>
-          <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
-            {service.keyBenefits.map((benefit, idx) => {
-              const Icon = iconMap[benefit.icon];
-              return (
-                <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg">
-                  <div className="flex justify-center mb-4">
-                    {Icon && <Icon className="text-4xl text-[#2D3691]" />}
+     <section className="py-12 bg-white">
+            <div className="container mx-auto px-4">
+              <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">
+                Key Benefits
+              </h2>
+              <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+                {service.keyBenefits.map((benefit, idx) => (
+                  <div
+                    key={idx}
+                    className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
+                  >
+                    <div className="flex justify-center mb-4">
+                      <Image
+                        src={benefit.image}
+                        alt={benefit.title}
+                        width={60}
+                        height={60}
+                        className="object-contain"
+                      />
+                    </div>
+                    <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
+                    <p className="text-gray-600">{benefit.desc}</p>
                   </div>
-                  <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.desc}</p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+                ))}
+              </div>
+            </div>
+          </section>
 
       {/* Plans Section */}
       <section className="py-12 bg-gray-50">
