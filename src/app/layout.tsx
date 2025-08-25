@@ -86,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 "https://www.facebook.com/solisinsurify",
                 "https://www.instagram.com/solisinsurify",
                 "https://www.linkedin.com/company/solis-insurify",
-                "https://x.com/SolisInsurify",
+                 "https://www.youtube.com/@SolisInsurify"
               ],
             }),
           }}

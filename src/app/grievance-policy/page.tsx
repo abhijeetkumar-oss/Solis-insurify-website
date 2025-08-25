@@ -38,7 +38,7 @@ export default function Page() {
         "https://www.facebook.com/solisinsurify",
         "https://www.instagram.com/solisinsurify",
         "https://www.linkedin.com/company/solis-insurify",
-        "https://x.com/SolisInsurify",
+         "https://www.youtube.com/@SolisInsurify",
       ],
     },
   };

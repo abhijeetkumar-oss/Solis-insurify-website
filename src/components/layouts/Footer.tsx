@@ -35,7 +35,7 @@ const Footer = () => {
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                <FaFacebookF />
                             </a>
-                            <a href="https://youtube.com/SolisInsurify" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
+                            <a href="https://www.youtube.com/@SolisInsurify" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                 <FaYoutube />
                             </a>
                             <a href="https://www.linkedin.com/company/solis-insurify?trk=public_profile_topcard-current-company" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">

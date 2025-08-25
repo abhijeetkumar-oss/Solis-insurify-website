@@ -180,7 +180,7 @@ const ContactSection: React.FC = () => {
                     <FaFacebookF size={18} />
                   </a>
                   <a
-                    href="https://youtube.com/SolisInsurify"
+                    href="https://www.youtube.com/@SolisInsurify"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-10 h-10 rounded-full bg-[#2D3691] flex items-center justify-center text-white hover:bg-[#F26422] transition-colors duration-300 cursor-pointer"

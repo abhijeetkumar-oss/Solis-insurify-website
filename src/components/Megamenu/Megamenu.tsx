@@ -456,7 +456,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
               onMouseEnter={() => timerRef.current && clearTimeout(timerRef.current)}
               onMouseLeave={closeMenu}
             >
-              <div className="grid grid-cols-12 gap-6 max-w-8xl px-6 lg:px-0 lg:pl-118 h-full min-h-0 mx-auto">
+              <div className="grid grid-cols-12 gap-6 max-w-8xl px-6 lg:px-0 lg:pl-107 h-full min-h-0 mx-auto">
                 {/* LEFT: categories */}
                 <div className="col-span-4">
                   <ul className="space-y-2">
