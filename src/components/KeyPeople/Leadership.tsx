@@ -11,11 +11,7 @@ import KeyImg from "../../../public/images/key-people.svg";
 const Leadership = () => {
   return (
     <div className="min-h-screen bg-white">
-      <Head>
-        <title>Key-People-solis</title>
-      </Head>
-
-      <main>
+            <main>
         <div className="min-h-[1024px] mt-14">
           {/* Hero Section */}
           <section className="relative bg-[#FFF4E7] py-12">

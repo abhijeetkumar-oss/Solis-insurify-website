@@ -28,9 +28,30 @@ export const metadata: Metadata = {
 };
 
 export default function TermsAndConditionsRoute() {
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.solisinsurify.com/terms-and-conditions#webpage",
+    url: "https://www.solisinsurify.com/terms-and-conditions",
+    name: "Terms and Conditions | Solis Insurify – Your Trusted Insurance Partner",
+    description:
+      "Review the Terms and Conditions of Solis Insurify IMF Pvt. Ltd. for our insurance advisory services. Understand our role as an IRDAI-licensed broker, user obligations, data privacy practices, and more.",
+    about: { "@id": ORG_ID },
+  };
+
   return (
     <div className="mt-12">
       <Layout>
+        {/* SSR JSON-LD so it appears in View Source and isn’t duplicated */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <TermsAndConditionsPage />
         <ScrollToTop />
       </Layout>
