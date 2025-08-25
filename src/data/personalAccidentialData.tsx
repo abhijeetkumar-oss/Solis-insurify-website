@@ -28,7 +28,9 @@ import Clock from '../../public/images/Personal Accidental Insurance/Student Ins
 import Emergency from '../../public/images/Personal Accidental Insurance/Student Insurance/Emergency-Support.png';
 import FamilyScurity from '../../public/images/Personal Accidental Insurance/Student Insurance/Family-Security.png';
 
-//emploeee icons>>>>>
+import Employeecoverage from '../../public/images/Personal Accidental Insurance/Employee Insurance/Comprehensive Coverage.png';
+import EmployeeProd from '../../public/images/Personal Accidental Insurance/Employee Insurance/Increased-Productivity.png';
+import EmployeeCost from '../../public/images/Personal Accidental Insurance/Employee Insurance/Cost-Effective.png';
 
 import DriverCoverage from '../../public/images/Personal Accidental Insurance/Driver & Conductor Policy/Comprehensive Coverage.png';
 import DriverScurity from '../../public/images/Personal Accidental Insurance/Driver & Conductor Policy/Financial-Security.png';
@@ -50,7 +52,9 @@ import Lifetime from '../../public/images/Personal Accidental Insurance/Permanen
 import PtdCoverage from '../../public/images/Personal Accidental Insurance/Permanent Total Disability (PTD) Cover/Comprehensive Coverage.png';
 import PtdHike from '../../public/images/Personal Accidental Insurance/Permanent Total Disability (PTD) Cover/No-Premium-Hike.png';
 
-//ppd>>>>>>
+import PpdSupport from '../../public/images/Personal Accidental Insurance/Permanent Partial Disability (PPD) Cover/Long-Term-Financial-Support.png';
+import PpdCoverage from '../../public/images/Personal Accidental Insurance/Permanent Partial Disability (PPD) Cover/Comprehensive Coverage.png';
+import PpdIncome from '../../public/images/Personal Accidental Insurance/Permanent Partial Disability (PPD) Cover/Income-Replacement.png'; 
 
 import TtdReplace from '../../public/images/Personal Accidental Insurance/Temporary Total Disability (TTD) Cover/Income-Replacement.png';
 import TtdCoverage from '../../public/images/Personal Accidental Insurance/Temporary Total Disability (TTD) Cover/Expense-Coverage.png';
@@ -731,9 +735,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'Protects employees against accidents, including death, injury and disability, both on and off the job.' },
-      { icon: 'fas fa-user-shield', title: 'Increased Productivity ', desc: 'Promotes a safer work environment and boosts employee morale with added security.' },
-      { icon: 'fas fa-clock', title: 'Cost-Effective ', desc: 'Provides valuable protection at affordable premiums, reducing business liability and healthcare costs.' },
+      { image: Employeecoverage, title: 'Comprehensive Coverage', desc: 'Protects employees against accidents, including death, injury and disability, both on and off the job.' },
+      { image: EmployeeProd, title: 'Increased Productivity ', desc: 'Promotes a safer work environment and boosts employee morale with added security.' },
+      { image: EmployeeCost, title: 'Cost-Effective ', desc: 'Provides valuable protection at affordable premiums, reducing business liability and healthcare costs.' },
     ],
     faq:[
   { question: "What is Employee Personal Accidental Insurance?", answer: "It is a policy that provides financial protection to employees in case of accidental death, injury or disability during or outside of work hours." },
@@ -1792,9 +1796,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Long-Term Financial Support', desc: 'Provides compensation for permanent partial disabilities that affect your ability to work.' },
-      { icon: 'fas fa-user-shield', title: 'Income Replacement', desc: 'Helps replace lost income due to reduced work capacity.' },
-      { icon: 'fas fa-clock', title: 'Comprehensive Coverage', desc: 'Covers various types of partial disabilities, offering protection for a range of impairments.' },
+      { image: PpdSupport, title: 'Long-Term Financial Support', desc: 'Provides compensation for permanent partial disabilities that affect your ability to work.' },
+      { image: PpdIncome, title: 'Income Replacement', desc: 'Helps replace lost income due to reduced work capacity.' },
+      { image: PpdCoverage, title: 'Comprehensive Coverage', desc: 'Covers various types of partial disabilities, offering protection for a range of impairments.' },
     ],
     faq: [
        {
