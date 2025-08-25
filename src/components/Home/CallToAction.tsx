@@ -38,22 +38,41 @@ const CallToAction: React.FC = () => {
       </section>
 
       {/* Popup Modal */}
-      {showInsuranceForm && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-          <div className="bg-white rounded-2xl shadow-xl w-full max-w-xl p-6 relative">
-            {/* Close Button */}
-            <button
-              className="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
+       {showInsuranceForm && (
+          <div
+            className="fixed inset-0 z-[999] flex items-center justify-center bg-black/40 backdrop-blur-sm"
+            onClick={() => setShowInsuranceForm(false)} // click outside to close
+          >
+            <div
+              className="bg-white rounded-lg p-3 sm:p-4 w-full max-w-sm md:max-w-2xl relative"
+              onClick={(e) => e.stopPropagation()} // stop inside clicks
             >
-              &times;
-            </button>
-            {/* Form Component */}
-            <GetForm />
+              {/* Close button */}
+              <button
+                type="button"
+                className="absolute top-3 right-3 z-[999] 
+             text-gray-500 hover:text-white 
+             hover:bg-gray-500 rounded-full 
+             w-8 h-8 flex items-center justify-center 
+             transition-colors duration-200 focus:outline-none"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowInsuranceForm(false);
+                }}
+                aria-label="Close"
+              >
+                &times;
+              </button>
+
+
+              {/* Form content */}
+              <div className="text-xs sm:text-sm">
+                <GetForm />
+              </div>
+            </div>
           </div>
-        </div>
-      )}
+
+        )}
     </>
   );
 };

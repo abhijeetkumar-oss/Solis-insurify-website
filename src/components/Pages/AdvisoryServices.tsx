@@ -4,7 +4,7 @@ import React from "react";
 import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
-import Advisory from "../../../public/images/Advisory-services.png";
+import Advisory from "../../../public/images/advisory-services.svg";
 import {
   FaHeartbeat,
   FaHome,
@@ -130,7 +130,7 @@ const AdvisoryServices = () => {
 
           {/* Text Column */}
           <div className="w-full md:w-1/2 text-center md:text-left">
-            <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 leading-snug">
+            <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 leading-snug">
               Guiding you to <span className="text-[#F26422]">smarter</span> <br />
               <span className="pt-4">insurance decisions</span>
             </h1>
@@ -141,9 +141,9 @@ const AdvisoryServices = () => {
             <Image
               src={Advisory}
               alt="Literacy Hero"
-              width={600}   // large size
-              height={600}
-              className="h-auto w-auto"  // keep proportions
+              width={600}
+  height={600}
+  className="w-80 h-auto mr-8"  // keep proportions
               priority
             />
           </div>
@@ -330,7 +330,7 @@ const AdvisoryServices = () => {
                     <h3 className="text-xl font-bold text-gray-700">{service.title}</h3>
                   </div>
                   <p className="text-left text-gray-600 mb-4">{service.description}</p>
-                  <ul className="space-y-2 mb-6">
+                  <ul className="space-y-2 mb-2">
                     {service.points.map((point, idx) => (
                       <li className="flex items-start" key={idx}>
                         <FaCheck className="text-[#F26422] mt-1 mr-3" />

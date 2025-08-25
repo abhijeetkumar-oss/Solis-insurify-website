@@ -47,11 +47,11 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
               "
             >
               {/* Desktop-only background image layer */}
-             <div
-  className="hidden lg:block absolute lg:inset-0 bg-cover bg-center z-0"
-  style={{ backgroundImage: `url(${slide.image})` }}   // quotes optional, this is fine
-  aria-hidden="true"
-/>
+              <div
+                className="hidden lg:block absolute lg:inset-0 bg-cover bg-center z-0"
+                style={{ backgroundImage: `url(${slide.image})` }}   // quotes optional, this is fine
+                aria-hidden="true"
+              />
 
 
               {/* Foreground content (always visible) */}
@@ -86,29 +86,40 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
       </Swiper>
 
       {/* Insurance Form Modal */}
-    {showInsuranceForm && GetFormComponent && (
-      
+     {showInsuranceForm && GetFormComponent && (
   <div
-    className="fixed inset-0 z-50 flex items-center justify-center"
+    className="fixed inset-0 z-[999] flex items-center justify-center bg-black/40 backdrop-blur-sm"
     onClick={() => setShowInsuranceForm(false)} // closes when clicking outside
   >
     <div
-      className="bg-white rounded-lg lg:p-3 p-8 sm:p-2 w-full max-w-sm md:max-w-2xl relative"
-      onClick={(e) => e.stopPropagation()} // prevents closing when clicking inside form
+      className="bg-white rounded-lg p-3 sm:p-4 w-full max-w-sm md:max-w-2xl relative"
+      onClick={(e) => e.stopPropagation()} // prevents closing when clicking inside
     >
+      {/* Close button */}
       <button
-        className="absolute top-2 right-5 text-gray-400 hover:text-gray-700 text-3xl sm:text-3xl"
-        onClick={() => setShowInsuranceForm(false)}
+        type="button"
+        className="absolute top-3 right-3 z-[1000] 
+                   text-gray-500 hover:text-white 
+                   hover:bg-gray-500 rounded-full 
+                   w-8 h-8 flex items-center justify-center 
+                   transition-colors duration-200 focus:outline-none"
+        onClick={(e) => {
+          e.stopPropagation();
+          setShowInsuranceForm(false);
+        }}
         aria-label="Close"
       >
         &times;
       </button>
+
+      {/* Form content */}
       <div className="text-xs sm:text-sm">
         <GetFormComponent />
       </div>
     </div>
   </div>
 )}
+
 
     </div>
   );

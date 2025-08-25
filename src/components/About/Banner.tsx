@@ -1,7 +1,7 @@
 'use client';
 import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
-import AboutImg from '../../../public/images/About_banner.svg';
+import AboutImg from '../../../public/images/about-us.svg';
 
 type AnimatedCounterProps = {
   end: number;
@@ -51,23 +51,23 @@ const Banner: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center md:items-center justify-between gap-8">
 
           {/* Text Column */}
-         <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 leading-snug">
-  Our <span className="text-[#F26422]">mission</span>,<span className="text-[#F26422]"> vision</span> <br />
-  and <span className="text-[#F26422]">values</span> fuel exceptional insurance.
-</h1>
+          <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 leading-snug">
+            Our <span className="text-[#F26422]">mission</span>,<span className="text-[#F26422]"> vision</span> <br />
+            and <span className="text-[#F26422]">values</span> fuel exceptional insurance.
+          </h1>
 
 
 
           {/* Image Column */}
           <div className="w-full md:w-1/2 flex justify-center md:justify-end">
             <Image
-              src={AboutImg}
-              alt="Literacy Hero"
-              width={600}   // large size
-              height={600}
-              className="h-auto w-auto"  // keep proportions
-              priority
-            />
+  src={AboutImg}
+  alt="Literacy Hero"
+  width={600}
+  height={600}
+  className="w-80 h-auto mr-10"   // makes it smaller but keeps proportions
+  priority
+/>
           </div>
 
         </div>

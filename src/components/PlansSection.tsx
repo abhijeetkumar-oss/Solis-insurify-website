@@ -184,28 +184,41 @@ const PlansSection: React.FC<PlansSectionProps> = ({
             </div>
           </div>
 
-          {showInsuranceForm && GetForm && (
+           {showInsuranceForm && (
+          <div
+            className="fixed inset-0 z-[999] flex items-center justify-center bg-black/40 backdrop-blur-sm"
+            onClick={() => setShowInsuranceForm(false)} // click outside to close
+          >
             <div
-              className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
-              onClick={() => setShowInsuranceForm(false)}
+              className="bg-white rounded-lg p-3 sm:p-4 w-full max-w-sm md:max-w-2xl relative"
+              onClick={(e) => e.stopPropagation()} // stop inside clicks
             >
-              <div
-                className="bg-white rounded-lg p-6 max-w-md md:max-w-2xl w-11/12 md:w-auto relative"
-                onClick={(e) => e.stopPropagation()}
+              {/* Close button */}
+              <button
+                type="button"
+                className="absolute top-3 right-3 z-[999] 
+             text-gray-500 hover:text-white 
+             hover:bg-gray-500 rounded-full 
+             w-8 h-8 flex items-center justify-center 
+             transition-colors duration-200 focus:outline-none"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowInsuranceForm(false);
+                }}
+                aria-label="Close"
               >
-                <button
-                  className="absolute top-8 right-4 text-gray-900 hover:text-gray-700 text-3xl"
-                  onClick={() => setShowInsuranceForm(false)}
-                  aria-label="Close"
-                >
-                  &times;
-                </button>
-                <div className="text-xs sm:text-sm">
-                  <GetForm />
-                </div>
+                &times;
+              </button>
+
+
+              {/* Form content */}
+              <div className="text-xs sm:text-sm">
+                <GetForm />
               </div>
             </div>
-          )}
+          </div>
+
+        )}
         </div>
       </section>
 
