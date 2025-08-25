@@ -39,7 +39,7 @@ type Plan = {
   details?: string[];
 };
 type KeyBenefit = { 
-  icon?: string;              // keep this if you still want to use font-awesome strings
+  // icon?: string;              // keep this if you still want to use font-awesome strings
   image?: StaticImageData;    // add this for local images
   title: string; 
   desc: string; 

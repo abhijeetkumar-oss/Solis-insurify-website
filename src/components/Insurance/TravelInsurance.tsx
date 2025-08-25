@@ -41,11 +41,6 @@ type ServiceItem = {
   icon: string;
   title: string;
 };
-type KeyBenefit = {
-  // icon: string;
-  title: string;
-  desc: string;
-};
 type Plan = {
   icon: string;
   iconBg: string;
