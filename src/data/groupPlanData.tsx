@@ -6,6 +6,23 @@ import healthB from '../../public/images/Health(New-Business).png';
 import Top from '../../public/images/Top-up-Health.png'
 import type { StaticImageData } from 'next/image';
 
+//keybenifts icons
+import Coverage from '../../public/images/Group Insurance/Term Life/Affordable-Group-Coverage.png';
+import Tax from '../../public/images/Group Insurance/Term Life/Tax-Smart-Benefits.png';
+import Family from '../../public/images/Group Insurance/Term Life/Family-Financial-Security.png';
+
+import Dual from '../../public/images/Group Insurance/Health (New Business)/Dual-Protection.png';
+import Cost from '../../public/images/Group Insurance/Health (New Business)/Cost-Effective Coverage for All.png';
+import Boost from '../../public/images/Group Insurance/Health (New Business)/Boost-Employee-Morale-&-Retention.png';
+
+import Compre from '../../public/images/Group Insurance/Personal Accidental/Comprehensive Coverage.png';
+import Security from '../../public/images/Group Insurance/Personal Accidental/Financial-Security.png';
+import Plans from '../../public/images/Group Insurance/Personal Accidental/Scalable-Plans.png';
+
+import Enhanced from '../../public/images/Group Insurance/Top-up Health/Enhanced-Coverage-at-Low-Cost.png';
+import Medical from '../../public/images/Group Insurance/Top-up Health/Ideal for High Medical Bills.png';
+import Flexible from '../../public/images/Group Insurance/Top-up Health/Flexible-Deductible-Options.png';
+
 type Tag = { text: string; bg: string; color: string };
 type Plan = {
   title: string;
@@ -19,7 +36,7 @@ type Plan = {
   premium?: string;
   details?: string[];
 };
-type KeyBenefit = { icon: string; title: string; desc: string };
+type KeyBenefit = { image?: StaticImageData; title: string; desc: string };
 type FAQ = { question: string; answer: string };
 type Resource = {
   image: string;
@@ -179,9 +196,9 @@ const plansData: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Affordable Group Coverage", desc: "High protection at low premiums — cost-effective for employers and employees." },
-      { icon: "fas fa-user-shield", title: "Tax-Smart Benefits", desc: "Enjoy tax savings under Sections 10(10D) & 37(1) for both employees and employers." },
-      { icon: "fas fa-clock", title: "Family Financial Security", desc: "Lump sum payout to nominees ensures loved ones stay financially protected." }
+      { image: Coverage, title: "Affordable Group Coverage", desc: "High protection at low premiums — cost-effective for employers and employees." },
+      { image: Tax, title: "Tax-Smart Benefits", desc: "Enjoy tax savings under Sections 10(10D) & 37(1) for both employees and employers." },
+      { image: Family, title: "Family Financial Security", desc: "Lump sum payout to nominees ensures loved ones stay financially protected." }
     ],
 faq: [
   { 
@@ -340,9 +357,9 @@ faq: [
 ],
 
     keyBenefits: [
-      { icon: "fas fa-chart-line", title: " Dual Protection ", desc: "Combined health and life cover for complete peace of mind." },
-      { icon: "fas fa-exchange-alt", title: "Cost-Effective Coverage for All", desc: "Comprehensive benefits at lower group premiums." },
-      { icon: "fas fa-lock", title: "Boost Employee Morale & Retention", desc: "Valuable benefits that boost satisfaction and loyalty." }
+      { image: Dual, title: " Dual Protection ", desc: "Combined health and life cover for complete peace of mind." },
+      { image: Cost, title: "Cost-Effective Coverage for All", desc: "Comprehensive benefits at lower group premiums." },
+      { image: Boost, title: "Boost Employee Morale & Retention", desc: "Valuable benefits that boost satisfaction and loyalty." }
     ],
     
       faq: [
@@ -524,9 +541,9 @@ faq: [
   }
     ],
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: " It offers wide-ranging protection—including accidental death, permanent or partial disability—at affordable group rates, making it cost-effective for employers." },
-      { icon: "fas fa-hand-holding-usd", title: "Financial Security", desc: " In the unfortunate event of accidental death or major disability, the insured’s family receives a lump sum payout, ensuring continued financial stability during difficulty." },
-      { icon: "fas fa-expand-arrows-alt", title: "Scalable Plans", desc: " These plans can be tailored based on employee categories, coverage needs or add-on benefits like medical expense reimbursements or education support for dependents." }
+      { image: Compre, title: "Comprehensive Coverage", desc: " It offers wide-ranging protection—including accidental death, permanent or partial disability—at affordable group rates, making it cost-effective for employers." },
+      { image: Security, title: "Financial Security", desc: " In the unfortunate event of accidental death or major disability, the insured’s family receives a lump sum payout, ensuring continued financial stability during difficulty." },
+      { image: Plans, title: "Scalable Plans", desc: " These plans can be tailored based on employee categories, coverage needs or add-on benefits like medical expense reimbursements or education support for dependents." }
     ],
     
 faq: [
@@ -692,9 +709,9 @@ faq: [
   
     ],
     keyBenefits: [
-      { icon: "fas fa-layer-group", title: "Enhanced Coverage at Low Cost", desc: "Higher coverage limits at a lower premium for big medical expenses." },
-      { icon: "fas fa-wallet", title: "Ideal for High Medical Bills", desc: "Covers costs beyond your base plan after a deductible is met." },
-      { icon: "fas fa-sliders-h", title: "Flexible Deductible Options", desc: "Customize your plan with various deductible options to suit your needs." }
+      { image: Enhanced, title: "Enhanced Coverage at Low Cost", desc: "Higher coverage limits at a lower premium for big medical expenses." },
+      { image: Medical, title: "Ideal for High Medical Bills", desc: "Covers costs beyond your base plan after a deductible is met." },
+      { image: Flexible, title: "Flexible Deductible Options", desc: "Customize your plan with various deductible options to suit your needs." }
     ],
    faq: [
   { 

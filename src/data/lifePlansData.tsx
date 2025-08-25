@@ -5,12 +5,14 @@ import Parti from '../../public/images/PlanIcon/parti.png';
 import Retire from '../../public/images/PlanIcon/retirement.png';
 import Child from '../../public/images/PlanIcon/child.png';
 import type { StaticImageData } from 'next/image';
-import Digital from '../../public/images/Life Insurance/Term Plan/Digital-Health.png'
-import Extensive from '../../public/images/Life Insurance/Term Plan/Extensive-Network.png'
-import Care from '../../public/images/Life Insurance/Term Plan/Preventive-Care.png'
+import TermCustom from '../../public/images/Life Insurance/Term Plan/Customizable-with-Add-ons.png'
+import TermPro from '../../public/images/Life Insurance/Term Plan/Financial-Protection-for-Family.png'
+import TermHigh from '../../public/images/Life Insurance/Term Plan/High-Coverage-at-Low-Premiums.png'
+
 import Dual from '../../public/images/Life Insurance/ULIP (Unit Linked Insurance Plan)/Dual-Benefit.png'
 import Flexi from '../../public/images/Life Insurance/ULIP (Unit Linked Insurance Plan)/Flexibility-&-Transparency.png'
 import Long from '../../public/images/Life Insurance/ULIP (Unit Linked Insurance Plan)/Long-Term-Tax-Efficiency.png'
+
 import Gurante from '../../public/images/Life Insurance/Participating Plans (Bonus Plans)/Guaranteed-Returns.png'
 import Profit from '../../public/images/Life Insurance/Participating Plans (Bonus Plans)/Profit-Bonuses.png'
 import Wealth from '../../public/images/Life Insurance/Participating Plans (Bonus Plans)/Wealth-Growth-with-Protection.png'
@@ -204,9 +206,9 @@ export const lifePlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { image: Digital, title: 'High Coverage at Low Premiums', desc: 'Secure a large life cover (e.g., ₹1 crore) at an affordable cost.' },
-      { image: Extensive, title: 'Financial Protection for Family', desc: 'Ensures your loved ones are financially secure in case of your absence.' },
-      { image: Care, title: 'Customizable with Add-ons', desc: 'Enhance protection with riders like Critical Illness, Accidental Death or Disability cover.' },
+      { image: TermHigh, title: 'High Coverage at Low Premiums', desc: 'Secure a large life cover (e.g., ₹1 crore) at an affordable cost.' },
+      { image: TermPro, title: 'Financial Protection for Family', desc: 'Ensures your loved ones are financially secure in case of your absence.' },
+      { image: TermCustom, title: 'Customizable with Add-ons', desc: 'Enhance protection with riders like Critical Illness, Accidental Death or Disability cover.' },
     ],
     faq: [
       { question: 'What is a term insurance plan and how does it work?', answer: 'Term insurance is a pure life cover that provides financial protection for a fixed period (10, 20 or 30 years). If the policyholder dies during the term, the nominee gets a tax-free lump sum. No payout is made if the term ends—unless a return of premium option is chosen.' },

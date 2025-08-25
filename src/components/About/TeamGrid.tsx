@@ -14,16 +14,16 @@ const teamData = [
     role: "Chairman",
     image: Sachin,
     description: "Visionary Director, Mr. Sachin Manchanda leads Solis Insurify, empowering communities through innovative insurance, education, inclusion.",
-    linkedin: "#",
-    email: "mailto:sachin@example.com"
+    linkedin: "https://www.linkedin.com/in/sachin-manchanda/",
+    email: "mailto:solis@solisinsurify.in"
   },
   {
     name: "Mr. Rahul Kaul",
     role: "CEO & Principal Officer",
     image: Rahul,
     description: "Mr. Rahul ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
-    linkedin: "https://linkedin.com/in/rahul-kaul",
-    email: "mailto:rahul@example.com"
+    linkedin: "https://www.linkedin.com/in/rahul-koul-2790254/",
+    email: "mailto:solis@solisinsurify.in"
   },
 
 ];

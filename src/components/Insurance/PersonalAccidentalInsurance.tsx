@@ -196,7 +196,7 @@ const PersonalInsuranceDetail = () => {
 
       {/* Breadcrumb + Hero */}
       <section className="relative">
-        <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
+        <div className="bg-[#FFF4E7] py-16">
           {/* Shared container for identical width/alignment */}
           <div className="w-full lg:w-2/3 mx-auto px-4">
             <nav className="py-8" aria-label="Breadcrumb">
@@ -355,7 +355,7 @@ const PersonalInsuranceDetail = () => {
       </section>
 
       {/* Blogs */}
-      <section className="py-12 bg-gray-50">
+      {/* <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Blogs</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
@@ -390,7 +390,7 @@ const PersonalInsuranceDetail = () => {
             </a>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Contact */}
       <section className="py-12 bg-white">

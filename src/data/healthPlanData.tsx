@@ -1,5 +1,12 @@
 import Term from '../../public/images/PlanIcon/term.png';
 import Ulip from '../../public/images/PlanIcon/ulip.png';
+import type { StaticImageData } from 'next/image';
+import Cashless from '../../public/images/Health Insurance/Health – New Business/Cashless-Access.png';
+import Tax from '../../public/images/Health Insurance/Health – New Business/Tax-Saving.png';
+import Coverage from '../../public/images/Health Insurance/Health – New Business/Wide-Coverage.png';
+import Better from '../../public/images/Health Insurance/Health – Port Business/Better-Coverage.png';
+import Support from '../../public/images/Health Insurance/Health – Port Business/Expert-Support.png';
+import Porting from '../../public/images/Health Insurance/Health – Port Business/Seamless-Porting.png';
 
 export interface Plan {
   title: string;
@@ -14,7 +21,7 @@ export interface Plan {
   subtitle?: string;
 }
 
-export interface KeyBenefit { icon: string; title: string; desc: string }
+export interface KeyBenefit { title: string; desc: string; image?: StaticImageData; }
 export interface FaqItem { question: string; answer: string }
 export interface Resource { image: string; title: string; description: string; link: string }
 export interface HeroData { title: string; subtitle: string; button: { text: string; color: string; textColor: string } }
@@ -147,9 +154,9 @@ const healthPlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Wide Coverage', desc: 'Hospitalisation, pre/post-treatment and more.' },
-      { icon: 'fas fa-user-shield', title: 'Cashless Access', desc: '10,000+ hospitals across India.' },
-      { icon: 'fas fa-clock', title: 'Tax Savings', desc: 'Save up to ₹50,000+₹20,000 under Section 80D.' },
+      { image: Coverage, title: 'Wide Coverage', desc: 'Hospitalisation, pre/post-treatment and more.' },
+      { image: Cashless, title: 'Cashless Access', desc: '10,000+ hospitals across India.' },
+      { image: Tax, title: 'Tax Savings', desc: 'Save up to ₹50,000+₹20,000 under Section 80D.' },
     ],
     faq: [
       { question: 'What is health insurance and why do I need it?', answer: 'Health insurance covers medical and hospital expenses, protecting you from high healthcare costs. It ensures cashless treatment and financial security for your family during medical emergencies.' },
@@ -283,9 +290,9 @@ const healthPlansData: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-clock', title: 'Seamless Porting', desc: 'Switch easily without losing waiting period benefits.' },
-      { icon: 'fas fa-shield-alt', title: 'Better Coverage', desc: 'Get a higher sum insured and extra benefits.' },
-      { icon: 'fas fa-user-shield', title: 'Flexibility & Choice', desc: 'Freedom to move to an insurer that better suits your healthcare and service needs.' },
+      { image: Porting, title: 'Seamless Porting', desc: 'Switch easily without losing waiting period benefits.' },
+      { image: Better, title: 'Better Coverage', desc: 'Get a higher sum insured and extra benefits.' },
+      { image: Support, title: 'Flexibility & Choice', desc: 'Freedom to move to an insurer that better suits your healthcare and service needs.' },
     ],
     faq: [],
     resources: [],

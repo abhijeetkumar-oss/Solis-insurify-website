@@ -219,7 +219,7 @@ const Footer = () => {
                         <p className="mb-4 md:mb-0 ">&copy; {year} Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
                         <div className="flex space-x-6">
                             <a href="/privacy-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Privacy Policy</a>
-                            <a href="/terms-and-conditions" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Terms of Service</a>
+                            <a href="/terms-and-conditions" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Terms and Conditions</a>
                             <a href="cookie-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Cookie Policy</a>
                         </div>
                     </div>

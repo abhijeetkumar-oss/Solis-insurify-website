@@ -19,8 +19,89 @@ import Liabilty from '../../public/images/Personal-Liability.png';
 import Accident from '../../public/images/Accidental-Death-&-Repatriation.png';
 import Covid from '../../public/images/COVID-19-Coverage.png';
 
-
 import type { StaticImageData } from 'next/image';
+
+//keybenefits icons
+import DomesticProtection from '../../public/images/Travel Insurance/Domestic Travel Insurance/Trip-Protection.png';
+import DomesticMedical from '../../public/images/Travel Insurance/Domestic Travel Insurance/Medical-Coverage.png';
+import DomesticBaggage from '../../public/images/Travel Insurance/Domestic Travel Insurance/Baggage Safety.png';
+
+import InternationalProtection from '../../public/images/Travel Insurance/Internation Travel Insurance/Trip-Protection.png';
+import InternationalMedical from '../../public/images/Travel Insurance/Internation Travel Insurance/Emergency Medical Coverage.png';
+import InternationalBaggage from '../../public/images/Travel Insurance/Internation Travel Insurance/Baggage-&-Document-Safety.png';
+
+import SingleTripCancellation from '../../public/images/Travel Insurance/Single Trip Travel Insurance/Trip-Cancellation.png';
+import SingleTripMedical from '../../public/images/Travel Insurance/Single Trip Travel Insurance/Emergency Medical Coverage.png';
+import SingleTripBaggage from '../../public/images/Travel Insurance/Single Trip Travel Insurance/Baggage Protection.png';
+
+import MultiTripProtection from '../../public/images/Travel Insurance/Multi-Trip Travel Insurance/Loss-&-Delay-Protection.png';
+import MultiTripMedical from '../../public/images/Travel Insurance/Multi-Trip Travel Insurance/Emergency Medical Coverage.png';
+import MultiTripUnlimited from '../../public/images/Travel Insurance/Multi-Trip Travel Insurance/Unlimited-Trips,-Single-Premium.png';
+
+import StudentMedical from '../../public/images/Travel Insurance/Student Travel Insurance/Medical-Coverage.png';
+import StudentProtection from '../../public/images/Travel Insurance/Student Travel Insurance/Trip-Protection.png';
+import StudentLost from '../../public/images/Travel Insurance/Student Travel Insurance/Lost-or-Stolen-Belongings.png';
+
+import SeniorMedical from '../../public/images/Travel Insurance/Senior Citizen Travel Insurance/Medical-Coverage.png';
+import SeniorProtection from '../../public/images/Travel Insurance/Senior Citizen Travel Insurance/Trip-Protection.png';
+import SeniorBaggage from '../../public/images/Travel Insurance/Senior Citizen Travel Insurance/Baggage & Belongings.png';
+
+import FamilyCoverage from '../../public/images/Travel Insurance/Family Travel Insurance/Family-Coverage.png';
+import FamilyClaims from '../../public/images/Travel Insurance/Family Travel Insurance/Easy-Claims.png';
+import FamilyPlans from '../../public/images/Travel Insurance/Family Travel Insurance/Flexible-Plans.png';
+
+import BusinessProtection from '../../public/images/Travel Insurance/Business Travel Insurance/Worldwide Protection.png';
+import BusinessCare from '../../public/images/Travel Insurance/Business Travel Insurance/Preventive-Care.png';
+import BusinessHealth from '../../public/images/Travel Insurance/Business Travel Insurance/Digital-Health.png';
+
+import PilgrimageMedical from '../../public/images/Travel Insurance/Pilgrimage Travel Insurance/Medical-Security.png';
+import PilgrimageEmergency from '../../public/images/Travel Insurance/Pilgrimage Travel Insurance/Emergency-Assistance.png';
+import PilgrimageDisruption from '../../public/images/Travel Insurance/Pilgrimage Travel Insurance/Travel-Disruption.png';
+
+import GroupCoverage from '../../public/images/Travel Insurance/Group travel ins/Unified-Coverage.png';
+import GroupAssistance from '../../public/images/Travel Insurance/Group travel ins/Worldwide-Assistance.png';
+import GroupPlans from '../../public/images/Travel Insurance/Group travel ins/Affordable-Plans.png';
+
+import AdventureSports from '../../public/images/Travel Insurance/Adventure Travel Insurance/Extreme-Sports-Coverage.png';
+import AdventureMedical from '../../public/images/Travel Insurance/Adventure Travel Insurance/Emergency Medical & Evacuation.png';
+import AdventureProtection from '../../public/images/Travel Insurance/Adventure Travel Insurance/Gear & Trip Protection.png';
+
+import CruiseMedical from '../../public/images/Travel Insurance/Cruise-Travel-Insurance/Medical Cover.png';
+import CruiseProtection from '../../public/images/Travel Insurance/Cruise-Travel-Insurance/Trip-Protection.png';
+import CruiseBaggage from '../../public/images/Travel Insurance/Cruise-Travel-Insurance/Baggage Safety.png';
+
+import SchengenMedical from '../../public/images/Travel Insurance/schengen-travel-insurance/Medical Emergencies.png';
+import SchengenVisa from '../../public/images/Travel Insurance/schengen-travel-insurance/Visa-Compliance.png';
+import SchengenDisruptions from '../../public/images/Travel Insurance/schengen-travel-insurance/Travel-Disruption.png';
+
+import MedicalCoverage from '../../public/images/Travel Insurance/medical-Travel-Insurance/Emergency Coverage.png';
+import MedicalCashless from '../../public/images/Travel Insurance/medical-Travel-Insurance/Cashless-Hospitals.png';
+import MedicalEvacuation from '../../public/images/Travel Insurance/medical-Travel-Insurance/Medical-Evacuation.png';
+
+import CancelCoverage from '../../public/images/Travel Insurance/Trip Cancellation and Interruption Insurance/Coverage-for-Non-Refundable-Bookings.png';
+import CancelEmer from '../../public/images/Travel Insurance/Trip Cancellation and Interruption Insurance/Compensation-for-Emergencies.png';
+import CancelPeace from '../../public/images/Travel Insurance/Trip Cancellation and Interruption Insurance/Peace-of-Mind.png';
+
+import BaggageSecurity from '../../public/images/Travel Insurance/Baggage Loss & Delay Cover/Trip-Security.png';
+import BaggageCover from '../../public/images/Travel Insurance/Baggage Loss & Delay Cover/Baggage-Cover.png';
+import BaggageMedical from '../../public/images/Travel Insurance/Baggage Loss & Delay Cover/Medical-Support.png';
+
+import FlightDelay from '../../public/images/Travel Insurance/Flight Delay & Missed Connection Cover/Flight-Delays.png';
+import MissedConnection from '../../public/images/Travel Insurance/Flight Delay & Missed Connection Cover/Missed Connections.png';
+import DelayCover from '../../public/images/Travel Insurance/Flight Delay & Missed Connection Cover/Baggage-Cover.png';
+
+import PersonalShield from '../../public/images/Travel Insurance/Personal Liability During Travel/Accident-Shield.png';
+import PersonalLegal from '../../public/images/Travel Insurance/Personal Liability During Travel/Legal-Cover.png';
+import PersonalGlobal from '../../public/images/Travel Insurance/Personal Liability During Travel/Global-Support.png';
+
+import DeathGlobal from '../../public/images/Travel Insurance/Accidental Death & Repatriation Cover/Global-Protection.png';
+import DeathSupport from '../../public/images/Travel Insurance/Accidental Death & Repatriation Cover/Repatriation-Support.png';
+import DeathAssistance from '../../public/images/Travel Insurance/Accidental Death & Repatriation Cover/24x7-Assistance.png';
+
+import CovidCover from '../../public/images/Travel Insurance/Travel Insurance for COVID-19/Covid-Cover.png';
+import CovidSafety from '../../public/images/Travel Insurance/Travel Insurance for COVID-19/Trip Safety.png';
+import CovidGlobal from '../../public/images/Travel Insurance/Travel Insurance for COVID-19/Global-Support.png';
+
 
 type Tag = { text: string; bg: string; color: string };
 type Plan = {
@@ -35,7 +116,7 @@ type Plan = {
   premium?: string;
   details?: string[];
 };
-type KeyBenefit = { icon: string; title: string; desc: string };
+type KeyBenefit = { image?: StaticImageData; title: string; desc: string };
 type FAQ = { question: string; answer: string };
 type Resource = {
   image: string;
@@ -216,9 +297,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Trip Protection', desc: 'Covers delays, cancellations and missed connections.' },
-      { icon: 'fas fa-user-shield', title: 'Medical Coverage', desc: 'Emergency medical expenses and hospital stays are taken care of.' },
-      { icon: 'fas fa-hand-holding-usd', title: 'Baggage Safety', desc: 'Compensation for lost, stolen or delayed luggage.' },
+      { image: DomesticProtection, title: 'Trip Protection', desc: 'Covers delays, cancellations and missed connections.' },
+      { image: DomesticMedical, title: 'Medical Coverage', desc: 'Emergency medical expenses and hospital stays are taken care of.' },
+      { image: DomesticBaggage, title: 'Baggage Safety', desc: 'Compensation for lost, stolen or delayed luggage.' },
     ],
     faq: [
       {
@@ -407,9 +488,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Emergency Medical Coverage ', desc: 'Covers hospital bills, accidents and evacuation abroad.' },
-      { icon: 'fas fa-user-shield', title: 'Trip Protection', desc: ' Reimburses cancellations, delays or missed connections.' },
-      { icon: 'fas fa-clock', title: 'Baggage & Document Safety', desc: ' Compensation for lost/delayed luggage or passports.' },
+      { image: InternationalMedical, title: 'Emergency Medical Coverage ', desc: 'Covers hospital bills, accidents and evacuation abroad.' },
+      { image: InternationalProtection, title: 'Trip Protection', desc: ' Reimburses cancellations, delays or missed connections.' },
+      { image: InternationalBaggage, title: 'Baggage & Document Safety', desc: ' Compensation for lost/delayed luggage or passports.' },
     ],
     faq: [
       {
@@ -597,9 +678,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Emergency Medical Cover', desc: 'One trip, full coverage—protect yourself from the unexpected.' },
-      { icon: 'fas fa-user-shield', title: 'Trip Cancellation/Delay', desc: 'Reimburses costs for cancelled or interrupted travel plans.' },
-      { icon: 'fas fa-clock', title: 'Baggage Protection', desc: ' Covers loss, theft or delay of checked-in luggage.' },
+      { image: SingleTripMedical, title: 'Emergency Medical Cover', desc: 'One trip, full coverage—protect yourself from the unexpected.' },
+      { image: SingleTripCancellation, title: 'Trip Cancellation/Delay', desc: 'Reimburses costs for cancelled or interrupted travel plans.' },
+      { image: SingleTripBaggage, title: 'Baggage Protection', desc: ' Covers loss, theft or delay of checked-in luggage.' },
     ],
     faq: [
       {
@@ -788,9 +869,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-globe', title: 'Unlimited Trips, Single Premium', desc: 'Cover all trips for a year with a single policy.' },
-      { icon: 'fas fa-briefcase-medical', title: 'Emergency Medical Coverage', desc: '24/7 support for medical emergencies and evacuation.' },
-      { icon: 'fas fa-briefcase', title: 'Loss & Delay Protection', desc: 'Coverage for delays, lost baggage and cancellations.' },
+      { image: MultiTripUnlimited, title: 'Unlimited Trips, Single Premium', desc: 'Cover all trips for a year with a single policy.' },
+      { image: MultiTripMedical, title: 'Emergency Medical Coverage', desc: '24/7 support for medical emergencies and evacuation.' },
+      { image: MultiTripProtection, title: 'Loss & Delay Protection', desc: 'Coverage for delays, lost baggage and cancellations.' },
     ],
     faq: [
       {
@@ -959,9 +1040,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Medical Coverage ', desc: 'Protection against unexpected health issues or emergencies abroad.' },
-      { icon: 'fas fa-user-shield', title: 'Trip Protection', desc: 'Covers cancellations, delays or interruptions for a stress-free journey.' },
-      { icon: 'fas fa-clock', title: 'Lost or Stolen Belongings', desc: 'Compensation for lost luggage or personal items during travel.' },
+      { image: StudentMedical, title: 'Medical Coverage ', desc: 'Protection against unexpected health issues or emergencies abroad.' },
+      { image: StudentProtection, title: 'Trip Protection', desc: 'Covers cancellations, delays or interruptions for a stress-free journey.' },
+      { image: StudentLost, title: 'Lost or Stolen Belongings', desc: 'Compensation for lost luggage or personal items during travel.' },
     ],
     faq: [
       {
@@ -1142,9 +1223,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Medical Coverage', desc: 'Protection for emergency treatments, hospitalization and doctor visits abroad.' },
-      { icon: 'fas fa-user-shield', title: 'Trip Protection', desc: 'Covers cancellations, delays or interruptions due to unforeseen events.' },
-      { icon: 'fas fa-clock', title: 'Baggage & Belongings', desc: 'Compensation for lost, stolen or delayed luggage and personal items.' },
+      { image: SeniorMedical, title: 'Medical Coverage', desc: 'Protection for emergency treatments, hospitalization and doctor visits abroad.' },
+      { image: SeniorProtection, title: 'Trip Protection', desc: 'Covers cancellations, delays or interruptions due to unforeseen events.' },
+      { image: SeniorBaggage, title: 'Baggage & Belongings', desc: 'Compensation for lost, stolen or delayed luggage and personal items.' },
     ],
     faq: [
       {
@@ -1329,9 +1410,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Family Coverage', desc: 'One policy for medical, cancellations, baggage & more—covering the whole family.' },
-      { icon: 'fas fa-user-shield', title: 'Easy Claims', desc: '24/7 global support for fast, stress-free claims.' },
-      { icon: 'fas fa-clock', title: 'Flexible Plans', desc: 'Affordable options for holidays, getaways & international travel.' },
+      { image: FamilyCoverage, title: 'Family Coverage', desc: 'One policy for medical, cancellations, baggage & more—covering the whole family.' },
+      { image: FamilyClaims, title: 'Easy Claims', desc: '24/7 global support for fast, stress-free claims.' },
+      { image: FamilyPlans, title: 'Flexible Plans', desc: 'Affordable options for holidays, getaways & international travel.' },
     ],
     faq: [
       {
@@ -1512,9 +1593,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Worldwide Protection', desc: 'Global coverage for emergencies, delays and baggage.' },
-      { icon: 'fas fa-user-shield', title: 'Preventive Care', desc: '100% cover on check-ups, screenings and vaccines—early detection saves lives.' },
-      { icon: 'fas fa-clock', title: 'Digital Health', desc: '24/7 virtual consultations and a smart health app to stay in control.' },
+      { image: BusinessProtection, title: 'Worldwide Protection', desc: 'Global coverage for emergencies, delays and baggage.' },
+      { image: BusinessCare, title: 'Preventive Care', desc: '100% cover on check-ups, screenings and vaccines—early detection saves lives.' },
+      { image: BusinessHealth, title: 'Digital Health', desc: '24/7 virtual consultations and a smart health app to stay in control.' },
     ],
     faq: [
       {
@@ -1700,9 +1781,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-users', title: 'Unified Coverage', desc: 'One policy for your whole group—ideal for teams, families and tours.' },
-      { icon: 'fas fa-globe', title: 'Worldwide Assistance', desc: 'Medical care, evacuation and 24/7 support worldwide.' },
-      { icon: 'fas fa-wallet', title: 'Affordable Plans', desc: 'Cost-effective group coverage, tailored to your trip’s needs.' },
+      { image: GroupCoverage, title: 'Unified Coverage', desc: 'One policy for your whole group—ideal for teams, families and tours.' },
+      { image: GroupAssistance, title: 'Worldwide Assistance', desc: 'Medical care, evacuation and 24/7 support worldwide.' },
+      { image: GroupPlans, title: 'Affordable Plans', desc: 'Cost-effective group coverage, tailored to your trip’s needs.' },
     ],
 
     faq: [
@@ -1889,9 +1970,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Medical Security', desc: 'Coverage for medical expenses, hospitalization and emergency treatment.' },
-      { icon: 'fas fa-user-shield', title: 'Emergency Assistance', desc: '24/7 help for evacuation, repatriation and travel disruptions.' },
-      { icon: 'fas fa-clock', title: 'Travel Disruption', desc: 'Protection for trip delays, cancellations or missed connections.' },
+      { image: PilgrimageMedical, title: 'Medical Security', desc: 'Coverage for medical expenses, hospitalization and emergency treatment.' },
+      { image: PilgrimageEmergency, title: 'Emergency Assistance', desc: '24/7 help for evacuation, repatriation and travel disruptions.' },
+      { image: PilgrimageDisruption, title: 'Travel Disruption', desc: 'Protection for trip delays, cancellations or missed connections.' },
     ],
     faq: [
       {
@@ -2048,9 +2129,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-mountain', title: 'Extreme Sports Coverage', desc: 'Protection for high-risk activities like climbing, diving, skiing and more.' },
-      { icon: 'fas fa-ambulance', title: 'Emergency Medical & Evacuation', desc: 'Coverage for medical expenses and evacuation from remote areas.' },
-      { icon: 'fas fa-suitcase-rolling', title: 'Gear & Trip Protection', desc: 'Covers gear loss/damage and trip cancellations due to unexpected events..' },
+      { image: AdventureSports, title: 'Extreme Sports Coverage', desc: 'Protection for high-risk activities like climbing, diving, skiing and more.' },
+      { image: AdventureMedical, title: 'Emergency Medical & Evacuation', desc: 'Coverage for medical expenses and evacuation from remote areas.' },
+      { image: AdventureProtection, title: 'Gear & Trip Protection', desc: 'Covers gear loss/damage and trip cancellations due to unexpected events..' },
     ],
     faq: [
       {
@@ -2235,9 +2316,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Medical Cover', desc: '24/7 protection for medical emergencies, hospitalization and sea evacuations.' },
-      { icon: 'fas fa-user-shield', title: 'Trip Protection', desc: 'Reimbursement for cancellations or interruptions due to illness or emergencies.' },
-      { icon: 'fas fa-clock', title: 'Baggage Safety', desc: 'Coverage for loss, theft or damage to your belongings during the trip.' },
+      { image: CruiseMedical, title: 'Medical Cover', desc: '24/7 protection for medical emergencies, hospitalization and sea evacuations.' },
+      { image: CruiseProtection, title: 'Trip Protection', desc: 'Reimbursement for cancellations or interruptions due to illness or emergencies.' },
+      { image: CruiseBaggage, title: 'Baggage Safety', desc: 'Coverage for loss, theft or damage to your belongings during the trip.' },
     ],
     faq: [
       {
@@ -2422,9 +2503,9 @@ export const travelPlansData: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-passport', title: 'Visa Compliance', desc: 'Includes €30,000 medical coverage and repatriation for Schengen visa requirements.' },
-      { icon: 'fas fa-briefcase-medical', title: 'Medical Emergencies', desc: 'Covers hospitalization, doctor visits and evacuation across Schengen.' },
-      { icon: 'fas fa-plane-departure', title: 'Travel Disruptions', desc: 'Protection for cancellations, delays and lost passport or baggage.' },
+      { image: SchengenVisa, title: 'Visa Compliance', desc: 'Includes €30,000 medical coverage and repatriation for Schengen visa requirements.' },
+      { image: SchengenMedical, title: 'Medical Emergencies', desc: 'Covers hospitalization, doctor visits and evacuation across Schengen.' },
+      { image: SchengenDisruptions, title: 'Travel Disruptions', desc: 'Protection for cancellations, delays and lost passport or baggage.' },
     ],
     faq: [
       {
@@ -2627,9 +2708,9 @@ export const travelPlansData: Record<string, PlanData> = {
     ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Emergency Coverage', desc: 'Covers sudden illness, accidents and hospitalization while abroad.' },
-      { icon: 'fas fa-user-shield', title: 'Cashless Hospitals', desc: 'Access cashless treatment at partner hospitals worldwide.' },
-      { icon: 'fas fa-ambulance', title: 'Medical Evacuation', desc: 'Includes airlift or transport to the nearest facility or home in emergencies.' },
+      { image: MedicalCoverage, title: 'Emergency Coverage', desc: 'Covers sudden illness, accidents and hospitalization while abroad.' },
+      { image: MedicalCashless, title: 'Cashless Hospitals', desc: 'Access cashless treatment at partner hospitals worldwide.' },
+      { image: MedicalEvacuation, title: 'Medical Evacuation', desc: 'Includes airlift or transport to the nearest facility or home in emergencies.' },
     ],
 
     resources: [
@@ -2812,9 +2893,9 @@ export const travelPlansData: Record<string, PlanData> = {
 
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Coverage for Non-Refundable Bookings', desc: 'Safeguard your prepaid flights, hotels and tours.' },
-      { icon: 'fas fa-user-shield', title: 'Compensation for Emergencies ', desc: 'Be protected against cancellations due to illness, injury or unforeseen events.' },
-      { icon: 'fas fa-ambulance', title: 'Peace of Mind on Every Journey ', desc: 'Travel with confidence, knowing you’re shielded from last-minute disruptions.' },
+      { image: CancelCoverage, title: 'Coverage for Non-Refundable Bookings', desc: 'Safeguard your prepaid flights, hotels and tours.' },
+      { image: CancelEmer, title: 'Compensation for Emergencies ', desc: 'Be protected against cancellations due to illness, injury or unforeseen events.' },
+      { image: CancelPeace, title: 'Peace of Mind on Every Journey ', desc: 'Travel with confidence, knowing you’re shielded from last-minute disruptions.' },
     ],
 
     resources: [
@@ -2994,9 +3075,9 @@ export const travelPlansData: Record<string, PlanData> = {
 
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Trip Security', desc: 'Get reimbursed for trip cancellations, delays or interruptions.' },
-      { icon: 'fas fa-user-shield', title: 'Baggage Cover', desc: 'Compensation for baggage loss, theft or flight delays.' },
-      { icon: 'fas fa-ambulance', title: 'Medical Support', desc: 'Emergency hospitalisation and medical expenses abroad.' },
+      { image: BaggageSecurity, title: 'Trip Security', desc: 'Get reimbursed for trip cancellations, delays or interruptions.' },
+      { image: BaggageCover, title: 'Baggage Cover', desc: 'Compensation for baggage loss, theft or flight delays.' },
+      { image: BaggageMedical, title: 'Medical Support', desc: 'Emergency hospitalisation and medical expenses abroad.' },
     ],
 
     resources: [
@@ -3180,9 +3261,9 @@ export const travelPlansData: Record<string, PlanData> = {
 
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Flight Delays', desc: 'Compensation for extended delays causing extra travel expenses.' },
-      { icon: 'fas fa-user-shield', title: 'Missed Connections', desc: 'Cover for rebooking costs and unplanned accommodation needs.' },
-      { icon: 'fas fa-ambulance', title: 'Baggage Cover ', desc: 'Protection against delayed delivery or permanent baggage loss.' },
+      { image: FlightDelay, title: 'Flight Delays', desc: 'Compensation for extended delays causing extra travel expenses.' },
+      { image: MissedConnection, title: 'Missed Connections', desc: 'Cover for rebooking costs and unplanned accommodation needs.' },
+      { image: DelayCover, title: 'Baggage Cover ', desc: 'Protection against delayed delivery or permanent baggage loss.' },
     ],
 
     resources: [
@@ -3366,9 +3447,9 @@ export const travelPlansData: Record<string, PlanData> = {
 
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Accident Shield', desc: 'Protects you from unexpected third-party injury or damage.' },
-      { icon: 'fas fa-user-shield', title: 'Legal Cover', desc: 'Covers legal expenses if liability claims arise abroad.' },
-      { icon: 'fas fa-ambulance', title: 'Global Support ', desc: ' Round-the-clock worldwide assistance for emergencies and claims.' },
+      { image: PersonalShield, title: 'Accident Shield', desc: 'Protects you from unexpected third-party injury or damage.' },
+      { image: PersonalLegal, title: 'Legal Cover', desc: 'Covers legal expenses if liability claims arise abroad.' },
+      { image: PersonalGlobal, title: 'Global Support ', desc: ' Round-the-clock worldwide assistance for emergencies and claims.' },
     ],
 
     resources: [
@@ -3551,9 +3632,9 @@ export const travelPlansData: Record<string, PlanData> = {
 
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Global Protection', desc: ' Ensure your loved ones are financially secured worldwide.' },
-      { icon: 'fas fa-user-shield', title: 'Repatriation Support', desc: 'Covers all expenses for mortal remains transportation home.' },
-      { icon: 'fas fa-clock', title: '24x7 Assistance', desc: 'Round-the-clock emergency help anywhere in the world.' },
+      { image: DeathGlobal, title: 'Global Protection', desc: ' Ensure your loved ones are financially secured worldwide.' },
+      { image: DeathSupport, title: 'Repatriation Support', desc: 'Covers all expenses for mortal remains transportation home.' },
+      { image: DeathAssistance, title: '24x7 Assistance', desc: 'Round-the-clock emergency help anywhere in the world.' },
     ],
 
     resources: [
@@ -3737,9 +3818,9 @@ export const travelPlansData: Record<string, PlanData> = {
 
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Covid Cover ', desc: ' Get protection for COVID-19 medical expenses during international travel.' },
-      { icon: 'fas fa-user-shield', title: 'Trip Safety', desc: ' Covers trip cancellation, delays and quarantine costs due to COVID-19.' },
-      { icon: 'fas fa-ambulance', title: 'Global Support', desc: ' 24x7 worldwide medical & travel assistance for emergencies abroad.' },
+      { image: CovidCover, title: 'Covid Cover ', desc: ' Get protection for COVID-19 medical expenses during international travel.' },
+      { image: CovidSafety, title: 'Trip Safety', desc: ' Covers trip cancellation, delays and quarantine costs due to COVID-19.' },
+      { image: CovidGlobal, title: 'Global Support', desc: ' 24x7 worldwide medical & travel assistance for emergencies abroad.' },
     ],
 
     resources: [

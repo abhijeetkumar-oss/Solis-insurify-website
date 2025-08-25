@@ -24,6 +24,7 @@ import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfc health t
 import hdfcLife from '../../../../public/images/Video Thumbnails/hdfc life thumbnail.png'
 import credit from '../../../../public/images/Video Thumbnails/indusind bank credit card humbnail.jpg'
 import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
+import Travel from '../../../../public/images/Video Thumbnails/Insurify_Thumbnail_Travel Far worry less.jpg'
 
 
 const files = [
@@ -113,12 +114,13 @@ export default function InteractiveLearningTools() {
                   >
                     <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
                       {/* Image Section */}
-                      <div className="w-full h-58 relative">
+                      <div className="w-full h-56 relative">
                         <Image
                           src={hdfcHealth}
                           alt="HDFC Health"
                           fill
                           className="object-cover p-4"
+                          priority
                         />
                       </div>
                       {/* Text Section */}
@@ -145,12 +147,13 @@ export default function InteractiveLearningTools() {
                   >
                     <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
                       {/* Image Section */}
-                      <div className="w-full h-58 relative">
+                      <div className="w-full h-56 relative">
                         <Image
                           src={hdfcLife}
                           alt="HDFC Life"
                           fill
                           className="object-cover p-4"
+                          priority
                         />
                       </div>
                       {/* Text Section */}
@@ -175,22 +178,22 @@ export default function InteractiveLearningTools() {
                   >
                     <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
                       {/* Image Section */}
-                      <div className="w-full h-58 relative">
+                      <div className="w-full h-56 relative">
                         <Image
                           src={credit}
                           alt="HDFC Health"
                           fill
                           className="object-cover p-4"
+                          priority
                         />
                       </div>
                       {/* Text Section */}
                       <div className="p-4">
                         <h4 className="text-lg font-bold text-gray-800">
-                          HDFC Health Insurance
+                          Induslnd Credit Card Insurance
                         </h4>
                         <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of HDFC health
-                          insurance.
+                          Watch this short video to understand the benefits of Induslnd Credit Card Insurance
                         </p>
                       </div>
                     </div>
@@ -205,21 +208,22 @@ export default function InteractiveLearningTools() {
                   >
                     <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
                       {/* Image Section */}
-                      <div className="w-full h-58 relative">
+                      <div className="w-full h-56 relative">
                         <Image
-                          src={india}
+                          src={Travel}
                           alt="HDFC Health"
                           fill
                           className="object-cover p-4"
+                          priority
                         />
                       </div>
                       {/* Text Section */}
                       <div className="p-4">
                         <h4 className="text-lg font-bold text-gray-800">
-                          HDFC Health Insurance
+                          HDFC Travel Insurance
                         </h4>
                         <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of HDFC health
+                          Watch this short video to understand the benefits of HDFC travel
                           insurance.
                         </p>
                       </div>

@@ -149,7 +149,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
     <>
       {/* Breadcrumb + Hero */}
       <section className="relative -mt-2">
-        <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-5">
+        <div className="bg-[#F3F4FF] py-5">
           <div className="mx-auto w-full lg:w-2/3 px-4">
             <nav className="py-8" aria-label="Breadcrumb">
               <ol className="flex items-center space-x-0 text-sm text-gray-600">
