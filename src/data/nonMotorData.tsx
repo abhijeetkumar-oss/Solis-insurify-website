@@ -32,6 +32,137 @@ import Fire from "../../public/images/fire.png";
 import Professional from "../../public/images/Professional-Indemnity.png";
 import Artinsurance from "../../public/images/Art-Insurance.png"
 
+import type { StaticImageData } from 'next/image';
+
+//keybenefit icons
+import FireFinancial from '../../public/images/NonMotor Insurance/Fire Insurance/Financial-Security.png';
+import FireBusiness from '../../public/images/NonMotor Insurance/Fire Insurance/Business-Continuity.png';
+import FirePeace from '../../public/images/NonMotor Insurance/Fire Insurance/Peace-of-Mind.png';
+
+import MarineCargo from '../../public/images/NonMotor Insurance/Marine Insurance/Cargo-&-Vessel-Protection.png';
+import MarineLiability from '../../public/images/NonMotor Insurance/Marine Insurance/Liability-Coverage.png';
+import MarineConfidence from '../../public/images/NonMotor Insurance/Marine Insurance/Trade-with-Confidence.png';
+
+import HomeProtection from '../../public/images/NonMotor Insurance/Home Secure Insurance/All-Round-Protection.png';
+import HomeRelief from '../../public/images/NonMotor Insurance/Home Secure Insurance/Financial-Relief.png';
+import HomeClaims from '../../public/images/NonMotor Insurance/Home Secure Insurance/Easy-Claims.png';
+
+import CreditPayment from '../../public/images/NonMotor Insurance/Credit Insurance/Protects-Against-Non-Payment.png';
+import CreditCash from '../../public/images/NonMotor Insurance/Credit Insurance/Improves-Cash-Flow.png';
+import CreditGrowth from '../../public/images/NonMotor Insurance/Credit Insurance/Enables Safer Growth.png';
+
+import CyberBreach from '../../public/images/NonMotor Insurance/Cyber Risk Insurance/Data-Breach-Protection.png';
+import CyberLegal from '../../public/images/NonMotor Insurance/Cyber Risk Insurance/Legal-&-Regulatory-Support.png';
+import CyberResponse from '../../public/images/NonMotor Insurance/Cyber Risk Insurance/Rapid-Response.png';
+
+import ProffessionalLegal from '../../public/images/NonMotor Insurance/Professional Indemnity Insurance/Legal-Compliance.png';
+import ProffessionalFinance from '../../public/images/NonMotor Insurance/Professional Indemnity Insurance/Financial-Security.png';
+import ProffessionalReputation from '../../public/images/NonMotor Insurance/Professional Indemnity Insurance/Reputation-Protection.png';
+
+import JewelryProtection from '../../public/images/NonMotor Insurance/Jewelry Shop Insurance/Comprehensive-Protection.png';
+import JewelryCoverage from '../../public/images/NonMotor Insurance/Jewelry Shop Insurance/Employee Dishonesty Coverage.png';
+import JewelryOptions from '../../public/images/NonMotor Insurance/Jewelry Shop Insurance/Tailored-Options.png';
+
+import ShopProtection from '../../public/images/NonMotor Insurance/Shop Insurance/Asset-Protection.png';
+import ShopLiability from '../../public/images/NonMotor Insurance/Shop Insurance/Liability-Coverage.png';
+import ShopContinuity from '../../public/images/NonMotor Insurance/Shop Insurance/Business-Continuity.png';
+
+import BoilerBreakdown from '../../public/images/NonMotor Insurance/Boilers & Machinery Insurance/Covers-Sudden-Equipment-Breakdown.png';
+import BoilerDowntime from '../../public/images/NonMotor Insurance/Boilers & Machinery Insurance/Minimises-Business-Downtime.png';
+import BoilerRepair from '../../public/images/NonMotor Insurance/Boilers & Machinery Insurance/Covers-Repair-&-Replacement-Costs.png';
+
+import ErrorLegal from '../../public/images/NonMotor Insurance/Errors & Omissions (E&O) Insurance/Covers-Legal-Defence-Costs.png';
+import ErrorProtection from '../../public/images/NonMotor Insurance/Errors & Omissions (E&O) Insurance/Protection-Against-Negligence-Claims.png';
+import ErrorFinance from '../../public/images/NonMotor Insurance/Errors & Omissions (E&O) Insurance/Financial-Loss-Coverage.png';
+
+import Workmencovers from '../../public/images/NonMotor Insurance/Workmen’s Compensation Insurance/Covers Workplace Injuries.png';
+import WorkmenBenefits from '../../public/images/NonMotor Insurance/Workmen’s Compensation Insurance/Disability Benefits.png';
+import WorkmenLegal from '../../public/images/NonMotor Insurance/Workmen’s Compensation Insurance/Legal-Liability-Coverage.png';
+
+import CattleDeath from '../../public/images/NonMotor Insurance/Cattle Insurance/Covers-Death-&-Disease-Losses.png';
+import CattleIncome from '../../public/images/NonMotor Insurance/Cattle Insurance/Safeguards-Farmer-Income.png';
+import CattlePrem from '../../public/images/NonMotor Insurance/Cattle Insurance/Affordable-Premiums.png';
+
+import StfiFinance from '../../public/images/NonMotor Insurance/STFI (Storm, Tempest, Flood, Inundation) Insurance/Financial Protection.png';
+import StfiPeace from '../../public/images/NonMotor Insurance/STFI (Storm, Tempest, Flood, Inundation) Insurance/Peace-of-Mind.png';
+import StfiRecovery from '../../public/images/NonMotor Insurance/STFI (Storm, Tempest, Flood, Inundation) Insurance/Quick-Recovery.png';
+
+import EarthDamage from '../../public/images/NonMotor Insurance/Earthquake & Volcanic Activity Insurance/Property-Damage-Coverage.png';
+import EarthProtection from '../../public/images/NonMotor Insurance/Earthquake & Volcanic Activity Insurance/Contents-Protection.png';
+import EarthExpenses from '../../public/images/NonMotor Insurance/Earthquake & Volcanic Activity Insurance/Temporary-Living-Expenses.png';
+
+import TunnelAccess from '../../public/images/NonMotor Insurance/Leg Tunnel Work Insurance/Efficient-Underground-Access.png';
+import TunnelSafety from '../../public/images/NonMotor Insurance/Leg Tunnel Work Insurance/Improved-Worker-Safety.png';
+import TunnelCritical from '../../public/images/NonMotor Insurance/Leg Tunnel Work Insurance/Supports-Critical-Infrastructure.png';
+
+import ValuableLoss from '../../public/images/NonMotor Insurance/Coverage for valuable documents/Protection-Against-Loss-or-Damage.png';
+import ValuableRecovery from '../../public/images/NonMotor Insurance/Coverage for valuable documents/Restoration-and-Recovery.png';
+import ValuablePeace from '../../public/images/NonMotor Insurance/Coverage for valuable documents/Peace-of-Mind.png';
+
+import PlantProtection from '../../public/images/NonMotor Insurance/Contractors Plant & Machinery Insurance/All-Risk-Protection.png';
+import PlantMinimises from '../../public/images/NonMotor Insurance/Contractors Plant & Machinery Insurance/Minimized-Downtime.png';
+import PlantOnsite from '../../public/images/NonMotor Insurance/Contractors Plant & Machinery Insurance/On-Site-&-Transit-Coverage.png';
+
+import PublicCover from '../../public/images/NonMotor Insurance/Public Liability Insurance/Covers-Third-Party-Injuries.png';
+import PublicLegal from '../../public/images/NonMotor Insurance/Public Liability Insurance/Legal Expense Coverage.png';
+import PublicDamage from '../../public/images/NonMotor Insurance/Public Liability Insurance/Property-Damage-Protection.png';
+
+import AgriCoverage from '../../public/images/NonMotor Insurance/Agriculture Pump Set Policy/Comprehensive Coverage.png';
+import AgriPre from '../../public/images/NonMotor Insurance/Agriculture Pump Set Policy/Affordable-Premiums.png';
+import AgriOpt from '../../public/images/NonMotor Insurance/Agriculture Pump Set Policy/Continuous-Operations.png';
+
+import Carcoverage from '../../public/images/NonMotor Insurance/Contractor All Risk Insurance/Comprehensive Project Coverage.png';
+import CarPro from '../../public/images/NonMotor Insurance/Contractor All Risk Insurance/Third-Party Liability Protection.png';
+import CarLoss from '../../public/images/NonMotor Insurance/Contractor All Risk Insurance/Minimized Financial Loss.png';
+
+import EarCov from '../../public/images/NonMotor Insurance/Election All Risk Insurance/Coverage-for-Equipment-&-Setup.png';
+import EarLiab from '../../public/images/NonMotor Insurance/Election All Risk Insurance/Liability Protection.png';
+import EarAcc from '../../public/images/NonMotor Insurance/Election All Risk Insurance/Accident-&-Transit-Cover.png';
+
+import FidelityPro from '../../public/images/NonMotor Insurance/Fidelity Insurance/Financial Protection.png';
+import FidelityPeace from '../../public/images/NonMotor Insurance/Fidelity Insurance/Peace-of-Mind.png';
+import FidelityCov from '../../public/images/NonMotor Insurance/Fidelity Insurance/Comprehensive Coverage.png';
+
+import MultimediaPro from '../../public/images/NonMotor Insurance/Multimedia Liability Insurance/Defamation-Protection.png';
+import MultimediaCopy from '../../public/images/NonMotor Insurance/Multimedia Liability Insurance/Copyright-&-Trademark-Coverage.png';
+import MultimediaRisk from '../../public/images/NonMotor Insurance/Multimedia Liability Insurance/Comprehensive-Media-Risk.png';
+
+import PlateClaims from '../../public/images/NonMotor Insurance/Plate Glass Insurance Policy/Fast-Claims.png';
+import PlateProtection from '../../public/images/NonMotor Insurance/Plate Glass Insurance Policy/Tempered-Protection.png';
+import PlateMinimal from '../../public/images/NonMotor Insurance/Plate Glass Insurance Policy/Minimal-Downtime.png';
+
+import KidnapPro from '../../public/images/NonMotor Insurance/Kidnap, Ransom & Extortion Policy/Financial Protection.png';
+import KidnapCrisis from '../../public/images/NonMotor Insurance/Kidnap, Ransom & Extortion Policy/Crisis-Response-Support.png';
+import KidnapGlobal from '../../public/images/NonMotor Insurance/Kidnap, Ransom & Extortion Policy/Global-Coverage.png';
+
+import CropFinance from '../../public/images/NonMotor Insurance/Crop Insurance Policy/Financial-Security.png';
+import CropRisk from '../../public/images/NonMotor Insurance/Crop Insurance Policy/Risk-Mitigation.png';
+import CropPeace from '../../public/images/NonMotor Insurance/Crop Insurance Policy/Peace-of-Mind.png';
+
+import ArtLoss from '../../public/images/NonMotor Insurance/Art Insurance Policy/Loss-&-Theft-Protection.png';
+import ArtCoverage from '../../public/images/NonMotor Insurance/Art Insurance Policy/Restoration-Coverage.png';
+import ArtGlobal from '../../public/images/NonMotor Insurance/Art Insurance Policy/Global-Coverage.png';
+
+import FarmerCov from '../../public/images/NonMotor Insurance/Farmer Package Policy/All-in-One-Coverage.png';
+import FarmerRisk from '../../public/images/NonMotor Insurance/Farmer Package Policy/Risk-Mitigation.png';
+import FarmerOptions from '../../public/images/NonMotor Insurance/Farmer Package Policy/Flexible-Options.png';
+
+import SurakshaCover from '../../public/images/NonMotor Insurance/Business Suraksha Policy/Covers-Fire,-Theft-&-Natural-Calamities.png';
+import SurakshaPro from '../../public/images/NonMotor Insurance/Business Suraksha Policy/Protects-Stock-&-Machinery.png';
+import SurakshaLiability from '../../public/images/NonMotor Insurance/Business Suraksha Policy/Liability Protection.png';
+
+import PoliticalPro from '../../public/images/NonMotor Insurance/Political Risk Policy/Protection-Against-Political-Instability.png'
+import PoliticalMin from '../../public/images/NonMotor Insurance/Political Risk Policy/Minimizes-Business-Interruptions.png'
+import PoliticalSafe from '../../public/images/NonMotor Insurance/Political Risk Policy/Safeguards-Investments.png'
+
+import MutualBoost from '../../public/images/NonMotor Insurance/Mutual Fund Assets Insurance/Boosts-Investor-Trust.png'
+import MutualRisk from '../../public/images/NonMotor Insurance/Mutual Fund Assets Insurance/Covers-Non‑Market-Risks.png'
+import MutualBusiness from '../../public/images/NonMotor Insurance/Mutual Fund Assets Insurance/Ensures Business Continuity.png'
+
+import DelayRev from '../../public/images/NonMotor Insurance/Delay in Startup Insurance/Covers Revenue Loss.png'
+import DelayMarine from '../../public/images/NonMotor Insurance/Delay in Startup Insurance/Linked-to-Marine-Cargo-Risks.png'
+import DelayTrack from '../../public/images/NonMotor Insurance/Delay in Startup Insurance/Keeps-Projects-on-Track.png'
+
 export interface InsurancePage {
     title: string;
     content: string;
@@ -51,7 +182,7 @@ export interface Plan {
 }
 
 export interface KeyBenefit {
-    icon: string;
+    image?: StaticImageData;
     title: string;
     desc: string;
 }
@@ -233,9 +364,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-wallet", title: "Financial Safety", desc: "Covers repair or replacement of fire-damaged property." },
-            { icon: "fas fa-cogs", title: "Business Continuity", desc: "Supports income recovery and operation restart." },
-            { icon: "fas fa-user-shield", title: "Peace of Mind", desc: "Protection against unexpected fire losses." },
+            { image: FireFinancial, title: "Financial Safety", desc: "Covers repair or replacement of fire-damaged property." },
+            { image: FireBusiness, title: "Business Continuity", desc: "Supports income recovery and operation restart." },
+            { image: FirePeace, title: "Peace of Mind", desc: "Protection against unexpected fire losses." },
         ],
         faq: [
             { question: "What is fire insurance?", answer: "Fire insurance refers to protection against the damage caused to the assets due to fire. It helps to safeguard from losses and damages caused by fire." },
@@ -441,9 +572,9 @@ export const nonMotorPages: Record<string, PlanData> = {
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-umbrella-beach", title: "Cargo & Vessel Protection", desc: "Covers loss or damage at sea." },
-            { icon: "fas fa-globe", title: "Liability Coverage", desc: "Shields you from third-party risks." },
-            { icon: "fas fa-handshake", title: "Trade with Confidence", desc: "Secure global shipments, worry-free." },
+            { image: MarineCargo, title: "Cargo & Vessel Protection", desc: "Covers loss or damage at sea." },
+            { image: MarineLiability, title: "Liability Coverage", desc: "Shields you from third-party risks." },
+            { image: MarineConfidence, title: "Trade with Confidence", desc: "Secure global shipments, worry-free." },
         ],
         faq: [
             { question: "What is marine insurance?", answer: "Marine insurance covers loss or damage to ships, cargo and transport involved in moving goods from origin to destination." },
@@ -617,9 +748,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "All-Round Protection", desc: "Covers home and belongings from fire, theft and disasters." },
-            { icon: "fas fa-wallet", title: "Financial Relief", desc: "Reduces expenses during unexpected losses." },
-            { icon: "fas fa-file-invoice", title: "Easy Claims", desc: "Quick claims and 24/7 online access." },
+            { image:HomeProtection, title: "All-Round Protection", desc: "Covers home and belongings from fire, theft and disasters." },
+            { image: HomeRelief, title: "Financial Relief", desc: "Reduces expenses during unexpected losses." },
+            { image: HomeClaims, title: "Easy Claims", desc: "Quick claims and 24/7 online access." },
         ],
         faq: [
             { question: "What is Home Secure Insurance?", answer: "Home Secure Insurance protects your home and belongings from fire, theft, natural disasters and accidental damage." },
@@ -784,9 +915,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-ban", title: "Protects Against Non-Payment", desc: "Covers losses from insolvency or defaults." },
-            { icon: "fas fa-chart-line", title: "Improves Cash Flow", desc: "Ensures steady revenue despite payment delays." },
-            { icon: "fas fa-rocket", title: "Enables Safer Growth", desc: "Expand confidently with more credit offerings." },
+            { image: CreditPayment, title: "Protects Against Non-Payment", desc: "Covers losses from insolvency or defaults." },
+            { image: CreditCash, title: "Improves Cash Flow", desc: "Ensures steady revenue despite payment delays." },
+            { image: CreditGrowth, title: "Enables Safer Growth", desc: "Expand confidently with more credit offerings." },
         ],
         faq: [
             { question: "What is Credit Insurance?", answer: "Credit Insurance protects businesses from losses due to buyer insolvency, bankruptcy or default." },
@@ -952,9 +1083,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-database", title: "Data Breach Protection", desc: "Covers hacking, theft and data loss costs." },
-            { icon: "fas fa-balance-scale", title: "Legal & Regulatory Support", desc: "Assists with legal fees and fines." },
-            { icon: "fas fa-bolt", title: "Rapid Response", desc: "Expert help to recover from cyberattacks quickly." },
+            { image: CyberBreach, title: "Data Breach Protection", desc: "Covers hacking, theft and data loss costs." },
+            { image: CyberLegal, title: "Legal & Regulatory Support", desc: "Assists with legal fees and fines." },
+            { image: CyberResponse, title: "Rapid Response", desc: "Expert help to recover from cyberattacks quickly." },
         ],
         faq: [
             { question: "What is Cyber Risk Insurance?", answer: "Cyber Risk Insurance protects businesses from losses due to data breaches, hacking, ransomware and other digital threats." },
@@ -1121,9 +1252,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-balance-scale", title: "Legal Expense Coverage", desc: "Protects against costs from negligence or error claims." },
-            { icon: "fas fa-shield-alt", title: "Financial Security", desc: "Covers compensation payments to clients if you are found liable." },
-            { icon: "fas fa-handshake", title: "Reputation Protection", desc: "Helps maintain trust by handling disputes professionally." },
+            { image: ProffessionalLegal, title: "Legal Expense Coverage", desc: "Protects against costs from negligence or error claims." },
+            { image: ProffessionalFinance, title: "Financial Security", desc: "Covers compensation payments to clients if you are found liable." },
+            { image: ProffessionalReputation, title: "Reputation Protection", desc: "Helps maintain trust by handling disputes professionally." },
         ],
         faq: [
             { question: "What is Indemnity Insurance?", answer: "Indemnity Insurance protects against claims for damages or losses due to negligence, errors or omissions in professional work." },
@@ -1289,9 +1420,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Safeguards inventory from theft, fire and damage, on-premises or in transit." },
-            { icon: "fas fa-user-shield", title: "Employee Dishonesty Coverage", desc: "Protects against losses from employee theft or fraud." },
-            { icon: "fas fa-cogs", title: "Tailored Options", desc: "Customizable coverage like exhibition, public liability and transit protection." },
+            { image: JewelryProtection, title: "Comprehensive Protection", desc: "Safeguards inventory from theft, fire and damage, on-premises or in transit." },
+            { image: JewelryCoverage, title: "Employee Dishonesty Coverage", desc: "Protects against losses from employee theft or fraud." },
+            { image: JewelryOptions, title: "Tailored Options", desc: "Customizable coverage like exhibition, public liability and transit protection." },
         ],
         faq: [
             { question: "What is jewelry shop insurance?", answer: "It protects your inventory—gold, diamonds, gemstones and more—against theft, fire, damage and losses during transport or exhibitions." },
@@ -1457,9 +1588,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "Asset Protection", desc: "Covers inventory, property and equipment from damage or theft." },
-            { icon: "fas fa-shield-alt", title: "Liability Coverage", desc: "Protects against third-party claims for injuries or damages." },
-            { icon: "fas fa-clock", title: "Business Continuity", desc: "Ensures income stability in case of interruptions or unforeseen events." },
+            { image: ShopProtection, title: "Asset Protection", desc: "Covers inventory, property and equipment from damage or theft." },
+            { image: ShopLiability, title: "Liability Coverage", desc: "Protects against third-party claims for injuries or damages." },
+            { image: ShopContinuity, title: "Business Continuity", desc: "Ensures income stability in case of interruptions or unforeseen events." },
         ],
         faq: [
             { question: "What is shop insurance?", answer: "A comprehensive policy that protects your business premises, inventory, equipment and liabilities from risks like theft, fire, natural disasters and third-party claims." },
@@ -1624,9 +1755,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "Covers Sudden Equipment Breakdown", desc: "Protects against unexpected damage to boilers and machinery." },
-            { icon: "fas fa-clock", title: "Minimises Business Downtime", desc: "Helps you repair or replace quickly to resume operations." },
-            { icon: "fas fa-wallet", title: "Covers Repair & Replacement Costs", desc: "Reduces financial burden of expensive equipment failures." },
+            { image: BoilerBreakdown, title: "Covers Sudden Equipment Breakdown", desc: "Protects against unexpected damage to boilers and machinery." },
+            { image: BoilerDowntime, title: "Minimises Business Downtime", desc: "Helps you repair or replace quickly to resume operations." },
+            { image: BoilerRepair, title: "Covers Repair & Replacement Costs", desc: "Reduces financial burden of expensive equipment failures." },
         ],
         faq: [
             { question: "What is Boiler & Machinery (Equipment Breakdown) Insurance?", answer: "It covers sudden, accidental breakdowns of boilers, machinery and electrical equipment, paying for repairs or replacements to minimise business interruptions." },
@@ -1667,842 +1798,842 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
         },
 
-            subheading: "Ensure your business is protected against costly legal battles and financial claims with comprehensive E&O coverage for professionals across industries.",
-            plans: [
-                {
-                    title: "Iffco Tokio",
-                    subtitle: "Tech E&O Insurance",
-                    icon: "Iffcotokio",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Global Liability Cover", bg: "bg-blue-100", color: "text-blue-800" },
-                        { text: "₹20K–₹1L/year", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "₹20,000–₹1,00,000/year*",
-                    coverage: "₹10 L – ₹50 Cr+ (customized per client)",
-                    details: [
-                        "Covers negligent acts, errors, omissions by IT/ITeS consultants & vendors",
-                        "Breach of contract, IP infringement, breach of confidentiality, defamation",
-                        "Covers injunctions, client disputes and outstanding fee recovery",
-                        "Includes legal defense costs and settlements",
-                        "Protects global liability from tech service failures",
-                    ],
-                },
-                {
-                    title: "New India Assurance",
-                    subtitle: "Professional Indemnity Policy",
-                    icon: "NewIndia",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Retroactive Cover Option", bg: "bg-blue-100", color: "text-blue-800" },
-                        { text: "₹10K–₹2.5L+/year", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "0.1–0.25% of annual fees",
-                    coverage: "₹10 L – ₹10 Cr",
-                    details: [
-                        "Safeguards professionals from negligent advice",
-                        "Covers defense costs, settlements, court awards",
-                        "Option to include retroactive cover for past services",
-                        "Multi-location & multi-professional coverage",
-                        "Add-ons: crisis management, loss of documents",
-                    ],
-                },
-                {
-                    title: "United India Insurance",
-                    subtitle: "Professional Indemnity Insurance",
-                    icon: "United",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Civil Liability Extension", bg: "bg-blue-100", color: "text-blue-800" },
-                        { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "₹12,000–₹2,50,000/year*",
-                    coverage: "₹10 L – ₹10 Cr",
-                    details: [
-                        "Covers negligence, wrongful acts, breach of professional duty",
-                        "Legal expenses included up to policy limits",
-                        "Designed for engineers, consultants, IT professionals",
-                        "Extensions: retroactive, civil liability, multi-site indemnity",
-                        "PSU-backed reliability and support",
-                    ],
-                },
-                {
-                    title: "ICICI Lombard",
-                    subtitle: "Professional Indemnity & E&O Insurance",
-                    icon: "Icicilom",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Media Liability Add-on", bg: "bg-blue-100", color: "text-blue-800" },
-                        { text: "₹15K–₹3L+/year", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "₹15,000–₹3,00,000+/year*",
-                    coverage: "₹10 L – ₹50 Cr",
-                    details: [
-                        "Covers professional negligence, errors, omissions across industries",
-                        "Defense costs, settlements, legal penalties covered",
-                        "Add-ons: media liability, subcontractor coverage, retroactive cover",
-                        "Suitable for consultants, IT firms, architects, engineers",
-                        "Tiered limits for small to enterprise businesses",
-                    ],
-                },
-                {
-                    title: "HDFC Ergo",
-                    subtitle: "Professional Indemnity & E&O Cover",
-                    icon: "Hdfcergo",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Healthcare & Legal", bg: "bg-blue-100", color: "text-blue-800" },
-                        { text: "₹15K–₹3L/year", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "₹15,000–₹3,00,000/year*",
-                    coverage: "₹10 L – ₹50 Cr",
-                    details: [
-                        "Protects professionals against negligent advice or services",
-                        "Covers legal costs, settlements and claim awards",
-                        "Optional extensions: media liability, retroactive, run-off coverage",
-                        "Ideal for legal, IT, financial, healthcare professionals",
-                    ],
-                },
-                {
-                    title: "Oriental Insurance",
-                    subtitle: "Professional Indemnity Insurance",
-                    icon: "Orintal",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
-                        { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "₹12,000–₹2,50,000/year*",
-                    coverage: "₹10 L – ₹10 Cr",
-                    details: [
-                        "Covers financial loss to clients due to your errors or omissions",
-                        "Includes defense costs and awarded damages",
-                        "Tailored for engineers, architects, IT consultants, training firms",
-                        "Flexible: retroactive cover, civil liability, location extensions",
-                    ],
-                },
-            ],
-            keyBenefits: [
-                { icon: "fas fa-balance-scale", title: "Covers Legal Defence Costs", desc: "Pays for attorney fees and court expenses if a client sues." },
-                { icon: "fas fa-user-shield", title: "Protection Against Negligence Claims", desc: "Covers errors, omissions or professional mistakes." },
-                { icon: "fas fa-wallet", title: "Financial Loss Coverage", desc: "Helps pay settlements or judgments awarded to clients." },
-            ],
-            faq: [
-                { question: "What is Errors & Omissions Insurance?", answer: "Protects against claims of negligence, mistakes or failure to deliver services causing client financial loss." },
-                { question: "Who should buy it?", answer: "Consultants, IT firms, architects, accountants, marketing agencies, legal professionals and trainers—any service provider." },
-                { question: "What does it cover?", answer: "Legal defence, settlements, negligent acts, certain contract breaches and client claims." },
-                { question: "What isn’t covered?", answer: "Fraud, bodily injury/property damage, employee claims and cyberattacks (unless added separately)." },
-                { question: "Is it legally required?", answer: "Not by law, but often needed by contracts or clients, especially in IT, finance and consulting." },
-                { question: "How much coverage do I need?", answer: "Based on revenue and risk; small firms: ₹10 L–₹1 Cr, large firms: ₹5–₹50 Cr." },
-                { question: "Difference between E&O and Professional Indemnity?", answer: "They are the same; E&O is used in IT/media, while Professional Indemnity is used in legal, medical and finance sectors." },
-            ],
-            resources: [
-                {
-                    image: "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=1171&auto=format&fit=crop",
-                    title: "Avoiding Professional Liability",
-                    description: "Best practices to minimise risk of professional negligence claims.",
-                    link: "#",
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1521791055366-0d553872125f?q=80&w=1171&auto=format&fit=crop",
-                    title: "Avoiding Professional Liability",
-                    description: "Best practices to minimise risk of professional negligence claims..",
-                    link: "#",
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=1171&auto=format&fit=crop",
-                    title: "Legal Protection for Consultants",
-                    description: "Why consultants and service providers must have indemnity insurance.",
-                    link: "#",
-                },
-            ],
-            content: "Errors & Omissions (E&O) Insurance provides legal and financial protection to service providers and professionals against claims of negligence, mistakes or omissions, ensuring your business remains secure from costly disputes."
-        },
-        "workmens-compensation-policy": {
-            title: "Workmen’s Compensation Insurance",
-            icon: WorkmanCompensation,
-            description: "Statutory coverage for workplace injuries, disabilities and employer liabilities, ensuring compliance and financial protection for both employees and employers.",
-            hero: {
-                title: "Cover Workplace Injuries",
-                subtitle: "Coverage for workplace injuries and liabilities to protect your employees and your business",
-                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
+        subheading: "Ensure your business is protected against costly legal battles and financial claims with comprehensive E&O coverage for professionals across industries.",
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Tech E&O Insurance",
+                icon: "Iffcotokio",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Global Liability Cover", bg: "bg-blue-100", color: "text-blue-800" },
+                    { text: "₹20K–₹1L/year", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "₹20,000–₹1,00,000/year*",
+                coverage: "₹10 L – ₹50 Cr+ (customized per client)",
+                details: [
+                    "Covers negligent acts, errors, omissions by IT/ITeS consultants & vendors",
+                    "Breach of contract, IP infringement, breach of confidentiality, defamation",
+                    "Covers injunctions, client disputes and outstanding fee recovery",
+                    "Includes legal defense costs and settlements",
+                    "Protects global liability from tech service failures",
+                ],
             },
+            {
+                title: "New India Assurance",
+                subtitle: "Professional Indemnity Policy",
+                icon: "NewIndia",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Retroactive Cover Option", bg: "bg-blue-100", color: "text-blue-800" },
+                    { text: "₹10K–₹2.5L+/year", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "0.1–0.25% of annual fees",
+                coverage: "₹10 L – ₹10 Cr",
+                details: [
+                    "Safeguards professionals from negligent advice",
+                    "Covers defense costs, settlements, court awards",
+                    "Option to include retroactive cover for past services",
+                    "Multi-location & multi-professional coverage",
+                    "Add-ons: crisis management, loss of documents",
+                ],
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Professional Indemnity Insurance",
+                icon: "United",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Civil Liability Extension", bg: "bg-blue-100", color: "text-blue-800" },
+                    { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "₹12,000–₹2,50,000/year*",
+                coverage: "₹10 L – ₹10 Cr",
+                details: [
+                    "Covers negligence, wrongful acts, breach of professional duty",
+                    "Legal expenses included up to policy limits",
+                    "Designed for engineers, consultants, IT professionals",
+                    "Extensions: retroactive, civil liability, multi-site indemnity",
+                    "PSU-backed reliability and support",
+                ],
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Professional Indemnity & E&O Insurance",
+                icon: "Icicilom",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Media Liability Add-on", bg: "bg-blue-100", color: "text-blue-800" },
+                    { text: "₹15K–₹3L+/year", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "₹15,000–₹3,00,000+/year*",
+                coverage: "₹10 L – ₹50 Cr",
+                details: [
+                    "Covers professional negligence, errors, omissions across industries",
+                    "Defense costs, settlements, legal penalties covered",
+                    "Add-ons: media liability, subcontractor coverage, retroactive cover",
+                    "Suitable for consultants, IT firms, architects, engineers",
+                    "Tiered limits for small to enterprise businesses",
+                ],
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Professional Indemnity & E&O Cover",
+                icon: "Hdfcergo",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Healthcare & Legal", bg: "bg-blue-100", color: "text-blue-800" },
+                    { text: "₹15K–₹3L/year", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "₹15,000–₹3,00,000/year*",
+                coverage: "₹10 L – ₹50 Cr",
+                details: [
+                    "Protects professionals against negligent advice or services",
+                    "Covers legal costs, settlements and claim awards",
+                    "Optional extensions: media liability, retroactive, run-off coverage",
+                    "Ideal for legal, IT, financial, healthcare professionals",
+                ],
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Professional Indemnity Insurance",
+                icon: "Orintal",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
+                    { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "₹12,000–₹2,50,000/year*",
+                coverage: "₹10 L – ₹10 Cr",
+                details: [
+                    "Covers financial loss to clients due to your errors or omissions",
+                    "Includes defense costs and awarded damages",
+                    "Tailored for engineers, architects, IT consultants, training firms",
+                    "Flexible: retroactive cover, civil liability, location extensions",
+                ],
+            },
+        ],
+        keyBenefits: [
+            { image: ErrorLegal, title: "Covers Legal Defence Costs", desc: "Pays for attorney fees and court expenses if a client sues." },
+            { image: ErrorProtection, title: "Protection Against Negligence Claims", desc: "Covers errors, omissions or professional mistakes." },
+            { image: ErrorFinance, title: "Financial Loss Coverage", desc: "Helps pay settlements or judgments awarded to clients." },
+        ],
+        faq: [
+            { question: "What is Errors & Omissions Insurance?", answer: "Protects against claims of negligence, mistakes or failure to deliver services causing client financial loss." },
+            { question: "Who should buy it?", answer: "Consultants, IT firms, architects, accountants, marketing agencies, legal professionals and trainers—any service provider." },
+            { question: "What does it cover?", answer: "Legal defence, settlements, negligent acts, certain contract breaches and client claims." },
+            { question: "What isn’t covered?", answer: "Fraud, bodily injury/property damage, employee claims and cyberattacks (unless added separately)." },
+            { question: "Is it legally required?", answer: "Not by law, but often needed by contracts or clients, especially in IT, finance and consulting." },
+            { question: "How much coverage do I need?", answer: "Based on revenue and risk; small firms: ₹10 L–₹1 Cr, large firms: ₹5–₹50 Cr." },
+            { question: "Difference between E&O and Professional Indemnity?", answer: "They are the same; E&O is used in IT/media, while Professional Indemnity is used in legal, medical and finance sectors." },
+        ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=1171&auto=format&fit=crop",
+                title: "Avoiding Professional Liability",
+                description: "Best practices to minimise risk of professional negligence claims.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1521791055366-0d553872125f?q=80&w=1171&auto=format&fit=crop",
+                title: "Avoiding Professional Liability",
+                description: "Best practices to minimise risk of professional negligence claims..",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=1171&auto=format&fit=crop",
+                title: "Legal Protection for Consultants",
+                description: "Why consultants and service providers must have indemnity insurance.",
+                link: "#",
+            },
+        ],
+        content: "Errors & Omissions (E&O) Insurance provides legal and financial protection to service providers and professionals against claims of negligence, mistakes or omissions, ensuring your business remains secure from costly disputes."
+    },
+    "workmens-compensation-policy": {
+        title: "Workmen’s Compensation Insurance",
+        icon: WorkmanCompensation,
+        description: "Statutory coverage for workplace injuries, disabilities and employer liabilities, ensuring compliance and financial protection for both employees and employers.",
+        hero: {
+            title: "Cover Workplace Injuries",
+            subtitle: "Coverage for workplace injuries and liabilities to protect your employees and your business",
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
+        },
 
-            subheading: "Ensure your workforce is protected and your business remains compliant with statutory obligations through comprehensive workmen’s compensation coverage.",
-            plans: [
-                {
-                    title: "Iffco Tokio",
-                    subtitle: "Workmen’s Compensation Insurance",
-                    icon: "Iffcotokio",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Contractors & Subcontractors", bg: "bg-yellow-100", color: "text-yellow-800" },
-                        { text: "0.5%–3% of Wages", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "Typically 0.5%–3% of total wages",
-                    coverage: "Statutory limits as per the Workmen’s Compensation Act",
-                    details: [
-                        "Covers legal liability for employee injury or death at work",
-                        "Provides compensation for medical expenses, disability and death benefits",
-                        "Includes coverage for contractors and subcontractors’ employees",
-                        "Covers occupational diseases and accidents during work hours",
-                        "Quick claim settlement with expert legal assistance",
-                    ],
-                },
-                {
-                    title: "New India Assurance",
-                    subtitle: "Workmen’s Compensation Policy",
-                    icon: "NewIndia",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Pan-India Support", bg: "bg-yellow-100", color: "text-yellow-800" },
-                        { text: "0.5%–2.5% Payroll", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "Generally 0.5%–2.5% of total payroll",
-                    coverage: "As mandated by law and policy declaration",
-                    details: [
-                        "Protects employers against claims from employee injury, illness or death",
-                        "Covers permanent, temporary disability and death compensation",
-                        "Includes medical expenses and rehabilitation costs",
-                        "Extensions available for contractual liability and occupational diseases",
-                        "Strong pan-India claim support network",
-                    ],
-                },
-                {
-                    title: "United India Insurance",
-                    subtitle: "Workmen’s Compensation Insurance",
-                    icon: "United",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Contract Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
-                        { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "Around 0.5%–3% of total wages",
-                    coverage: "Statutory limits under Workmen’s Compensation Act",
-                    details: [
-                        "Covers employer liability for bodily injury or death of employees",
-                        "Includes compensation for disabilities and medical treatment",
-                        "Optional cover for hired/contract workers",
-                        "Provides cover for occupational diseases and work accidents",
-                        "Efficient claim handling and legal assistance",
-                    ],
-                },
-                {
-                    title: "ICICI Lombard",
-                    subtitle: "Workmen’s Compensation Insurance",
-                    icon: "Icicilom",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers All Worker Types", bg: "bg-yellow-100", color: "text-yellow-800" },
-                        { text: "0.5%–2.5% Wages", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "Usually 0.5%–2.5% of total wages paid",
-                    coverage: "Legal statutory limits as per Indian laws",
-                    details: [
-                        "Covers employee injury, disability or death during work",
-                        "Includes medical expenses, compensation and rehabilitation",
-                        "Covers both permanent and temporary disabilities",
-                        "Optional covers for contractors and subcontractors’ employees",
-                        "Fast claims processing with legal support",
-                    ],
-                },
-                {
-                    title: "HDFC Ergo",
-                    subtitle: "Workmen’s Compensation Insurance",
-                    icon: "Hdfcergo",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Occupational Disease Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
-                        { text: "0.5%–3% Payroll", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "Approx. 0.5%–3% of total payroll",
-                    coverage: "Statutory limits per Workmen’s Compensation Act",
-                    details: [
-                        "Protects employers against liability from employee injury or death",
-                        "Covers compensation for medical treatment, disability and death benefits",
-                        "Includes occupational disease coverage",
-                        "Optional cover for contract and casual workers",
-                        "Smooth claim settlement process",
-                    ],
-                },
-                {
-                    title: "Oriental Insurance",
-                    subtitle: "Workmen’s Compensation Insurance",
-                    icon: "Orintal",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Casual Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
-                        { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
-                    ],
-                    starting: "Typically 0.5%–3% of total wages",
-                    coverage: "Statutory limits as per applicable laws",
-                    details: [
-                        "Employer liability cover for employee injuries, disabilities and death",
-                        "Includes medical expenses and rehabilitation costs",
-                        "Covers occupational diseases and accidental injuries",
-                        "Option to cover contract and casual workers",
-                        "Strong claims support and expert assistance",
-                    ],
-                },
-            ],
-            keyBenefits: [
-                { icon: "fas fa-briefcase-medical", title: "Covers Workplace Injuries", desc: "Medical expenses and lost wages." },
-                { icon: "fas fa-wheelchair", title: "Disability Benefits", desc: "Compensation for partial or total disability." },
-                { icon: "fas fa-balance-scale", title: "Legal Liability Coverage", desc: "Protects against employee injury claims." },
-            ],
-            faq: [
-                { question: "What is Workmen’s Compensation Insurance?", answer: "A statutory policy covering medical expenses, lost wages and rehabilitation for work-related injuries or illnesses." },
-                { question: "What are the benefits for employers?", answer: "Ensures legal compliance, protects against medical/legal costs and builds employee trust." },
-                { question: "Who is eligible for coverage?", answer: "Full-time, part-time, contract and temporary workers under the Employees’ Compensation Act, 1923." },
-                { question: "Is this policy mandatory?", answer: "Yes, employers must provide compensation for work-related injuries as per the Act." },
-                { question: "How is compensation calculated?", answer: "Based on the injury’s severity and the employee’s wages as per the Act." },
-            ],
-            resources: [
-                {
-                    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1171&auto=format&fit=crop",
-                    title: "Employer’s Guide to Compensation",
-                    description: "Everything you need to know about statutory coverage for workplace injuries.",
-                    link: "#",
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1171&auto=format&fit=crop",
-                    title: "Workplace Safety Checklist",
-                    description: "Prevent accidents with these safety measures for employers.",
-                    link: "#",
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1171&auto=format&fit=crop",
-                    title: "Legal Compliance for Employers",
-                    description: "How to stay compliant with the Workmen’s Compensation Act.",
-                    link: "#",
-                },
-            ],
-            content: "Workmen’s Compensation Insurance provides employers with statutory coverage for employee injuries, disabilities or death caused by workplace accidents or occupational diseases, ensuring compliance and employee welfare."
-        },
-        "cattle-insurance": {
-            title: "Cattle Insurance",
-            icon: CattleInsurance,
-            description: "Comprehensive livestock coverage for farmers and cattle owners, protecting against losses from death, disease, accidents, theft and natural calamities.",
-            hero: {
-                title: "Protect Your Livestock Investment",
-                subtitle: "Covers loss of cattle due to accidents, diseases and natural calamities",
-                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
+        subheading: "Ensure your workforce is protected and your business remains compliant with statutory obligations through comprehensive workmen’s compensation coverage.",
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Workmen’s Compensation Insurance",
+                icon: "Iffcotokio",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Contractors & Subcontractors", bg: "bg-yellow-100", color: "text-yellow-800" },
+                    { text: "0.5%–3% of Wages", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "Typically 0.5%–3% of total wages",
+                coverage: "Statutory limits as per the Workmen’s Compensation Act",
+                details: [
+                    "Covers legal liability for employee injury or death at work",
+                    "Provides compensation for medical expenses, disability and death benefits",
+                    "Includes coverage for contractors and subcontractors’ employees",
+                    "Covers occupational diseases and accidents during work hours",
+                    "Quick claim settlement with expert legal assistance",
+                ],
             },
+            {
+                title: "New India Assurance",
+                subtitle: "Workmen’s Compensation Policy",
+                icon: "NewIndia",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Pan-India Support", bg: "bg-yellow-100", color: "text-yellow-800" },
+                    { text: "0.5%–2.5% Payroll", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "Generally 0.5%–2.5% of total payroll",
+                coverage: "As mandated by law and policy declaration",
+                details: [
+                    "Protects employers against claims from employee injury, illness or death",
+                    "Covers permanent, temporary disability and death compensation",
+                    "Includes medical expenses and rehabilitation costs",
+                    "Extensions available for contractual liability and occupational diseases",
+                    "Strong pan-India claim support network",
+                ],
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Workmen’s Compensation Insurance",
+                icon: "United",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Contract Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
+                    { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "Around 0.5%–3% of total wages",
+                coverage: "Statutory limits under Workmen’s Compensation Act",
+                details: [
+                    "Covers employer liability for bodily injury or death of employees",
+                    "Includes compensation for disabilities and medical treatment",
+                    "Optional cover for hired/contract workers",
+                    "Provides cover for occupational diseases and work accidents",
+                    "Efficient claim handling and legal assistance",
+                ],
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Workmen’s Compensation Insurance",
+                icon: "Icicilom",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers All Worker Types", bg: "bg-yellow-100", color: "text-yellow-800" },
+                    { text: "0.5%–2.5% Wages", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "Usually 0.5%–2.5% of total wages paid",
+                coverage: "Legal statutory limits as per Indian laws",
+                details: [
+                    "Covers employee injury, disability or death during work",
+                    "Includes medical expenses, compensation and rehabilitation",
+                    "Covers both permanent and temporary disabilities",
+                    "Optional covers for contractors and subcontractors’ employees",
+                    "Fast claims processing with legal support",
+                ],
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Workmen’s Compensation Insurance",
+                icon: "Hdfcergo",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Occupational Disease Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
+                    { text: "0.5%–3% Payroll", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "Approx. 0.5%–3% of total payroll",
+                coverage: "Statutory limits per Workmen’s Compensation Act",
+                details: [
+                    "Protects employers against liability from employee injury or death",
+                    "Covers compensation for medical treatment, disability and death benefits",
+                    "Includes occupational disease coverage",
+                    "Optional cover for contract and casual workers",
+                    "Smooth claim settlement process",
+                ],
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Workmen’s Compensation Insurance",
+                icon: "Orintal",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Casual Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
+                    { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
+                ],
+                starting: "Typically 0.5%–3% of total wages",
+                coverage: "Statutory limits as per applicable laws",
+                details: [
+                    "Employer liability cover for employee injuries, disabilities and death",
+                    "Includes medical expenses and rehabilitation costs",
+                    "Covers occupational diseases and accidental injuries",
+                    "Option to cover contract and casual workers",
+                    "Strong claims support and expert assistance",
+                ],
+            },
+        ],
+        keyBenefits: [
+            { image: Workmencovers, title: "Covers Workplace Injuries", desc: "Medical expenses and lost wages." },
+            { image: WorkmenBenefits, title: "Disability Benefits", desc: "Compensation for partial or total disability." },
+            { image: WorkmenLegal, title: "Legal Liability Coverage", desc: "Protects against employee injury claims." },
+        ],
+        faq: [
+            { question: "What is Workmen’s Compensation Insurance?", answer: "A statutory policy covering medical expenses, lost wages and rehabilitation for work-related injuries or illnesses." },
+            { question: "What are the benefits for employers?", answer: "Ensures legal compliance, protects against medical/legal costs and builds employee trust." },
+            { question: "Who is eligible for coverage?", answer: "Full-time, part-time, contract and temporary workers under the Employees’ Compensation Act, 1923." },
+            { question: "Is this policy mandatory?", answer: "Yes, employers must provide compensation for work-related injuries as per the Act." },
+            { question: "How is compensation calculated?", answer: "Based on the injury’s severity and the employee’s wages as per the Act." },
+        ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1171&auto=format&fit=crop",
+                title: "Employer’s Guide to Compensation",
+                description: "Everything you need to know about statutory coverage for workplace injuries.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1171&auto=format&fit=crop",
+                title: "Workplace Safety Checklist",
+                description: "Prevent accidents with these safety measures for employers.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?q=80&w=1171&auto=format&fit=crop",
+                title: "Legal Compliance for Employers",
+                description: "How to stay compliant with the Workmen’s Compensation Act.",
+                link: "#",
+            },
+        ],
+        content: "Workmen’s Compensation Insurance provides employers with statutory coverage for employee injuries, disabilities or death caused by workplace accidents or occupational diseases, ensuring compliance and employee welfare."
+    },
+    "cattle-insurance": {
+        title: "Cattle Insurance",
+        icon: CattleInsurance,
+        description: "Comprehensive livestock coverage for farmers and cattle owners, protecting against losses from death, disease, accidents, theft and natural calamities.",
+        hero: {
+            title: "Protect Your Livestock Investment",
+            subtitle: "Covers loss of cattle due to accidents, diseases and natural calamities",
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
+        },
 
-            subheading: "Safeguard your livestock and secure your income with affordable cattle insurance plans from leading insurers.",
-            plans: [
-                {
-                    title: "Iffco Tokio",
-                    subtitle: "Cattle Insurance",
-                    icon: "Iffcotokio",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Calf Insurance", bg: "bg-green-100", color: "text-green-800" },
-                        { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
-                    ],
-                    starting: "Approx. 3%–6% of sum insured per annum",
-                    coverage: "Sum insured per animal as declared",
-                    details: [
-                        "Covers death and accidental loss of cattle (cow, buffalo, bull, etc.)",
-                        "Protection against disease-related mortality & accidents",
-                        "Includes theft and natural calamities cover",
-                        "Option for newborn calf insurance",
-                        "Quick claim settlement and veterinary support",
-                    ],
-                },
-                {
-                    title: "New India Assurance",
-                    subtitle: "Livestock Insurance",
-                    icon: "NewIndia",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Disaster & Theft Cover", bg: "bg-green-100", color: "text-green-800" },
-                        { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
-                    ],
-                    starting: "Typically 3%–7% of sum insured annually",
-                    coverage: "Declared sum insured per head of cattle",
-                    details: [
-                        "Covers accidental death, disease, theft and natural disasters",
-                        "Protects cows, buffaloes, bulls and calves",
-                        "Optional coverage for permanent disability",
-                        "Includes coverage during transportation",
-                        "Strong claim support network",
-                    ],
-                },
-                {
-                    title: "United India Insurance",
-                    subtitle: "Cattle Insurance Policy",
-                    icon: "United",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Straying Loss", bg: "bg-green-100", color: "text-green-800" },
-                        { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
-                    ],
-                    starting: "Around 3%–6% of insured value yearly",
-                    coverage: "Sum insured based on cattle value",
-                    details: [
-                        "Protection against death due to accidents, diseases and natural calamities",
-                        "Theft and straying cover included",
-                        "Optional newborn calf coverage",
-                        "Covers permanent disability and total loss",
-                        "Efficient claim settlement process",
-                    ],
-                },
-                {
-                    title: "ICICI Lombard",
-                    subtitle: "Livestock Insurance",
-                    icon: "Icicilom",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Grazing Risk", bg: "bg-green-100", color: "text-green-800" },
-                        { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
-                    ],
-                    starting: "Usually 3%–6% of insured amount annually",
-                    coverage: "Declared sum insured per cattle",
-                    details: [
-                        "Covers accidental death, disease, theft & natural calamities",
-                        "Includes newborn calf and permanent disability coverage",
-                        "Protection during transportation and grazing",
-                        "Fast claims with veterinary support",
-                        "Flexible sum insured options per animal",
-                    ],
-                },
-                {
-                    title: "HDFC Ergo",
-                    subtitle: "Cattle Insurance",
-                    icon: "Hdfcergo",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Transit Risk Cover", bg: "bg-green-100", color: "text-green-800" },
-                        { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
-                    ],
-                    starting: "Approx. 3%–7% of insured value per year",
-                    coverage: "Sum insured declared per animal",
-                    details: [
-                        "Covers accidental death, disease, theft and natural calamities",
-                        "Includes newborn calf coverage",
-                        "Covers permanent disability & straying losses",
-                        "Includes transit and grazing risk cover",
-                        "Simple claim process with fast settlements",
-                    ],
-                },
-                {
-                    title: "Oriental Insurance",
-                    subtitle: "Cattle Insurance",
-                    icon: "Orintal",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "Covers Calves & Adults", bg: "bg-green-100", color: "text-green-800" },
-                        { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
-                    ],
-                    starting: "Typically 3%–6% of insured value annually",
-                    coverage: "Sum insured per cattle as declared",
-                    details: [
-                        "Covers death due to accidents, diseases & natural disasters",
-                        "Theft and straying coverage included",
-                        "Option for calf insurance",
-                        "Permanent disability protection available",
-                        "Timely claims and veterinary assistance",
-                    ],
-                },
-            ],
-            keyBenefits: [
-                { icon: "fas fa-skull-crossbones", title: "Covers Death & Disease Losses", desc: "Protects against financial loss from cattle death." },
-                { icon: "fas fa-wallet", title: "Safeguards Farmer Income", desc: "Ensures income stability during unforeseen events." },
-                { icon: "fas fa-tags", title: "Affordable Premiums", desc: "Low-cost protection for valuable livestock." },
-            ],
-            faq: [
-                { question: "What is cattle insurance?", answer: "It protects livestock owners from financial loss due to cattle death, disease, accidents or permanent disability." },
-                { question: "What does it cover?", answer: "Covers death (accidents, disease, disasters) and permanent total disability; excludes theft, intentional harm and pre-existing conditions." },
-                { question: "How is the premium calculated?", answer: "Usually ~4% of market value annually, with possible discounts under schemes." },
-                { question: "Are there government-supported schemes?", answer: "Yes, many state and central schemes subsidise premiums for farmers." },
-                { question: "Which insurers offer it in India?", answer: "New India, Oriental, United India, National, SBI General, ICICI Lombard, Bajaj Allianz, HDFC ERGO and others." },
-                { question: "What documents are needed?", answer: "Proposal form, veterinary health certificate, cattle photos and ear-tag ID." },
-            ],
-            resources: [
-                {
-                    image: "https://images.unsplash.com/photo-1464472186810-92f1e85ac789?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-                    title: "Farmer’s Guide to Livestock Insurance",
-                    description: "Learn how to protect your livestock investment from major risks.",
-                    link: "#",
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1464472186810-92f1e85ac789?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-                    title: "Government Schemes for Cattle Owners",
-                    description: "Find out how to get premium subsidies for your cattle insurance.",
-                    link: "#",
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1464472186810-92f1e85ac789?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-                    title: "Best Practices in Livestock Management",
-                    description: "Tips for keeping your livestock healthy and productive.",
-                    link: "#",
-                },
-            ],
-            content: "Cattle Insurance is a vital safeguard for farmers, providing financial protection against losses from death, disease, accidents, theft and natural disasters. With affordable premiums and multiple coverage options, it ensures stability for rural livelihoods."
-        },
-        "stfi-insurance": {
-            title: "STFI (Storm, Tempest, Flood, Inundation) Insurance",
-            icon: STFIInsurance,
-            description: "Protection for your assets against natural disasters such as storms, cyclones, floods and heavy rains under Fire & Special Perils policies.",
-            hero: {
-                title: "Protect Your Assets from Natural Disasters",
-                subtitle: "Covers losses from storms, floods and heavy rains to keep your business secure ",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        subheading: "Safeguard your livestock and secure your income with affordable cattle insurance plans from leading insurers.",
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Cattle Insurance",
+                icon: "Iffcotokio",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Calf Insurance", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Approx. 3%–6% of sum insured per annum",
+                coverage: "Sum insured per animal as declared",
+                details: [
+                    "Covers death and accidental loss of cattle (cow, buffalo, bull, etc.)",
+                    "Protection against disease-related mortality & accidents",
+                    "Includes theft and natural calamities cover",
+                    "Option for newborn calf insurance",
+                    "Quick claim settlement and veterinary support",
+                ],
             },
+            {
+                title: "New India Assurance",
+                subtitle: "Livestock Insurance",
+                icon: "NewIndia",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Disaster & Theft Cover", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Typically 3%–7% of sum insured annually",
+                coverage: "Declared sum insured per head of cattle",
+                details: [
+                    "Covers accidental death, disease, theft and natural disasters",
+                    "Protects cows, buffaloes, bulls and calves",
+                    "Optional coverage for permanent disability",
+                    "Includes coverage during transportation",
+                    "Strong claim support network",
+                ],
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Cattle Insurance Policy",
+                icon: "United",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Straying Loss", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Around 3%–6% of insured value yearly",
+                coverage: "Sum insured based on cattle value",
+                details: [
+                    "Protection against death due to accidents, diseases and natural calamities",
+                    "Theft and straying cover included",
+                    "Optional newborn calf coverage",
+                    "Covers permanent disability and total loss",
+                    "Efficient claim settlement process",
+                ],
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Livestock Insurance",
+                icon: "Icicilom",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Grazing Risk", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Usually 3%–6% of insured amount annually",
+                coverage: "Declared sum insured per cattle",
+                details: [
+                    "Covers accidental death, disease, theft & natural calamities",
+                    "Includes newborn calf and permanent disability coverage",
+                    "Protection during transportation and grazing",
+                    "Fast claims with veterinary support",
+                    "Flexible sum insured options per animal",
+                ],
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Cattle Insurance",
+                icon: "Hdfcergo",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Transit Risk Cover", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Approx. 3%–7% of insured value per year",
+                coverage: "Sum insured declared per animal",
+                details: [
+                    "Covers accidental death, disease, theft and natural calamities",
+                    "Includes newborn calf coverage",
+                    "Covers permanent disability & straying losses",
+                    "Includes transit and grazing risk cover",
+                    "Simple claim process with fast settlements",
+                ],
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Cattle Insurance",
+                icon: "Orintal",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "Covers Calves & Adults", bg: "bg-green-100", color: "text-green-800" },
+                    { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
+                ],
+                starting: "Typically 3%–6% of insured value annually",
+                coverage: "Sum insured per cattle as declared",
+                details: [
+                    "Covers death due to accidents, diseases & natural disasters",
+                    "Theft and straying coverage included",
+                    "Option for calf insurance",
+                    "Permanent disability protection available",
+                    "Timely claims and veterinary assistance",
+                ],
+            },
+        ],
+        keyBenefits: [
+            { image: CattleDeath, title: "Covers Death & Disease Losses", desc: "Protects against financial loss from cattle death." },
+            { image: CattleIncome, title: "Safeguards Farmer Income", desc: "Ensures income stability during unforeseen events." },
+            { image: CattlePrem, title: "Affordable Premiums", desc: "Low-cost protection for valuable livestock." },
+        ],
+        faq: [
+            { question: "What is cattle insurance?", answer: "It protects livestock owners from financial loss due to cattle death, disease, accidents or permanent disability." },
+            { question: "What does it cover?", answer: "Covers death (accidents, disease, disasters) and permanent total disability; excludes theft, intentional harm and pre-existing conditions." },
+            { question: "How is the premium calculated?", answer: "Usually ~4% of market value annually, with possible discounts under schemes." },
+            { question: "Are there government-supported schemes?", answer: "Yes, many state and central schemes subsidise premiums for farmers." },
+            { question: "Which insurers offer it in India?", answer: "New India, Oriental, United India, National, SBI General, ICICI Lombard, Bajaj Allianz, HDFC ERGO and others." },
+            { question: "What documents are needed?", answer: "Proposal form, veterinary health certificate, cattle photos and ear-tag ID." },
+        ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1464472186810-92f1e85ac789?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                title: "Farmer’s Guide to Livestock Insurance",
+                description: "Learn how to protect your livestock investment from major risks.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1464472186810-92f1e85ac789?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                title: "Government Schemes for Cattle Owners",
+                description: "Find out how to get premium subsidies for your cattle insurance.",
+                link: "#",
+            },
+            {
+                image: "https://images.unsplash.com/photo-1464472186810-92f1e85ac789?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                title: "Best Practices in Livestock Management",
+                description: "Tips for keeping your livestock healthy and productive.",
+                link: "#",
+            },
+        ],
+        content: "Cattle Insurance is a vital safeguard for farmers, providing financial protection against losses from death, disease, accidents, theft and natural disasters. With affordable premiums and multiple coverage options, it ensures stability for rural livelihoods."
+    },
+    "stfi-insurance": {
+        title: "STFI (Storm, Tempest, Flood, Inundation) Insurance",
+        icon: STFIInsurance,
+        description: "Protection for your assets against natural disasters such as storms, cyclones, floods and heavy rains under Fire & Special Perils policies.",
+        hero: {
+            title: "Protect Your Assets from Natural Disasters",
+            subtitle: "Covers losses from storms, floods and heavy rains to keep your business secure ",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
 
-            subheading: "Comprehensive STFI coverage to protect homes, businesses and industries from severe weather-related losses.",
-            plans: [
-                {
-                    title: "STFI Insurance Cover",
-                    subtitle: "Under Fire & Special Perils Policy",
-                    icon: "Fire",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹5 lakh to ₹50+ crore Cover", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.75 – ₹3.5 per ₹1,000 sum insured",
-                    coverage: "₹5 lakh to ₹50+ crore (customizable)",
-                    details: [
-                        "Comprehensive protection against storm, flood, cyclone, tempest and inundation",
-                        "Covers structural and content damage (residential, commercial, industrial)",
-                        "Optional add-on under standard fire insurance",
-                        "Fast claim processing with expert assessment",
-                        "Suitable for individuals, SMEs & large enterprises"
-                    ]
-                },
-                {
-                    title: "New India Assurance",
-                    subtitle: "STFI Coverage (Standard Fire & Special Perils)",
-                    icon: "NewIndia",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹2 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.60 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.60 – ₹3.2 per ₹1,000 sum insured",
-                    coverage: "₹2 lakh to ₹100 crore (scalable)",
-                    details: [
-                        "Covers loss or damage from storm, cyclone, flood and inundation",
-                        "Protects both movable and immovable property",
-                        "Add-on available for business interruption",
-                        "Ideal for retail shops, factories, apartments",
-                        "Backed by strong public-sector claim network"
-                    ]
-                },
-                {
-                    title: "United India Insurance",
-                    subtitle: "STFI Protection (Fire & Allied Perils Policy)",
-                    icon: "United",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.75 – ₹3.5 per ₹1,000 insured amount",
-                    coverage: "₹1 lakh to ₹75 crore",
-                    details: [
-                        "Safeguards against storm, flood, tempest, hurricane, etc.",
-                        "Applicable to homes, warehouses, factories and offices",
-                        "Includes contents and building structure",
-                        "Optional cover for machinery damage due to water ingress",
-                        "Efficient state-wide claim handling"
-                    ]
-                },
-                {
-                    title: "ICICI Lombard",
-                    subtitle: "STFI Risk Cover (Part of Fire Insurance Policy)",
-                    icon: "Icicilom",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.85 – ₹3.0 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.85 – ₹3.0 per ₹1,000 insured value",
-                    coverage: "₹5 lakh to ₹100 crore",
-                    details: [
-                        "Covers natural disaster damages: cyclone, flood, heavy rainfall",
-                        "Instant digital policy issuance",
-                        "Bundled with fire & special peril cover",
-                        "Customizable add-ons for high-risk zones",
-                        "Ideal for SMEs and industrial properties"
-                    ]
-                },
-                {
-                    title: "HDFC Ergo",
-                    subtitle: "STFI Add-on Cover (Standard Fire Policy)",
-                    icon: "Hdfcergo",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹2 lakh to ₹50 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.70 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.70 – ₹3.2 per ₹1,000 sum insured",
-                    coverage: "₹2 lakh to ₹50 crore (or more on request)",
-                    details: [
-                        "Covers physical loss due to storm, cyclone, floods & inundation",
-                        "Suits commercial, residential and industrial assets",
-                        "Seamless digital claim registration",
-                        "Optional loss of profit (business interruption) cover",
-                        "End-to-end claim support with app integration"
-                    ]
-                },
-                {
-                    title: "Oriental Insurance",
-                    subtitle: "STFI Coverage (Fire & Special Perils Insurance)",
-                    icon: "Orintal",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.65 – ₹3.25 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.65 – ₹3.25 per ₹1,000 sum insured",
-                    coverage: "₹1 lakh to ₹100 crore (flexible)",
-                    details: [
-                        "Covers flood, storm, cyclone and inundation events",
-                        "Applicable to residential buildings, stocks and business assets",
-                        "Add-ons available for earthquake, terrorism and BI cover",
-                        "Transparent government-linked premium structure",
-                        "Fast regional claim settlement support"
-                    ]
-                }
-            ],
-            keyBenefits: [
-                { icon: "fas fa-wallet", title: "Financial Protection", desc: "Covers damage repair costs from natural disasters." },
-                { icon: "fas fa-handshake", title: "Peace of Mind", desc: "Stay secure knowing you are protected during extreme weather." },
-                { icon: "fas fa-cogs", title: "Quick Recovery", desc: "Ensures faster restoration and claims support after events." }
-            ],
-            faq: [
-                { question: "What is STFI in insurance?", answer: "It covers Storm, Tempest, Flood and Inundation under fire/property insurance for weather-related damages." },
-                { question: "What is the full form of STFI?", answer: "Storm, Tempest, Flood, Inundation." },
-                { question: "What is STFI cover?", answer: "Protection against windstorms, cyclones, heavy rain, floods and waterlogging damages." },
-                { question: "Which policies include STFI cover?", answer: "Included in SFSP, Bharat Griha Raksha, Bharat Sookshma/Madhyam Udyam Suraksha and industrial fire policies." },
-                { question: "What risks are covered under STFI?", answer: "Storm (strong winds), Tempest (severe storms), Flood (overflow of water) and Inundation (water accumulation)." }
-            ],
-            resources: [
-                {
-                    image: "https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?q=80&w=1170&auto=format&fit=crop",
-                    title: "Understanding STFI Coverage",
-                    description: "A complete guide to protecting your property from weather-related disasters.",
-                    link: "#"
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1170&auto=format&fit=crop",
-                    title: "How to Add STFI to Your Fire Policy",
-                    description: "Learn how to enhance your insurance with STFI protection.",
-                    link: "#"
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=1170&auto=format&fit=crop",
-                    title: "Natural Disaster Preparedness Tips",
-                    description: "Best practices for safeguarding your business during extreme weather.",
-                    link: "#"
-                }
-            ],
-            content: "STFI coverage is an essential safeguard under fire and special perils insurance, protecting against losses from storms, cyclones, floods and waterlogging. This add-on ensures that both structure and contents are secured against nature’s most damaging events."
-        },
-        "earthquake-volcano-insurance": {
-            title: "Earthquake & Volcanic Activity Insurance",
-            icon: EarthquakeInsurance,
-            description: "Protect your property, belongings and livelihood from the devastating effects of earthquakes and volcanic eruptions with comprehensive coverage options.",
-            hero: {
-                title: "Protect What Matters When the Ground Shakes",
-                subtitle: "Get comprehensive coverage against Earthquakes and Volcanic Eruptions",
-                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
+        subheading: "Comprehensive STFI coverage to protect homes, businesses and industries from severe weather-related losses.",
+        plans: [
+            {
+                title: "STFI Insurance Cover",
+                subtitle: "Under Fire & Special Perils Policy",
+                icon: "Fire",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹5 lakh to ₹50+ crore Cover", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.75 – ₹3.5 per ₹1,000 sum insured",
+                coverage: "₹5 lakh to ₹50+ crore (customizable)",
+                details: [
+                    "Comprehensive protection against storm, flood, cyclone, tempest and inundation",
+                    "Covers structural and content damage (residential, commercial, industrial)",
+                    "Optional add-on under standard fire insurance",
+                    "Fast claim processing with expert assessment",
+                    "Suitable for individuals, SMEs & large enterprises"
+                ]
             },
+            {
+                title: "New India Assurance",
+                subtitle: "STFI Coverage (Standard Fire & Special Perils)",
+                icon: "NewIndia",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹2 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.60 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.60 – ₹3.2 per ₹1,000 sum insured",
+                coverage: "₹2 lakh to ₹100 crore (scalable)",
+                details: [
+                    "Covers loss or damage from storm, cyclone, flood and inundation",
+                    "Protects both movable and immovable property",
+                    "Add-on available for business interruption",
+                    "Ideal for retail shops, factories, apartments",
+                    "Backed by strong public-sector claim network"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "STFI Protection (Fire & Allied Perils Policy)",
+                icon: "United",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.75 – ₹3.5 per ₹1,000 insured amount",
+                coverage: "₹1 lakh to ₹75 crore",
+                details: [
+                    "Safeguards against storm, flood, tempest, hurricane, etc.",
+                    "Applicable to homes, warehouses, factories and offices",
+                    "Includes contents and building structure",
+                    "Optional cover for machinery damage due to water ingress",
+                    "Efficient state-wide claim handling"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "STFI Risk Cover (Part of Fire Insurance Policy)",
+                icon: "Icicilom",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.85 – ₹3.0 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.85 – ₹3.0 per ₹1,000 insured value",
+                coverage: "₹5 lakh to ₹100 crore",
+                details: [
+                    "Covers natural disaster damages: cyclone, flood, heavy rainfall",
+                    "Instant digital policy issuance",
+                    "Bundled with fire & special peril cover",
+                    "Customizable add-ons for high-risk zones",
+                    "Ideal for SMEs and industrial properties"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "STFI Add-on Cover (Standard Fire Policy)",
+                icon: "Hdfcergo",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹2 lakh to ₹50 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.70 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.70 – ₹3.2 per ₹1,000 sum insured",
+                coverage: "₹2 lakh to ₹50 crore (or more on request)",
+                details: [
+                    "Covers physical loss due to storm, cyclone, floods & inundation",
+                    "Suits commercial, residential and industrial assets",
+                    "Seamless digital claim registration",
+                    "Optional loss of profit (business interruption) cover",
+                    "End-to-end claim support with app integration"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "STFI Coverage (Fire & Special Perils Insurance)",
+                icon: "Orintal",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.65 – ₹3.25 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.65 – ₹3.25 per ₹1,000 sum insured",
+                coverage: "₹1 lakh to ₹100 crore (flexible)",
+                details: [
+                    "Covers flood, storm, cyclone and inundation events",
+                    "Applicable to residential buildings, stocks and business assets",
+                    "Add-ons available for earthquake, terrorism and BI cover",
+                    "Transparent government-linked premium structure",
+                    "Fast regional claim settlement support"
+                ]
+            }
+        ],
+        keyBenefits: [
+            { image: StfiFinance, title: "Financial Protection", desc: "Covers damage repair costs from natural disasters." },
+            { image: StfiPeace, title: "Peace of Mind", desc: "Stay secure knowing you are protected during extreme weather." },
+            { image: StfiRecovery, title: "Quick Recovery", desc: "Ensures faster restoration and claims support after events." }
+        ],
+        faq: [
+            { question: "What is STFI in insurance?", answer: "It covers Storm, Tempest, Flood and Inundation under fire/property insurance for weather-related damages." },
+            { question: "What is the full form of STFI?", answer: "Storm, Tempest, Flood, Inundation." },
+            { question: "What is STFI cover?", answer: "Protection against windstorms, cyclones, heavy rain, floods and waterlogging damages." },
+            { question: "Which policies include STFI cover?", answer: "Included in SFSP, Bharat Griha Raksha, Bharat Sookshma/Madhyam Udyam Suraksha and industrial fire policies." },
+            { question: "What risks are covered under STFI?", answer: "Storm (strong winds), Tempest (severe storms), Flood (overflow of water) and Inundation (water accumulation)." }
+        ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?q=80&w=1170&auto=format&fit=crop",
+                title: "Understanding STFI Coverage",
+                description: "A complete guide to protecting your property from weather-related disasters.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1170&auto=format&fit=crop",
+                title: "How to Add STFI to Your Fire Policy",
+                description: "Learn how to enhance your insurance with STFI protection.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=1170&auto=format&fit=crop",
+                title: "Natural Disaster Preparedness Tips",
+                description: "Best practices for safeguarding your business during extreme weather.",
+                link: "#"
+            }
+        ],
+        content: "STFI coverage is an essential safeguard under fire and special perils insurance, protecting against losses from storms, cyclones, floods and waterlogging. This add-on ensures that both structure and contents are secured against nature’s most damaging events."
+    },
+    "earthquake-volcano-insurance": {
+        title: "Earthquake & Volcanic Activity Insurance",
+        icon: EarthquakeInsurance,
+        description: "Protect your property, belongings and livelihood from the devastating effects of earthquakes and volcanic eruptions with comprehensive coverage options.",
+        hero: {
+            title: "Protect What Matters When the Ground Shakes",
+            subtitle: "Get comprehensive coverage against Earthquakes and Volcanic Eruptions",
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
+        },
 
-            subheading: "Comprehensive add-on coverage under fire and special perils policies for seismic and volcanic risks.",
-            plans: [
-                {
-                    title: "Iffco Tokio",
-                    subtitle: "Earthquake & Volcanic Add-On (Fire & Special Perils Policy)",
-                    icon: "Iffcotokio",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹5 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.50 – ₹2.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.50 – ₹2.5 per ₹1,000 sum insured",
-                    coverage: "₹5 lakh to ₹100 crore+ (flexible)",
-                    details: [
-                        "Covers total/partial damage to structure & contents due to earthquakes",
-                        "Volcanic eruption damage covered as a natural catastrophe peril",
-                        "Add-on to fire & property insurance for full protection",
-                        "Ideal for seismic-prone residential and commercial assets",
-                        "Rapid claim settlement with digital documentation"
-                    ]
-                },
-                {
-                    title: "New India Assurance",
-                    subtitle: "EQ & Volcanic Activity Cover (SFSP Add-On)",
-                    icon: "NewIndia",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹2 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.45 – ₹2.75 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.45 – ₹2.75 per ₹1,000 insured value",
-                    coverage: "₹2 lakh to ₹100 crore+",
-                    details: [
-                        "Protects against shock, tremor and volcanic eruptions",
-                        "Covers building, contents, stock, plant & machinery",
-                        "Optional add-on under Standard Fire & Special Perils policy",
-                        "Available for homes, factories, warehouses, offices",
-                        "Government-regulated premiums ensure transparency"
-                    ]
-                },
-                {
-                    title: "United India Insurance",
-                    subtitle: "Earthquake Extension (Fire & Allied Perils)",
-                    icon: "United",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.55 – ₹2.65 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.55 – ₹2.65 per ₹1,000 sum insured",
-                    coverage: "₹1 lakh to ₹75 crore",
-                    details: [
-                        "Covers damage from seismic activity & volcanic eruption",
-                        "Structural collapse, content damage and fire post-earthquake covered",
-                        "Ideal for both private and commercial structures",
-                        "Claims processed based on structural integrity reports",
-                        "Comprehensive add-on under fire insurance policy"
-                    ]
-                },
-                {
-                    title: "ICICI Lombard",
-                    subtitle: "Earthquake & Volcanic Risk Cover (Fire Policy Add-on)",
-                    icon: "Icicilom",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.60 – ₹2.80 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.60 – ₹2.80 per ₹1,000 insured amount",
-                    coverage: "₹5 lakh to ₹100 crore",
-                    details: [
-                        "Provides full protection against earthquake shocks & volcanic impact",
-                        "Applicable to residential, industrial & commercial buildings",
-                        "Covers fire following quake, structural damage and loss of contents",
-                        "Easy claim filing via mobile or portal",
-                        "Includes post-disaster inspection assistance"
-                    ]
-                },
-                {
-                    title: "HDFC Ergo",
-                    subtitle: "Earthquake & Volcanic Activity Cover (Standard Fire Policy Add-on)",
-                    icon: "Hdfcergo",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹2 lakh to ₹50 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.50 – ₹2.70 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.50 – ₹2.70 per ₹1,000 sum insured",
-                    coverage: "₹2 lakh to ₹50 crore+",
-                    details: [
-                        "Comprehensive coverage for ground shaking, lava damage and structural failure",
-                        "Ideal for seismic zones III, IV and V properties",
-                        "Easy to attach as an extension to fire or home policies",
-                        "Quick claims with on-ground surveyor assistance",
-                        "App-enabled claim tracking and instant document upload"
-                    ]
-                },
-                {
-                    title: "Oriental Insurance",
-                    subtitle: "Earthquake/Volcanic Risk Add-on (Fire & Special Perils)",
-                    icon: "Orintal",
-                    iconBg: "bg-blue-50",
-                    iconColor: "text-[#F26422]",
-                    tags: [
-                        { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
-                        { text: "₹0.45 – ₹2.60 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
-                    ],
-                    starting: "₹0.45 – ₹2.60 per ₹1,000 sum insured",
-                    coverage: "₹1 lakh to ₹100 crore",
-                    details: [
-                        "Covers losses due to tremors, volcanic eruptions, fire following quake",
-                        "Suits commercial complexes, warehouses & homes in high-risk areas",
-                        "Structured payouts based on building material type & location",
-                        "IRDAI-compliant with consistent claim support",
-                        "Add-on available with minimal paperwork"
-                    ]
-                }
-            ],
-            keyBenefits: [
-                { icon: "fas fa-globe", title: "Property Damage Coverage", desc: "Covers repair or replacement costs for homes, buildings and structures damaged by earthquakes or volcanic eruptions." },
-                { icon: "fas fa-shield-alt", title: "Contents Protection", desc: "Includes coverage for personal belongings, furniture and appliances damaged due to ground shaking or ashfall." },
-                { icon: "fas fa-ban", title: "Temporary Living Expenses", desc: "Pays for alternate accommodation and essential living costs if your home becomes uninhabitable." }
-            ],
-            faq: [
-                { question: "What does earthquake and volcanic activity insurance cover?", answer: "Covers damage to property and belongings from earthquakes, eruptions, ash fall, lava flow and related events." },
-                { question: "Is this coverage included in standard home insurance?", answer: "Usually not. It is often an add-on or a separate policy because these risks are specialized." },
-                { question: "Who should consider purchasing this insurance?", answer: "Homeowners, business owners and investors in high-risk zones." },
-                { question: "How are premiums calculated for this insurance?", answer: "Based on location, construction type, property value and regional risk level." },
-                { question: "What steps should I take after an earthquake or volcanic event?", answer: "Ensure safety first, document damages with photos/videos, notify your insurer promptly and file a claim with all necessary details." },
-                { question: "Does this insurance cover temporary living expenses if my home is uninhabitable?", answer: "Some policies include this—check your policy for details." }
-            ],
-            resources: [
-                {
-                    image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=1170&auto=format&fit=crop",
-                    title: "Understanding Earthquake Insurance",
-                    description: "Know how to secure your property against seismic risks.",
-                    link: "#"
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=1170&auto=format&fit=crop",
-                    title: "Volcanic Eruption Preparedness",
-                    description: "Steps to protect your property and family from volcanic hazards.",
-                    link: "#"
-                },
-                {
-                    image: "https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1170&auto=format&fit=crop",
-                    title: "Why Add EQ Coverage to Fire Insurance?",
-                    description: "Learn why earthquake and volcanic risk cover is essential.",
-                    link: "#"
-                }
-            ],
-            content: "Earthquake and Volcanic Activity Insurance is an essential add-on to standard fire or property insurance. It protects both the structure and contents against seismic and volcanic risks, including fire following an earthquake. This coverage is crucial for properties located in high-risk seismic zones or volcanic regions."
-        },
-        "tunnel-work-insurance": {
-            title: "Leg Tunnel Work Insurance",
-            icon: LegTunnelInsurance,
-            description: "Specialized coverage designed to protect workers, equipment and projects in tunnel construction, ensuring safety and minimizing financial risk during underground works.",
-            hero: {
-                title: "Secure Your Leg Tunnel Project with Comprehensive Insurance",
-                subtitle: "Protect Workers and Projects with Specialized Tunnel Work Insurance",
-                button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
+        subheading: "Comprehensive add-on coverage under fire and special perils policies for seismic and volcanic risks.",
+        plans: [
+            {
+                title: "Iffco Tokio",
+                subtitle: "Earthquake & Volcanic Add-On (Fire & Special Perils Policy)",
+                icon: "Iffcotokio",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹5 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.50 – ₹2.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.50 – ₹2.5 per ₹1,000 sum insured",
+                coverage: "₹5 lakh to ₹100 crore+ (flexible)",
+                details: [
+                    "Covers total/partial damage to structure & contents due to earthquakes",
+                    "Volcanic eruption damage covered as a natural catastrophe peril",
+                    "Add-on to fire & property insurance for full protection",
+                    "Ideal for seismic-prone residential and commercial assets",
+                    "Rapid claim settlement with digital documentation"
+                ]
             },
+            {
+                title: "New India Assurance",
+                subtitle: "EQ & Volcanic Activity Cover (SFSP Add-On)",
+                icon: "NewIndia",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹2 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.45 – ₹2.75 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.45 – ₹2.75 per ₹1,000 insured value",
+                coverage: "₹2 lakh to ₹100 crore+",
+                details: [
+                    "Protects against shock, tremor and volcanic eruptions",
+                    "Covers building, contents, stock, plant & machinery",
+                    "Optional add-on under Standard Fire & Special Perils policy",
+                    "Available for homes, factories, warehouses, offices",
+                    "Government-regulated premiums ensure transparency"
+                ]
+            },
+            {
+                title: "United India Insurance",
+                subtitle: "Earthquake Extension (Fire & Allied Perils)",
+                icon: "United",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.55 – ₹2.65 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.55 – ₹2.65 per ₹1,000 sum insured",
+                coverage: "₹1 lakh to ₹75 crore",
+                details: [
+                    "Covers damage from seismic activity & volcanic eruption",
+                    "Structural collapse, content damage and fire post-earthquake covered",
+                    "Ideal for both private and commercial structures",
+                    "Claims processed based on structural integrity reports",
+                    "Comprehensive add-on under fire insurance policy"
+                ]
+            },
+            {
+                title: "ICICI Lombard",
+                subtitle: "Earthquake & Volcanic Risk Cover (Fire Policy Add-on)",
+                icon: "Icicilom",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.60 – ₹2.80 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.60 – ₹2.80 per ₹1,000 insured amount",
+                coverage: "₹5 lakh to ₹100 crore",
+                details: [
+                    "Provides full protection against earthquake shocks & volcanic impact",
+                    "Applicable to residential, industrial & commercial buildings",
+                    "Covers fire following quake, structural damage and loss of contents",
+                    "Easy claim filing via mobile or portal",
+                    "Includes post-disaster inspection assistance"
+                ]
+            },
+            {
+                title: "HDFC Ergo",
+                subtitle: "Earthquake & Volcanic Activity Cover (Standard Fire Policy Add-on)",
+                icon: "Hdfcergo",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹2 lakh to ₹50 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.50 – ₹2.70 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.50 – ₹2.70 per ₹1,000 sum insured",
+                coverage: "₹2 lakh to ₹50 crore+",
+                details: [
+                    "Comprehensive coverage for ground shaking, lava damage and structural failure",
+                    "Ideal for seismic zones III, IV and V properties",
+                    "Easy to attach as an extension to fire or home policies",
+                    "Quick claims with on-ground surveyor assistance",
+                    "App-enabled claim tracking and instant document upload"
+                ]
+            },
+            {
+                title: "Oriental Insurance",
+                subtitle: "Earthquake/Volcanic Risk Add-on (Fire & Special Perils)",
+                icon: "Orintal",
+                iconBg: "bg-blue-50",
+                iconColor: "text-[#F26422]",
+                tags: [
+                    { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
+                    { text: "₹0.45 – ₹2.60 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
+                ],
+                starting: "₹0.45 – ₹2.60 per ₹1,000 sum insured",
+                coverage: "₹1 lakh to ₹100 crore",
+                details: [
+                    "Covers losses due to tremors, volcanic eruptions, fire following quake",
+                    "Suits commercial complexes, warehouses & homes in high-risk areas",
+                    "Structured payouts based on building material type & location",
+                    "IRDAI-compliant with consistent claim support",
+                    "Add-on available with minimal paperwork"
+                ]
+            }
+        ],
+        keyBenefits: [
+            { image: EarthDamage, title: "Property Damage Coverage", desc: "Covers repair or replacement costs for homes, buildings and structures damaged by earthquakes or volcanic eruptions." },
+            { image: EarthProtection, title: "Contents Protection", desc: "Includes coverage for personal belongings, furniture and appliances damaged due to ground shaking or ashfall." },
+            { image: EarthExpenses, title: "Temporary Living Expenses", desc: "Pays for alternate accommodation and essential living costs if your home becomes uninhabitable." }
+        ],
+        faq: [
+            { question: "What does earthquake and volcanic activity insurance cover?", answer: "Covers damage to property and belongings from earthquakes, eruptions, ash fall, lava flow and related events." },
+            { question: "Is this coverage included in standard home insurance?", answer: "Usually not. It is often an add-on or a separate policy because these risks are specialized." },
+            { question: "Who should consider purchasing this insurance?", answer: "Homeowners, business owners and investors in high-risk zones." },
+            { question: "How are premiums calculated for this insurance?", answer: "Based on location, construction type, property value and regional risk level." },
+            { question: "What steps should I take after an earthquake or volcanic event?", answer: "Ensure safety first, document damages with photos/videos, notify your insurer promptly and file a claim with all necessary details." },
+            { question: "Does this insurance cover temporary living expenses if my home is uninhabitable?", answer: "Some policies include this—check your policy for details." }
+        ],
+        resources: [
+            {
+                image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=1170&auto=format&fit=crop",
+                title: "Understanding Earthquake Insurance",
+                description: "Know how to secure your property against seismic risks.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1505839673365-e3971f8d9184?q=80&w=1170&auto=format&fit=crop",
+                title: "Volcanic Eruption Preparedness",
+                description: "Steps to protect your property and family from volcanic hazards.",
+                link: "#"
+            },
+            {
+                image: "https://images.unsplash.com/photo-1527489377706-5bf97e608852?q=80&w=1170&auto=format&fit=crop",
+                title: "Why Add EQ Coverage to Fire Insurance?",
+                description: "Learn why earthquake and volcanic risk cover is essential.",
+                link: "#"
+            }
+        ],
+        content: "Earthquake and Volcanic Activity Insurance is an essential add-on to standard fire or property insurance. It protects both the structure and contents against seismic and volcanic risks, including fire following an earthquake. This coverage is crucial for properties located in high-risk seismic zones or volcanic regions."
+    },
+    "tunnel-work-insurance": {
+        title: "Leg Tunnel Work Insurance",
+        icon: LegTunnelInsurance,
+        description: "Specialized coverage designed to protect workers, equipment and projects in tunnel construction, ensuring safety and minimizing financial risk during underground works.",
+        hero: {
+            title: "Secure Your Leg Tunnel Project with Comprehensive Insurance",
+            subtitle: "Protect Workers and Projects with Specialized Tunnel Work Insurance",
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
+        },
 
         subheading: "Comprehensive engineering risk coverage for tunnel construction, boiler equipment and high-pressure underground works.",
         plans: [
@@ -2628,9 +2759,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             }
         ],
         keyBenefits: [
-            { icon: "fas fa-hard-hat", title: "Efficient Underground Access", desc: "Enables safe and direct access to deep construction or mining areas." },
-            { icon: "fas fa-user-shield", title: "Improved Worker Safety", desc: "Designed to reduce risk in confined and high-pressure environments." },
-            { icon: "fas fa-project-diagram", title: "Supports Critical Infrastructure", desc: "Essential for laying utilities, transportation tunnels and structural foundations." }
+            { image: TunnelAccess, title: "Efficient Underground Access", desc: "Enables safe and direct access to deep construction or mining areas." },
+            { image: TunnelSafety, title: "Improved Worker Safety", desc: "Designed to reduce risk in confined and high-pressure environments." },
+            { image: TunnelCritical, title: "Supports Critical Infrastructure", desc: "Essential for laying utilities, transportation tunnels and structural foundations." }
         ],
         faq: [
             { question: "What is Leg Tunnel Work Insurance?", answer: "It’s specialized insurance coverage for workers and projects involved in tunnel construction, including protection for accidents, injuries and property damage." },
@@ -2800,19 +2931,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         ],
 
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "Protection Against Loss or Damage", desc: "Safeguards important documents from fire, theft or natural disasters." },
-            { icon: "fas fa-file-medical", title: "Restoration and Recovery", desc: "Covers the cost of restoring or replacing lost or damaged documents." },
-            { icon: "fas fa-peace", title: "Peace of Mind", desc: "Ensures legal, financial and personal records are secured and protected." }
+            { image: ValuableLoss, title: "Protection Against Loss or Damage", desc: "Safeguards important documents from fire, theft or natural disasters." },
+            { image: ValuableRecovery, title: "Restoration and Recovery", desc: "Covers the cost of restoring or replacing lost or damaged documents." },
+            { image: ValuablePeace, title: "Peace of Mind", desc: "Ensures legal, financial and personal records are secured and protected." }
         ],
 
-            faq: [
-                { question: "What is Valuable Documents Insurance?", answer: "A specialized policy that protects against loss, theft or damage to important documents like deeds, contracts and certificates." },
-                { question: "What types of documents are covered?", answer: "Typically covered documents include property deeds and titles, business contracts and agreements, certificates (birth, marriage and academic etc.), legal documents, financial records, blueprints and architectural plans" },
-                { question: "What risks are covered under this policy?", answer: "Fire and smoke damage, theft or burglary, accidental damage or misplacement, water damage (e.g. from floods or pipe bursts), vandalism or sabotage" },
-                { question: "Who should consider this insurance?", answer: "Individuals with irreplaceable personal or legal documents, businesses, law firms and architects, educational institutions and medical offices, anyone storing critical documents physically." },
-                { question: "Is digital data or media covered?", answer: "Some policies may include coverage for digital files, hard drives and storage media—check specific terms." },
-                { question: "Does this insurance cover document recovery costs?", answer: "Yes, most policies include restoration, duplication, notarization or reissue costs." }
-            ],
+        faq: [
+            { question: "What is Valuable Documents Insurance?", answer: "A specialized policy that protects against loss, theft or damage to important documents like deeds, contracts and certificates." },
+            { question: "What types of documents are covered?", answer: "Typically covered documents include property deeds and titles, business contracts and agreements, certificates (birth, marriage and academic etc.), legal documents, financial records, blueprints and architectural plans" },
+            { question: "What risks are covered under this policy?", answer: "Fire and smoke damage, theft or burglary, accidental damage or misplacement, water damage (e.g. from floods or pipe bursts), vandalism or sabotage" },
+            { question: "Who should consider this insurance?", answer: "Individuals with irreplaceable personal or legal documents, businesses, law firms and architects, educational institutions and medical offices, anyone storing critical documents physically." },
+            { question: "Is digital data or media covered?", answer: "Some policies may include coverage for digital files, hard drives and storage media—check specific terms." },
+            { question: "Does this insurance cover document recovery costs?", answer: "Yes, most policies include restoration, duplication, notarization or reissue costs." }
+        ],
 
         resources: [
             {
@@ -2851,9 +2982,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         subheading: "Comprehensive protection for contractor-owned or leased machinery, ensuring minimal downtime and financial security in case of damage or loss.",
 
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "All-Risk Protection", desc: "Covers damage, theft, fire and breakdowns." },
-            { icon: "fas fa-truck-loading", title: "On-Site & Transit Coverage", desc: "Ensures equipment is protected wherever it operates." },
-            { icon: "fas fa-business-time", title: "Minimized Downtime", desc: "Fast claims help reduce project delays and losses." }
+            { image: PlantProtection, title: "All-Risk Protection", desc: "Covers damage, theft, fire and breakdowns." },
+            { image: PlantOnsite, title: "On-Site & Transit Coverage", desc: "Ensures equipment is protected wherever it operates." },
+            { image: PlantMinimises, title: "Minimized Downtime", desc: "Fast claims help reduce project delays and losses." }
         ],
 
         plans: [
@@ -3016,18 +3147,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         icon: PublicLiability,
         description: "Protects businesses from legal and financial liabilities arising from third-party bodily injury, property damage and associated legal costs.",
 
-            hero: {
-                title: "Protect Your Business from Third-Party Risks",
-                subtitle: "Coverage for injury, property damage and legal costs — stay secure, stay compliant",
-                button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
-            },
+        hero: {
+            title: "Protect Your Business from Third-Party Risks",
+            subtitle: "Coverage for injury, property damage and legal costs — stay secure, stay compliant",
+            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+        },
 
         subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death or property damage.",
 
         keyBenefits: [
-            { icon: "fas fa-user-shield", title: "Covers Third-Party Injuries", desc: "Protects against legal claims for bodily harm." },
-            { icon: "fas fa-home", title: "Property Damage Protection", desc: "Covers accidental damage to third-party property." },
-            { icon: "fas fa-gavel", title: "Legal Expense Coverage", desc: "Pays for legal defense and settlement costs." }
+            { image: PublicCover, title: "Covers Third-Party Injuries", desc: "Protects against legal claims for bodily harm." },
+            { image: PublicDamage, title: "Property Damage Protection", desc: "Covers accidental damage to third-party property." },
+            { image: PublicLegal, title: "Legal Expense Coverage", desc: "Pays for legal defense and settlement costs." }
         ],
 
         plans: [
@@ -3192,9 +3323,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         subheading: "Comprehensive insurance for agricultural pump sets, ensuring uninterrupted irrigation and protection against theft, fire, lightning and breakdowns.",
 
         keyBenefits: [
-            { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Protects against theft, fire, lightning and breakdowns." },
-            { icon: "fas fa-wallet", title: "Affordable Premiums", desc: "Cost-effective protection tailored for farmers." },
-            { icon: "fas fa-water", title: "Continuous Operations", desc: "Minimizes disruption to irrigation, ensuring your crops stay nourished." }
+            { image: AgriCoverage, title: "Comprehensive Coverage", desc: "Protects against theft, fire, lightning and breakdowns." },
+            { image: AgriPre, title: "Affordable Premiums", desc: "Cost-effective protection tailored for farmers." },
+            { image: AgriOpt, title: "Continuous Operations", desc: "Minimizes disruption to irrigation, ensuring your crops stay nourished." }
         ],
 
         plans: [
@@ -3345,9 +3476,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         subheading: "Comprehensive insurance for construction projects, covering accidental damage, material loss and third-party liabilities from initiation to completion.",
 
         keyBenefits: [
-            { icon: "fas fa-hard-hat", title: "Comprehensive Project Coverage", desc: "Protects construction works, materials and on-site equipment against accidental damage." },
-            { icon: "fas fa-user-shield", title: "Third-Party Liability Protection", desc: "Covers legal liability for injury or property damage to third parties during construction." },
-            { icon: "fas fa-coins", title: "Minimized Financial Loss", desc: "Reduces out-of-pocket expenses from unforeseen site incidents, delays or damage." }
+            { image: Carcoverage, title: "Comprehensive Project Coverage", desc: "Protects construction works, materials and on-site equipment against accidental damage." },
+            { image: CarPro, title: "Third-Party Liability Protection", desc: "Covers legal liability for injury or property damage to third parties during construction." },
+            { image: CarLoss, title: "Minimized Financial Loss", desc: "Reduces out-of-pocket expenses from unforeseen site incidents, delays or damage." }
         ],
 
         plans: [
@@ -3519,9 +3650,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities and unforeseen incidents from setup to result day.",
 
         keyBenefits: [
-            { icon: "fas fa-box", title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths and other essential assets." },
-            { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
-            { icon: "fas fa-truck-moving", title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
+            { image: EarCov, title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths and other essential assets." },
+            { image:EarLiab, title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
+            { image: EarAcc, title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
         ],
 
         plans: [
@@ -3691,9 +3822,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             "Specialized insurance to protect shopfront, display and commercial plate glass from accidental breakages, ensuring minimal downtime and fast repairs.",
 
         keyBenefits: [
-            { icon: "fas fa-bolt", title: "Fast Claims", desc: "Claim processed within 30 days, hassle-free approval." },
-            { icon: "fas fa-shield-alt", title: "Tempered Protection", desc: "Covers accidental breakage, including safety-glass and films." },
-            { icon: "fas fa-tools", title: "Minimal Downtime", desc: "Includes temporary boarding for continued operations." }
+            { image: PlateClaims, title: "Fast Claims", desc: "Claim processed within 30 days, hassle-free approval." },
+            { image: PlateProtection, title: "Tempered Protection", desc: "Covers accidental breakage, including safety-glass and films." },
+            { image: PlateMinimal, title: "Minimal Downtime", desc: "Includes temporary boarding for continued operations." }
         ],
 
         plans: [
@@ -3844,7 +3975,6 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         resources: []
     },
-
     "fidelity-insurance": {
         "title": "Fidelity Insurance",
         "icon": FidelityInsurance,
@@ -3859,9 +3989,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "subheading": "Comprehensive protection against financial losses caused by dishonest acts of employees, helping you secure your assets, maintain trust and safeguard your reputation.",
 
         "keyBenefits": [
-            { "icon": "fas fa-shield-alt", "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud or embezzlement." },
-            { "icon": "fas fa-handshake", "title": "Peace of Mind", "desc": "Safeguards your business assets and reputation." },
-            { "icon": "fas fa-cogs", "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
+            { image: FidelityPro, "title": "Financial Protection", "desc": "Covers losses from employee theft, fraud or embezzlement." },
+            { image: FidelityPeace, "title": "Peace of Mind", "desc": "Safeguards your business assets and reputation." },
+            { image: FidelityCov, "title": "Comprehensive Coverage", "desc": "Protects against both intentional and accidental dishonest acts." }
         ],
 
         "plans": [
@@ -4032,9 +4162,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "subheading": "Specialized protection for businesses, agencies and content creators against legal liabilities from print, digital and broadcast media operations.",
 
         "keyBenefits": [
-            { "icon": "fas fa-cogs", "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel and slander claims." },
-            { "icon": "fas fa-globe", "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
-            { "icon": "fas fa-shield-alt", "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast and social media." }
+            { image: MultimediaPro, "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel and slander claims." },
+            { image: MultimediaCopy, "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
+            { image: MultimediaRisk, "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast and social media." }
         ],
 
         "plans": [
@@ -4200,9 +4330,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "subheading": "Specialized coverage against kidnap, ransom demands, extortion threats and wrongful detention, with 24/7 crisis response and worldwide protection.",
 
         "keyBenefits": [
-            { "icon": "fas fa-hand-holding-usd", "title": "Financial Protection", "desc": "Covers ransom payments, loss of income and related expenses." },
-            { "icon": "fas fa-user-shield", "title": "Crisis Response Support", "desc": "Access to expert negotiators, consultants and legal advisors." },
-            { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protection for individuals and employees anywhere in the world." }
+            { image: KidnapPro, "title": "Financial Protection", "desc": "Covers ransom payments, loss of income and related expenses." },
+            { image: KidnapCrisis, "title": "Crisis Response Support", "desc": "Access to expert negotiators, consultants and legal advisors." },
+            { image: KidnapGlobal, "title": "Global Coverage", "desc": "Protection for individuals and employees anywhere in the world." }
         ],
 
         "plans": [
@@ -4375,9 +4505,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "subheading": "Safeguard your livelihood with crop insurance plans that cover yield loss, post-harvest damage, pest attacks and unpredictable weather conditions—tailored for farmers of all scales.",
 
         "keyBenefits": [
-            { "icon": "fas fa-seedling", "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests and crop failure." },
-            { "icon": "fas fa-hand-holding-usd", "title": "Risk Mitigation", "desc": "Helps stabilize income during unpredictable farming conditions." },
-            { "icon": "fas fa-peace", "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
+            { image: CropFinance, "title": "Financial Security", "desc": "Protects against losses due to natural disasters, pests and crop failure." },
+            { image: CropRisk, "title": "Risk Mitigation", "desc": "Helps stabilize income during unpredictable farming conditions." },
+            { image: CropPeace, "title": "Peace of Mind", "desc": "Provides coverage for both small and large-scale farmers." }
         ],
 
         "plans": [
@@ -4541,9 +4671,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "subheading": "Tailored insurance solutions for fine art collectors, galleries and institutions, ensuring peace of mind and financial protection against unforeseen risks anywhere in the world.",
 
         "keyBenefits": [
-            { "icon": "fas fa-shield-alt", "title": "Loss & Theft Protection", "desc": "Covers theft, loss or accidental damage to artworks." },
-            { "icon": "fas fa-tools", "title": "Restoration Coverage", "desc": "Includes costs for repair and restoration of damaged pieces." },
-            { "icon": "fas fa-globe", "title": "Global Coverage", "desc": "Protects your art whether at home, in transit or on display worldwide." }
+            { image: ArtLoss, "title": "Loss & Theft Protection", "desc": "Covers theft, loss or accidental damage to artworks." },
+            { image: ArtCoverage, "title": "Restoration Coverage", "desc": "Includes costs for repair and restoration of damaged pieces." },
+            { image: ArtGlobal, "title": "Global Coverage", "desc": "Protects your art whether at home, in transit or on display worldwide." }
         ],
 
         "plans": [
@@ -4810,9 +4940,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { icon: "fas fa-seedling", title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment and property." },
-            { icon: "fas fa-shield-alt", title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft and accidents." },
-            { icon: "fas fa-cogs", title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
+            { image: FarmerCov, title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment and property." },
+            { image: FarmerRisk, title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft and accidents." },
+            { image: FarmerOptions, title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
         ],
         faq: [
             { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery and property under one policy." },
@@ -4859,9 +4989,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         subheading: "Safeguard your physical assets, stock, machinery and legal liabilities with customizable all-in-one protection plans tailored for small to medium enterprises.",
 
         keyBenefits: [
-            { icon: "fas fa-fire-extinguisher", title: "Covers Fire, Theft & Natural Calamities", desc: "Safeguards physical assets from major risks" },
-            { icon: "fas fa-industry", title: "Protects Stock & Machinery", desc: "Ensures coverage for damage or loss to business assets" },
-            { icon: "fas fa-balance-scale", title: "Liability Protection", desc: "Covers legal liabilities to third parties" }
+            { image: SurakshaCover, title: "Covers Fire, Theft & Natural Calamities", desc: "Safeguards physical assets from major risks" },
+            { image: SurakshaPro, title: "Protects Stock & Machinery", desc: "Ensures coverage for damage or loss to business assets" },
+            { image: SurakshaLiability, title: "Liability Protection", desc: "Covers legal liabilities to third parties" }
         ],
 
         plans: [
@@ -5040,9 +5170,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         subheading: "Safeguard your investments and overseas operations from losses caused by political instability, ensuring minimal disruption to your business.",
 
         keyBenefits: [
-            { icon: "fas fa-flag", title: "Protection Against Political Instability", desc: "Covers losses from events like war, terrorism and civil unrest." },
-            { icon: "fas fa-hand-holding-usd", title: "Safeguards Investments", desc: "Provides coverage for expropriation or nationalization of assets." },
-            { icon: "fas fa-business-time", title: "Minimizes Business Interruptions", desc: "Protects against disruptions due to political events in foreign markets." }
+            { image: PoliticalPro, title: "Protection Against Political Instability", desc: "Covers losses from events like war, terrorism and civil unrest." },
+            { image: PoliticalSafe, title: "Safeguards Investments", desc: "Provides coverage for expropriation or nationalization of assets." },
+            { image: PoliticalMin, title: "Minimizes Business Interruptions", desc: "Protects against disruptions due to political events in foreign markets." }
         ],
 
         plans: [
@@ -5209,17 +5339,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         keyBenefits: [
             {
-                icon: "fas fa-shield-alt",
+                image: MutualRisk,
                 title: "Covers Non‑Market Risks",
                 desc: "Protects against fraud, operational errors, cyber threats and vendor failures."
             },
             {
-                icon: "fas fa-user-check",
+                image: MutualBoost,
                 title: "Boosts Investor Trust",
                 desc: "Enhances credibility and confidence with robust risk transfer and compliance support."
             },
             {
-                icon: "fas fa-business-time",
+                image: MutualBusiness,
                 title: "Ensures Business Continuity",
                 desc: "Minimizes financial disruption and downtime during unforeseen events."
             }
@@ -5417,17 +5547,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         keyBenefits: [
             {
-                icon: "fas fa-chart-line",
+                image: DelayRev,
                 title: "Covers Revenue Loss",
                 desc: "Compensates for income lost when project timelines are disrupted due to cargo-related delays."
             },
             {
-                icon: "fas fa-ship",
+                image: DelayMarine,
                 title: "Linked to Marine Cargo Risks",
                 desc: "Extends protection to delays arising from damaged, lost or late-arriving cargo."
             },
             {
-                icon: "fas fa-business-time",
+                image: DelayTrack,
                 title: "Keeps Projects on Track",
                 desc: "Ensures financial stability even when shipping disruptions impact your schedules."
             }
