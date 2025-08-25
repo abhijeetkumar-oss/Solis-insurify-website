@@ -21,84 +21,100 @@ const PrivacyPolicyPage = () => {
           <div>
             <h2 className="text-xl font-semibold mb-2">1. Scope of This Policy</h2>
             <p>
-              This policy applies to our website, communications and services.
-              We act solely as an intermediary between clients and insurance
-              companies. We do not collect or process any payments directly —
-              all financial transactions are completed on the respective
-              insurance company’s official website.
+              This policy governs the use of our website and services through which we act as an intermediary between you (policy seeker) and insurance providers. We reserve the right to revise this policy at any time at our sole discretion. 
             </p>
           </div>
 
           {/* 2 */}
+            <div>
+            <h2 className="text-xl font-semibold mb-2">2. Data Collection</h2>
+            <p>
+              We collect personal information only when you voluntarily provide it—for example, when registering for quotes, submitting insurance details or requesting support. Minimal identity data (e.g., name, contact information, basic risk/demographic details) is necessary for facilitating insurance offerings.
+            </p>
+          </div>
           <div>
-            <h2 className="text-xl font-semibold mb-2">2. Information We Collect</h2>
+            <h2 className="text-xl font-semibold mb-2">3. Use of Personal Information</h2>
+            <span className="text-gray-500">
+             Your data allows us to:
+            </span>
             <ul className="list-disc pl-6 space-y-2">
               <li>
-                <strong>Personal Information:</strong> Name, email address, phone
-                number and basic demographic details.
+            Facilitate and tailor insurance quotes and services;
               </li>
               <li>
-                <strong>Insurance Preferences:</strong> Information you share with
-                us to help match you with suitable insurance products (e.g., type
-                of coverage, sum assured preferences).
+              Deliver communications (quotes, policy updates, reminders)—with opt-out options where applicable;
               </li>
               <li>
-                <strong>Communication Records:</strong> Emails, messages or calls
-                exchanged for service-related purposes.
+               Conduct internal analytics (e.g., anonymized user trends) to improve service delivery, always in aggregate form.
               </li>
             </ul>
           </div>
 
           {/* 3 */}
           <div>
-            <h2 className="text-xl font-semibold mb-2">3. How We Use Your Information</h2>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Providing insurance quotes, comparisons and recommendations.</li>
-              <li>
-                Connecting you with the insurance company’s official website for
-                application and payment.
-              </li>
-              <li>Communicating updates, reminders and service-related information.</li>
-              <li>Maintaining internal records and improving our services.</li>
-            </ul>
+            <h2 className="text-xl font-semibold mb-2">4. Data Sharing & Third Parties</h2>
+          <p>
+             We do not sell or lease your personal information. We may share your data with affiliated insurance partners only to fulfill your service requests and only if you have expressly consented to such sharing. We may also disclose your data to third parties if legally required or to protect our rights, users or property.
+            </p>
           </div>
 
           {/* 4 */}
-          <div>
-            <h2 className="text-xl font-semibold mb-2">4. Sharing of Information</h2>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <strong>Insurance Companies:</strong> To facilitate policy
-                inquiries, applications and servicing.
-              </li>
-              <li>
-                <strong>Regulatory Bodies:</strong> When required to comply with
-                laws and regulations.
-              </li>
-            </ul>
+         <div>
+            <h2 className="text-xl font-semibold mb-2">5. Your Communications Preferences</h2>
+          <p>
+             Unless you opt out, we may send you service-related or occasional promotional communications. All marketing communications will include an easy opt-out mechanism, such as an unsubscribe link or instructions to contact our support.
+            </p>
           </div>
-
           {/* 5 */}
           <div>
-            <h2 className="text-xl font-semibold mb-2">5. Third-Party Websites</h2>
+            <h2 className="text-xl font-semibold mb-2">6.  Cookies & Analytics</h2>
             <p>
-              Our website contains links to insurance company websites where you
-              may complete applications and make payments. We are not responsible
-              for the privacy practices or content of these third-party websites.
-              We encourage you to review their Privacy Policies before providing
-              any information.
+            We use cookies and similar technologies to enhance platform functionality, user experience and analytics (e.g., site usage and performance). These tools help us understand how you interact with our platform. Cookie-specific information will be disclosed in our separate Cookie Policy.
             </p>
           </div>
 
           {/* 6 */}
           <div>
-            <h2 className="text-xl font-semibold mb-2">6. Data Security</h2>
+            <h2 className="text-xl font-semibold mb-2">7. Links to Other Websites</h2>
             <p>
-              We take reasonable measures to protect your personal data from
-              unauthorized access, disclosure or misuse. However, no data
-              transmission over the internet can be guaranteed to be completely
-              secure.
+            Our platform may contain links to external sites managed by insurance partners or resource providers. We are not responsible for their content, privacy practices or data usage. We encourage you to read their respective privacy policies before sharing any information.
             </p>
+          </div>
+          <div>
+            <h2 className="text-xl font-semibold mb-2">8. Security Measures</h2>
+            <p>
+          We adopt industry-standard security protocols—such as encryption, secure servers and access controls—to safeguard your data. However, please recognize that no online transmission or storage system is completely foolproof.
+            </p>
+          </div>
+           <div>
+            <h2 className="text-xl font-semibold mb-2">9. Disclaimer & “As-Is” Basis
+</h2>
+            <p>
+         All content on our site and platform is provided "as-is," without warranties of any kind—express or implied—including accuracy or fitness for a particular purpose. Your use of our services is at your own risk.
+            </p>
+          </div>
+          <div>
+            <h2 className="text-xl font-semibold mb-2">10. Your Rights</h2>
+            <span className="text-gray-500">
+            Depending on applicable regulations, you may have rights to:
+            </span>
+            <ul className="list-disc pl-6 space-y-2">
+              <li>
+           Access or correct your personal data.
+              </li>
+              <li>
+             Request deletion.
+              </li>
+              <li>
+             Object to or restrict processing.
+              </li>
+               <li>
+             Object to or restrict processing.
+              </li>
+              <li>
+              Revoke previously provided consent.
+              </li>
+            </ul>
           </div>
 
           {/* Contact */}

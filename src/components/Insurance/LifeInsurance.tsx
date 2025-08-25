@@ -335,7 +335,16 @@ const LifeInsuranceLanding: React.FC = () => {
               </div>
               <h3 className="text-xl font-semibold mb-2 text-gray-700">Call Us</h3>
               <p className="text-gray-600 mb-4">Speak directly with our insurance experts</p>
-              <p className="text-[#2D3691] font-bold text-lg mb-4">{service.contact.phone}</p>
+             <a
+  href={`tel:${service.contact.phone.replace(/[^\d+]/g, '')}`}
+  className="inline-block text-[#2D3691] font-bold text-lg mb-4
+             border-b border-transparent hover:border-current
+             transition-colors"
+  aria-label={`Call ${service.contact.phone}`}
+>
+  {service.contact.phone}
+</a>
+
               <p className="text-sm text-gray-500">{service.contact.hours}</p>
             </div>
             <div className="bg-white p-8 rounded-lg shadow-md text-center border-gray-100">

@@ -1,98 +1,53 @@
-// import Script from "next/script";
-// import LifeInsuranceLanding from "@/components/Insurance/LifeInsurance";
-// import Layout from "@/components/layouts/Layout";
-// import ScrollToTop from "@/components/ScrollToTop";
-
-// async function getSeoData() {
-//   const res = await fetch(
-//     `${process.env.NEXT_PUBLIC_API_URL}/solis-seos?filters[slug][$eq]=life-insurance&populate=seo.shareImage`,
-//     { cache: "no-store" }
-//   );
-
-//   if (!res.ok) return null;
-
-//   const data = await res.json();
-//   return data.data[0]?.seo?.[0] || null;
-// }
-
-// // ✅ Next.js App Router way
-// export async function generateMetadata() {
-//   const seo = await getSeoData();
-
-//   return {
-//     title: seo?.metaTitle || "Default Title",
-//     description: seo?.metaDescription || "Default description",
-//     openGraph: {
-//       title: seo?.metaTitle,
-//       description: seo?.metaDescription,
-//       images: seo?.shareImage?.url
-//         ? [
-//           {
-//             url: process.env.NEXT_PUBLIC_API_URL?.replace("/api", "") + seo.shareImage.url,
-//             width: 1200,
-//             height: 630,
-//           },
-//         ]
-//         : [],
-//     },
-//     twitter: {
-//       card: "summary_large_image",
-//       title: seo?.metaTitle,
-//       description: seo?.metaDescription,
-//       images: seo?.shareImage?.url
-//         ? [process.env.NEXT_PUBLIC_API_URL?.replace("/api", "") + seo.shareImage.url]
-//         : [],
-//     },
-//     // ➕ Canonical URL
-//     alternates: {
-//       canonical: seo?.canonicalUrl || "https://www.solisinsurify.com/life-insurance",
-//     },
-
-//     // ➕ Robots Meta
-//     robots: seo?.metaRobots || "index, follow",
-
-
-//   };
-// }
-
-// export default async function LifePage() {
-//   const seo = await getSeoData();
-//   return (
-//     <Layout>
-//       <LifeInsuranceLanding />
-//       <ScrollToTop />
-//       {/* ➕ Schema Tag Injection */}
-
-
-//       {seo?.schemaTag && (
-//         <Script
-//           id="ld-json-schema"
-//           type="application/ld+json"
-//           dangerouslySetInnerHTML={{
-//             __html: JSON.stringify(
-//               typeof seo.schemaTag === "string"
-//                 ? JSON.parse(seo.schemaTag)
-//                 : seo.schemaTag
-//             ),
-//           }}
-//         />
-//       )}
-
-
-//     </Layout>
-//   );
-// }
-
-
+// app/life-insurance/page.tsx
+import Script from 'next/script';
 import LifeInsuranceLanding from '@/components/Insurance/LifeInsurance';
 import Layout from '@/components/layouts/Layout';
 import ScrollToTop from '@/components/ScrollToTop';
-const LifePage = () => (
-  <div>
-    <Layout >
-    <LifeInsuranceLanding />
-    <ScrollToTop />
+
+// Server-rendered metadata (shows up in View Source)
+export const metadata = {
+  title: 'Best Life Insurance Policy and Life Insurance Plans in India',
+  description:
+    'Find the best life insurance policies and life insurance plans in India. Explore full life insurance options to choose the right coverage for you.',
+  robots: 'index, follow',
+  alternates: { canonical: 'https://www.solisinsurify.com/life-insurance' },
+};
+
+export default function LifePage() {
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: metadata.title,
+    url: metadata.alternates!.canonical,
+    description: metadata.description,
+    mainEntity: {
+      '@type': 'Organization',
+      name: 'Solis Insurify',
+      url: 'https://www.solisinsurify.com/',
+      logo:
+        'https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
+      sameAs: [
+        'https://www.facebook.com/solisinsurify',
+        'https://www.instagram.com/solisinsurify',
+        'https://www.linkedin.com/company/solis-insurify',
+        "https://www.youtube.com/@SolisInsurify"
+      ],
+    },
+  };
+
+  return (
+    <Layout>
+      {/* JSON-LD per Next.js guidance */}
+      <Script
+        id="ld-json-life"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c'),
+        }}
+      />
+      <LifeInsuranceLanding />
+      <ScrollToTop />
     </Layout>
-  </div>
-);
-export default LifePage;
+  );
+}

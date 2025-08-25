@@ -39,14 +39,14 @@ export default function ContactPage() {
     mainEntity: {
       "@type": "Organization",
       name: "Solis Insurify",
-      url: "https://www.solisinsurify.com/",
+      url: "https://www.solisinsurify.com/insurance-literacy",
       logo:
         "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
       sameAs: [
         "https://www.facebook.com/solisinsurify",
         "https://www.instagram.com/solisinsurify",
         "https://www.linkedin.com/company/solis-insurify",
-        "https://x.com/SolisInsurify",
+         "https://www.youtube.com/@SolisInsurify"
       ],
     },
   };
