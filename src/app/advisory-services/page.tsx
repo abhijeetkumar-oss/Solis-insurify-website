@@ -1,56 +1,66 @@
-import Head from 'next/head';
-import ContactSection from '@/components/Contact';
-import Layout from '../../components/layouts/Layout';
-import AdvisoryServices from '@/components/Pages/AdvisoryServices';
-import ScrollToTop from '@/components/ScrollToTop';
+// app/advisory-services/page.tsx
+import type { Metadata } from "next";
+import Layout from "@/components/layouts/Layout";
+import AdvisoryServices from "@/components/Pages/AdvisoryServices";
+import ScrollToTop from "@/components/ScrollToTop";
 
-const Advisory = () => {
-  const structuredData = {
+export const metadata: Metadata = {
+  title: { absolute: "Advisory Services | Solis Insurify—Guidance You Can Trust" },
+  description:
+    "Let Solis Insurify’s expert advisory team help you make confident insurance choices. We offer personalized guidance across various areas, including health, life, business, risk management, and more.",
+  robots: { index: true, follow: true },
+  alternates: { canonical: "https://www.solisinsurify.com/advisory-services" },
+  openGraph: {
+    type: "website",
+    url: "https://www.solisinsurify.com/advisory-services",
+    title: "Advisory Services | Solis Insurify—Guidance You Can Trust",
+    description:
+      "Let Solis Insurify’s expert advisory team help you make confident insurance choices. We offer personalized guidance across various areas, including health, life, business, risk management, and more.",
+    images: [
+      {
+        url: "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+        width: 1200,
+        height: 630,
+        alt: "Solis Insurify",
+      },
+    ],
+  },
+};
+
+export default function AdvisoryPage() {
+  const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Advisory Services | Solis Insurify—Guidance You Can Trust",
-    "url": "https://www.solisinsurify.com/advisory-services",
-    "description": "Let Solis Insurify’s expert advisory team help you make confident insurance choices. We offer personalized guidance across various areas, including health, life, business, risk management, and more.",
-    "mainEntity": {
+    name: "Advisory Services | Solis Insurify—Guidance You Can Trust",
+    url: "https://www.solisinsurify.com/advisory-services",
+    description:
+      "Let Solis Insurify’s expert advisory team help you make confident insurance choices. We offer personalized guidance across various areas, including health, life, business, risk management, and more.",
+    mainEntity: {
       "@type": "Organization",
-      "name": "Solis Insurify",
-      "url": "https://www.solisinsurify.com/",
-      "logo": "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
-      "sameAs": [
+      name: "Solis Insurify",
+      url: "https://www.solisinsurify.com/",
+      logo:
+        "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+      sameAs: [
         "https://www.facebook.com/solisinsurify",
         "https://www.instagram.com/solisinsurify",
         "https://www.linkedin.com/company/solis-insurify",
-      "https://www.youtube.com/@SolisInsurify"
-      ]
-    }
+        "https://www.youtube.com/@SolisInsurify",
+      ],
+    },
   };
 
   return (
-    <>
-      <Head>
-        <title>Advisory Services | Solis Insurify—Guidance You Can Trust</title>
-        <meta
-          name="description"
-          content="Let Solis Insurify’s expert advisory team help you make confident insurance choices. We offer personalized guidance across various areas, including health, life, business, risk management, and more."
-        />
-        <meta name="robots" content="index, follow" />
-        <link
-          rel="canonical"
-          href="https://www.solisinsurify.com/advisory-services"
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(structuredData).replace(/</g, '\\u003c')
-          }}
-        />
-      </Head>
-      <Layout>
-        <AdvisoryServices />
-        <ScrollToTop />
-      </Layout>
-    </>
+    <Layout>
+      {/* JSON-LD: render as a plain script so it’s present in the server HTML */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
+      <AdvisoryServices />
+      <ScrollToTop />
+    </Layout>
   );
-};
-
-export default Advisory;
+}
