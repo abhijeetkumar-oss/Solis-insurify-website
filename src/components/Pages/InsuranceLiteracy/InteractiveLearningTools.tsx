@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Image from 'next/image';
+import Link from "next/link";
 import { calculatorsData, iconMap } from '../../../utils/Datacalc';
 
 import {
@@ -14,11 +15,14 @@ import { CalendarDays } from 'lucide-react';
 import shareIcon from '../../../../public/images/share.png';
 import viewIcon from '../../../../public/images/pdf.png';
 import playIcon from '../../../../public/images/play.png';
-// import termDoc from '../../../../public/doc/Term_Insurance_Guide.pdf';
-
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import FaqAccordion from './Faq';
+import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfc health thumbnail.png'
+import hdfcLife from '../../../../public/images/Video Thumbnails/hdfc life thumbnail.png'
+import credit from '../../../../public/images/Video Thumbnails/indusind bank credit card humbnail.jpg'
+import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
+import Travel from '../../../../public/images/Video Thumbnails/Insurify_Thumbnail_Travel Far worry less.jpg'
 
 const files = [
   { title: "Insurance Terms Glossary", url: "/doc/Insurance Terms Glossary.pdf" },
@@ -29,6 +33,7 @@ const files = [
 
 export default function InteractiveLearningTools() {
   const [activeTab, setActiveTab] = useState('workshops');
+  const [play, setPlay] = useState(false);
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
   const router = useRouter();
 
@@ -37,8 +42,7 @@ export default function InteractiveLearningTools() {
     url: string;
   };
 
-
-  // file sharing handlers (optional: adjust for SSR as needed)
+  // file sharing handlers
   const handleShare = (file: ResourceFile) => {
     const fileUrl = window.location.origin + file.url;
     if (navigator.share) {
@@ -52,15 +56,17 @@ export default function InteractiveLearningTools() {
       alert("Link copied to clipboard!");
     }
   };
+
   const handleView = (file: ResourceFile) => window.open(file.url, "_blank");
+
   const handleDownload = (file: ResourceFile) => {
     const link = document.createElement("a");
     link.href = file.url;
-    link.setAttribute("download", file.title + ".pdf");
-    link.setAttribute("target", "_blank");
+    link.download = `${file.title}.pdf`;
+    link.target = "_blank";
     document.body.appendChild(link);
     link.click();
-    document.body.removeChild(link);
+    link.remove(); // safer
   };
 
   return (
@@ -77,7 +83,6 @@ export default function InteractiveLearningTools() {
             <div className="flex overflow-x-auto">
               {[
                 { key: 'workshops', label: 'Video Tutorials' },
-                // { key: 'calculators', label: 'Interactive Calculators' },
                 { key: 'guides', label: 'Downloadable Guides' },
                 { key: 'learn', label: 'Learn' },
                 { key: 'faq', label: 'FAQ' },
@@ -96,71 +101,69 @@ export default function InteractiveLearningTools() {
             {/* --- Video Tutorials --- */}
             {activeTab === 'workshops' && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* YouTube Video Card */}
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Insurance Video Tutorial</h4>
-                  <p className="text-gray-600 text-sm">Watch this educational video to understand the basics of insurance in simple terms.</p>
+                {/* Tutorial 1 */}
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  <Link href="https://www.youtube.com/shorts/nTdCQ6B4XKQ" target="_blank" className="block">
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      <div className="w-full h-56 relative p-4">
+                        <Image src={hdfcHealth} alt="HDFC Health" fill className="object-cover" priority />
+                      </div>
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">HDFC Health Insurance</h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC health insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                {/* More Example Tutorials */}
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Life Insurance Planning</h4>
-                  <p className="text-gray-600 text-sm">Understand how life insurance works and how to secure your family's financial future.</p>
+                {/* Tutorial 2 */}
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  <Link href="https://www.youtube.com/shorts/l1onR-ZqWWo" target="_blank" className="block">
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      <div className="w-full h-56 relative p-4">
+                        <Image src={hdfcLife} alt="HDFC Life" fill className="object-cover" priority />
+                      </div>
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">HDFC Life Insurance</h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC life insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Auto Insurance Coverage</h4>
-                  <p className="text-gray-600 text-sm">Learn about different types of auto insurance coverage and what's right for you.</p>
+                {/* Tutorial 3 */}
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  <Link href="https://www.youtube.com/shorts/EgXLa7_yvQs" target="_blank" className="block">
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      <div className="w-full h-56 relative p-4">
+                        <Image src={credit} alt="IndusInd Credit Card Insurance" fill className="object-cover" priority />
+                      </div>
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">IndusInd Credit Card Insurance</h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of IndusInd Credit Card Insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
-                <div className="bg-gray-50 rounded-lg p-4 hover:bg-gray-100 transition-colors duration-200">
-                  <div className="aspect-w-16 aspect-h-9 mb-4 bg-gray-200 rounded-lg overflow-hidden">
-                    <iframe
-                      width="100%"
-                      height="215"
-                      src="https://www.youtube.com/embed/jpAY1f_1A5M?start=120"
-                      title="Insurance Video Tutorial"
-                      frameBorder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-700 mb-2">Home Insurance Guide</h4>
-                  <p className="text-gray-600 text-sm">Discover how to protect your home and belongings with the right insurance coverage.</p>
+                {/* Tutorial 4 */}
+                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+                  <Link href="https://www.youtube.com/shorts/kXcNRh8EgCc" target="_blank" className="block">
+                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                      <div className="w-full h-56 relative p-4">
+                        <Image src={Travel} alt="HDFC Travel Insurance" fill className="object-cover" priority />
+                      </div>
+                      <div className="p-4">
+                        <h4 className="text-lg font-bold text-gray-800">HDFC Travel Insurance</h4>
+                        <p className="text-gray-600 text-sm mt-2">
+                          Watch this short video to understand the benefits of HDFC travel insurance.
+                        </p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
               </div>
             )}
@@ -202,12 +205,7 @@ export default function InteractiveLearningTools() {
                       {file.title === 'Rural Insurance Guide' && "Specialized guide for rural communities to understand insurance benefits and options."}
                       {file.title === 'Claims Process Handbook' && "Step-by-step guide to navigating the insurance claims process efficiently."}
                     </p>
-                    <a
-                      href={file.url}
-                      download
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a href={file.url} download target="_blank" rel="noopener noreferrer">
                       <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer whitespace-nowrap">
                         Download PDF <FaDownload className="ml-2" />
                       </button>
@@ -216,7 +214,7 @@ export default function InteractiveLearningTools() {
                 ))}
               </div>
             )}
-            {/* --- Learn (Latest Updates) --- */}
+            {/* --- Learn --- */}
             {activeTab === 'learn' && (
               <h1 className="text-md font-regular mb-4 text-center text-gray-700">Stay tuned for updates</h1>
               // <div className="px-4 py-4 sm:px-6 md:px-10 lg:px-20 bg-white rounded-lg max-w-full text-gray-700">

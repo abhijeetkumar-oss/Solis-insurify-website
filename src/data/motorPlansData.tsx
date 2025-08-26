@@ -1,6 +1,20 @@
 import Twow from '../../public/images/Two-Wheeler-Insurance.png';
 import Four from '../../public/images/Four-Wheeler-Insurance.png';
 import Com from '../../public/images/Commercial-Insurance.png';
+import type { StaticImageData } from 'next/image';
+
+//keybenifts icons
+import Protection from '../../public/images/Motor Insurance/Two Wheeler Insurance/Comprehensive-Protection.png';
+import Cashless from '../../public/images/Motor Insurance/Two Wheeler Insurance/Cashless-Service.png';
+import Accident from '../../public/images/Motor Insurance/Two Wheeler Insurance/Personal-Accident-Cover.png';
+
+import Coverage from '../../public/images/Motor Insurance/4 Wheeler Insurance/Comprehensive Coverage.png';
+import Repairs from '../../public/images/Motor Insurance/4 Wheeler Insurance/Cashless-Repairs-at-Network-Garages.png';
+import Policy from '../../public/images/Motor Insurance/4 Wheeler Insurance/Instant-Policy-&-Easy-Claims.png';
+
+import CarAccident from '../../public/images/Motor Insurance/Commercial Vehicle Insurance/Accident-Protection.png';
+import Custom from '../../public/images/Motor Insurance/Commercial Vehicle Insurance/Custom-Coverage.png';
+import Legal from '../../public/images/Motor Insurance/Commercial Vehicle Insurance/Legal-Compliance.png';
 
 // Optional: Define interfaces for type safety
 export interface Plan {
@@ -17,7 +31,7 @@ export interface Plan {
 }
 
 export interface KeyBenefit {
-  icon: string;
+  image?: StaticImageData;
   title: string;
   desc: string;
 }
@@ -188,9 +202,9 @@ const motorPlansData: Record<string, PlanData> = {
     }
   ],
   keyBenefits: [
-    { icon: "fas fa-shield-alt", title: "Comprehensive Protection", desc: "Covers accident, theft, fire, natural disasters & third-party liability." },
-    { icon: "fas fa-wallet", title: "Cashless Service", desc: "Quick, hassle-free claims at network garages across India." },
-    { icon: "fas fa-user-shield", title: "Personal Accident Cover", desc: "Financial protection for you and optional cover for pillion riders." }
+    { image: Protection, title: "Comprehensive Protection", desc: "Covers accident, theft, fire, natural disasters & third-party liability." },
+    { image: Cashless, title: "Cashless Service", desc: "Quick, hassle-free claims at network garages across India." },
+    { image: Accident, title: "Personal Accident Cover", desc: "Financial protection for you and optional cover for pillion riders." }
   ],
   faq: [
     { question: "What is two-wheeler insurance and why do I need it?", answer: "Two-wheeler insurance protects your bike or scooter from accidents, theft and third-party liabilities. It’s also legally mandatory in India to ride on public roads." },
@@ -355,9 +369,9 @@ const motorPlansData: Record<string, PlanData> = {
     }
   ],
   keyBenefits: [
-    { icon: "fas fa-shield-alt", title: "Comprehensive Coverage", desc: "Covers accidents, theft, fire, natural calamities & third-party liabilities." },
-    { icon: "fas fa-user-shield", title: "Cashless Repairs at Network Garages", desc: "Access 7,500+ authorized garages with no upfront payment." },
-    { icon: "fas fa-clock", title: "Instant Policy & Easy Renewals", desc: "Quick, digital process for buying and renewing your policy." }
+    { image: Coverage, title: "Comprehensive Coverage", desc: "Covers accidents, theft, fire, natural calamities & third-party liabilities." },
+    { image: Repairs, title: "Cashless Repairs at Network Garages", desc: "Access 7,500+ authorized garages with no upfront payment." },
+    { image: Policy, title: "Instant Policy & Easy Renewals", desc: "Quick, digital process for buying and renewing your policy." }
   ],
   faq: [
     {
@@ -539,9 +553,9 @@ const motorPlansData: Record<string, PlanData> = {
     },
   ],
   keyBenefits: [
-    { icon: "fas fa-car-crash", title: "Accident Protection", desc: "Covers vehicle damage, third-party liability and injuries from unforeseen business accidents." },
-    { icon: "fas fa-cogs", title: "Custom Coverage", desc: "Tailor policies for single taxis or fleets with add-ons like zero depreciation, roadside help and engine cover." },
-    { icon: "fas fa-balance-scale", title: "Legal Compliance", desc: "Stay compliant with the Motor Vehicles Act to avoid fines and disruptions." }
+    { image: CarAccident, title: "Accident Protection", desc: "Covers vehicle damage, third-party liability and injuries from unforeseen business accidents." },
+    { image: Custom, title: "Custom Coverage", desc: "Tailor policies for single taxis or fleets with add-ons like zero depreciation, roadside help and engine cover." },
+    { image: Legal, title: "Legal Compliance", desc: "Stay compliant with the Motor Vehicles Act to avoid fines and disruptions." }
   ],
   faq: [
     { question: "What is commercial vehicle insurance and who needs it?", answer: "Commercial vehicle insurance covers vehicles used for business purposes against damage, theft and third-party liabilities. It's essential for business owners, transporters and anyone using vehicles for commercial activities." },

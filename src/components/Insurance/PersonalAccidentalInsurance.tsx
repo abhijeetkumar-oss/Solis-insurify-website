@@ -18,9 +18,12 @@ import {
   FaComments,
 } from 'react-icons/fa';
 
-// ----------------------------------------------------
-// Icon mapping (declare before types that reference it)
-// ----------------------------------------------------
+//keybenefit icons
+import Accident from '../../../public/images/Personal Accidental Insurance/Accident Coverage.png';
+import Income from '../../../public/images/Personal Accidental Insurance/Income-Support.png';
+import Affordable from '../../../public/images/Personal Accidental Insurance/Affordable-Premiums.png';
+
+
 const iconMap = {
   'fas fa-shield-alt': FaShieldAlt,
   'fas fa-briefcase': FaBriefcase,
@@ -51,7 +54,8 @@ type Service = {
     button: { text: string; color: string; textColor: string };
   };
   keyBenefits: {
-    icon: IconKey;
+    // icon: IconKey;
+    image: StaticImageData;
     title: string;
     desc: string;
   }[];
@@ -97,9 +101,9 @@ const PersonalInsuranceDetail = () => {
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Accident Coverage ', desc: 'Financial protection for accidental death, injury or disability.' },
-      { icon: 'fas fa-briefcase', title: 'Income Support', desc: 'Lump sum payouts to manage loss of income during recovery or disability.' },
-      { icon: 'fas fa-hand-holding-usd', title: 'Affordable Premiums', desc: 'High coverage at low cost with optional add-ons for enhanced protection.' },
+      { image: Accident, title: 'Accident Coverage ', desc: 'Financial protection for accidental death, injury or disability.' },
+      { image: Income, title: 'Income Support', desc: 'Lump sum payouts to manage loss of income during recovery or disability.' },
+      { image: Affordable, title: 'Affordable Premiums', desc: 'High coverage at low cost with optional add-ons for enhanced protection.' },
     ],
     plans: [
       {
@@ -129,14 +133,14 @@ const PersonalInsuranceDetail = () => {
         premium: '₹2,999',
       },
     ],
-    faq:[
-  { question: "What is Personal Accident Insurance and why do I need it?", answer: "Personal Accident Insurance provides financial compensation in case of death or disability due to an accident. It acts as a crucial safety net for your family, ensuring financial stability during unexpected mishaps." },
-  { question: "What types of disabilities are covered under this policy?", answer: "Our policy covers Permanent Total Disability, Permanent Partial Disability and Temporary Total Disability caused solely by accidents. Each type of claim is paid based on the extent of impairment as per the terms and conditions." },
-  { question: "Does the insurance cover natural death or illness?", answer: "No, Personal Accident Insurance strictly covers injuries and outcomes resulting from accidents only. Natural death, illnesses or pre-existing conditions are not included." },
-  { question: "Can I buy this policy for my family or employees?", answer: "Yes, we offer both family and group policies. You can secure your spouse, children or employees under a single comprehensive plan with tailored benefits." },
-  { question: "Is hospitalization mandatory to claim the insurance benefit?", answer: "Not always. For death or permanent disabilities, hospitalization is not mandatory. However, in cases of temporary disability or medical reimbursement (if opted), hospital records may be required." },
-  { question: "What is the claim process for Personal Accident Insurance?", answer: "To file a claim, notify us immediately after the accident. Submit necessary documents such as FIR, medical reports, disability certificate and claim form. Our team will guide you throughout the process for a hassle-free settlement." }
-],
+    faq: [
+      { question: "What is Personal Accident Insurance and why do I need it?", answer: "Personal Accident Insurance provides financial compensation in case of death or disability due to an accident. It acts as a crucial safety net for your family, ensuring financial stability during unexpected mishaps." },
+      { question: "What types of disabilities are covered under this policy?", answer: "Our policy covers Permanent Total Disability, Permanent Partial Disability and Temporary Total Disability caused solely by accidents. Each type of claim is paid based on the extent of impairment as per the terms and conditions." },
+      { question: "Does the insurance cover natural death or illness?", answer: "No, Personal Accident Insurance strictly covers injuries and outcomes resulting from accidents only. Natural death, illnesses or pre-existing conditions are not included." },
+      { question: "Can I buy this policy for my family or employees?", answer: "Yes, we offer both family and group policies. You can secure your spouse, children or employees under a single comprehensive plan with tailored benefits." },
+      { question: "Is hospitalization mandatory to claim the insurance benefit?", answer: "Not always. For death or permanent disabilities, hospitalization is not mandatory. However, in cases of temporary disability or medical reimbursement (if opted), hospital records may be required." },
+      { question: "What is the claim process for Personal Accident Insurance?", answer: "To file a claim, notify us immediately after the accident. Submit necessary documents such as FIR, medical reports, disability certificate and claim form. Our team will guide you throughout the process for a hassle-free settlement." }
+    ],
 
     resources: [
       {
@@ -192,72 +196,79 @@ const PersonalInsuranceDetail = () => {
 
       {/* Breadcrumb + Hero */}
       <section className="relative">
-      <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
-  {/* Shared container for identical width/alignment */}
-  <div className="w-full lg:w-2/3 mx-auto px-4">
-    <nav className="py-8" aria-label="Breadcrumb">
-      <ol className="flex items-center space-x-0 text-sm text-gray-600">
-        <li>
-          <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
-            Home
-          </Link>
-        </li>
-        <li>
-          <span className="mx-2 text-gray-400">/</span>
-        </li>
-        <li className="text-[#2D3691] font-semibold">{service.title}</li>
-      </ol>
-    </nav>
+        <div className="bg-[#FFF4E7] py-16">
+          {/* Shared container for identical width/alignment */}
+          <div className="w-full lg:w-2/3 mx-auto px-4">
+            <nav className="py-8" aria-label="Breadcrumb">
+              <ol className="flex items-center space-x-0 text-sm text-gray-600">
+                <li>
+                  <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <span className="mx-2 text-gray-400">/</span>
+                </li>
+                <li className="text-[#2D3691] font-semibold">{service.title}</li>
+              </ol>
+            </nav>
 
-    {/* Title + Subtitle now aligned exactly with breadcrumbs */}
-    <div className="text-white">
-      <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-        {service.hero.title}
-      </h1>
-      <p className="text-black text-lg mb-6">
-        {service.hero.subtitle}
-      </p>
+            {/* Title + Subtitle now aligned exactly with breadcrumbs */}
+            <div className="text-white">
+              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h1>
+              <p className="text-black text-lg mb-6">
+                {service.hero.subtitle}
+              </p>
 
-      {showInsuranceForm && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
-            <button
-              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
-            >
-              &times;
-            </button>
-            <div className="text-xs sm:text-sm">
-              <GetForm />
+              {showInsuranceForm && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+                  <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+                    <button
+                      className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
+                      onClick={() => setShowInsuranceForm(false)}
+                      aria-label="Close"
+                    >
+                      &times;
+                    </button>
+                    <div className="text-xs sm:text-sm">
+                      <GetForm />
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </div>
-      )}
-    </div>
-  </div>
-</div>
 
       </section>
 
       {/* Key Benefits */}
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">Key Benefits</h2>
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">
+            Key Benefits
+          </h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
-            {service.keyBenefits.map((benefit, idx) => {
-              const Icon = iconMap[benefit.icon];
-              return (
-                <div
-                  key={idx}
-                  className="text-center border bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg"
-                >
-                  <div className="flex justify-center mb-4">{Icon && <Icon className="text-4xl text-[#2D3691]" />}</div>
-                  <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.desc}</p>
+            {service.keyBenefits.map((benefit, idx) => (
+              <div
+                key={idx}
+                className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
+              >
+                <div className="flex justify-center mb-4">
+                  <Image
+                    src={benefit.image}
+                    alt={benefit.title}
+                    width={60}
+                    height={60}
+                    className="object-contain"
+                  />
                 </div>
-              );
-            })}
+                <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
+                <p className="text-gray-600">{benefit.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -344,7 +355,7 @@ const PersonalInsuranceDetail = () => {
       </section>
 
       {/* Blogs */}
-      <section className="py-12 bg-gray-50">
+      {/* <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-2">Blogs</h2>
           <p className="text-gray-600 text-center mb-8">Explore our guides and articles to learn more</p>
@@ -379,7 +390,7 @@ const PersonalInsuranceDetail = () => {
             </a>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Contact */}
       <section className="py-12 bg-white">

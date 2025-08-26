@@ -1,6 +1,8 @@
 'use client';
 import React, { useState } from "react";
 import { FaChevronLeft, FaChevronRight, FaClock, FaMapMarkerAlt, FaTag, FaCalendarTimes } from "react-icons/fa";
+import Update from '../../../../public/images/stayupdate.png'
+import Image from "next/image";
 
 const months = [
     'January', 'February', 'March', 'April', 'May', 'June',
@@ -134,10 +136,16 @@ const UpcomingWorkshops = () => {
                                     ))
                                 ) : (
                                     <div className="text-center py-8">
-                                        <div className="flex justify-center items-center mb-4">
-                                            <FaCalendarTimes className="text-4xl text-gray-400" />
+                                        <div className="flex flex-col items-center">
+                                            <Image
+                                                src={Update}
+                                                alt="Literacy Hero"
+                                                width={600}
+                                                height={600}
+                                                className="w-40 h-auto mb-4" // use mb-4 instead of mr-10
+                                            />
+                                            <p className="text-gray-700 text-center">Stay tuned for updates</p>
                                         </div>
-                                        <p className="text-gray-600">Stay tuned for updates</p>
                                         {/* <button
                                             onClick={() => setSelectedFilters({ type: 'all', location: 'all' })}
                                             className="mt-4 text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 cursor-pointer"

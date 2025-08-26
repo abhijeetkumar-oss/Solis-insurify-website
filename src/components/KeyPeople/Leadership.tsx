@@ -6,7 +6,7 @@ import Image from "next/image";
 import CTA from "../Home/CallToAction";
 import Sir from "../../../public/images/sirimg.jpg";
 import Rahul from "../../../public/images/rahul.jpg";
-import KeyImg from "../../../public/images/Key-People.png";
+import KeyImg from "../../../public/images/key-people.svg";
 import {FaCheckCircle} from "react-icons/fa";
 const Leadership = () => {
   return (
@@ -19,7 +19,7 @@ const Leadership = () => {
 
               {/* Text Column */}
               <div className="w-full md:w-1/2 text-center md:text-left">
-                <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 leading-snug">
+                <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 leading-snug">
                   The People Powering <br />
                   <span className="text-[#F26422]">Our Vision</span>
                 </h1>
@@ -30,9 +30,9 @@ const Leadership = () => {
                 <Image
                   src={KeyImg}
                   alt="Literacy Hero"
-                  width={600}   // large size
+                  width={600}
                   height={600}
-                  className="h-auto w-auto"  // keep proportions
+                  className="w-80 h-auto mr-10"   // keep proportions
                   priority
                 />
               </div>

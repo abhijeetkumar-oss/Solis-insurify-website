@@ -46,7 +46,12 @@ type Plan = {
   coverage?: string;
   details?: string[];
 };
-type KeyBenefit = { icon: string; title: string; desc: string };
+type KeyBenefit = {
+  icon?: string;
+  image?: any;
+  title: string;
+  desc: string;
+};
 type FAQ = { question: string; answer: string };
 type Resource = { image: string; title: string; description: string; link: string; };
 type HeroSection = { title: string; subtitle: string; button: { text: string; color: string; textColor: string } };
@@ -121,7 +126,7 @@ const iconMap: Record<string, IconType> = {
 
 // map string token -> imported image
 const imageIconMap: Record<string, any> = {
-  Aditya, Manipal, Niva,Relience,Care,Indiafirst,Hdfc,Icici,NewIndia,Orintal,Axix,Icicilom,Pnb,Hdfcergo,Iffcotokio,United,Fire // use icon: 'Aditya' in data to show this PNG
+  Aditya, Manipal, Niva, Relience, Care, Indiafirst, Hdfc, Icici, NewIndia, Orintal, Axix, Icicilom, Pnb, Hdfcergo, Iffcotokio, United, Fire // use icon: 'Aditya' in data to show this PNG
 };
 
 const PlansSection: React.FC<PlansSectionProps> = ({
@@ -144,7 +149,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
     <>
       {/* Breadcrumb + Hero */}
       <section className="relative -mt-2">
-        <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-5">
+        <div className="bg-[#F3F4FF] py-5">
           <div className="mx-auto w-full lg:w-2/3 px-4">
             <nav className="py-8" aria-label="Breadcrumb">
               <ol className="flex items-center space-x-0 text-sm text-gray-600">
@@ -179,28 +184,41 @@ const PlansSection: React.FC<PlansSectionProps> = ({
             </div>
           </div>
 
-          {showInsuranceForm && GetForm && (
+           {showInsuranceForm && (
+          <div
+            className="fixed inset-0 z-[999] flex items-center justify-center bg-black/40 backdrop-blur-sm"
+            onClick={() => setShowInsuranceForm(false)} // click outside to close
+          >
             <div
-              className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm"
-              onClick={() => setShowInsuranceForm(false)}
+              className="bg-white rounded-lg p-3 sm:p-4 w-full max-w-sm md:max-w-2xl relative"
+              onClick={(e) => e.stopPropagation()} // stop inside clicks
             >
-              <div
-                className="bg-white rounded-lg p-6 max-w-md md:max-w-2xl w-11/12 md:w-auto relative"
-                onClick={(e) => e.stopPropagation()}
+              {/* Close button */}
+              <button
+                type="button"
+                className="absolute top-3 right-3 z-[999] 
+             text-gray-500 hover:text-white 
+             hover:bg-gray-500 rounded-full 
+             w-8 h-8 flex items-center justify-center 
+             transition-colors duration-200 focus:outline-none"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowInsuranceForm(false);
+                }}
+                aria-label="Close"
               >
-                <button
-                  className="absolute top-8 right-4 text-gray-900 hover:text-gray-700 text-3xl"
-                  onClick={() => setShowInsuranceForm(false)}
-                  aria-label="Close"
-                >
-                  &times;
-                </button>
-                <div className="text-xs sm:text-sm">
-                  <GetForm />
-                </div>
+                &times;
+              </button>
+
+
+              {/* Form content */}
+              <div className="text-xs sm:text-sm">
+                <GetForm />
               </div>
             </div>
-          )}
+          </div>
+
+        )}
         </div>
       </section>
 
@@ -212,8 +230,17 @@ const PlansSection: React.FC<PlansSectionProps> = ({
             {keyBenefits.map((benefit, idx) => (
               <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 shadow-lg">
                 <div className="flex justify-center mb-4">
-                  {benefit.icon && iconMap[benefit.icon] &&
-                    React.createElement(iconMap[benefit.icon], { className: "text-4xl text-[#2D3691]" })}
+                  {benefit.image ? (
+                    <Image
+                      src={benefit.image}
+                      alt={benefit.title}
+                      width={60}
+                      height={60}
+                      className="object-contain"
+                    />
+                  ) : benefit.icon && iconMap[benefit.icon] ? (
+                    React.createElement(iconMap[benefit.icon], { className: "text-4xl text-[#2D3691]" })
+                  ) : null}
                 </div>
                 <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
                 <p className="text-gray-600">{benefit.desc}</p>

@@ -4,7 +4,6 @@ import Student from '../../public/images/Student-Insurance.png';
 import Employee from '../../public/images/Employee-Insurance.png';
 import Drive from '../../public/images/Drive-&-Conductor-Insurance.png';
 import Passenger from '../../public/images/Passenger-Insurance.png';
-// import Traffic from '../../public/images/t';
 import Accident from '../../public/images/Accidental-Death-Cover.png';
 import ptd from '../../public/images/Permanent-Total-Disability-(PTD)-Cover.png';
 import ppd from '../../public/images/Permanent-Partial-Disability-(PPD)-Cover.png';
@@ -15,6 +14,63 @@ import Traffic from '../../public/images/Traffic-&-Travel.png';
 import adventure from '../../public/images/Adventure-Sports-Cover.png'
 
 import type { StaticImageData } from 'next/image';
+
+//keybenifts icons
+import Financial from '../../public/images/Personal Accidental Insurance/Individual Insurance/Financial-Security.png';
+import Disability from '../../public/images/Personal Accidental Insurance/Individual Insurance/Disability-Coverage.png';
+import AddBen from '../../public/images/Personal Accidental Insurance/Individual Insurance/Additional-Benefits.png';
+
+import FamilyCoverage from '../../public/images/Personal Accidental Insurance/Family Insurance/Family-Coverage.png';
+import Support from '../../public/images/Personal Accidental Insurance/Family Insurance/Financial-Support.png';
+import Global from '../../public/images/Personal Accidental Insurance/Family Insurance/Global-Protection.png';
+
+import Clock from '../../public/images/Personal Accidental Insurance/Student Insurance/Round-the-Clock-Protection.png';
+import Emergency from '../../public/images/Personal Accidental Insurance/Student Insurance/Emergency-Support.png';
+import FamilyScurity from '../../public/images/Personal Accidental Insurance/Student Insurance/Family-Security.png';
+
+import Employeecoverage from '../../public/images/Personal Accidental Insurance/Employee Insurance/Comprehensive Coverage.png';
+import EmployeeProd from '../../public/images/Personal Accidental Insurance/Employee Insurance/Increased-Productivity.png';
+import EmployeeCost from '../../public/images/Personal Accidental Insurance/Employee Insurance/Cost-Effective.png';
+
+import DriverCoverage from '../../public/images/Personal Accidental Insurance/Driver & Conductor Policy/Comprehensive Coverage.png';
+import DriverScurity from '../../public/images/Personal Accidental Insurance/Driver & Conductor Policy/Financial-Security.png';
+import DriverPeace from '../../public/images/Personal Accidental Insurance/Driver & Conductor Policy/Peace-of-Mind.png';
+
+import PassengerProtection from '../../public/images/Personal Accidental Insurance/Passenger Insurance/Passenger-Protection.png';
+import PassengerClaims from '../../public/images/Personal Accidental Insurance/Passenger Insurance/Quick-Claims.png';
+import PassengerBudget from '../../public/images/Personal Accidental Insurance/Passenger Insurance/Budget-Friendly.png';
+
+import TrafficAccident from '../../public/images/Personal Accidental Insurance/TrafficTravel Insurance/Accident-Coverage.png';
+import TrafficProtection from '../../public/images/Personal Accidental Insurance/TrafficTravel Insurance/Worldwide-Protection.png';
+import TrafficSupport from '../../public/images/Personal Accidental Insurance/TrafficTravel Insurance/Financial-Support.png';
+
+import Lump from '../../public/images/Personal Accidental Insurance/Accidental Death Cover/Lump-Sum-Payout.png';
+import Affordable from '../../public/images/Personal Accidental Insurance/Accidental Death Cover/Affordable.png';
+import AccFinance from '../../public/images/Personal Accidental Insurance/Accidental Death Cover/Financial.png';
+
+import Lifetime from '../../public/images/Personal Accidental Insurance/Permanent Total Disability (PTD) Cover/Lifetime-Financial-Support.png';
+import PtdCoverage from '../../public/images/Personal Accidental Insurance/Permanent Total Disability (PTD) Cover/Comprehensive Coverage.png';
+import PtdHike from '../../public/images/Personal Accidental Insurance/Permanent Total Disability (PTD) Cover/No-Premium-Hike.png';
+
+import PpdSupport from '../../public/images/Personal Accidental Insurance/Permanent Partial Disability (PPD) Cover/Long-Term-Financial-Support.png';
+import PpdCoverage from '../../public/images/Personal Accidental Insurance/Permanent Partial Disability (PPD) Cover/Comprehensive Coverage.png';
+import PpdIncome from '../../public/images/Personal Accidental Insurance/Permanent Partial Disability (PPD) Cover/Income-Replacement.png'; 
+
+import TtdReplace from '../../public/images/Personal Accidental Insurance/Temporary Total Disability (TTD) Cover/Income-Replacement.png';
+import TtdCoverage from '../../public/images/Personal Accidental Insurance/Temporary Total Disability (TTD) Cover/Expense-Coverage.png';
+import TtdPeace from '../../public/images/Personal Accidental Insurance/Temporary Total Disability (TTD) Cover/Peace-of-Mind.png';
+
+import ChildrenInjury from '../../public/images/Personal Accidental Insurance/Children’s Policy/Accidental Injury Coverage.png';
+import ChildrenMedical from '../../public/images/Personal Accidental Insurance/Children’s Policy/Hospitalization-and-Medical-Expenses.png';
+import ChildrenSupport from '../../public/images/Personal Accidental Insurance/Children’s Policy/Support-and-Assistance.png';
+
+import SeniorProtection from '../../public/images/Personal Accidental Insurance/Senior Citizen Cover/Financial Protection.png';
+import SeniorMedical from '../../public/images/Personal Accidental Insurance/Senior Citizen Cover/Emergency-Medical-Coverage.png';
+import SeniorPeace from '../../public/images/Personal Accidental Insurance/Senior Citizen Cover/Peace-of-Mind.png';
+
+import AdventureProtection from '../../public/images/Personal Accidental Insurance/Adventure Sports Cover/Accident-Protection.png';
+import AdventureMedical from '../../public/images/Personal Accidental Insurance/Adventure Sports Cover/Medical-Assistance.png';
+import AdventureGlobal from '../../public/images/Personal Accidental Insurance/Adventure Sports Cover/Global-Coverage.png';
 
 type Tag = { text: string; bg: string; color: string };
 type Plan = {
@@ -29,7 +85,7 @@ type Plan = {
   premium?: string;
   details?: string[];
 };
-type KeyBenefit = { icon: string; title: string; desc: string };
+type KeyBenefit = {  image?: StaticImageData; title: string; desc: string };
 type FAQ = { question: string; answer: string };
 type Resource = {
   image: string;
@@ -190,9 +246,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Financial Security', desc: 'Covers medical, hospitalization and recovery costs, easing the financial burden.' },
-      { icon: 'fas fa-user-shield', title: 'Disability Coverage', desc: 'Lump sum payout for permanent disability, supporting your lifestyle.' },
-      { icon: 'fas fa-clock', title: 'Additional Benefits', desc: 'Includes child education cover, ambulance charges and optional add-ons like hospital cash.' },
+      { image: Financial, title: 'Financial Security', desc: 'Covers medical, hospitalization and recovery costs, easing the financial burden.' },
+      { image: Disability, title: 'Disability Coverage', desc: 'Lump sum payout for permanent disability, supporting your lifestyle.' },
+      { image: AddBen, title: 'Additional Benefits', desc: 'Includes child education cover, ambulance charges and optional add-ons like hospital cash.' },
     ],
     faq:[
   { question: "What is Individual Personal Accident Insurance?", answer: "It is a policy that offers financial protection to an individual in case of accidental death, injury or disability, covering medical expenses and income loss resulting from the accident." },
@@ -357,9 +413,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Family Coverage', desc: 'Covers your spouse, children and dependent parents under one plan for comprehensive accident protection.' },
-      { icon: 'fas fa-user-shield', title: 'Financial Support', desc: 'Receive lump sum payouts for accidental death, disabilities and recovery costs.' },
-      { icon: 'fas fa-clock', title: 'Global Protection', desc: 'Get worldwide coverage and flexible options for protection wherever life takes you.' },
+      { image: FamilyCoverage, title: 'Family Coverage', desc: 'Covers your spouse, children and dependent parents under one plan for comprehensive accident protection.' },
+      { image: Support, title: 'Financial Support', desc: 'Receive lump sum payouts for accidental death, disabilities and recovery costs.' },
+      { image: Global, title: 'Global Protection', desc: 'Get worldwide coverage and flexible options for protection wherever life takes you.' },
     ],
     faq:[
   { question: "What is Family Personal Accident Insurance and how is it different from individual cover?", answer: "Family personal accident insurance provides accident coverage for all family members—spouse, children and dependent parents—under one policy. It offers financial protection in case of accidental injuries, death or disabilities while individual cover protects only one person, Family Personal Accident Insurance covers multiple family members in a single plan, providing broader protection and often at a more affordable rate." },
@@ -518,9 +574,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
       
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Round-the-Clock Protection', desc: '24/7 accidental coverage—on campus, during travel and in activities.' },
-      { icon: 'fas fa-first-aid', title: 'Emergency Support', desc: 'Covers hospitalisation, emergency care and recovery expenses.' },
-      { icon: 'fas fa-users', title: 'Family Security', desc: 'Ensures financial support and education continuity in case of serious injury or loss.' },
+      { image: Clock, title: 'Round-the-Clock Protection', desc: '24/7 accidental coverage—on campus, during travel and in activities.' },
+      { image: Emergency, title: 'Emergency Support', desc: 'Covers hospitalisation, emergency care and recovery expenses.' },
+      { image: FamilyScurity, title: 'Family Security', desc: 'Ensures financial support and education continuity in case of serious injury or loss.' },
     ],
     faq:[
   { question: "What is Student Personal Accidental Insurance and who can avail it?", answer: "It’s a policy that offers financial protection to students against accidental injuries, disability or death. School, college and university students can avail this coverage." },
@@ -679,9 +735,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'Protects employees against accidents, including death, injury and disability, both on and off the job.' },
-      { icon: 'fas fa-user-shield', title: 'Increased Productivity ', desc: 'Promotes a safer work environment and boosts employee morale with added security.' },
-      { icon: 'fas fa-clock', title: 'Cost-Effective ', desc: 'Provides valuable protection at affordable premiums, reducing business liability and healthcare costs.' },
+      { image: Employeecoverage, title: 'Comprehensive Coverage', desc: 'Protects employees against accidents, including death, injury and disability, both on and off the job.' },
+      { image: EmployeeProd, title: 'Increased Productivity ', desc: 'Promotes a safer work environment and boosts employee morale with added security.' },
+      { image: EmployeeCost, title: 'Cost-Effective ', desc: 'Provides valuable protection at affordable premiums, reducing business liability and healthcare costs.' },
     ],
     faq:[
   { question: "What is Employee Personal Accidental Insurance?", answer: "It is a policy that provides financial protection to employees in case of accidental death, injury or disability during or outside of work hours." },
@@ -839,9 +895,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   }
 ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Comprehensive Coverage', desc: 'Protects drivers and conductors against accidental death, injury or disability while on duty.' },
-      { icon: 'fas fa-user-shield', title: 'Financial Security', desc: 'Provides financial support to cover medical expenses and loss of income due to accidents.' },
-      { icon: 'fas fa-clock', title: 'Peace of Mind', desc: 'Ensures quick claims processing and hassle-free coverage for those in essential transport roles.' },
+      { image: DriverCoverage, title: 'Comprehensive Coverage', desc: 'Protects drivers and conductors against accidental death, injury or disability while on duty.' },
+      { image: DriverScurity, title: 'Financial Security', desc: 'Provides financial support to cover medical expenses and loss of income due to accidents.' },
+      { image: DriverPeace, title: 'Peace of Mind', desc: 'Ensures quick claims processing and hassle-free coverage for those in essential transport roles.' },
     ],
     faq: [
   { question: "Who can be covered under Drive & Conductor Insurance?", answer: "Drivers and conductors of registered vehicles, including those working in commercial transport are eligible for coverage under this insurance." },
@@ -1000,9 +1056,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Passenger Protection', desc: 'Financial cover for passengers in case of accidental death, injury or disability while traveling in a registered vehicle.' },
-      { icon: 'fas fa-user-shield', title: 'Quick Claims', desc: 'Fast, hassle-free claims with minimal paperwork and prompt support.' },
-      { icon: 'fas fa-clock', title: 'Budget-Friendly', desc: 'Affordable premiums with high-value coverage—ideal for individuals and transport operators.' },
+      { image: PassengerProtection, title: 'Passenger Protection', desc: 'Financial cover for passengers in case of accidental death, injury or disability while traveling in a registered vehicle.' },
+      { image: PassengerClaims, title: 'Quick Claims', desc: 'Fast, hassle-free claims with minimal paperwork and prompt support.' },
+      { image: PassengerBudget, title: 'Budget-Friendly', desc: 'Affordable premiums with high-value coverage—ideal for individuals and transport operators.' },
     ],
    faq: [
   {
@@ -1183,9 +1239,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Accident Coverage ', desc: 'Stay protected against injuries/death caused by road or travel-related accidents.' },
-      { icon: 'fas fa-user-shield', title: 'Worldwide Protection', desc: 'Enjoy coverage during both domestic and international travel, subject to policy terms.' },
-      { icon: 'fas fa-clock', title: 'Financial Support', desc: 'Receive compensation for accidental injuries, hospitalisation or death during travel.' },
+      { image: TrafficAccident, title: 'Accident Coverage ', desc: 'Stay protected against injuries/death caused by road or travel-related accidents.' },
+      { image: TrafficProtection, title: 'Worldwide Protection', desc: 'Enjoy coverage during both domestic and international travel, subject to policy terms.' },
+      { image: TrafficSupport, title: 'Financial Support', desc: 'Receive compensation for accidental injuries, hospitalisation or death during travel.' },
     ],
    faq: [
   {
@@ -1366,9 +1422,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Lump Sum Payout', desc: 'Provides a fixed financial benefit to your family in case of accidental death.' },
-      { icon: 'fas fa-user-shield', title: 'Financial Security', desc: 'Helps cover living expenses, debts or future goals after your absence.' },
-      { icon: 'fas fa-clock', title: 'High-value Protection', desc: 'High-value protection at a low premium with easy claims processing.' },
+      { image: Lump, title: 'Lump Sum Payout', desc: 'Provides a fixed financial benefit to your family in case of accidental death.' },
+      { image: AccFinance, title: 'Financial Security', desc: 'Helps cover living expenses, debts or future goals after your absence.' },
+      { image: Affordable, title: 'High-value Protection', desc: 'High-value protection at a low premium with easy claims processing.' },
     ],
     faq: [
   {
@@ -1554,9 +1610,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Lifetime Financial Support ', desc: 'Receive a lump sum payout in case of permanent disability.' },
-      { icon: 'fas fa-user-shield', title: 'Comprehensive Coverage', desc: 'Protection against a range of disabling accidents.' },
-      { icon: 'fas fa-clock', title: 'No Premium Hike', desc: 'Enjoy stable premiums for the duration of your policy.' },
+      { image: Lifetime, title: 'Lifetime Financial Support ', desc: 'Receive a lump sum payout in case of permanent disability.' },
+      { image: PtdCoverage, title: 'Comprehensive Coverage', desc: 'Protection against a range of disabling accidents.' },
+      { image: PtdHike, title: 'No Premium Hike', desc: 'Enjoy stable premiums for the duration of your policy.' },
     ],
      faq: [
     {
@@ -1740,9 +1796,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   },
     ],
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Long-Term Financial Support', desc: 'Provides compensation for permanent partial disabilities that affect your ability to work.' },
-      { icon: 'fas fa-user-shield', title: 'Income Replacement', desc: 'Helps replace lost income due to reduced work capacity.' },
-      { icon: 'fas fa-clock', title: 'Comprehensive Coverage', desc: 'Covers various types of partial disabilities, offering protection for a range of impairments.' },
+      { image: PpdSupport, title: 'Long-Term Financial Support', desc: 'Provides compensation for permanent partial disabilities that affect your ability to work.' },
+      { image: PpdIncome, title: 'Income Replacement', desc: 'Helps replace lost income due to reduced work capacity.' },
+      { image: PpdCoverage, title: 'Comprehensive Coverage', desc: 'Covers various types of partial disabilities, offering protection for a range of impairments.' },
     ],
     faq: [
        {
@@ -1927,9 +1983,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Income Replacement', desc: 'Provides financial support if you are unable to work due to an accident.' },
-      { icon: 'fas fa-user-shield', title: 'Expense Coverage', desc: 'Helps cover medical bills and daily living expenses during recovery.' },
-      { icon: 'fas fa-clock', title: 'Peace of Mind', desc: 'Ensures financial stability during temporary disability, reducing stress and worry.' },
+      { image: TtdReplace, title: 'Income Replacement', desc: 'Provides financial support if you are unable to work due to an accident.' },
+      { image: TtdCoverage, title: 'Expense Coverage', desc: 'Helps cover medical bills and daily living expenses during recovery.' },
+      { image: TtdPeace, title: 'Peace of Mind', desc: 'Ensures financial stability during temporary disability, reducing stress and worry.' },
     ],
     faq: [
      {
@@ -2110,9 +2166,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Accidental Injury Coverage', desc: 'Financial protection against accidents and injuries.' },
-      { icon: 'fas fa-user-shield', title: 'Hospitalization and Medical Expenses', desc: 'Coverage for medical treatments, hospitalization and emergency care.' },
-      { icon: 'fas fa-clock', title: '24/7 Support and Assistance', desc: ' Round-the-clock assistance for emergencies and claims.' },
+      { image: ChildrenInjury, title: 'Accidental Injury Coverage', desc: 'Financial protection against accidents and injuries.' },
+      { image: ChildrenMedical, title: 'Hospitalization and Medical Expenses', desc: 'Coverage for medical treatments, hospitalization and emergency care.' },
+      { image: ChildrenSupport, title: '24/7 Support and Assistance', desc: ' Round-the-clock assistance for emergencies and claims.' },
     ],
     faq: [
        {
@@ -2297,9 +2353,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-shield-alt', title: 'Financial Protection', desc: 'Coverage for accidental injuries or death, ensuring financial security.' },
-      { icon: 'fas fa-user-shield', title: 'Emergency Medical Coverage', desc: 'Support for hospital stays, treatments and medical expenses.' },
-      { icon: 'fas fa-clock', title: 'Peace of Mind', desc: '24/7 assistance and dedicated support designed for senior citizens.' },
+      { image: SeniorProtection, title: 'Financial Protection', desc: 'Coverage for accidental injuries or death, ensuring financial security.' },
+      { image: SeniorMedical, title: 'Emergency Medical Coverage', desc: 'Support for hospital stays, treatments and medical expenses.' },
+      { image: SeniorPeace, title: 'Peace of Mind', desc: '24/7 assistance and dedicated support designed for senior citizens.' },
     ],
    faq: [
   {
@@ -2480,9 +2536,9 @@ plans: [
 ],
 
     keyBenefits: [
-      { icon: 'fas fa-hiking', title: 'Accident Protection', desc: 'Covers injuries from sports like paragliding, rafting and trekking.' },
-      { icon: 'fas fa-briefcase-medical', title: 'Medical Assistance', desc: 'Includes emergency hospitalization, ambulance and evacuation.' },
-      { icon: 'fas fa-globe-americas', title: 'Global Coverage', desc: 'Worldwide protection for all your adventure activities.' },
+      { image: AdventureProtection, title: 'Accident Protection', desc: 'Covers injuries from sports like paragliding, rafting and trekking.' },
+      { image: AdventureMedical, title: 'Medical Assistance', desc: 'Includes emergency hospitalization, ambulance and evacuation.' },
+      { image: AdventureGlobal, title: 'Global Coverage', desc: 'Worldwide protection for all your adventure activities.' },
     ],
     faq: [
         {

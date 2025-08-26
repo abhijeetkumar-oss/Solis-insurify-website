@@ -31,7 +31,7 @@ const Footer = () => {
                         <p className="text-gray-400 text-left mb-6 text-start">
                            Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
                         </p>
-                        <div className="flex space-x-4">
+                        <div className="flex flex-col sm:flex-row gap-4">
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                <FaFacebookF />
                             </a>
@@ -227,7 +227,7 @@ const Footer = () => {
                         <p className="mb-4 md:mb-0 ">&copy; {year} Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
                         <div className="flex space-x-6">
                             <a href="/privacy-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Privacy Policy</a>
-                            <a href="/terms-and-conditions" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Terms of Service</a>
+                            <a href="/terms-and-conditions" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Terms and Conditions</a>
                             <a href="cookie-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Cookie Policy</a>
                         </div>
                     </div>

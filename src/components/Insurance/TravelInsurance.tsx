@@ -18,12 +18,14 @@ import {
   FaComments,
   FaSuitcaseRolling,
   FaGlobe,
-FaBoxOpen,
+  FaBoxOpen,
 } from 'react-icons/fa';
 
-// ----------------------------------------------------
-// Icon mapping (declare before types that reference it)
-// ----------------------------------------------------
+//keybenefit icons
+import Emergency from '../../../public/images/Travel Insurance/Emergency-Medical-Assistance.png';
+import Global from '../../../public/images/Travel Insurance/Global-Coverage.png';
+import Hassle from '../../../public/images/Travel Insurance/Hassle-Free-Claims.png';
+
 const iconMap = {
   'fas fa-shield-alt': FaShieldAlt,
   'fas fa-briefcase': FaBriefcase,
@@ -38,11 +40,6 @@ type ServiceItem = {
   id: string;
   icon: string;
   title: string;
-};
-type KeyBenefit = {
-  icon: string;
-  title: string;
-  desc: string;
 };
 type Plan = {
   icon: string;
@@ -65,7 +62,8 @@ type Service = {
     button: { text: string; color: string; textColor: string };
   };
   keyBenefits: {
-    icon: IconKey;
+    image: StaticImageData;
+    // icon: IconKey;
     title: string;
     desc: string;
   }[];
@@ -103,9 +101,9 @@ const TravelInsuranceDetail = () => {
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
-      { icon: "fas fa-shield-alt", title: "Global Coverage", desc: "Get protected against trip cancellations, medical emergencies and travel disruptions across the world including the UK, Canada, Schengen countries and more." },
-      { icon: "fas fa-briefcase", title: "Emergency Medical Assistance", desc: "Access 24/7 emergency support and cashless hospitalization at leading network hospitals abroad." },
-      { icon: "fas fa-hand-holding-usd", title: "Hassle-Free Claims", desc: "Quick, transparent and paperless claim process with dedicated assistance to support you throughout your journey." }
+      { image: Global, title: "Global Coverage", desc: "Get protected against trip cancellations, medical emergencies and travel disruptions across the world including the UK, Canada, Schengen countries and more." },
+      { image: Emergency, title: "Emergency Medical Assistance", desc: "Access 24/7 emergency support and cashless hospitalization at leading network hospitals abroad." },
+      { image: Hassle, title: "Hassle-Free Claims", desc: "Quick, transparent and paperless claim process with dedicated assistance to support you throughout your journey." }
     ],
     plans: [
       {
@@ -125,33 +123,33 @@ const TravelInsuranceDetail = () => {
         starting: "₹2999", coverage: "₹5,00,00,000", premium: "₹2,999"
       }
     ],
-    
-faq: [
-  { 
-    question: "What is covered under a travel insurance policy?", 
-    answer: "Travel insurance typically covers medical emergencies, trip cancellations or interruptions, lost baggage, travel delays, personal accidents and passport loss. The coverage varies based on the type of plan you choose." 
-  },
-  { 
-    question: "Is travel insurance mandatory for international trips?", 
-    answer: "Yes, many countries including Schengen, USA, UK and Canada require travel insurance for visa approval. It also ensures you're not financially burdened in case of unexpected events abroad." 
-  },
-  { 
-    question: "Can I buy travel insurance after starting my trip?", 
-    answer: "No, travel insurance must be purchased before your journey begins. Buying after departure may invalidate coverage or restrict claim eligibility." 
-  },
-  { 
-    question: "Does travel insurance cover COVID-19?", 
-    answer: "Yes, most modern travel insurance policies include COVID-19 coverage, including quarantine costs, trip cancellations due to positive results and emergency medical care (subject to policy terms)." 
-  },
-  { 
-    question: "How do I file a travel insurance claim?", 
-    answer: "You can file a claim online or via the insurer’s helpline. Keep your documents—boarding pass, bills, ID proof and policy number—ready. Our team at Solis Insurify can assist you with the process end-to-end." 
-  },
-  { 
-    question: "Can I extend my travel insurance coverage during the trip?", 
-    answer: "Yes, many insurers allow policy extensions if requested before the current policy expires. However, you must not have any pending claims or ongoing emergencies." 
-  }
-],
+
+    faq: [
+      {
+        question: "What is covered under a travel insurance policy?",
+        answer: "Travel insurance typically covers medical emergencies, trip cancellations or interruptions, lost baggage, travel delays, personal accidents and passport loss. The coverage varies based on the type of plan you choose."
+      },
+      {
+        question: "Is travel insurance mandatory for international trips?",
+        answer: "Yes, many countries including Schengen, USA, UK and Canada require travel insurance for visa approval. It also ensures you're not financially burdened in case of unexpected events abroad."
+      },
+      {
+        question: "Can I buy travel insurance after starting my trip?",
+        answer: "No, travel insurance must be purchased before your journey begins. Buying after departure may invalidate coverage or restrict claim eligibility."
+      },
+      {
+        question: "Does travel insurance cover COVID-19?",
+        answer: "Yes, most modern travel insurance policies include COVID-19 coverage, including quarantine costs, trip cancellations due to positive results and emergency medical care (subject to policy terms)."
+      },
+      {
+        question: "How do I file a travel insurance claim?",
+        answer: "You can file a claim online or via the insurer’s helpline. Keep your documents—boarding pass, bills, ID proof and policy number—ready. Our team at Solis Insurify can assist you with the process end-to-end."
+      },
+      {
+        question: "Can I extend my travel insurance coverage during the trip?",
+        answer: "Yes, many insurers allow policy extensions if requested before the current policy expires. However, you must not have any pending claims or ongoing emergencies."
+      }
+    ],
 
     resources: [
       {
@@ -179,12 +177,12 @@ faq: [
     }
   };
 
-   // Build service card data from imported data
-    const servicesData: PlanCard[] = Object.entries(travelPlansData).map(([id, plan]) => ({
-      id,
-      icon: (plan as any).icon,
-      title: (plan as any).title as string,
-    }));
+  // Build service card data from imported data
+  const servicesData: PlanCard[] = Object.entries(travelPlansData).map(([id, plan]) => ({
+    id,
+    icon: (plan as any).icon,
+    title: (plan as any).title as string,
+  }));
 
   const handleCardClick = (id: string) => {
     router.push(`/travel-insurance/${id}`);
@@ -205,71 +203,79 @@ faq: [
       </Head>
       {/* Breadcrumb */}
       <section className="relative">
-      <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
-  {/* Shared container for identical width/alignment */}
-  <div className="w-full lg:w-2/3 mx-auto px-4">
-    <nav className="py-8" aria-label="Breadcrumb">
-      <ol className="flex items-center space-x-0 text-sm text-gray-600">
-        <li>
-          <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
-            Home
-          </Link>
-        </li>
-        <li>
-          <span className="mx-2 text-gray-400">/</span>
-        </li>
-        <li className="text-[#2D3691] font-semibold">{service.title}</li>
-      </ol>
-    </nav>
+        <div className="bg-[#FFF4E7] py-16">
+          {/* Shared container for identical width/alignment */}
+          <div className="w-full lg:w-2/3 mx-auto px-4">
+            <nav className="py-8" aria-label="Breadcrumb">
+              <ol className="flex items-center space-x-0 text-sm text-gray-600">
+                <li>
+                  <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <span className="mx-2 text-gray-400">/</span>
+                </li>
+                <li className="text-[#2D3691] font-semibold">{service.title}</li>
+              </ol>
+            </nav>
 
-    {/* Title + Subtitle now aligned exactly with breadcrumbs */}
-    <div className="text-white">
-      <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-        {service.hero.title}
-      </h1>
-      <p className="text-black text-lg mb-6">
-        {service.hero.subtitle}
-      </p>
+            {/* Title + Subtitle now aligned exactly with breadcrumbs */}
+            <div className="text-white">
+              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h1>
+              <p className="text-black text-lg mb-6">
+                {service.hero.subtitle}
+              </p>
 
-      {showInsuranceForm && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
-            <button
-              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
-            >
-              &times;
-            </button>
-            <div className="text-xs sm:text-sm">
-              <GetForm />
+              {showInsuranceForm && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
+                  <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
+                    <button
+                      className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
+                      onClick={() => setShowInsuranceForm(false)}
+                      aria-label="Close"
+                    >
+                      &times;
+                    </button>
+                    <div className="text-xs sm:text-sm">
+                      <GetForm />
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </div>
-      )}
-    </div>
-  </div>
-</div>
 
       </section>
 
       {/* Key Benefits Section */}
       <section className="py-12 bg-white">
         <div className="container mx-auto px-4">
-          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">Key Benefits</h2>
+          <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">
+            Key Benefits
+          </h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
-            {service.keyBenefits.map((benefit, idx) => {
-              const Icon = iconMap[benefit.icon];
-              return (
-                <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg">
-                  <div className="flex justify-center mb-4">
-                    {Icon && <Icon className="text-4xl text-[#2D3691]" />}
-                  </div>
-                  <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.desc}</p>
+            {service.keyBenefits.map((benefit, idx) => (
+              <div
+                key={idx}
+                className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
+              >
+                <div className="flex justify-center mb-4">
+                  <Image
+                    src={benefit.image}
+                    alt={benefit.title}
+                    width={60}
+                    height={60}
+                    className="object-contain"
+                  />
                 </div>
-              );
-            })}
+                <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
+                <p className="text-gray-600">{benefit.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -305,7 +311,7 @@ faq: [
               ))}
             </div>
             {/* View More / View Less */}
-             {servicesData.length > VISIBLE_COUNT && (
+            {servicesData.length > VISIBLE_COUNT && (
               <div className="flex justify-center mt-8">
                 <button
                   onClick={() => setShowAll((prev) => !prev)}

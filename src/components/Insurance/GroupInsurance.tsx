@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
+import Image, { StaticImageData } from "next/image";
 import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -16,14 +16,19 @@ import Personal from '../../../public/images/PlanIcon/personal.png';
 import Top from '../../../public/images/PlanIcon/top.png';
 import Health from '../../../public/images/health.png';
 
+import Employee from '../../../public/images/Group Insurance/Enhanced-Employee-Retention.png'
+import Cost from '../../../public/images/Group Insurance/Cost-Effective-Coverage.png'
+import Hassle from '../../../public/images/Group Insurance/Hassle-Free-Claims-&-Administration.png'
+
 // FontAwesome icon classes replaced with react-icons for benefits
 import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown } from 'react-icons/fa';
 
 // Types
 type Benefit = {
-  icon: keyof typeof iconMap;
+  // icon: keyof typeof iconMap;
   title: string;
   desc: string;
+  image: StaticImageData;
 };
 type Plan = {
   icon: string;
@@ -50,6 +55,7 @@ type Resource = {
   link: string;
 };
 
+
 const iconMap = {
   'fa-shield-alt': FaShieldAlt,
   'fa-briefcase': FaBriefcase,
@@ -65,9 +71,9 @@ const service = {
     button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
   },
   keyBenefits: [
-    { icon: "fa-shield-alt", title: "Enhanced Employee Retention", desc: "Boost hiring and loyalty with valuable insurance perks." },
-    { icon: "fa-briefcase", title: "Cost-Effective Coverage", desc: "Lower premiums, broader protection with group plans." },
-    { icon: "fa-hand-holding-usd", title: "Hassle-Free Claims & Administration", desc: "Simplified processes and support for HR efficiency." }
+    { image: Employee, title: "Enhanced Employee Retention", desc: "Boost hiring and loyalty with valuable insurance perks." },
+    { image: Cost, title: "Cost-Effective Coverage", desc: "Lower premiums, broader protection with group plans." },
+    { image: Hassle, title: "Hassle-Free Claims & Administration", desc: "Simplified processes and support for HR efficiency." }
   ] as Benefit[],
   plans: [
     {
@@ -93,32 +99,32 @@ const service = {
     { icon: Personal, title: 'Personal Accidental' },
     { icon: Top, title: 'Top-up Health' },
   ] as ServiceItem[],
-faq: [
-  { 
-    question: "What is Group Insurance?", 
-    answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs." 
-  },
-  { 
-    question: "Who is eligible for group insurance policies?", 
-    answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage." 
-  },
-  { 
-    question: "Can we customize group insurance plans?", 
-    answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs." 
-  },
-  { 
-    question: "What are the tax benefits of group insurance for employers?", 
-    answer: "Premiums paid for group insurance are usually considered a business expense and may be eligible for tax deductions." 
-  },
-  { 
-    question: "How is the premium calculated in group insurance?", 
-    answer: "Premiums are based on group size, age distribution, coverage type and claim history, often resulting in lower per-person costs." 
-  },
-  { 
-    question: "How do claims work under group insurance?", 
-    answer: "Employees can file claims directly with the insurer or through a TPA, with support from the employer for documentation and processing." 
-  }
-] as FAQ[],
+  faq: [
+    {
+      question: "What is Group Insurance?",
+      answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs."
+    },
+    {
+      question: "Who is eligible for group insurance policies?",
+      answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage."
+    },
+    {
+      question: "Can we customize group insurance plans?",
+      answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs."
+    },
+    {
+      question: "What are the tax benefits of group insurance for employers?",
+      answer: "Premiums paid for group insurance are usually considered a business expense and may be eligible for tax deductions."
+    },
+    {
+      question: "How is the premium calculated in group insurance?",
+      answer: "Premiums are based on group size, age distribution, coverage type and claim history, often resulting in lower per-person costs."
+    },
+    {
+      question: "How do claims work under group insurance?",
+      answer: "Employees can file claims directly with the insurer or through a TPA, with support from the employer for documentation and processing."
+    }
+  ] as FAQ[],
   resources: [
     {
       image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
@@ -173,51 +179,70 @@ const GroupInsuranceDetail = () => {
       </Head>
       {/* Breadcrumb */}
       <section className="relative">
-      <div className="bg-gradient-to-r from-teal-100 to-blue-500 py-16">
-  {/* Shared container for identical width/alignment */}
-  <div className="w-full lg:w-2/3 mx-auto px-4">
-    <nav className="py-8" aria-label="Breadcrumb">
-      <ol className="flex items-center space-x-0 text-sm text-gray-600">
-        <li>
-          <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
-            Home
-          </Link>
-        </li>
-        <li>
-          <span className="mx-2 text-gray-400">/</span>
-        </li>
-        <li className="text-[#2D3691] font-semibold">{service.title}</li>
-      </ol>
-    </nav>
+        <div className="bg-[#FFF4E7] py-16">
+          {/* Shared container for identical width/alignment */}
+          <div className="w-full lg:w-2/3 mx-auto px-4">
+            <nav className="py-8" aria-label="Breadcrumb">
+              <ol className="flex items-center space-x-0 text-sm text-gray-600">
+                <li>
+                  <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <span className="mx-2 text-gray-400">/</span>
+                </li>
+                <li className="text-[#2D3691] font-semibold">{service.title}</li>
+              </ol>
+            </nav>
 
-    {/* Title + Subtitle now aligned exactly with breadcrumbs */}
-    <div className="text-white">
-      <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-        {service.hero.title}
-      </h1>
-      <p className="text-black text-lg mb-6">
-        {service.hero.subtitle}
-      </p>
+            {/* Title + Subtitle now aligned exactly with breadcrumbs */}
+            <div className="text-white">
+              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h1>
+              <p className="text-black text-lg mb-6">
+                {service.hero.subtitle}
+              </p>
 
-      {showInsuranceForm && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm">
-          <div className="bg-white rounded-lg p-3 sm:p-2 w-2/3 max-w-md md:max-w-2xl relative">
-            <button
-              className="absolute top-2 right-2 text-gray-900 hover:text-gray-700 text-xl sm:text-2xl"
-              onClick={() => setShowInsuranceForm(false)}
-              aria-label="Close"
+               {showInsuranceForm && (
+          <div
+            className="fixed inset-0 z-[999] flex items-center justify-center bg-black/40 backdrop-blur-sm"
+            onClick={() => setShowInsuranceForm(false)} // click outside to close
+          >
+            <div
+              className="bg-white rounded-lg p-3 sm:p-4 w-full max-w-sm md:max-w-2xl relative"
+              onClick={(e) => e.stopPropagation()} // stop inside clicks
             >
-              &times;
-            </button>
-            <div className="text-xs sm:text-sm">
-              <GetForm />
+              {/* Close button */}
+              <button
+                type="button"
+                className="absolute top-3 right-3 z-[999] 
+             text-gray-500 hover:text-white 
+             hover:bg-gray-500 rounded-full 
+             w-8 h-8 flex items-center justify-center 
+             transition-colors duration-200 focus:outline-none"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowInsuranceForm(false);
+                }}
+                aria-label="Close"
+              >
+                &times;
+              </button>
+
+
+              {/* Form content */}
+              <div className="text-xs sm:text-sm">
+                <GetForm />
+              </div>
+            </div>
+          </div>
+
+        )}
             </div>
           </div>
         </div>
-      )}
-    </div>
-  </div>
-</div>
 
       </section>
 
@@ -228,18 +253,24 @@ const GroupInsuranceDetail = () => {
             Key Benefits
           </h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
-            {service.keyBenefits.map((benefit, idx) => {
-              const Icon = iconMap[benefit.icon];
-              return (
-                <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 transition-transform duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
-                  <div className="flex justify-center mb-4">
-                    {Icon && <Icon className="text-4xl text-[#2D3691]" />}
-                  </div>
-                  <h3 className="text-xl font-semibold mb-2 text-gray-700">{benefit.title}</h3>
-                  <p className="text-gray-600">{benefit.desc}</p>
+            {service.keyBenefits.map((benefit, idx) => (
+              <div
+                key={idx}
+                className="text-center bg-white border-gray-100 rounded-xl p-8 transition-transform duration-300 shadow-lg"
+              >
+                <div className="flex justify-center mb-4">
+                  <Image
+                    src={benefit.image}
+                    alt={benefit.title}
+                    width={60}
+                    height={60}
+                    className="object-contain"
+                  />
                 </div>
-              );
-            })}
+                <h3 className="text-gray-700 text-xl font-semibold mb-2">{benefit.title}</h3>
+                <p className="text-gray-600">{benefit.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

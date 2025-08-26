@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import LitImg from '../../../../public/images/Insurance-Literacy.png';
+import LitImg from '../../../../public/images/insurance-literacy.svg';
 import Play from '../../../../public/images/play.gif';
 import InteractiveLearningTools from './InteractiveLearningTools';
 import UpcomingWorkshops from './Workshops&Events';
@@ -66,7 +66,7 @@ export default function InsuranceLiteracy() {
             title: "Online Resources",
             badge: null, // Only the play icon is a badge here, handled in JSX
             description: "Digital tools and educational materials that simplify complex insurance terms and conditions.",
-            playBadge: true,
+            playBadge: false,
         },
     ];
 
@@ -78,7 +78,7 @@ export default function InsuranceLiteracy() {
 
                     {/* Text Column */}
                     <div className="w-full md:w-1/2 text-center md:text-left">
-                        <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-900 whitespace-nowrap">
+                        <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 whitespace-nowrap">
                             Know insurance, <span className="text-[#F26422]">grow secure</span>
                         </h1>
                     </div>
@@ -88,9 +88,9 @@ export default function InsuranceLiteracy() {
                         <Image
                             src={LitImg}
                             alt="Literacy Hero"
-                            width={600}   // large size
-                            height={600}
-                            className="h-auto w-auto"  // keep proportions
+                             width={600}
+  height={600}
+  className="w-80 h-auto mr-8"  // keep proportions
                             priority
                         />
                     </div>
