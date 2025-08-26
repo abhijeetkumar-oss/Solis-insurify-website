@@ -20,7 +20,7 @@ const AboutSection: React.FC = () => {
         <div className="flex flex-col lg:flex-row gap-0 md:gap-32 lg:gap-44 items-start">
           {/* TABS & CONTENT */}
           <div className="lg:w-1/2">
-            <div className="flex space-x-4 mb-8 border-b border-gray-200">
+            <div className="flex space-x-4 mb-8 border-b border-gray-200 whitespace-nowrap">
               {[
                 { key: "overview", label: "Overview" },
                 { key: "approach", label: "Our Approach" },

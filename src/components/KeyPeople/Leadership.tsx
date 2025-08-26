@@ -11,7 +11,7 @@ import KeyImg from "../../../public/images/key-people.svg";
 const Leadership = () => {
   return (
     <div className="min-h-screen bg-white">
-            <main>
+      <main>
         <div className="min-h-[1024px] mt-14">
           {/* Hero Section */}
           <section className="relative bg-[#FFF4E7] py-12">
@@ -19,9 +19,9 @@ const Leadership = () => {
 
               {/* Text Column */}
               <div className="w-full md:w-1/2 text-center md:text-left">
-                <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 leading-snug">
-                  The People Powering <br />
-                  <span className="text-[#F26422]">Our Vision</span>
+                <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
+                  <span className="text-[#F26422]">VISIONARIES INSPIRING </span><br />
+                  <span className="text-[#2A3390] whitespace-nowrap font-black">OUR FUTURE</span>
                 </h1>
               </div>
 

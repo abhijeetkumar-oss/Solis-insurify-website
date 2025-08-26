@@ -130,9 +130,9 @@ const AdvisoryServices = () => {
 
           {/* Text Column */}
           <div className="w-full md:w-1/2 text-center md:text-left">
-            <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 leading-snug">
-              Guiding you to <span className="text-[#F26422]">smarter</span> <br />
-              <span className="pt-4">insurance decisions</span>
+            <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
+              <span className="text-[#F26422]">SIMPLIFYING SMART </span><br />
+              <span className="text-[#2A3390] whitespace-nowrap font-black">INSURANCE DECISIONS</span>
             </h1>
           </div>
 
@@ -142,8 +142,8 @@ const AdvisoryServices = () => {
               src={Advisory}
               alt="Literacy Hero"
               width={600}
-  height={600}
-  className="w-80 h-auto mr-8"  // keep proportions
+              height={600}
+              className="w-80 h-auto mr-8"  // keep proportions
               priority
             />
           </div>

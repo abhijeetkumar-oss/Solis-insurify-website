@@ -24,12 +24,12 @@ const Header: React.FC = () => {
   }, [pathname]);
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'About Us', path: '/about-us' },
+    // { name: 'About Us', path: '/about-us' },
     { name: 'Products & Services', path: '/products&services' },
     { name: 'Insurance Literacy', path: '/insurance-literacy' },
     { name: 'Advisory Services', path: '/advisory-services' },
     { name: 'Key People', path: '/key-people' },
-    { name: 'Contact Us', path: '/contact-us' },
+    // { name: 'Contact Us', path: '/contact-us' },
   ];
   return (
     <header
@@ -51,7 +51,7 @@ const Header: React.FC = () => {
             </Link>
           </div>
           {/* Desktop Nav (≥ lg) */}
-          <div className="font-sora hidden lg:flex items-center lg:space-x-10 whitespace-nowrap ">
+          <div className=" hidden lg:flex items-center lg:space-x-10 whitespace-nowrap ">
             <nav>
               <ul className="flex space-x-6">
                 {navLinks.map((link) =>

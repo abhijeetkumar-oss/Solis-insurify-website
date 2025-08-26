@@ -78,9 +78,11 @@ export default function InsuranceLiteracy() {
 
                     {/* Text Column */}
                     <div className="w-full md:w-1/2 text-center md:text-left">
-                        <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 whitespace-nowrap">
-                            Know insurance, <span className="text-[#F26422]">grow secure</span>
+                        <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
+                            <span className="text-[#F26422]">KNOW INSURANCE </span><br />
+                            <span className="text-[#2A3390] whitespace-nowrap font-black">GROW SECURE</span>
                         </h1>
+
                     </div>
 
                     {/* Image Column */}
@@ -88,9 +90,9 @@ export default function InsuranceLiteracy() {
                         <Image
                             src={LitImg}
                             alt="Literacy Hero"
-                             width={600}
-  height={600}
-  className="w-80 h-auto mr-8"  // keep proportions
+                            width={600}
+                            height={600}
+                            className="w-80 h-auto mr-8"  // keep proportions
                             priority
                         />
                     </div>
