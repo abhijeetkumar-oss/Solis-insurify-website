@@ -1958,7 +1958,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 },
             ],
             keyBenefits: [
-                { icon: "fas fa-briefcase-medical", title: "Covers Workplace Injuries", desc: "Medical expenses and lost wages." },
+                { icon: "fas fa-briefcase-medical", title: "Covers Workplace Injuries", desc: "Medical expenses and lost wages for work-related injuries." },
                 { icon: "fas fa-wheelchair", title: "Disability Benefits", desc: "Compensation for partial or total disability." },
                 { icon: "fas fa-balance-scale", title: "Legal Liability Coverage", desc: "Protects against employee injury claims." },
             ],

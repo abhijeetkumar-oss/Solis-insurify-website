@@ -7,7 +7,7 @@ import CTA from "../Home/CallToAction";
 import Sir from "../../../public/images/sirimg.jpg";
 import Rahul from "../../../public/images/rahul.jpg";
 import KeyImg from "../../../public/images/Key-People.png";
-
+import {FaCheckCircle} from "react-icons/fa";
 const Leadership = () => {
   return (
     <div className="min-h-screen bg-white">
@@ -83,19 +83,21 @@ const Leadership = () => {
                     <h3 className="text-lg font-bold text-[#2D3691] mb-3">Key Skills & Expertise:</h3>
                     <ul className="text-left grid grid-cols-1 md:grid-cols-2 gap-2">
                       <li className="flex items-center text-gray-700">
+                         <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
                         Entrepreneurship
                       </li>
                       <li className="flex items-center text-gray-700">
+                          <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
                         Philanthropy & Community Service
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         Leadership in Insurance Education
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         Corporate Governance & Strategic Oversight
                       </li>
                     </ul>
@@ -131,19 +133,20 @@ const Leadership = () => {
                     <h3 className="text-lg font-bold text-[#2D3691] mb-3">Key Skills & Expertise:</h3>
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 ">
                       <li className="flex items-center text-gray-700">
+                          <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
                         Strategic Alliances
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         Operations Management
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         Profit & Loss Management
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
                         C-suite Leadership
                       </li>
                     </ul>

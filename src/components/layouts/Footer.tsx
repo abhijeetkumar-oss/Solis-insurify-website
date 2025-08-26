@@ -127,10 +127,18 @@ const Footer = () => {
                     <div className="text-left">
                         <h4 className="text-lg font-bold mb-6">Address</h4>
                         <ul className="space-y-3">
-                            <li className="flex items-start text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-                                <FaMapMarkerAlt size={26} className="mr-3" />
-                                <span className="text-left">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
-                            </li>
+                         <li className="flex items-start text-gray-400 hover:text-white transition-colors duration-300">
+  <a
+    href="https://www.google.com/maps?q=Ground+Floor,+Plot+No+127,+Sector+44,+Gurugram,+Haryana+122003"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-start"
+  >
+    <FaMapMarkerAlt size={26} className="mr-3" />
+    <span className="text-left underline">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
+  </a>
+</li>
+
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaPhoneAlt className="mr-3" />
                                 <a href="tel:+919899476000" className="hover:underline">
