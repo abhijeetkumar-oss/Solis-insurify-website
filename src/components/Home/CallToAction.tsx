@@ -24,7 +24,7 @@ const CallToAction: React.FC = () => {
                 className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 whitespace-nowrap cursor-pointer"
                 onClick={() => setShowInsuranceForm(true)}
               >
-                Get a Quote
+                Request a Quote
               </button>
               <Link
                 href="/contact-us"

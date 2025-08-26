@@ -264,7 +264,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               return (
                 <div key={idx} className="bg-white rounded-lg shadow-md overflow-hidden flex flex-col">
                   {/* Header */}
-                  <div className="p-6 border-b">
+                  <div className="p-6 border-gray-500">
                     <div className="flex flex-col md:flex-row items-start">
                       {/* Icon / Image */}
                       <div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4`}>

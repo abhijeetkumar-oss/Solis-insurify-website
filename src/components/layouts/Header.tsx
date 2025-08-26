@@ -24,7 +24,7 @@ const Header: React.FC = () => {
   }, [pathname]);
   const navLinks = [
     { name: 'Home', path: '/' },
-    // { name: 'About Us', path: '/about-us' },
+    { name: 'About Us', path: '/about-us' },
     { name: 'Products & Services', path: '/products&services' },
     { name: 'Insurance Literacy', path: '/insurance-literacy' },
     { name: 'Advisory Services', path: '/advisory-services' },

@@ -51,7 +51,7 @@ const TeamGrid: React.FC = () => (
               />
             </div>
             <div className="p-4 text-center">
-              <h3 className="text-lg font-bold text-gray-700">{member.name}</h3>
+              <h3 className="text-lg font-bold text-gray-700 whitespace-nowrap">{member.name}</h3>
               <p className="text-[#F26422] font-medium mb-2">{member.role}</p>
               <p className="text-sm text-gray-600 mb-3">{member.description}</p>
               <div className="flex justify-center space-x-3">
