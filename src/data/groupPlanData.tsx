@@ -457,7 +457,7 @@ faq: [
     ],
   },
     {
-    title: 'United India ',
+    title: 'United India Insurance ',
     subtitle: 'Group Personal Accident Policy',
     icon: 'United',
     iconBg: 'bg-blue-50',

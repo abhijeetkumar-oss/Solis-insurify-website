@@ -27,7 +27,7 @@ const TermsAndConditionsPage = () => {
           <section>
             <h2 className="text-xl font-semibold mb-2">1. Nature of Services</h2>
             <p className="mb-3">
-              We operate as a licensed insurance broker under the Insurance Regulatory and Development Authority
+              We operate as a licensed insurance marketing firm under the Insurance Regulatory and Development Authority
               of India (IRDAI), Licence No: <strong>{IRDAI_LICENCE}</strong>.
             </p>
             <p className="mb-3">

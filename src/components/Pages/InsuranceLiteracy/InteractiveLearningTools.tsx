@@ -22,7 +22,7 @@ import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfc health t
 import hdfcLife from '../../../../public/images/Video Thumbnails/hdfc life thumbnail.png'
 import lifesecond from '../../../../public/images/Video Thumbnails/hdfc life second.png'
 import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
-import Travel from '../../../../public/images/Video Thumbnails/Insurify_Thumbnail_Travel Far worry less.jpg'
+import Travel from '../../../../public/images/Video Thumbnails/Insurify_Thumbnail_Travel Far worry less.png'
 
 const files = [
   { title: "Insurance Terms Glossary", url: "/doc/Insurance Terms Glossary.pdf" },

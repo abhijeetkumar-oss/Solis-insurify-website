@@ -13,7 +13,7 @@ const PrivacyPolicyPage = () => {
           <strong>Solis Insurify IMF Pvt. Ltd.</strong> respects your privacy and is committed to
           safeguarding your personal information. This Privacy Policy explains
           how we collect, use and protect the information you provide when using
-          our services as an insurance broker.
+          our services as an insurance marketing firm.
         </p>
 
         <div className="space-y-8 text-gray-700 leading-relaxed">

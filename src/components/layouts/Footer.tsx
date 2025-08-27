@@ -153,8 +153,8 @@ const Footer = () => {
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaEnvelope className="mr-3" />
                                 <span>
-                                    <a href="mailto:solis@solisinsurify.in" className="hover:underline">
-                                        solis@solisinsurify.in
+                                    <a href="mailto:solisinsurify@solisinsurify.com" className="hover:underline">
+                                        solisinsurify@solisinsurify.com
                                     </a>
                                 </span>
                             </li>

@@ -201,7 +201,7 @@ Emergency Expenses: ₹1,000 per person.
         ],
       },
       {
-        title: 'United India Insurance',
+        title: 'United India Insurance Insurance',
         subtitle: 'Domestic Travel Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -410,7 +410,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
+        title: 'United India Insurance Insurance',
         subtitle: 'International Travel Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -624,7 +624,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Global Travel Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -795,7 +795,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Gold Multi-Trip Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -978,7 +978,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Student Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -1161,7 +1161,7 @@ Personal Liability: Up to USD 250,000
         ]
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Travel Insurance for Senior Citizens",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1348,7 +1348,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Family Overseas Travel Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -1531,7 +1531,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Overseas Travel Insurance Plan",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1719,7 +1719,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Group Travel Insurance Policy",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1877,8 +1877,8 @@ Personal Liability: Up to USD 250,000
           { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹450/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹10 Lakhs",
-        starting: "₹450/trip",
+        starting: '₹300*',
+        coverage: 'Medical: USD 50,000- USD 500,000 | Baggage: USD 500- USD 1,000 | Passport: USD 200 | Hijack Distress Allowance: USD 700 (Gold 500) | Personal Accident: USD 15,000-USD 25,000',
         details: [
           "Coverage for medical emergencies during Hajj, Umrah & Char Dham",
           "Trip cancellation & interruption reimbursement",
@@ -1897,8 +1897,8 @@ Personal Liability: Up to USD 250,000
           { text: "₹15 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹500/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹15 Lakhs",
-        starting: "₹500/trip",
+         starting: '₹800/day*',
+        coverage: 'USD 50,000 to USD 500,000 | Baggage: USD 1,000 | Passport: USD 300',
         details: [
           "Medical expense cover including hospitalization",
           "Loss of passport, documents & checked baggage",
@@ -1908,7 +1908,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Domestic Yatra Suraksha Plan",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1917,8 +1917,8 @@ Personal Liability: Up to USD 250,000
           { text: "₹5 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹300/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹5 Lakhs",
-        starting: "₹300/trip",
+        starting: 'Premiums are quote-based and trip-specific',
+        coverage: 'USD-based sums apply | Baggage:  USD 1,000',
         details: [
           "Ideal for Char Dham and other Indian pilgrimages",
           "Accidental death & permanent disability cover",
@@ -1937,8 +1937,8 @@ Personal Liability: Up to USD 250,000
           { text: "₹20 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹600/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹20 Lakhs",
-        starting: "₹600/trip",
+        starting: '₹300/day*',
+        coverage: 'Medical: USD 50,000 to USD 500,000) | Baggage: INR ₹42,900–1.7 Lakh | Passport: INR ₹25,740',
         details: [
           "Covers Hajj, Umrah and other religious journeys",
           "Overseas emergency hospitalization & treatment",
@@ -1957,8 +1957,8 @@ Personal Liability: Up to USD 250,000
           { text: "₹25 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹550/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹25 Lakhs",
-        starting: "₹550/trip",
+        starting: 'Premiums depend highly on factors like destination, trip duration, age and sum insured.',
+        coverage: 'Medical: USD 40,000 to USD 1,000,000 | Baggage: USD 1,000 (~₹85,000)',
         details: [
           "Comprehensive protection for domestic and international pilgrimages",
           "Emergency medical evacuation and hospitalization",
@@ -1977,8 +1977,8 @@ Personal Liability: Up to USD 250,000
           { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹400/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹10 Lakhs",
-        starting: "₹400/trip",
+        starting: 'Premiums depend on age of traveler, destination, duration of trip, coverage amount',
+        coverage: 'Medical: $15,000 and $500,000 | Baggage: $1,000',
         details: [
           "Tailored coverage for Char Dham, Hajj and Umrah pilgrims",
           "Accidental injury & emergency hospitalization",
@@ -2063,8 +2063,8 @@ Personal Liability: Up to USD 250,000
           "Personal accident cover for accidental injuries abroad",
           "Worldwide 24x7 assistance and claims support",
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "₹400/trip",
+        coverage: "USD 50,000-USD 500,000 ",
+        starting: "Depends on trip duration, destination, age of traveller(s), coverage tier selected",
       },
       {
         title: "New India Assurance",
@@ -2079,11 +2079,11 @@ Personal Liability: Up to USD 250,000
           "Trip interruption/delay protection",
           "Affordable add-on premium for sports inclusion",
         ],
-        coverage: "Up to ₹75 Lakhs",
-        starting: "₹500/trip",
+        coverage: "USD 50,000-USD 500,000",
+        starting: "Depends on age, trip duration, and destination",
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Overseas Travel Insurance Policy",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -2095,8 +2095,8 @@ Personal Liability: Up to USD 250,000
           "Loss/delay of baggage and passport included",
           "24x7 global emergency support",
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "₹450/trip",
+        coverage: "USD 50,000 to USD 500,000 ",
+        starting: "Depends on Chosen coverage tier, trip duration (single vs. multi-trip), traveler’s age, destination countries",
       },
       {
         title: "ICICI Lombard",
@@ -2111,8 +2111,8 @@ Personal Liability: Up to USD 250,000
           "No medical tests required up to 85 years of age",
           "Covers both leisure and professional adventure trips",
         ],
-        coverage: "Up to ₹1 Crore",
-        starting: "₹550/trip",
+        coverage: "US $50,000-US $500,000",
+        starting: "Depends on chosen plan variant, destination region, trip duration (single vs. multi-trip), age of traveler and any optional cover add-ons like adventure Sports Cover",
       },
       {
         title: "HDFC ERGO",
@@ -2127,8 +2127,8 @@ Personal Liability: Up to USD 250,000
           "24/7 support for emergency evacuation",
           "Additional cover for accidental disability",
         ],
-        coverage: "Up to ₹75 Lakhs",
-        starting: "₹480/trip",
+        coverage: "$40,000 up to $1,000,000",
+        starting: "Depends on destination, trip duration, age of traveler(s) and rider/add-on selections (if any)",
       },
       {
         title: "Oriental Insurance",
@@ -2143,8 +2143,8 @@ Personal Liability: Up to USD 250,000
           "Daily allowance during hospital stay abroad",
           "Suitable for both solo and group adventure trips",
         ],
-        coverage: "Up to ₹60 Lakhs",
-        starting: "₹420/trip",
+        coverage: "Up to ₹5 Lakhs",
+        starting: "Depends on Sum insured, destination, trip duration, traveller’s age and profile",
       },
     ],
 
@@ -2223,8 +2223,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹550/week',
-        coverage: '₹50 Lakhs',
+        starting: ' USD 50,000-USD 500,000',
+        coverage: 'Depends on travel destination, age of traveler, trip duration',
         details: [
           'Covers medical emergencies and hospitalisation abroad',
           'Protection against trip cancellations and delays',
@@ -2243,8 +2243,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹600/week',
-        coverage: '₹75 Lakhs',
+        starting: 'USD 50,000-USD 500,000',
+        coverage: 'age band, trip band and destination country.',
         details: [
           'Comprehensive cover for medical and dental emergencies',
           'Trip delay and baggage loss coverage',
@@ -2254,7 +2254,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Travel Insurance Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -2263,8 +2263,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹525/week',
-        coverage: '₹50 Lakhs',
+        starting: 'Depends on age of the travelers, duration of the trip (single or multi-trip), destination countries, sum insured and selected add-ons',
+        coverage: 'USD 50,000-USD 500,000 ',
         details: [
           'Medical expenses, evacuation and hospitalisation covered',
           'Trip cancellation, curtailment and missed departures',
@@ -2283,8 +2283,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹650/week',
-        coverage: '₹1 Crore',
+        starting: 'Depends on the chosen policy package, trip duration, destination and age of traveler',
+        coverage: 'US $50,000-US $500,000',
         details: [
           'Medical and personal liability protection worldwide',
           'Cruise-specific cover: missed port, excursions, delays',
@@ -2303,8 +2303,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹625/week',
-        coverage: '₹1 Crore',
+        starting: ' Depends on destination country, trip duration, traveler age, selected coverage amount',
+        coverage: 'USD 40,000 to USD 1,000,000',
         details: [
           'Cashless hospitalisation and emergency care on cruise',
           'Trip curtailment, cancellation and delay benefits',
@@ -2323,8 +2323,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹60 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹500/week',
-        coverage: '₹60 Lakhs',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip and selected coverage amount',
+        coverage: '₹50,000-₹5 Lakhs',
         details: [
           'Covers cruise medical emergencies and evacuation',
           'Trip delay, missed connections and personal accident',
@@ -2411,8 +2411,8 @@ Personal Liability: Up to USD 250,000
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹450/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip, selected coverage amount',
+        coverage: '₹50,000-₹5 Lakhs',
         details: [
           'Covers medical emergencies up to €100,000',
           'Includes loss of passport, baggage and travel documents',
@@ -2431,8 +2431,8 @@ Personal Liability: Up to USD 250,000
           { text: '€75,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹390/7 days*',
-        coverage: 'Up to €75,000',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip, selected coverage amount',
+        coverage: '$50,000-$500,000',
         details: [
           'Comprehensive medical and hospitalization coverage',
           'Personal accident and repatriation included',
@@ -2442,7 +2442,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Travel Insurance Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -2451,8 +2451,8 @@ Personal Liability: Up to USD 250,000
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹410/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip and selected coverage amount',
+        coverage: '$50,000-$500,000',
         details: [
           'Medical coverage with cashless treatment abroad',
           'Personal accident and emergency evacuation',
@@ -2471,8 +2471,8 @@ Personal Liability: Up to USD 250,000
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹480/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on travel insurance costs vary based on factors like trip length, traveler age and policy coverage',
+        coverage: 'Up to $500,000  ',
         details: [
           'Instant digital policy with visa-approved format',
           'Covers medical expenses, evacuation and repatriation',
@@ -2491,8 +2491,8 @@ Personal Liability: Up to USD 250,000
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹470/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on trip length, traveler’s age and policy coverage',
+        coverage: 'Up to $500,000',
         details: [
           'Emergency medical expenses including COVID-19',
           'Passport and checked-in baggage loss covered',
@@ -2511,8 +2511,8 @@ Personal Liability: Up to USD 250,000
           { text: '€75,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹400/7 days*',
-        coverage: 'Up to €75,000',
+        starting: 'US $75,000',
+        coverage: 'Depends on traveler’s age, trip duration and specific coverage options',
         details: [
           'Covers hospitalization, evacuation and dental emergencies',
           'Loss of baggage, documents and personal liability included',
@@ -2592,8 +2592,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on traveler’s age, trip duration, destination country',
+        coverage: '₹50,000-₹5,00,000',
         details: [
           'Covers emergency medical expenses abroad',
           'Personal accident & repatriation benefits included',
@@ -2612,8 +2612,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹5 Crores',
+        starting: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
+        coverage: 'USD 50,000-USD 500,000',
         details: [
           'Comprehensive medical coverage for illness & accidents',
           'Loss of passport, baggage & personal liability included',
@@ -2623,7 +2623,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Travel Insurance',
         icon: 'United', // Travel luggage
         iconBg: 'bg-blue-50',
@@ -2632,8 +2632,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹5 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: '₹5 Lakhs – ₹5 Crores',
+        starting: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
+        coverage: 'USD 50k to USD 500k',
         details: [
           'Medical emergencies & hospitalization expenses covered',
           'Personal accident cover abroad',
@@ -2652,8 +2652,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs – ₹2 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: '₹50 Lakhs – ₹2 Crores',
+        starting: 'USD 50,000- USD 500,000',
+        coverage: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
         details: [
           'Cashless hospitalization in over 150 countries',
           'Medical evacuation, repatriation, & compassionate visit cover',
@@ -2672,8 +2672,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹10 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: '₹10 Lakhs – ₹5 Crores',
+        starting: 'Depends on age, destination and coverage limits',
+        coverage: 'USD 40,000- USD 1,000,000 ',
         details: [
           'Global medical assistance including COVID-19 treatment',
           'Baggage delay/loss & passport loss covered',
@@ -2692,8 +2692,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹2 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹290/7 days*',
-        coverage: '₹2 Lakhs – ₹5 Crores',
+        starting: 'Depends on age and sum assured',
+        coverage: '₹50,000 to ₹500,000',
         details: [
           'Emergency hospitalization, repatriation & dental cover',
           'Trip cancellation and interruption benefits',
@@ -2768,7 +2768,7 @@ Personal Liability: Up to USD 250,000
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2776,8 +2776,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on chosen USD  coverage tier, destination region, traveler’s age, trip duration.',
+        coverage: 'USD 50,000-USD 500,000',
         details: [
           'Trip cancellation & interruption cover',
           'Baggage loss/delay & passport loss protection',
@@ -2788,7 +2788,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2796,8 +2796,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on sum insured (in USD), travel duration, age and destination',
+        coverage: 'USD 200-USD 750',
         details: [
           'Trip cancellation/interruption up to plan limit',
           'Loss/delay of baggage, passport, documents',
@@ -2807,8 +2807,8 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        title: 'United India Insurance Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2816,8 +2816,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age, destination and duration',
+        coverage: 'USD 50,000 and USD 500,000',
         details: [
           'Trip cancellation & curtailment cover',
           'Medical emergency expenses abroad',
@@ -2828,7 +2828,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2836,8 +2836,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the traveller, destination, trip duration, coverage amount (sum insured)',
+        coverage: 'USD 350-USD 500',
         details: [
           'Trip cancellation, missed flight & delay cover',
           'Baggage, passport and document loss protection',
@@ -2848,7 +2848,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2856,8 +2856,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, age of the traveler, and chosen coverage level',
+        coverage: 'USD 40,000-USD 1,000,000',
         details: [
           'Trip cancellation & flight delay compensation',
           'Hotel/flight rebooking expense cover',
@@ -2868,7 +2868,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2876,8 +2876,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, duration, age, sum insured and add-ons',
+        coverage: 'USD 500',
         details: [
           'Trip cancellation & interruption cover',
           'Medical treatment expenses abroad',
@@ -2953,7 +2953,7 @@ Personal Liability: Up to USD 250,000
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2961,8 +2961,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age, destination, trip duration and chosen sum insured or plan variant',
+        coverage: 'USD 150-USD 1,000',
         details: [
           'Covers total loss of checked-in baggage',
           'Compensation for delay of more than 6 hours',
@@ -2973,7 +2973,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2981,8 +2981,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination, age, trip duration and coverage variant',
+        coverage: '$25-$1,000',
         details: [
           'Baggage loss, theft or damage covered',
           'Compensation for delay beyond 12 hours',
@@ -2992,8 +2992,8 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        title: 'United India Insurance Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3001,8 +3001,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Coverage for loss/damage of baggage',
           'Delay compensation for checked-in baggage',
@@ -3013,7 +3013,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3021,8 +3021,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 500',
         details: [
           'Baggage loss & delay up to plan limit',
           'Coverage for essentials if baggage is delayed',
@@ -3033,7 +3033,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3041,8 +3041,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: ' USD 200-USD 1,000',
         details: [
           'Compensation for baggage loss & delay',
           'Flight delay + rebooking cost cover',
@@ -3053,7 +3053,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3061,8 +3061,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Baggage loss/delay coverage worldwide',
           'Personal belongings & valuables insured',
@@ -3135,7 +3135,7 @@ Personal Liability: Up to USD 250,000
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3143,8 +3143,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Covers flight delays & missed connections',
           'Baggage loss/delay protection',
@@ -3155,7 +3155,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3163,8 +3163,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 200-USD 750',
         details: [
           'Delay & missed flight connection reimbursement',
           'Baggage delay/loss & passport cover',
@@ -3174,8 +3174,8 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        title: 'United India Insurance Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3183,8 +3183,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: ' Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Flight delays & missed connection expenses',
           'Emergency medical treatment overseas',
@@ -3195,7 +3195,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3203,8 +3203,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 500',
         details: [
           'Flight delay & missed connection coverage',
           'Compensation for rebooking & hotel stay',
@@ -3215,7 +3215,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3223,8 +3223,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 200-USD 750',
         details: [
           'Flight delay & missed connection cover',
           'Hotel/meal reimbursement for delays',
@@ -3235,7 +3235,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3243,8 +3243,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Compensation for flight delays & missed connections',
           'Baggage loss/delay & passport cover',
@@ -3321,7 +3321,7 @@ Personal Liability: Up to USD 250,000
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3329,8 +3329,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, traveler’s age, trip duration and chosen sum insured and plan tier',
+        coverage: 'USD 100,000',
         details: [
           'Personal liability cover against third-party injury/damage',
           'Includes legal defense costs abroad',
@@ -3341,7 +3341,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3349,8 +3349,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on trip duration, destination, traveler’s age, selected plan tier',
+        coverage: 'USD 12,500-USD 250,000 ',
         details: [
           'Liability protection for accidental third-party injury/damage',
           'Covers compensation & legal defense expenses',
@@ -3360,8 +3360,8 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        title: 'United India Insurance Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3369,8 +3369,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on trip duration, destination, traveler’s age, chosen sum insured or plan variant',
+        coverage: 'USD 200,000',
         details: [
           'Personal liability coverage for accidents abroad',
           'Legal cost reimbursement for covered incidents',
@@ -3381,7 +3381,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3389,8 +3389,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on trip duration, destination, traveler’s age, coverage plan',
+        coverage: 'USD 100,000',
         details: [
           'Third-party liability for injury, property damage, legal claims',
           'Wide international acceptance with 24x7 assistance',
@@ -3401,7 +3401,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3409,8 +3409,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, traveler’s age and sum insured',
+        coverage: 'USD 50,000-USD 200,000',
         details: [
           'Personal liability protection against third-party claims',
           'Covers flight cancellation, delay & hotel rebooking too',
@@ -3421,7 +3421,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3429,8 +3429,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, traveler’s age, chosen plan or sum insured',
+        coverage: 'USD 200,000 ',
         details: [
           'Personal liability for third-party damage/injury',
           'Covers legal expenses during international travel',
@@ -3507,7 +3507,7 @@ Personal Liability: Up to USD 250,000
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3515,8 +3515,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the insured traveler, destination, trip duration, plan variant selected',
+        coverage: 'Up to USD 7,000',
         details: [
           'Accidental death cover during travel abroad',
           'Complete repatriation of mortal remains expenses',
@@ -3527,7 +3527,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3535,8 +3535,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination country, duration of the trip, age of the traveler, selected plan tier',
+        coverage: ' $1,250-$25,000',
         details: [
           'Accidental death benefit up to plan limit',
           'Cost of repatriation of mortal remains included',
@@ -3546,8 +3546,8 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        title: 'United India Insurance Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3555,8 +3555,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, duration, age, plan selection',
+        coverage: 'USD 50,000-USD 500,000',
         details: [
           'Accidental death & repatriation expenses covered',
           'Emergency medical and evacuation support',
@@ -3567,7 +3567,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3575,8 +3575,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration and traveler’s age',
+        coverage: 'USD 7,500',
         details: [
           'Accidental death coverage with high sum assured',
           'Complete repatriation assistance worldwide',
@@ -3587,7 +3587,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3595,8 +3595,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, duration, traveller age, plan tier',
+        coverage: 'USD 10,000-USD 25,000',
         details: [
           'Accidental death benefit with global coverage',
           'Repatriation and funeral expenses covered',
@@ -3607,7 +3607,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3615,8 +3615,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, duration, age and chosen plan',
+        coverage: 'Up to USD 7,500',
         details: [
           'Accidental death & repatriation cover',
           'Medical emergency expenses abroad',
@@ -3692,7 +3692,7 @@ Personal Liability: Up to USD 250,000
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3700,8 +3700,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on type of plan, age of the insured, trip duration, destination country (for travel plans), sum insured chosen',
+        coverage: '₹50,000 to ₹2.5 lakh',
         details: [
           'COVID-19 hospitalization & treatment cover abroad',
           'Trip cancellation & interruption due to COVID diagnosis',
@@ -3712,7 +3712,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3720,8 +3720,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination, age of traveller, duration of travel, plan tier',
+        coverage: '₹50,000 to ₹10 lakh',
         details: [
           'COVID-19 medical treatment expenses overseas',
           'Trip cancellation/interruption cover due to infection',
@@ -3731,8 +3731,8 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        title: 'United India Insurance Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3740,8 +3740,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on sum insured, policy duration, age of the the insured person',
+        coverage: ' ₹50,000-₹5,00,000 ',
         details: [
           'COVID-19 hospitalization & medical expenses',
           'Covers trip cancellation and curtailment due to COVID',
@@ -3752,7 +3752,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3760,8 +3760,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the insured, sum insured, policy duration',
+        coverage: '₹5 Lakhs',
         details: [
           'COVID-19 medical & quarantine expenses abroad',
           'Trip cancellation, missed flight and hotel rebooking cover',
@@ -3772,7 +3772,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3780,8 +3780,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on age of the insured, sum insured, policy duration',
+        coverage: '₹50,000 to ₹5,00,000 ',
         details: [
           'COVID-19 hospitalization expenses covered up to USD 1M',
           'Trip cancellation/delay cover due to positive test results',
@@ -3792,7 +3792,7 @@ Personal Liability: Up to USD 250,000
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3800,8 +3800,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the insured, sum insured, policy duration',
+        coverage: ' ₹50,000 to ₹5,00,000',
         details: [
           'COVID-19 treatment & medical expense cover',
           'Trip cancellation/curtailment due to COVID infection',
