@@ -8,7 +8,7 @@ const values = [
     icon: <FaBalanceScale className="text-[#F26422] text-xl" />,
     title: "Integrity",
     description:
-      "We prioritize your best interests in every interaction. Our recommendations are always based on what's right for you, not what's most profitable for us.",
+      "We prioritize your best interests in every interaction. Our suggestions are always based on what's right for you, not what's most profitable for us.",
   },
   {
     icon: <FaGlasses className="text-[#F26422] text-xl" />,
