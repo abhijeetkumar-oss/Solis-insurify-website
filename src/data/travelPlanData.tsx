@@ -201,7 +201,7 @@ Emergency Expenses: ₹1,000 per person.
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         subtitle: 'Domestic Travel Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -410,7 +410,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         subtitle: 'International Travel Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -2807,7 +2807,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -2992,7 +2992,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -3174,7 +3174,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -3360,7 +3360,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -3546,7 +3546,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -3731,7 +3731,7 @@ Personal Liability: Up to USD 250,000
         ],
       },
       {
-        title: 'United India Insurance Insurance',
+        title: 'United India Insurance',
         // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',

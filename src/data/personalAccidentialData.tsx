@@ -980,7 +980,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
   {
     title: 'United India Insurance',
     subtitle: 'Personal Accident Policy (Individual)',
-    icon: 'fas fa-shield-alt',
+    icon: 'United',
     iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [

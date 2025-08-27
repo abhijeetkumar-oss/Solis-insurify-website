@@ -283,7 +283,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: 'Householder’s Fire Policy',
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -490,7 +490,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Marine Open/Transit Cargo Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -667,7 +667,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Householder’s Fire & Allied Perils Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -834,7 +834,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Credit & Trade Receivables Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -1002,7 +1002,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Cyber Liability Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -1171,7 +1171,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Professional Indemnity Cover",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -1359,7 +1359,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Jewellers Block (Shop) Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -1507,7 +1507,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Shopkeeper’s Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -1674,7 +1674,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Boiler & Machinery Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -1841,7 +1841,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Professional Indemnity Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -2008,7 +2008,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Workmen’s Compensation Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -2175,7 +2175,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Cattle Insurance Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -2297,7 +2297,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         hero: {
             title: "Protect Your Assets from Natural Disasters",
             subtitle: "Covers losses from storms, floods and heavy rains to keep your business secure ",
-            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
         subheading: "Comprehensive STFI coverage to protect homes, businesses and industries from severe weather-related losses.",
@@ -2343,7 +2343,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "STFI Protection (Fire & Allied Perils Policy)",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -2510,7 +2510,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Earthquake Extension (Fire & Allied Perils)",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -2678,7 +2678,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Erection/Contractors’ Risk (Boiler & Tunnel)",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3154,7 +3154,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         hero: {
             title: "Protect Your Business from Third-Party Risks",
             subtitle: "Coverage for injury, property damage and legal costs — stay secure, stay compliant",
-            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
         subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death or property damage.",
@@ -3201,12 +3201,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Third-party injury, accidental death, property damage covered",
                     "Legal defense & retroactive protection on renewals",
-                    "Multi-location coverage under one premium",
+                    "Available for non-industrial, industrial & statutory PL Act risks",
                     "Add-ons: pollution risk, transport liability, natural calamity exposures"
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Public Liability Plans",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3218,9 +3218,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Approx. ₹6,000 – ₹50,000+ annually",
                 coverage: "Industrial and non-industrial liability coverage",
                 details: [
-                    "Covers bodily injury, property damage, legal costs",
-                    "Multi-site coverage & customizable extensions",
-                    "Add-ons: pollution, tenancy, events"
+                    'PSU-backed core protection: bodily injury, property damage, legal costs',
+                    'Options for industrial and non-industrial operations',
+                    'Multi-site coverage & customizable extensions (pollution, tenancy, events)'
+
                 ]
             },
             {
@@ -3238,6 +3239,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Covers third-party injury, death & property damage",
                     "Includes legal defense, investigation & settlement costs",
+                    "Flexible structure with limits for “Any One Accident” (AOA) & “Any One Year” (AOY)",
                     "Add-ons: goods in custody, food & beverage, sports facilities, pollution, act of God",
                     "Discounts for higher excess"
                 ]
@@ -3255,9 +3257,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Typically ₹10,000 – ₹60,000/year",
                 coverage: "Industrial, non-industrial & event-based exposures",
                 details: [
-                    "Protects against third-party injury, death, property damage",
-                    "Legal costs, settlements, court expenses covered",
-                    "Add-ons: pollution liability, tenant’s liability, product liability, professional cover"
+                    ' Protects against third-party injury, death, property damage from operations',
+
+
+                    'Legal costs, settlements, court expenses covered',
+
+
+                    'Optional add-ons: pollution liability, tenant’s liability, product liability, professional cover',
+
+
+                    'Suitable for industrial, non-industrial & event-based exposures'
+
                 ]
             },
             {
@@ -3374,7 +3384,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Agriculture Pump Set & Irrigation Protection",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3527,7 +3537,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Contractors All Risk Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3701,7 +3711,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Election All Risk Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3890,7 +3900,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Public Sector Plate Glass Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3912,7 +3922,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "ICICI Lombard",
                 subtitle: "Property Add-on Glass Cover",
-                icon: "IciciLom",
+                icon: "Icicilom",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
                 tags: [
@@ -4059,7 +4069,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                "title": "United India Insurance Insurance",
+                "title": "United India Insurance",
                 "subtitle": "Fidelity Guarantee Insurance",
                 "icon": "United",
                 "iconBg": "bg-blue-50",
@@ -4244,7 +4254,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                "title": "United India Insurance Insurance",
+                "title": "United India Insurance",
                 "subtitle": "Media & Content Liability Plan",
                 "icon": "United",
                 "iconBg": "bg-blue-50",
@@ -4433,7 +4443,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                "title": "United India Insurance Insurance",
+                "title": "United India Insurance",
                 "subtitle": "Kidnap & Ransom Insurance",
                 "icon": "United",
                 "iconBg": "bg-blue-50",
@@ -4978,7 +4988,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ],
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Farmers Package Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -5159,15 +5169,15 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.1%–0.4% of sum insured",
                 coverage: "Custom by asset value",
                 details: [
-                    "Covers fire, burglary, all-risk, legal liability, data restoration and in-transit cash",
+                    "Covers fire, burglary, all-risk, legal liability, data restoration and in‑transit cash",
                     "Includes personal accident, fidelity, cheque forgery, glass damage",
                     "Add-ons: earthquake, terrorism, loss of rent, tenant’s liability"
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Corporate/Office Package Insurance",
-                icon: "UnitedIndia",
+                icon: "United",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
                 tags: [
@@ -5203,7 +5213,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "Oriental Insurance",
                 subtitle: "Business Package Policy",
-                icon: "Orinted",
+                icon: "Orintal",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#F26422]",
                 tags: [
@@ -5307,11 +5317,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Shields businesses from political events impacting foreign receivables",
                     "Covers political violence, expropriation, currency inconvertibility",
-                    "Suited for exporters, overseas projects and international lenders"
+                    "Supported by PSU credibility and global claim processing"
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Export Credit & Political Risk Cover",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -5381,7 +5391,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Offers protection against buyer default due to political or economic events",
                     "Covers political violence, civil unrest, expropriation, currency controls",
-                    "Tailored for exporters and overseas service providers"
+                    "Flexible policy based on risk geography and transaction size"
                 ]
             }
         ],
@@ -5492,7 +5502,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Fraud, cyber & vendor risk cover",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -5700,7 +5710,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India Insurance Insurance",
+                title: "United India Insurance",
                 subtitle: "Delay cover for inland & overseas cargo",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -5740,7 +5750,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "HDFC ERGO",
                 subtitle: "Daily loss cover from cargo delays",
-                icon: "HdfcErgo",
+                icon: "Hdfcergo",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
                 tags: [
