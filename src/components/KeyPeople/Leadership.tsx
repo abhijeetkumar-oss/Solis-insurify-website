@@ -4,14 +4,14 @@ import React from "react";
 import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
-import Sir from "../../../public/images/sirimg.jpg";
-import Rahul from "../../../public/images/rahul.jpg";
+import Sir from "../../../public/images/Sachin_Sir.jpg";
+import Rahul from "../../../public/images/Rahul_Sir.jpg";
 import KeyImg from "../../../public/images/key-people.svg";
 import {FaCheckCircle} from "react-icons/fa";
 const Leadership = () => {
   return (
     <div className="min-h-screen bg-white">
-            <main>
+      <main>
         <div className="min-h-[1024px] mt-14">
           {/* Hero Section */}
           <section className="relative bg-[#FFF4E7] py-12">
@@ -19,9 +19,9 @@ const Leadership = () => {
 
               {/* Text Column */}
               <div className="w-full md:w-1/2 text-center md:text-left">
-                <h1 className="text-xl md:text-3xl lg:text-5xl font-bold text-gray-700 leading-snug">
-                  The People Powering <br />
-                  <span className="text-[#F26422]">Our Vision</span>
+                <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
+                  <span className="text-[#F26422]">VISIONARIES INSPIRING </span><br />
+                  <span className="text-[#2A3390] lg:whitespace-nowrap font-black">OUR FUTURE</span>
                 </h1>
               </div>
 
@@ -48,7 +48,7 @@ const Leadership = () => {
                   Meet Our Leadership Team
                 </h1>
                 <p className="w-full text-gray-700 text-lg">
-                  At Solis Insurify IMF Pvt. Ltd., we are driven by a passionate team of leaders, each bringing a wealth of experience and knowledge to guide our mission of providing comprehensive insurance solutions.
+                  At <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>, we are driven by a passionate team of leaders, each bringing a wealth of experience and knowledge to guide our mission of providing comprehensive insurance solutions.
                 </p>
               </div>
             </div>
@@ -75,7 +75,7 @@ const Leadership = () => {
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
-                      Mr. Sachin Manchanda is the visionary Director of Solis Insurify IMF Pvt. Ltd., with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
+                      Mr. Sachin Manchanda is the visionary Director of <span className="text-gray-900 font-bold"> Solis Insurify IMF Pvt. Ltd.</span>, with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
                       Under his leadership, Solis Insurify has grown into a leading insurance broker, focusing on empowering underserved communities through education and innovative insurance solutions.
                     </p>
                   </div>
@@ -84,12 +84,12 @@ const Leadership = () => {
                     <ul className="text-left grid grid-cols-1 md:grid-cols-2 gap-2">
                       <li className="flex items-center text-gray-700">
                          <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        {/* <i className="fas fa-check-circle text-[#F26422] "></i> */}
                         Entrepreneurship
                       </li>
                       <li className="flex items-center text-gray-700">
                           <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        {/* <i className="fas fa-check-circle text-[#F26422] "></i> */}
                         Philanthropy & Community Service
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -125,8 +125,8 @@ const Leadership = () => {
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
-                      Mr. Rahul Koul is the CEO of Solis Insurify IMF Pvt. Ltd.,
-                      bringing extensive experience in business development, operations management and strategic alliances. He has successfully led companies like Iribl and Turtlemint, contributing to their growth and success.
+                      Mr. Rahul Koul is the CEO of <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>,
+                      bringing extensive experience in business development, operations management and strategic alliances. He has successfully led companies like IRIBL and Turtlemint, contributing to their growth and success.
                     </p>
                   </div>
                   <div>
@@ -134,7 +134,7 @@ const Leadership = () => {
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 ">
                       <li className="flex items-center text-gray-700">
                           <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        {/* <i className="fas fa-check-circle text-[#F26422] mr-2"></i> */}
                         Strategic Alliances
                       </li>
                       <li className="flex items-center text-gray-700">

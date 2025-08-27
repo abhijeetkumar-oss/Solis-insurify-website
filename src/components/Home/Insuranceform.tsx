@@ -5,8 +5,10 @@ import { FaChevronDown, FaChevronUp, FaArrowRight } from "react-icons/fa";
 const insuranceTypes: string[] = [
   "Health Insurance",
   "Life Insurance",
-  "Auto Insurance",
-  "Home Insurance",
+  "Motor Insurance",
+  "Group Insurance",
+  "Personal Accident Insurance",
+  "Travel Insurance",
   "Business Insurance",
   "Other Insurance",
 ];
@@ -38,7 +40,13 @@ const InsuranceForm: React.FC = () => {
     else if (!/^[6-9]\d{9}$/.test(phone)) newErrors.phone = "Enter a valid 10-digit Indian mobile number";
     if (!email.trim()) newErrors.email = "Email is required";
     else if (!/^[\w-.]+@([\w-]+\.)+[\w-]{2,4}$/.test(email)) newErrors.email = "Enter a valid email";
-    if (pincode && !/^\d{6}$/.test(pincode)) newErrors.pincode = "Enter a valid 6-digit pincode";
+      if (!pincode.trim()) {
+    newErrors.pincode = "Pincode is required";
+  } 
+  // ✅ Indian pincode check: 6 digits, cannot start with 0
+  else if (!/^[1-9][0-9]{5}$/.test(pincode)) {
+    newErrors.pincode = "Enter a valid 6-digit Indian pincode";
+  }
     return newErrors;
   };
 
@@ -203,7 +211,7 @@ const InsuranceForm: React.FC = () => {
                     clearError("name");
                      if (formAlert?.type === "error") setFormAlert(null); // <— add
                   }}
-                  placeholder="Enter name"
+                  placeholder="Enter First Name"
                   className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
                     errors.name ? "border-red-500" : "border-gray-300"
                   }`}
@@ -224,7 +232,7 @@ const InsuranceForm: React.FC = () => {
                     clearError("lastname");
                      if (formAlert?.type === "error") setFormAlert(null); // <— add
                   }}
-                  placeholder="Enter last name"
+                  placeholder="Enter Last Name"
                   className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
                     errors.lastname ? "border-red-500" : "border-gray-300"
                   }`}
@@ -292,7 +300,7 @@ const InsuranceForm: React.FC = () => {
                     clearError("email");
                      if (formAlert?.type === "error") setFormAlert(null); // <— add
                   }}
-                  placeholder="Enter Email"
+                  placeholder="Enter Email ID"
                   className={`text-gray-700 w-full bg-white border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2D3691] ${
                     errors.email ? "border-red-500" : "border-gray-300"
                   }`}
@@ -307,7 +315,7 @@ const InsuranceForm: React.FC = () => {
               <button
                 type="submit"
                 disabled={submitting}
-                className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
+                className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
               >
                 {submitting ? "Submitting..." : <>Submit <FaArrowRight className="ml-2" /></>}
               </button>

@@ -1,18 +1,22 @@
 "use client";
 import Image from "next/image";
 import React, { useState, useRef, useEffect } from "react";
-import { FaChevronDown, FaChevronUp, FaArrowRight } from "react-icons/fa";
+import { usePathname } from "next/navigation";
+import { FaChevronDown, FaChevronUp, FaCalendarAlt, FaArrowRight } from "react-icons/fa";
 
 const insuranceTypes = [
   "Health Insurance",
   "Life Insurance",
-  "Auto Insurance",
-  "Home Insurance",
+  "Motor Insurance",
+  "Group Insurance",
+  "Personal Accident Insurance",
+  "Travel Insurance",
   "Business Insurance",
   "Other Insurance",
 ];
 
 const GetForm: React.FC = () => {
+  const pathname = usePathname(); // 👈 get current path
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   // ✅ Default to "Life Insurance"
   const [selectedType, setSelectedType] = useState<string>("Life Insurance");
@@ -26,18 +30,28 @@ const GetForm: React.FC = () => {
 
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  // Close dropdown on outside click
+  // 👇 set default insurance type based on pathname
   useEffect(() => {
-    const onClick = (e: MouseEvent) => {
-      if (!dropdownRef.current?.contains(e.target as Node)) {
-        setIsDropdownOpen(false);
-      }
-    };
-    document.addEventListener("mousedown", onClick);
-    return () => document.removeEventListener("mousedown", onClick);
-  }, []);
+    if (pathname.includes("life-insurance")) {
+      setSelectedType("Life Insurance");
+    } else if (pathname.includes("health-insurance")) {
+      setSelectedType("Health Insurance");
+    } else if (pathname.includes("motor-insurance")) {
+      setSelectedType("Motor Insurance");
+    } else if (pathname.includes("group-insurance")) {
+      setSelectedType("Group Insurance");
+    } else if (pathname.includes("personal-accidental")) {
+      setSelectedType("Personal Accident Insurance");
+    }else if (pathname.includes("travel-insurance")) {
+      setSelectedType("Travel Insurance");
+    }else if (pathname.includes("business-insurance")) {
+      setSelectedType("Business Insurance");
+    } else {
+      setSelectedType(""); 
+    }
+  }, [pathname]);
 
-  // Validation
+  // Validation function
   const validate = () => {
     const newErrors: { [key: string]: string } = {};
     if (!name.trim()) newErrors.name = "First name is required";
@@ -121,7 +135,7 @@ const GetForm: React.FC = () => {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="First Name"
-            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900  placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.name && <div className="text-red-500 text-xs mt-1">{errors.name}</div>}
         </div>
@@ -131,7 +145,7 @@ const GetForm: React.FC = () => {
             value={lastname}
             onChange={(e) => setlastName(e.target.value)}
             placeholder="Last Name"
-            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.lastname && <div className="text-red-500 text-xs mt-1">{errors.lastname}</div>}
         </div>
@@ -150,8 +164,9 @@ const GetForm: React.FC = () => {
             aria-haspopup="listbox"
             aria-expanded={isDropdownOpen}
           >
-            {/* ✅ Shows selected type—defaults to Life Insurance */}
-            <span className="text-gray-900">{selectedType}</span>
+            <span className={selectedType ? "text-gray-900" : "text-gray-300"}>
+              {selectedType || "Select Insurance"}
+            </span>
             {isDropdownOpen ? <FaChevronUp className="text-gray-500" /> : <FaChevronDown className="text-gray-500" />}
           </button>
 
@@ -190,9 +205,9 @@ const GetForm: React.FC = () => {
         <input
           type="text"
           value={pincode}
-          onChange={(e) => setPincode(e.target.value.replace(/\D/g, ""))} // allow digits only
-          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
-          placeholder="PINCODE"
+          onChange={e => setPincode(e.target.value.replace(/\D/, ""))} // Only numbers
+          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900  placeholder:text-gray-300 text-sm sm:text-base"
+          placeholder="Enter Pincode"
           maxLength={6}
           autoComplete="off"
           inputMode="numeric"
@@ -211,7 +226,7 @@ const GetForm: React.FC = () => {
           onChange={(e) => setPhone(e.target.value.replace(/\D/g, ""))}
           maxLength={10}
           placeholder="Phone Number"
-          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900  placeholder:text-gray-300 text-sm sm:text-base"
         />
         {errors.phone && <div className="text-red-500 text-xs mt-1">{errors.phone}</div>}
       </div>
@@ -223,7 +238,7 @@ const GetForm: React.FC = () => {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Email"
-          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:text-gray-300 text-sm sm:text-base"
         />
         {errors.email && <div className="text-red-500 text-xs mt-1">{errors.email}</div>}
       </div>
@@ -232,7 +247,7 @@ const GetForm: React.FC = () => {
         <button
           type="submit"
           disabled={submitting}
-          className="w-full sm:w-auto bg-[#F26422] text-white px-6 sm:px-8 py-2 sm:py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer disabled:opacity-60 text-sm sm:text-base flex items-center justify-center"
+          className="w-full sm:w-auto bg-[#F26422] text-white px-6 sm:px-8 py-2 sm:py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer disabled:opacity-60 text-sm sm:text-base flex items-center justify-center"
         >
           {submitting ? "Submitting..." : <>Submit <FaArrowRight className="ml-2" /></>}
         </button>

@@ -61,7 +61,7 @@ const UpcomingWorkshops = () => {
             <div className="container mx-auto px-6">
                 <div className="text-center mb-12">
                     <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Upcoming Workshops & Events</h2>
-                    <p className="text-gray-600 max-w-2xl mx-auto">
+                    <p className="text-gray-600 max-w-2xl mx-auto lg:whitespace-nowrap">
                         Join our educational sessions to enhance your understanding of insurance and make informed decisions.
                     </p>
                 </div>
@@ -130,7 +130,7 @@ const UpcomingWorkshops = () => {
                                                     </div>
                                                 </div>
                                             </div>
-                                            <button className="bg-[#F26422] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">
+                                            <button className="bg-[#F26422] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">
                                                 Register Now
                                             </button>
                                         </div>

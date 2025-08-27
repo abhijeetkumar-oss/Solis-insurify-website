@@ -164,7 +164,7 @@ const PersonalInsuranceDetail = () => {
     ],
     contact: {
       phone: '+91 9899476000',
-      hours: 'Monday to Friday, 9am to 6pm',
+      hours: 'Monday to Saturday, 10:00 AM – 6:30 PM',
     },
   };
 
@@ -424,7 +424,7 @@ const PersonalInsuranceDetail = () => {
               </div>
               <h3 className="text-xl font-semibold mb-2 text-gray-700">Live Chat</h3>
               <p className="text-gray-600 mb-6">Chat with our customer support team</p>
-              <button className="text-[#2D3691] bg-[#F26422] hover:bg-[#e05315] text-white px-6 py-2 rounded-md cursor-pointer !rounded-button whitespace-nowrap">
+              <button className="text-[#2D3691] bg-[#F26422] hover:bg-[#e05315] text-white px-6 py-2 rounded-md cursor-pointer !rounded-button lg:whitespace-nowrap">
                 Start Chat
               </button>
             </div>

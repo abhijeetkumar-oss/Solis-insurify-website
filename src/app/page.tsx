@@ -45,31 +45,6 @@ export const metadata: Metadata = {
 // Slider data
 const slidesData: BannerSlide[] = [
   {
-    image: Banner.src,
-    heading: (
-      <>
-        <span>
-          <span className="text-[#e05315]">STATIC ASSETS,</span>
-          <br />
-          <span className="text-[#2D3691]">SAFELY SECURED</span>
-        </span>
-      </>
-    ),
-    subheading: (
-      <span className="text-black">Protect your home, business and valuables from unexpected loss</span>
-    ),
-    paraheading: (
-      <>
-        <span className="text-black tracking-wide">Starting at just </span>
-        <span className="text-[#2D3691]">
-          ₹50K/year*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span>
-        </span>
-      </>
-    ),
-    button1: "Get a Quote",
-    button2: "Contact Us",
-  },
-  {
     image: Bannertwo.src,
     heading: (
       <>
@@ -83,9 +58,34 @@ const slidesData: BannerSlide[] = [
     subheading: <span className="text-black">A plan that grows with your needs and safeguards your future</span>,
     paraheading: (
       <>
-        <span className="text-black tracking-wide">Starting at just </span>
+        <span className="text-black tracking-wide">Just </span>
         <span className="text-[#2D3691]">
-          ₹475/month*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span>
+          ₹475 per month <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
+        </span>
+      </>
+    ),
+    button1: "Get a Quote",
+    button2: "Contact Us",
+  },
+    {
+    image: Banner.src,
+    heading: (
+      <>
+        <span>
+          <span className="text-[#e05315]">SECURE YOUR VEHICLE</span>
+          <br />
+          <span className="text-[#2D3691]">WITH CONFIDENCE</span>
+        </span>
+      </>
+    ),
+    subheading: (
+      <span className="text-black">Protect your vehicle from unexpected loss</span>
+    ),
+    paraheading: (
+      <>
+        <span className="text-black tracking-wide">Starting at </span>
+        <span className="text-[#2D3691]">
+          ₹15,000 per year <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -106,9 +106,9 @@ const slidesData: BannerSlide[] = [
     subheading: <span className="text-black">Shield yourself against life’s sudden shocks and setbacks</span>,
     paraheading: (
       <>
-        <span className="text-black tracking-wide">Starts at </span>
+        <span className="text-black tracking-wide">Plans from </span>
         <span className="text-[#2D3691]">
-          ₹999/year*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span>
+          ₹999 per year <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -133,7 +133,7 @@ const slidesData: BannerSlide[] = [
       <>
         <span className="text-black  tracking-wide">Plans from </span>
         <span className="text-[#2D3691]">
-          ₹2499/International Trip*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span>
+          ₹2499/International Trip*<span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -156,7 +156,7 @@ const slidesData: BannerSlide[] = [
       <>
         <span className="text-black  tracking-wide">Premium from </span>
         <span className="text-[#2D3691]">
-          ₹399/month*<span className="text-xs text-gray-500 ml-1">(T&amp;C Apply)</span>
+          ₹399/month*<span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),

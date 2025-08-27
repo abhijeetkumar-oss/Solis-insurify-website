@@ -10,7 +10,7 @@ const PrivacyPolicyPage = () => {
         </h1>
 
         <p className="mb-6 text-gray-700 leading-relaxed">
-          Solis Insurify IMF Pvt. Ltd. respects your privacy and is committed to
+          <strong>Solis Insurify IMF Pvt. Ltd.</strong> respects your privacy and is committed to
           safeguarding your personal information. This Privacy Policy explains
           how we collect, use and protect the information you provide when using
           our services as an insurance broker.
@@ -34,7 +34,7 @@ const PrivacyPolicyPage = () => {
           </div>
           <div>
             <h2 className="text-xl font-semibold mb-2">3. Use of Personal Information</h2>
-            <span className="text-gray-500">
+            <span className="text-gray-700">
              Your data allows us to:
             </span>
             <ul className="list-disc pl-6 space-y-2">
@@ -44,7 +44,7 @@ const PrivacyPolicyPage = () => {
               <li>
               Deliver communications (quotes, policy updates, reminders)—with opt-out options where applicable;
               </li>
-              <li>
+              <li >
                Conduct internal analytics (e.g., anonymized user trends) to improve service delivery, always in aggregate form.
               </li>
             </ul>
@@ -95,7 +95,7 @@ const PrivacyPolicyPage = () => {
           </div>
           <div>
             <h2 className="text-xl font-semibold mb-2">10. Your Rights</h2>
-            <span className="text-gray-500">
+            <span className="text-gray-700">
             Depending on applicable regulations, you may have rights to:
             </span>
             <ul className="list-disc pl-6 space-y-2">
@@ -108,9 +108,9 @@ const PrivacyPolicyPage = () => {
               <li>
              Object to or restrict processing.
               </li>
-               <li>
+               {/* <li>
              Object to or restrict processing.
-              </li>
+              </li> */}
               <li>
               Revoke previously provided consent.
               </li>
@@ -124,9 +124,9 @@ const PrivacyPolicyPage = () => {
             <address className="not-italic mt-3 space-y-1">
               <p>Solis Insurify IMF Pvt. Ltd.</p>
               <p>Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
-              <p>Email: <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">solis@solisinsurify.in</a></p>
-              <p>Phone: <a href="tel:+919899476000" className="text-[#2D3691] underline">9899-476000</a></p>
-              <p>Website: <a href="#" className="text-[#2D3691] underline">www.solisinsurify.in</a></p>
+              <p>Email: <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">solisinsurify@solisinsurify.com</a></p>
+              <p>Phone: <a href="tel:+919899476000" className="text-[#2D3691] underline">+919899-476000</a></p>
+              <p>Website: <a href="#" className="text-[#2D3691] underline">www.solisinsurify.com</a></p>
             </address>
           </div>
         </div>

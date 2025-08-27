@@ -42,7 +42,7 @@ const InsuranceSolutions = () => {
             <div className="flex flex-row bg-gray-200 p-1 rounded-lg w-full sm:w-auto">
               <button
                 onClick={() => setActiveInsuranceType('personal')}
-                className={`px-[4px] sm:px-6 py-1.5 sm:py-2 rounded-lg font-medium transition-colors duration-300 whitespace-nowrap text-sm  ${activeInsuranceType === 'personal'
+                className={`px-[4px] sm:px-6 py-1.5 sm:py-2 rounded-lg font-medium transition-colors duration-300 lg:whitespace-nowrap text-sm  ${activeInsuranceType === 'personal'
                     ? 'bg-white shadow-md text-[#2D3691]'
                     : 'text-gray-600 hover:bg-gray-300'
                   } cursor-pointer text-center w-full sm:w-auto`}
@@ -51,7 +51,7 @@ const InsuranceSolutions = () => {
               </button>
               <button
                 onClick={() => setActiveInsuranceType('business')}
-                className={`px-[4px] sm:px-6 py-1.5 sm:py-2 rounded-lg font-medium transition-colors duration-300 whitespace-nowrap text-sm ${activeInsuranceType === 'business'
+                className={`px-[4px] sm:px-6 py-1.5 sm:py-2 rounded-lg font-medium transition-colors duration-300 lg:whitespace-nowrap text-sm ${activeInsuranceType === 'business'
                     ? 'bg-white shadow-md text-[#2D3691]'
                     : 'text-gray-600 hover:bg-gray-300'
                   } cursor-pointer text-center w-full sm:w-auto`}

@@ -5,17 +5,17 @@ import CERimg from '../../../public/images/certificate.png';
 import Fooimg from '../../../public/images/footer.jpg';
 import Logo from '../../../public/images/footerlogo.png';
 import {
-  FaLinkedinIn,
-  FaInstagram,
-  FaYoutube,
-  FaPinterestP,
-  FaFacebookF,
-  FaMapMarkerAlt,
-  FaPhoneAlt,
-  FaEnvelope,
-  FaClock,
-  FaIdCard,
-  FaUser,
+    FaLinkedinIn,
+    FaInstagram,
+    FaYoutube,
+    FaPinterestP,
+    FaFacebookF,
+    FaMapMarkerAlt,
+    FaPhoneAlt,
+    FaEnvelope,
+    FaClock,
+    FaIdCard,
+    FaUser,
 } from 'react-icons/fa';
 
 
@@ -29,17 +29,17 @@ const Footer = () => {
                         <Image src={Logo} alt="SolisInsurify Logo" width={96} height={96} className="w-24 mb-2 lg:mb-0" />
                         <br />
                         <p className="text-gray-400 text-left mb-6 text-start">
-                           Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
+                            Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
                         </p>
                         <div className="flex  flex-row gap-4">
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
-                               <FaFacebookF />
+                                <FaFacebookF />
                             </a>
                             <a href="https://www.youtube.com/@SolisInsurify" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                 <FaYoutube />
                             </a>
                             <a href="https://www.linkedin.com/company/solis-insurify?trk=public_profile_topcard-current-company" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
-                               <FaLinkedinIn />
+                                <FaLinkedinIn />
                             </a>
                             <a href="https://www.instagram.com/solisinsurify/" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                 <FaInstagram />
@@ -100,8 +100,8 @@ const Footer = () => {
                                 </Link>
                             </li> */}
                             <li>
-                                <Link href="/insurance-literacy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Insurance Literacy
+                                <Link href="/insurance-awareness" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                    Insurance Awareness
                                 </Link>
                             </li>
                             <li>
@@ -120,6 +120,11 @@ const Footer = () => {
                                 </Link>
                             </li>
                             <li>
+                                <Link href="/contact-us" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                    Contact Us
+                                </Link>
+                            </li>
+                            <li>
                                 {/* <a href="/blog" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">Blogs</a> */}
                             </li>
                         </ul>
@@ -127,17 +132,17 @@ const Footer = () => {
                     <div className="text-left">
                         <h4 className="text-lg font-bold mb-6">Address</h4>
                         <ul className="space-y-3">
-                         <li className="flex items-start text-gray-400 hover:text-white transition-colors duration-300">
-  <a
-    href="https://www.google.com/maps?q=Ground+Floor,+Plot+No+127,+Sector+44,+Gurugram,+Haryana+122003"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-flex items-start"
-  >
-    <FaMapMarkerAlt size={26} className="mr-3" />
-    <span className="text-left underline">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
-  </a>
-</li>
+                            <li className="flex items-start text-gray-400 hover:text-white transition-colors duration-300">
+                                <a
+                                    href="https://www.google.com/maps?q=Ground+Floor,+Plot+No+127,+Sector+44,+Gurugram,+Haryana+122003"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-start"
+                                >
+                                    <FaMapMarkerAlt size={26} className="mr-3" />
+                                    <span className="text-left underline">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
+                                </a>
+                            </li>
 
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaPhoneAlt className="mr-3" />
@@ -170,50 +175,54 @@ const Footer = () => {
                     </div>
                     <div className="text-left">
                         <ul className="space-y-3">
-  <li className="flex items-start">
-    {/* <FaMapMarkerAlt className="mt-1 mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" /> */}
-    <h4 className="text-lg font-bold mb-6">Solis Insurify IMF Pvt. Ltd.</h4>
-  </li>
-  <li className="flex items-start text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-    <FaIdCard className="mt-1 mr-3" />
-    <span className="text-left">IRDAI License No.:&nbsp; </span>
-    <span className="text-left text-white"> Applied For</span>
-  </li>
-  <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-    <FaUser className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
-    <span className="mr-1 text-gray-400">Principal Officer:&nbsp;</span>
-    <span className="mr-1 text-white font-medium">Mr. Rahul Koul</span>
-  </li>
-  <li className="flex items-center">
-    <FaPhoneAlt className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
-    <span>
-      <a href="tel:+919899476000" className="hover:underline text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-        +91 9899476000
-      </a>
-    </span>
-  </li>
-  <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
-    <FaEnvelope className="mr-3" />
-    <span>
-      <a href="mailto:rahulkoul@solisinsurify.in" className="hover:underline">
-        rahulkoul@solisinsurify.in
-      </a>
-    </span>
-  </li>
-  <li>
-    <span className="font-bold">
-      Secured by:&nbsp;
-      <Image
-        src={CERimg}
-        alt="Secured by"
-        className="inline-block w-16 align-middle"
-        style={{ display: 'inline', verticalAlign: 'middle' }}
-        width={64}
-        height={32}
-      />
-    </span>
-  </li>
-</ul>
+                            <li className="flex items-start">
+                                {/* <FaMapMarkerAlt className="mt-1 mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" /> */}
+                                <h4 className="text-lg font-bold mb-4">Solis Insurify IMF Pvt. Ltd.</h4>
+                            </li>
+                            <li className="flex items-start text-gray-400  transition-colors duration-300">
+                                <FaIdCard className="mt-1 mr-3" />
+                                <li className="text-left">
+                                    <span className="block">IRDAI License No.:</span>
+                                    <span className="block text-white mt-1">Pending Approval</span>
+                                </li>
+
+                            </li>
+                            <li className="flex items-center text-gray-400  transition-colors duration-300">
+                                <FaUser className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
+                                <li className="text-left">
+                                    <span className="block">Principal Officer:</span>
+                                    <span className="block text-white mt-1">Mr. Rahul Koul</span>
+                                </li></li>
+                            <li className="flex items-center">
+                                <FaPhoneAlt className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
+                                <span>
+                                    <a href="tel:+919899476000" className="hover:underline text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+                                        +91 9899476000
+                                    </a>
+                                </span>
+                            </li>
+                            <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+                                <FaEnvelope className="mr-3 text-gray-400 group-hover:text-white lg:block" />
+                                <span className="text-[16px] md:text-[14px] lg:text-[12px] xl:text-[18px]">
+                                    <a href="mailto:rahulkoul@solisinsurify.in" className="hover:underline">
+                                        rahulkoul@solisinsurify.in
+                                    </a>
+                                </span>
+                            </li>
+                            <li>
+                                <span className="font-bold">
+                                    Secured by:&nbsp;
+                                    <Image
+                                        src={CERimg}
+                                        alt="Secured by"
+                                        className="inline-block w-16 align-middle"
+                                        style={{ display: 'inline', verticalAlign: 'middle' }}
+                                        width={64}
+                                        height={32}
+                                    />
+                                </span>
+                            </li>
+                        </ul>
 
                     </div>
                 </div>
@@ -225,11 +234,29 @@ const Footer = () => {
                 <div className="border-t border-[#374151] pt-12 mt-4">
                     <div className="flex flex-col md:flex-row justify-between items-center text-gray-400">
                         <p className="mb-4 md:mb-0 ">&copy; {year} Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
-                        <div className="flex space-x-6">
-                            <a href="/privacy-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Privacy Policy</a>
-                            <a href="/terms-and-conditions" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Terms and Conditions</a>
-                            <a href="cookie-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Cookie Policy</a>
+                        <div className="flex space-x-2 text-sm">
+                            <a
+                                href="/privacy-policy"
+                                className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
+                            >
+                                Privacy Policy
+                            </a>
+                            <span className="text-gray-400">|</span>
+                            <a
+                                href="/terms-and-conditions"
+                                className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
+                            >
+                                Terms and Conditions
+                            </a>
+                            <span className="text-gray-400">|</span>
+                            <a
+                                href="/cookie-policy"
+                                className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
+                            >
+                                Cookie Policy
+                            </a>
                         </div>
+
                     </div>
                 </div>
             </div>

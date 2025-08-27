@@ -326,7 +326,7 @@ const ContactSection: React.FC = () => {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="w-full bg-[#F26422] text-white px-6 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 whitespace-nowrap cursor-pointer disabled:opacity-60"
+                    className="w-full bg-[#F26422] text-white px-6 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 lg:whitespace-nowrap cursor-pointer disabled:opacity-60"
                   >
                     {submitting ? "Sending..." : "Send Message"}
                   </button>

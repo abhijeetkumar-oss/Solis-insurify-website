@@ -60,8 +60,8 @@ const sliderSettings: Settings = {
   dots: false,
   infinite: true,
   autoplay: true,
-  autoplaySpeed: 0, // continuous marquee
-  speed: 1000, // movement rate (lower = faster with cssEase: linear)
+  autoplaySpeed: 0,          // continuous marquee
+  speed: 5000,               // movement rate (lower = faster with cssEase: linear)
   cssEase: "linear",
   pauseOnHover: true,
   pauseOnFocus: false,

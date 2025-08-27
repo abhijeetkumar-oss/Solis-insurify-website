@@ -25,7 +25,7 @@ import MultimediaLiability from "../../public/images/Multimedia-Liability-Insura
 import ContractorInsurance from "../../public/images/Contractor-Plant-in-Machinery-Insurance.png";
 import PoliticalInsurance from "../../public/images/Political-Risk-Policy.png";
 import ElectionInsurance from "../../public/images/Election-All-Risk-Insurance.png";
-import EarthquakeInsurance from "../../public/images/Earthquake,-Volcanic-activity.png";
+import EarthquakeInsurance from "../../public/images/Earthquake-Volcanic-activity.png";
 import MutualFundAssets from "../../public/images/Mutual-Funds-Assets.png";
 import Kidnapransom from "../../public/images/kidnap.png";
 import Fire from "../../public/images/fire.png";

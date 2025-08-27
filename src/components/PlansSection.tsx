@@ -176,7 +176,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               </div>
               <p className="text-black text-lg mb-6">{hero.subtitle}</p>
               <button
-                className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
+                className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer`}
                 onClick={() => setShowInsuranceForm(true)}
               >
                 {hero.button.text}
@@ -315,7 +315,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                     )}
                     <div className="mt-auto flex justify-center md:justify-end">
                       <button
-                        className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
+                        className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer`}
                         onClick={() => setShowInsuranceForm(true)}
                       >
                         {hero.button.text}

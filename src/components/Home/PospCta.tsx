@@ -25,13 +25,13 @@ const CTASection: React.FC = () => {
                 href="https://dev.d1w5e7d5gihezd.amplifyapp.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 whitespace-nowrap"
+                className="inline-block bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 lg:whitespace-nowrap"
               >
                 Become A POSP With Us
               </a>
               {/* If you want to open a modal instead of navigating, use a button:
               <button
-                className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 whitespace-nowrap"
+                className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 lg:whitespace-nowrap"
                 onClick={() => setShowInsuranceForm(true)}
                 aria-label="Open form"
               >
