@@ -40,7 +40,6 @@ export default async function PersonalAccidentialPlanPage({ params }: Props) {
           resources={plan.resources}
         />
       </Layout>
-      <ScrollToTop />
     </main>
   );
 }

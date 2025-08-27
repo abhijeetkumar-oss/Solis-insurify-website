@@ -5,6 +5,7 @@ import Header from './Header';
 import Footer from './Footer';
 import WhatsAppButton from '../WhatsAppButton';
 import DisableRightClick from '../DisableRightClick';
+import ScrollToTop from '../ScrollToTop';
 
 type LayoutProps = {
   children: ReactNode;
@@ -18,6 +19,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {children}
       </div>
       <WhatsAppButton />
+      <ScrollToTop/>
       <DisableRightClick />
      <Footer />
     </>

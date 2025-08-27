@@ -74,7 +74,6 @@ export default function AboutPage() {
         <TeamGrid />
         <CallToAction />
       </div>
-      <ScrollToTop />
     </Layout>
   );
 }

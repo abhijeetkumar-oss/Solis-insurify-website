@@ -55,7 +55,6 @@ export default function PrivacyPolicyPage() {
       />
       <div className='mt-12'>
       <CookiePolicyPage />
-      <ScrollToTop />
     </div>
     </Layout>
   );

@@ -123,7 +123,6 @@ export default async function LifePlanPage({ params }: Props) {
           resources={plan.resources}
         />
       </Layout>
-      <ScrollToTop />
     </main>
   );
 }

@@ -52,7 +52,6 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson).replace(/</g, '\\u003c') }}
       />
       <PersonalAccidentalInsurance />
-      <ScrollToTop />
     </Layout>
   );
 }

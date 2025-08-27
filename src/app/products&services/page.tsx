@@ -6,7 +6,6 @@ const ContactPage = () => (
   <div>
     <Layout >
     <ProductsAndServices />
-    <ScrollToTop />
     </Layout>
   </div>
 );

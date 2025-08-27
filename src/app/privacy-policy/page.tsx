@@ -53,7 +53,6 @@ export default function Page() {
       />
       <div className='mt-12'>
       <PrivacyPolicyPage />
-      <ScrollToTop />
     </div>
     </Layout>
   );
