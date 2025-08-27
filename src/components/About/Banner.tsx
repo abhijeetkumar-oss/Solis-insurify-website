@@ -67,7 +67,7 @@ const Banner: React.FC = () => {
               alt="Literacy Hero"
               width={600}
               height={600}
-              className="w-80 h-auto mr-10"   // makes it smaller but keeps proportions
+              className="w-80 h-auto lg:mr-10"   // makes it smaller but keeps proportions
               priority
             />
           </div>

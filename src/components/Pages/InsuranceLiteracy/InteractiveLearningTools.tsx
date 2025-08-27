@@ -18,10 +18,10 @@ import playIcon from '../../../../public/images/play.png';
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import FaqAccordion from './Faq';
-import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfc health thumbnail.png'
-import hdfcLife from '../../../../public/images/Video Thumbnails/hdfc life thumbnail.png'
-import lifesecond from '../../../../public/images/Video Thumbnails/hdfc life second.png'
-import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
+import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfcHealth.png'
+import hdfcLife from '../../../../public/images/Video Thumbnails/hdfcLife.png'
+import lifesecond from '../../../../public/images/Video Thumbnails/hdfcSecond.png'
+// import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
 import Travel from '../../../../public/images/Video Thumbnails/Insurify_Thumbnail_Travel Far worry less.png'
 
 const files = [

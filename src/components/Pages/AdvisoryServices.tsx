@@ -143,7 +143,7 @@ const AdvisoryServices = () => {
               alt="Literacy Hero"
               width={600}
               height={600}
-              className="w-80 h-auto mr-8"  // keep proportions
+              className="w-80 h-auto lg:mr-8"  // keep proportions
               priority
             />
           </div>
