@@ -165,8 +165,9 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50,000–₹5,00,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹100–₹200/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹100/day*',
-        coverage: 'Medical up to ₹5,00,000, Baggage ₹80,000',
+        starting: '~₹100/day (varies by sum insured)',
+        coverage: `Medical sum insured: ₹50,000–₹500,000;
+Baggage cover up to ₹80,000- ₹85,000 (US$1000)`,
         details: [
           'Emergency medical & hospital allowance',
           'Loss or delay of checked baggage (incl. passport)',
@@ -175,29 +176,10 @@ export const travelPlansData: Record<string, PlanData> = {
           'Personal liability cover',
         ],
       },
-      {
-        title: 'GBCA Iffco-Tokio',
-        subtitle: 'Travel Protector Platinum',
-        icon: 'Iffcotokio',
-        iconBg: 'bg-blue-50',
-        iconColor: 'text-[#2D3691]',
-        tags: [
-          { text: '₹85.8L–₹4.29Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
-          { text: '₹900–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
-        ],
-        starting: '₹900/day*',
-        coverage: 'Medical up to ₹4.29 Crore, Baggage ₹85,800',
-        details: [
-          'Emergency medical & hospitalisation cover',
-          'Baggage/personal items loss or delay protection',
-          'Trip cancellation/interruption assistance',
-          'Personal accident & third-party liability',
-          'Emergency evacuation & repatriation support',
-        ],
-      },
+
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Travel Ease (Plan B-2)',
+        subtitle: 'Suhana Safar',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -205,19 +187,22 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹42L–₹4Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹800–₹2,800/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹800/day*',
-        coverage: 'Medical up to ₹4 Crore, Baggage ₹85,800, Passport ₹17,000',
+        starting: '₹80 per person',
+        coverage: `Baggage: Covers against the loss or damage of checked-in baggage;
+Emergency Expenses: ₹1,000 per person.
+`,
         details: [
-          'Worldwide medical & evacuation cover',
-          'Trip delay/cancellation/missed connections',
-          'Baggage & passport loss/delay protection',
-          'Personal accident & liability insurance',
-          'Emergency cash advance support',
+          'Coverage across air, road, rail & water travel',
+          'Trip cancellation & delay protection',
+          'Medical emergencies and hospitalisation',
+          'Loss of baggage or personal belongings',
+          'Personal accident cover',
+
         ],
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Global Travel Plan',
+        subtitle: 'Domestic Travel Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -225,19 +210,22 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹68 Lakh', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹700–₹2,200/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹700/day*',
-        coverage: 'Medical up to ₹68 Lakh, Baggage ₹64,000',
+        starting: 'Actual premium varies',
+        coverage: `Medical sum insured: Policy covers ₹1 L Personal Accident only per head;
+Baggage cover:  up to ₹500 per item unless declared
+`,
         details: [
-          'Emergency overseas medical and hospital cover',
-          'Checked baggage/passport loss or delay',
-          'Trip curtailment/interruption assistance',
-          'Personal accident cover',
-          'Personal liability protection',
+          'Emergency medical expense cover',
+          'Personal accident insurance',
+          'Trip interruption, cancellation & delay cover',
+          'Loss/delay of baggage or documents',
+          '24x7 travel assistance',
+
         ],
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Global Single or Multi-Trip Plan',
+        subtitle: 'Travel Insurance (Domestic)',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -245,19 +233,22 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹42L–₹4.29Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,000–₹3,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹1,000/day*',
-        coverage: 'Medical up to ₹4.29 Crore, Baggage ₹85,000',
+        starting: '₹22/day*; varies by duration',
+        coverage: `Medical sum insured: ₹2,50,000 – ₹10,00,000;
+Baggage cover: up to ₹75,000
+`,
         details: [
-          'Emergency medical & evacuation (global)',
-          'Trip cancellation/interruption cover',
-          'Baggage loss or delay reimbursement',
-          'Personal accident & personal liability',
-          'Hijack/hotel confinement assistance',
+          'Instant purchase, no medical check-up',
+          'Medical emergencies & hospitalisation cover',
+          'Loss of baggage, passport & documents',
+          'Trip cancellation or curtailment cover',
+          'Emergency cash & liability protection'
+
         ],
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Worldwide Travel Cover Elite',
+        subtitle: 'Domestic Travel Insurance',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -265,19 +256,22 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹85.8L–₹2.15Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,000–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹1,000/day*',
-        coverage: 'Medical up to ₹2.15 Crore, Baggage ₹85,800',
+        starting: 'Depends on trip duration, coverage, destination, number of members, ages and sum insured',
+        coverage: `Medical sum insured: $30,000 – $500,000;
+Baggage cover: up to $1000
+`,
         details: [
-          'Global medical & evacuation cover',
-          'Loss/delay of baggage & travel documents',
-          'Trip delay, cancellation & missed connections',
-          'Personal accident & third-party liability',
-          'Passport/document loss assistance',
+          ' Hospitalisation & medical emergency cover',
+          'Trip cancellation/delay protection',
+          'Baggage loss or delay cover',
+          'Personal accident cover',
+          '24x7 assistance during travel'
+
         ],
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'International Travel Protector',
+        subtitle: 'Domestic Travel Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -285,13 +279,17 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹68.64 Lakh', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹900/day*',
-        coverage: 'Medical up to ₹68.64 Lakh, Baggage ₹42,900',
+        starting: 'Depends on  trip duration, coverage options and other factors',
+        coverage: `Medical sum insured: ₹1–10 L
+Baggage cover: up to ₹20,000 only
+`,
         details: [
-          'Emergency overseas medical & hospitalization',
-          'Baggage/passport loss or delay protection',
-          'Trip cancellation/interruption support',
-          'Personal accident & liability cover',
+          'Medical emergencies & hospitalisation cover',
+          'Personal accident and liability cover',
+          'Baggage loss or delay protection',
+          'Trip cancellation or interruption cover',
+          'Assistance during emergencies',
+
         ],
       },
     ],
@@ -375,8 +373,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹85.8 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹900/day*',
-        coverage: 'Medical ₹85.8 Lakh, Baggage ₹85,800, PA ₹21.45 Lakh',
+        starting: 'Premium structure is adjustable, not fixed per day',
+        coverage: 'Medical: US $100,000 (~₹80–85 lakh) | Baggage: US $1,000 (~₹75–85 k) | Passport: US $200 (~₹17–18 k) | Personal Accident: US $25,000 (~₹20–21 lakh) | Third-party Liability: US $100,000 (~₹80–85 lakh)',
         details: [
           'Emergency medical & hospitalisation worldwide',
           'Lost/delayed baggage and passport cover',
@@ -387,7 +385,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Travel Ease (Plan B-2)',
+        subtitle: 'Overseas Travel Ease / Mediclaim (Supreme)',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -395,19 +393,25 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹42.9L–₹4.29Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹800–₹2,800/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹800/day*',
-        coverage: 'Medical ₹42.9L–₹4.29Cr, Baggage ₹85,800, Passport ₹17,160',
+        starting: 'Premium varies on age of traveler(s), duration of trip, destination(s), discounts appli',
+        coverage: `Medical/Repatriation: Up to USD 500,000 (Supreme plan);
+Personal Accident: Up to USD 50,000 (Supreme tier); 
+Baggage Loss: Up to USD 1,000;
+Passport Loss: Up to USD 300;
+Personal Liability: Up to USD 250,000
+`,
         details: [
-          'Global medical & evacuation cover',
-          'Trip cancellation, delay, missed connection cover',
-          'Baggage & passport loss/delay coverage',
-          'Personal accident & liability cover',
-          'Emergency cash advance assistance',
+          'Emergency medical & repatriation expenses',
+          'Personal accident cover',
+          'Checked-in baggage loss/delay protection',
+          'Passport loss cover',
+          'Hijack allowance & personal liability'
+
         ],
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Global Travel Plan',
+        subtitle: 'International Travel Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -415,19 +419,20 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹68.64 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹700–₹2,200/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹700/day*',
-        coverage: 'Medical ₹68.64 Lakh, Baggage ₹64,350',
+        starting: 'Quote-based (may include online discounts)',
+        coverage: 'Up to USD 500,000 (widely available maximum)',
         details: [
-          'Emergency overseas medical & hospitalisation',
-          'Baggage/passport loss or delay reimbursement',
-          'Trip curtailment/interruption cover',
-          'Personal accident benefit',
-          'Third-party liability protection',
+          'Emergency medical & hospitalization abroad',
+          'Trip delay/cancellation protection',
+          'Cashless hospitalization',
+          'COVID-19 treatment included',
+          '24×7 global assistance support'
+
         ],
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'International Travel Plans (Platinum/Gold/Silver)',
+        subtitle: 'International Travel Insurance (Single-Trip)',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -435,19 +440,20 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹42.9L–₹4.29Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹300–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/day*',
-        coverage: 'Medical ₹42.9L–₹4.29Cr, Baggage ₹42,900–₹1.7L, PA ₹85.8L',
+        starting: '₹22 per day*',
+        coverage: 'Medical: Ranges USD 50,000 to USD 500,000 depending on variant',
         details: [
-          'Emergency medical & evacuation',
-          'Trip cancellation/interruption cover',
-          'Baggage delay/loss reimbursement (up to ₹1 Lakh)',
-          'Personal accident & liability insurance',
-          'Hijack distress, missed flight, compassionate visit support',
+          'Emergency medical, dental, evacuation & COVID-19 hospitalization',
+          'Lost/delayed baggage & passport cover',
+          'Trip cancellation/interruption & missed connections',
+          'Personal liability protection',
+          'Adventure/cruise coverage along with financial emergency cash'
+
         ],
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Worldwide Travel Cover Elite',
+        subtitle: 'Explorer International',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -455,19 +461,20 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹85.8L–₹2.15Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,000–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹1,000/day*',
-        coverage: 'Medical ₹85.8L–₹2.15Cr, Baggage ₹85,800',
+        starting: '₹31 per day*',
+        coverage: 'Up to USD 1,000,000 (depending on plan)',
         details: [
-          'Emergency medical & worldwide evacuation',
-          'Baggage/passport loss or delay protection',
-          'Trip delay, cancellation & missed connections',
-          'Personal accident & third-party liability',
-          'Passport/document loss assistance',
+          'Emergency medical & hospitalization',
+          'Baggage loss/delay & flight delay cover',
+          'Passport/document loss protection',
+          'Emergency accommodation & dental',
+          'Access to 1L+ cashless hospitals globally; 24×7 assistance'
+
         ],
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'International Travel Protector',
+        subtitle: 'Worldwide Plan',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -475,14 +482,15 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹68.64 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹900/day*',
-        coverage: 'Medical ₹68.64 Lakh, Baggage ₹42,900',
+        starting: '₹₹18 per day*',
+        coverage: 'Up to USD 500,000 for worldwide including USA/Canada plans',
         details: [
-          'Emergency overseas medical coverage',
-          'Baggage/passport loss or delay protection',
-          'Trip cancellation/interruption support',
-          'Personal accident cover',
-          'Third-party liability protection',
+          'Emergency medical & hospitalization',
+          'COVID-19 treatment included',
+          'Baggage & passport loss/delay',
+          'Evacuation assistance',
+          'No health check-up required pre-purchase',
+
         ],
       },
     ],
@@ -557,7 +565,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'Iffco-Tokio',
-        subtitle: 'Travel Protector (Gold 100)',
+        subtitle: 'Travel Protector',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -565,8 +573,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹85.8 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹900/day*',
-        coverage: 'Medical ₹85.8 Lakh, Baggage ₹85,800, Passport cover included',
+        starting: '₹300*',
+        coverage: 'Medical: USD 50,000- USD 500,000 | Baggage: USD 500- USD 1,000 | Passport: USD 200 | Hijack Distress Allowance: USD 700 (Gold 500) | Personal Accident: USD 15,000-USD 25,000',
         details: [
           'Emergency medical coverage up to ₹85.8 lakh',
           'Hospital daily cash & repatriation of remains',
@@ -586,7 +594,7 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹300–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
         starting: '₹300/day*',
-        coverage: 'Medical ₹43L–₹5Cr, Baggage ₹42,900–₹1.7L, Passport ₹25,740',
+        coverage: 'Medical: USD 50,000 to USD 500,000) | Baggage: INR ₹42,900–1.7 Lakh | Passport: INR ₹25,740',
         details: [
           'Emergency medical & global evacuation support',
           'Trip cancellation/interruption & missed flight protection',
@@ -606,7 +614,7 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹800–₹2,800/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
         starting: '₹800/day*',
-        coverage: 'Medical ₹42L–₹4.29Cr, Baggage up to ₹85K, Passport up to ₹17K',
+        coverage: 'USD 50,000 to USD 500,000 | Baggage: USD 1,000 | Passport: USD 300',
         details: [
           'Worldwide medical expenses & evacuation',
           'Trip delay, cancellation & missed connections',
@@ -616,7 +624,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Global Travel Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -625,8 +633,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: 'Up to ₹69 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹700–₹2,200/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹700/day*',
-        coverage: 'Medical up to ₹69L, Baggage up to ₹64K',
+        starting: 'Premiums are quote-based and trip-specific',
+        coverage: 'USD-based sums apply | Baggage:  USD 1,000',
         details: [
           'Emergency overseas medical & hospitalisation',
           'Baggage and passport loss/delay protection',
@@ -645,8 +653,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹85.8L–₹2.15Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,000–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹1,000/day*',
-        coverage: 'Medical ₹85.8L–₹2.15Cr, Baggage up to ₹85K',
+        starting: 'Premiums depend highly on factors like destination, trip duration, age and sum insured.',
+        coverage: 'Medical: USD 40,000 to USD 1,000,000 | Baggage: USD 1,000 (~₹85,000)',
         details: [
           'Global medical and evacuation cover',
           'Baggage/passport loss or delay protection',
@@ -665,8 +673,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: 'Up to ₹69 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹900/day*',
-        coverage: 'Medical up to ₹69L, Baggage up to ₹42K',
+        starting: 'Premiums depend on age of traveler, destination, duration of trip, coverage amount',
+        coverage: 'Medical: $15,000 and $500,000 | Baggage: $1,000',
         details: [
           'Emergency overseas medical/hospital costs',
           'Baggage and passport loss/delay',
@@ -787,7 +795,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Gold Multi-Trip Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -857,7 +865,7 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: 'Starts ₹1,400/year*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
         starting: '₹1,400/year*',
-        coverage: 'Coverage up to ₹50 Lakhs',
+        coverage: '₹50,000-₹5,00,000',
         details: [
           'Valid for frequent flyers across business or leisure trips',
           'Extensive medical coverage, including repatriation',
@@ -939,6 +947,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,200/month*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
+        starting: '₹1,200/month*',
+        coverage: 'Up to $500,000 ',
         details: [
           'Covers medical expenses, hospitalization & emergencies abroad',
           'Protection against study interruption & sponsor loss',
@@ -957,6 +967,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,000/month*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
+         starting: '1,000/month*',
+        coverage: 'Up to $500,000',
         details: [
           'Medical coverage including pre-existing conditions in life-threatening cases',
           'Tuition fee reimbursement on study interruption',
@@ -966,7 +978,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Student Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -975,6 +987,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹950/month*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
+        starting: '₹950/month*',
+        coverage: 'Up to $500,000',
         details: [
           'Comprehensive medical cover including hospitalization',
           'Loss of checked-in baggage and travel documents',
@@ -993,6 +1007,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,500/month*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
+         starting: '₹1,500/month*',
+        coverage: 'USD 500,000',
         details: [
           'Covers medical emergencies, evacuation & repatriation',
           'Sponsor protection & compassionate visit included',
@@ -1011,6 +1027,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹60 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,300/month*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
+        starting: '₹1,300/month*',
+        coverage: '$50,000 to $500,000 ',
         details: [
           'Comprehensive medical and health cover abroad',
           'Study interruption & sponsor protection benefit',
@@ -1029,6 +1047,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,100/month*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
+         starting: '₹1,100/month*',
+        coverage: '₹50,000 to ₹5,00,000',
         details: [
           'Health coverage including accident & sickness hospitalization',
           'Includes cost of repatriation and evacuation',
@@ -1110,8 +1130,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹1,250/week", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "Premium: ₹1,250/week",
+        coverage: "$50,000 coverage (excluding USA & Canada)- $500,000",
+        starting: "Depends on age of the insured, destination country, duration of the trip, coverage amount selected",
         details: [
           "Worldwide coverage for medical emergencies",
           "Covers trip cancellation, delay and loss of baggage",
@@ -1130,8 +1150,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹75 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹1,500/week", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹75 Lakhs",
-        starting: "Premium: ₹1,500/week",
+        coverage: "₹50,000 to ₹5,00,000",
+        starting: "₹1,500/week",
         details: [
           "Comprehensive medical cover including hospitalization",
           "Covers personal accident and repatriation expenses",
@@ -1141,7 +1161,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ]
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Travel Insurance for Senior Citizens",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1150,8 +1170,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹1,200/week", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "Premium: ₹1,200/week",
+        coverage: "₹50,000 to ₹5,00,000 ",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Medical cover for illness, injury and hospitalization abroad",
           "Coverage for passport loss, trip delay and baggage loss",
@@ -1170,8 +1190,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹1,350/week", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "Premium: ₹1,350/week",
+        coverage: "$25,000 to $50,000",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Covers hospitalization, evacuation and dental treatment",
           "Cashless claim settlement across global network hospitals",
@@ -1190,8 +1210,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹60 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹1,400/week", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹60 Lakhs",
-        starting: "Premium: ₹1,400/week",
+        coverage: "$40,000 to $1,000,000",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Emergency medical care including pre-existing illness cover (life-threatening only)",
           "Coverage for trip delays, missed flights and lost documents",
@@ -1210,8 +1230,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹1,300/week", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "Premium: ₹1,300/week",
+        coverage: "₹50,000 to ₹5,00,000",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Medical cover for sickness, injury and repatriation",
           "Loss of passport, baggage and personal liability cover",
@@ -1297,8 +1317,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹550/week*',
-        coverage: '₹50 Lakhs',
+        starting: 'Depends on age, destination, duration of travel and the specific coverage options selected',
+        coverage: '$50,000 to $500,000',
         details: [
           'Comprehensive medical emergency cover including hospitalization',
           'Trip cancellation, interruption & delay coverage',
@@ -1317,8 +1337,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹600/week*',
-        coverage: '₹75 Lakhs',
+        starting: 'Depends on age, destination, duration of travel and the specific coverage options selected',
+        coverage: '$50,000 to $500,000',
         details: [
           'Covers medical expenses abroad due to illness or accident',
           'Compensation for trip cancellation and missed connection',
@@ -1328,7 +1348,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Family Overseas Travel Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -1337,8 +1357,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹520/week*',
-        coverage: '₹50 Lakhs',
+        starting: 'Depends on age, destination, duration of travel and the specific coverage options selected',
+        coverage: '$50,000 to $500,000',
         details: [
           'Hospitalization and medical emergency treatment abroad',
           'Baggage loss, passport loss and personal liability covered',
@@ -1357,8 +1377,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹750/week*',
-        coverage: '₹1 Crore',
+        starting: 'Depends on age, destination, duration of travel and the specific coverage options selected',
+        coverage: '$50,000 to $500,000',
         details: [
           'Emergency medical and dental treatment abroad',
           'Trip interruption, flight delay and baggage delay benefits',
@@ -1377,8 +1397,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹680/week*',
-        coverage: '₹1 Crore',
+        starting: 'Depends on  age, destination, duration of travel and the specific coverage options selected',
+        coverage: '$40,000 to $1,000,000 ',
         details: [
           'Global medical cover with cashless hospitalization',
           'Loss of baggage, documents and flight delay support',
@@ -1397,8 +1417,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹590/week*',
-        coverage: '₹75 Lakhs',
+        starting: 'Depends on age, destination, duration of travel and the specific coverage options selected',
+        coverage: '$50,000 to $500,000 ',
         details: [
           'Medical cover including dental and hospitalization abroad',
           'Personal liability and accident cover included',
@@ -1480,8 +1500,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹450/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹50 Lakhs",
-        starting: "₹450 for 7 days",
+        coverage: "Depends on age, destination, duration of travel and the specific coverage options selected",
+        starting: "$50,000- $500,000",
         details: [
           "Covers medical emergencies including hospitalization abroad",
           "Trip cancellation, delay & baggage loss covered",
@@ -1500,8 +1520,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹75 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹500/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹75 Lakhs",
-        starting: "₹500 for 7 days",
+        coverage: "$250,000-$500,000",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Comprehensive medical cover for sudden illness or accidents",
           "Loss of passport, baggage delay & personal liability included",
@@ -1511,7 +1531,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Overseas Travel Insurance Plan",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1520,8 +1540,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹60 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹480/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹60 Lakhs",
-        starting: "₹480 for 7 days",
+        coverage: "$250,000-$500,000",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Covers medical expenses, evacuation & repatriation",
           "Baggage loss, trip delay and personal accident cover",
@@ -1540,8 +1560,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹550/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹1 Crore",
-        starting: "₹550 for 7 days",
+        coverage: "$15,000- $500,000",
+        starting: "Depends on age, destination, duration of travel, and the specific coverage options selected",
         details: [
           "Cashless hospitalization & COVID-19 coverage abroad",
           "Passport loss, trip interruption and missed connections covered",
@@ -1560,8 +1580,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹525/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹1 Crore",
-        starting: "₹525 for 7 days",
+        coverage: "$50,000-$1,000,000",
+        starting: "Depends on age, destination, duration of travel, and the specific coverage options selected",
         details: [
           "Emergency medical and dental expense coverage",
           "Covers trip cancellation, baggage loss and passport loss",
@@ -1580,8 +1600,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹460/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹50 Lakhs",
-        starting: "₹460 for 7 days",
+        coverage: "$250,000-$500,000",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Medical treatment, repatriation & personal accident cover",
           "Baggage loss, flight delay and trip interruption included",
@@ -1668,8 +1688,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹550/person", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹50 Lakhs",
-        starting: "₹550 per person",
+        coverage: "$100,000-$500,000 ",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Covers medical emergencies, evacuation and repatriation",
           "Includes loss of baggage, passport and travel delays",
@@ -1688,8 +1708,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹60 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹600/person", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹60 Lakhs",
-        starting: "₹600 per person",
+        coverage: "$50,000-$500,000 ",
+        starting: "Depends on age, destination, duration of travel and the specific coverage options selected",
         details: [
           "Comprehensive global coverage for groups traveling abroad",
           "Includes emergency hospitalization, dental and accidental cover",
@@ -1699,7 +1719,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Group Travel Insurance Policy",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1708,8 +1728,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹500/person", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹50 Lakhs",
-        starting: "₹500 per person",
+        coverage: "$50,000 up to $500,000",
+        starting: "Depends on destination, age, coverage amount and duration",
         details: [
           "Medical expenses and personal accident covered",
           "Protection against baggage loss, trip delay and cancellation",
@@ -1728,8 +1748,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹75 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹650/person", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹75 Lakhs",
-        starting: "₹650 per person",
+        coverage: "$50,000 or $100,000",
+        starting: "Depends on age, coverage amount and plan type",
         details: [
           "Covers hospitalization, accidental death and repatriation",
           "No pre-policy check-up up to 85 years of age",
@@ -1748,8 +1768,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹1 Crore", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹700/person", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹1 Crore",
-        starting: "₹700 per person",
+        coverage: "USD 40,000 to USD 1,000,00",
+        starting: "Depends on destination, duration of travel, number of travelers, age and the chosen coverage amount or variant",
         details: [
           "Emergency medical cover with hospitalization and OPD",
           "Additional protection for trip delays and cancellations",
@@ -1768,8 +1788,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹50 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "Starts ₹525/person", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "₹50 Lakhs",
-        starting: "₹525 per person",
+        coverage: "₹50,000 to ₹500,000",
+        starting: "Depends on trip duration, destination, sum insured and other specifics",
         details: [
           "Inpatient and outpatient medical coverage worldwide",
           "Personal accident and disability cover included",
@@ -1857,8 +1877,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹450/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹10 Lakhs",
-        starting: "₹450/trip",
+        starting: '₹300*',
+        coverage: 'Medical: USD 50,000- USD 500,000 | Baggage: USD 500- USD 1,000 | Passport: USD 200 | Hijack Distress Allowance: USD 700 (Gold 500) | Personal Accident: USD 15,000-USD 25,000',
         details: [
           "Coverage for medical emergencies during Hajj, Umrah & Char Dham",
           "Trip cancellation & interruption reimbursement",
@@ -1877,8 +1897,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹15 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹500/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹15 Lakhs",
-        starting: "₹500/trip",
+         starting: '₹800/day*',
+        coverage: 'USD 50,000 to USD 500,000 | Baggage: USD 1,000 | Passport: USD 300',
         details: [
           "Medical expense cover including hospitalization",
           "Loss of passport, documents & checked baggage",
@@ -1888,7 +1908,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Domestic Yatra Suraksha Plan",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -1897,8 +1917,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹5 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹300/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹5 Lakhs",
-        starting: "₹300/trip",
+        starting: 'Premiums are quote-based and trip-specific',
+        coverage: 'USD-based sums apply | Baggage:  USD 1,000',
         details: [
           "Ideal for Char Dham and other Indian pilgrimages",
           "Accidental death & permanent disability cover",
@@ -1917,8 +1937,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹20 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹600/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹20 Lakhs",
-        starting: "₹600/trip",
+        starting: '₹300/day*',
+        coverage: 'Medical: USD 50,000 to USD 500,000) | Baggage: INR ₹42,900–1.7 Lakh | Passport: INR ₹25,740',
         details: [
           "Covers Hajj, Umrah and other religious journeys",
           "Overseas emergency hospitalization & treatment",
@@ -1937,8 +1957,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹25 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹550/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹25 Lakhs",
-        starting: "₹550/trip",
+        starting: 'Premiums depend highly on factors like destination, trip duration, age and sum insured.',
+        coverage: 'Medical: USD 40,000 to USD 1,000,000 | Baggage: USD 1,000 (~₹85,000)',
         details: [
           "Comprehensive protection for domestic and international pilgrimages",
           "Emergency medical evacuation and hospitalization",
@@ -1957,8 +1977,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹400/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        coverage: "Up to ₹10 Lakhs",
-        starting: "₹400/trip",
+        starting: 'Premiums depend on age of traveler, destination, duration of trip, coverage amount',
+        coverage: 'Medical: $15,000 and $500,000 | Baggage: $1,000',
         details: [
           "Tailored coverage for Char Dham, Hajj and Umrah pilgrims",
           "Accidental injury & emergency hospitalization",
@@ -2043,8 +2063,8 @@ export const travelPlansData: Record<string, PlanData> = {
           "Personal accident cover for accidental injuries abroad",
           "Worldwide 24x7 assistance and claims support",
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "₹400/trip",
+        coverage: "USD 50,000-USD 500,000 ",
+        starting: "Depends on trip duration, destination, age of traveller(s), coverage tier selected",
       },
       {
         title: "New India Assurance",
@@ -2059,11 +2079,11 @@ export const travelPlansData: Record<string, PlanData> = {
           "Trip interruption/delay protection",
           "Affordable add-on premium for sports inclusion",
         ],
-        coverage: "Up to ₹75 Lakhs",
-        starting: "₹500/trip",
+        coverage: "USD 50,000-USD 500,000",
+        starting: "Depends on age, trip duration, and destination",
       },
       {
-        title: "United India",
+        title: "United India Insurance",
         subtitle: "Overseas Travel Insurance Policy",
         icon: "United",
         iconBg: "bg-blue-50",
@@ -2075,8 +2095,8 @@ export const travelPlansData: Record<string, PlanData> = {
           "Loss/delay of baggage and passport included",
           "24x7 global emergency support",
         ],
-        coverage: "Up to ₹50 Lakhs",
-        starting: "₹450/trip",
+        coverage: "USD 50,000 to USD 500,000 ",
+        starting: "Depends on Chosen coverage tier, trip duration (single vs. multi-trip), traveler’s age, destination countries",
       },
       {
         title: "ICICI Lombard",
@@ -2091,8 +2111,8 @@ export const travelPlansData: Record<string, PlanData> = {
           "No medical tests required up to 85 years of age",
           "Covers both leisure and professional adventure trips",
         ],
-        coverage: "Up to ₹1 Crore",
-        starting: "₹550/trip",
+        coverage: "US $50,000-US $500,000",
+        starting: "Depends on chosen plan variant, destination region, trip duration (single vs. multi-trip), age of traveler and any optional cover add-ons like adventure Sports Cover",
       },
       {
         title: "HDFC ERGO",
@@ -2107,8 +2127,8 @@ export const travelPlansData: Record<string, PlanData> = {
           "24/7 support for emergency evacuation",
           "Additional cover for accidental disability",
         ],
-        coverage: "Up to ₹75 Lakhs",
-        starting: "₹480/trip",
+        coverage: "$40,000 up to $1,000,000",
+        starting: "Depends on destination, trip duration, age of traveler(s) and rider/add-on selections (if any)",
       },
       {
         title: "Oriental Insurance",
@@ -2123,8 +2143,8 @@ export const travelPlansData: Record<string, PlanData> = {
           "Daily allowance during hospital stay abroad",
           "Suitable for both solo and group adventure trips",
         ],
-        coverage: "Up to ₹60 Lakhs",
-        starting: "₹420/trip",
+        coverage: "Up to ₹5 Lakhs",
+        starting: "Depends on Sum insured, destination, trip duration, traveller’s age and profile",
       },
     ],
 
@@ -2203,8 +2223,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹550/week',
-        coverage: '₹50 Lakhs',
+        starting: ' USD 50,000-USD 500,000',
+        coverage: 'Depends on travel destination, age of traveler, trip duration',
         details: [
           'Covers medical emergencies and hospitalisation abroad',
           'Protection against trip cancellations and delays',
@@ -2223,8 +2243,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹600/week',
-        coverage: '₹75 Lakhs',
+        starting: 'USD 50,000-USD 500,000',
+        coverage: 'age band, trip band and destination country.',
         details: [
           'Comprehensive cover for medical and dental emergencies',
           'Trip delay and baggage loss coverage',
@@ -2234,7 +2254,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Travel Insurance Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -2243,8 +2263,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹525/week',
-        coverage: '₹50 Lakhs',
+        starting: 'Depends on age of the travelers, duration of the trip (single or multi-trip), destination countries, sum insured and selected add-ons',
+        coverage: 'USD 50,000-USD 500,000 ',
         details: [
           'Medical expenses, evacuation and hospitalisation covered',
           'Trip cancellation, curtailment and missed departures',
@@ -2263,8 +2283,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹650/week',
-        coverage: '₹1 Crore',
+        starting: 'Depends on the chosen policy package, trip duration, destination and age of traveler',
+        coverage: 'US $50,000-US $500,000',
         details: [
           'Medical and personal liability protection worldwide',
           'Cruise-specific cover: missed port, excursions, delays',
@@ -2283,8 +2303,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹625/week',
-        coverage: '₹1 Crore',
+        starting: ' Depends on destination country, trip duration, traveler age, selected coverage amount',
+        coverage: 'USD 40,000 to USD 1,000,000',
         details: [
           'Cashless hospitalisation and emergency care on cruise',
           'Trip curtailment, cancellation and delay benefits',
@@ -2303,8 +2323,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹60 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹500/week',
-        coverage: '₹60 Lakhs',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip and selected coverage amount',
+        coverage: '₹50,000-₹5 Lakhs',
         details: [
           'Covers cruise medical emergencies and evacuation',
           'Trip delay, missed connections and personal accident',
@@ -2391,8 +2411,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹450/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip, selected coverage amount',
+        coverage: '₹50,000-₹5 Lakhs',
         details: [
           'Covers medical emergencies up to €100,000',
           'Includes loss of passport, baggage and travel documents',
@@ -2411,8 +2431,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '€75,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹390/7 days*',
-        coverage: 'Up to €75,000',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip, selected coverage amount',
+        coverage: '$50,000-$500,000',
         details: [
           'Comprehensive medical and hospitalization coverage',
           'Personal accident and repatriation included',
@@ -2422,7 +2442,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Travel Insurance Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -2431,8 +2451,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹410/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on age of the traveler, destination country, duration of the trip and selected coverage amount',
+        coverage: '$50,000-$500,000',
         details: [
           'Medical coverage with cashless treatment abroad',
           'Personal accident and emergency evacuation',
@@ -2451,8 +2471,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹480/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on travel insurance costs vary based on factors like trip length, traveler age and policy coverage',
+        coverage: 'Up to $500,000  ',
         details: [
           'Instant digital policy with visa-approved format',
           'Covers medical expenses, evacuation and repatriation',
@@ -2471,8 +2491,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '€100,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹470/7 days*',
-        coverage: 'Up to €100,000',
+        starting: 'Depends on trip length, traveler’s age and policy coverage',
+        coverage: 'Up to $500,000',
         details: [
           'Emergency medical expenses including COVID-19',
           'Passport and checked-in baggage loss covered',
@@ -2491,8 +2511,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '€75,000', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹400/7 days*',
-        coverage: 'Up to €75,000',
+        starting: 'US $75,000',
+        coverage: 'Depends on traveler’s age, trip duration and specific coverage options',
         details: [
           'Covers hospitalization, evacuation and dental emergencies',
           'Loss of baggage, documents and personal liability included',
@@ -2572,8 +2592,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on traveler’s age, trip duration, destination country',
+        coverage: '₹50,000-₹5,00,000',
         details: [
           'Covers emergency medical expenses abroad',
           'Personal accident & repatriation benefits included',
@@ -2592,8 +2612,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹5 Crores',
+        starting: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
+        coverage: 'USD 50,000-USD 500,000',
         details: [
           'Comprehensive medical coverage for illness & accidents',
           'Loss of passport, baggage & personal liability included',
@@ -2603,7 +2623,7 @@ export const travelPlansData: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Overseas Travel Insurance',
         icon: 'United', // Travel luggage
         iconBg: 'bg-blue-50',
@@ -2612,8 +2632,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹5 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: '₹5 Lakhs – ₹5 Crores',
+        starting: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
+        coverage: 'USD 50k to USD 500k',
         details: [
           'Medical emergencies & hospitalization expenses covered',
           'Personal accident cover abroad',
@@ -2632,8 +2652,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs – ₹2 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: '₹50 Lakhs – ₹2 Crores',
+        starting: 'USD 50,000- USD 500,000',
+        coverage: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
         details: [
           'Cashless hospitalization in over 150 countries',
           'Medical evacuation, repatriation, & compassionate visit cover',
@@ -2652,8 +2672,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹10 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: '₹10 Lakhs – ₹5 Crores',
+        starting: 'Depends on age, destination and coverage limits',
+        coverage: 'USD 40,000- USD 1,000,000 ',
         details: [
           'Global medical assistance including COVID-19 treatment',
           'Baggage delay/loss & passport loss covered',
@@ -2672,8 +2692,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹2 Lakhs – ₹5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹290/7 days*',
-        coverage: '₹2 Lakhs – ₹5 Crores',
+        starting: 'Depends on age and sum assured',
+        coverage: '₹50,000 to ₹500,000',
         details: [
           'Emergency hospitalization, repatriation & dental cover',
           'Trip cancellation and interruption benefits',
@@ -2748,7 +2768,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2756,8 +2776,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on chosen USD  coverage tier, destination region, traveler’s age, trip duration.',
+        coverage: 'USD 50,000-USD 500,000',
         details: [
           'Trip cancellation & interruption cover',
           'Baggage loss/delay & passport loss protection',
@@ -2768,7 +2788,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2776,8 +2796,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on sum insured (in USD), travel duration, age and destination',
+        coverage: 'USD 200-USD 750',
         details: [
           'Trip cancellation/interruption up to plan limit',
           'Loss/delay of baggage, passport, documents',
@@ -2788,7 +2808,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2796,8 +2816,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age, destination and duration',
+        coverage: 'USD 50,000 and USD 500,000',
         details: [
           'Trip cancellation & curtailment cover',
           'Medical emergency expenses abroad',
@@ -2808,7 +2828,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2816,8 +2836,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the traveller, destination, trip duration, coverage amount (sum insured)',
+        coverage: 'USD 350-USD 500',
         details: [
           'Trip cancellation, missed flight & delay cover',
           'Baggage, passport and document loss protection',
@@ -2828,7 +2848,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2836,8 +2856,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, age of the traveler, and chosen coverage level',
+        coverage: 'USD 40,000-USD 1,000,000',
         details: [
           'Trip cancellation & flight delay compensation',
           'Hotel/flight rebooking expense cover',
@@ -2848,7 +2868,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2856,8 +2876,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, duration, age, sum insured and add-ons',
+        coverage: 'USD 500',
         details: [
           'Trip cancellation & interruption cover',
           'Medical treatment expenses abroad',
@@ -2933,7 +2953,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2941,8 +2961,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age, destination, trip duration and chosen sum insured or plan variant',
+        coverage: 'USD 150-USD 1,000',
         details: [
           'Covers total loss of checked-in baggage',
           'Compensation for delay of more than 6 hours',
@@ -2953,7 +2973,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2961,8 +2981,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination, age, trip duration and coverage variant',
+        coverage: '$25-$1,000',
         details: [
           'Baggage loss, theft or damage covered',
           'Compensation for delay beyond 12 hours',
@@ -2973,7 +2993,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -2981,8 +3001,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Coverage for loss/damage of baggage',
           'Delay compensation for checked-in baggage',
@@ -2993,7 +3013,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3001,8 +3021,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 500',
         details: [
           'Baggage loss & delay up to plan limit',
           'Coverage for essentials if baggage is delayed',
@@ -3013,7 +3033,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3021,8 +3041,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: ' USD 200-USD 1,000',
         details: [
           'Compensation for baggage loss & delay',
           'Flight delay + rebooking cost cover',
@@ -3033,7 +3053,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3041,8 +3061,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler and chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Baggage loss/delay coverage worldwide',
           'Personal belongings & valuables insured',
@@ -3115,7 +3135,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3123,8 +3143,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Covers flight delays & missed connections',
           'Baggage loss/delay protection',
@@ -3135,7 +3155,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3143,8 +3163,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 200-USD 750',
         details: [
           'Delay & missed flight connection reimbursement',
           'Baggage delay/loss & passport cover',
@@ -3155,7 +3175,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3163,8 +3183,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: ' Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Flight delays & missed connection expenses',
           'Emergency medical treatment overseas',
@@ -3175,7 +3195,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3183,8 +3203,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 500',
         details: [
           'Flight delay & missed connection coverage',
           'Compensation for rebooking & hotel stay',
@@ -3195,7 +3215,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3203,8 +3223,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 200-USD 750',
         details: [
           'Flight delay & missed connection cover',
           'Hotel/meal reimbursement for delays',
@@ -3215,7 +3235,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3223,8 +3243,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, age of the traveler, chosen sum insured or plan variant',
+        coverage: 'USD 100-USD 1,000',
         details: [
           'Compensation for flight delays & missed connections',
           'Baggage loss/delay & passport cover',
@@ -3301,7 +3321,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3309,8 +3329,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, traveler’s age, trip duration and chosen sum insured and plan tier',
+        coverage: 'USD 100,000',
         details: [
           'Personal liability cover against third-party injury/damage',
           'Includes legal defense costs abroad',
@@ -3321,7 +3341,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3329,8 +3349,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on trip duration, destination, traveler’s age, selected plan tier',
+        coverage: 'USD 12,500-USD 250,000 ',
         details: [
           'Liability protection for accidental third-party injury/damage',
           'Covers compensation & legal defense expenses',
@@ -3341,7 +3361,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3349,8 +3369,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on trip duration, destination, traveler’s age, chosen sum insured or plan variant',
+        coverage: 'USD 200,000',
         details: [
           'Personal liability coverage for accidents abroad',
           'Legal cost reimbursement for covered incidents',
@@ -3361,7 +3381,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3369,8 +3389,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on trip duration, destination, traveler’s age, coverage plan',
+        coverage: 'USD 100,000',
         details: [
           'Third-party liability for injury, property damage, legal claims',
           'Wide international acceptance with 24x7 assistance',
@@ -3381,7 +3401,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3389,8 +3409,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, trip duration, traveler’s age and sum insured',
+        coverage: 'USD 50,000-USD 200,000',
         details: [
           'Personal liability protection against third-party claims',
           'Covers flight cancellation, delay & hotel rebooking too',
@@ -3401,7 +3421,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3409,8 +3429,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration, traveler’s age, chosen plan or sum insured',
+        coverage: 'USD 200,000 ',
         details: [
           'Personal liability for third-party damage/injury',
           'Covers legal expenses during international travel',
@@ -3487,7 +3507,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3495,8 +3515,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the insured traveler, destination, trip duration, plan variant selected',
+        coverage: 'Up to USD 7,000',
         details: [
           'Accidental death cover during travel abroad',
           'Complete repatriation of mortal remains expenses',
@@ -3507,7 +3527,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3515,8 +3535,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination country, duration of the trip, age of the traveler, selected plan tier',
+        coverage: ' $1,250-$25,000',
         details: [
           'Accidental death benefit up to plan limit',
           'Cost of repatriation of mortal remains included',
@@ -3527,7 +3547,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3535,8 +3555,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, duration, age, plan selection',
+        coverage: 'USD 50,000-USD 500,000',
         details: [
           'Accidental death & repatriation expenses covered',
           'Emergency medical and evacuation support',
@@ -3547,7 +3567,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3555,8 +3575,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, trip duration and traveler’s age',
+        coverage: 'USD 7,500',
         details: [
           'Accidental death coverage with high sum assured',
           'Complete repatriation assistance worldwide',
@@ -3567,7 +3587,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3575,8 +3595,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on destination, duration, traveller age, plan tier',
+        coverage: 'USD 10,000-USD 25,000',
         details: [
           'Accidental death benefit with global coverage',
           'Repatriation and funeral expenses covered',
@@ -3587,7 +3607,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3595,8 +3615,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on destination, duration, age and chosen plan',
+        coverage: 'Up to USD 7,500',
         details: [
           'Accidental death & repatriation cover',
           'Medical emergency expenses abroad',
@@ -3672,7 +3692,7 @@ export const travelPlansData: Record<string, PlanData> = {
     plans: [
       {
         title: 'IFFCO Tokio',
-        subtitle: 'Travel Protector Policy',
+        // subtitle: 'Travel Protector Policy',
         icon: 'Iffcotokio',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3680,8 +3700,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹320/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on type of plan, age of the insured, trip duration, destination country (for travel plans), sum insured chosen',
+        coverage: '₹50,000 to ₹2.5 lakh',
         details: [
           'COVID-19 hospitalization & treatment cover abroad',
           'Trip cancellation & interruption due to COVID diagnosis',
@@ -3692,7 +3712,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'New India Assurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'NewIndia',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3700,8 +3720,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹3.5 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹280/7 days*',
-        coverage: 'Up to ₹3.5 Crores',
+        starting: 'Depends on destination, age of traveller, duration of travel, plan tier',
+        coverage: '₹50,000 to ₹10 lakh',
         details: [
           'COVID-19 medical treatment expenses overseas',
           'Trip cancellation/interruption cover due to infection',
@@ -3712,7 +3732,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'United India Insurance',
-        subtitle: 'Overseas Travel Insurance',
+        // subtitle: 'Overseas Travel Insurance',
         icon: 'United',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3720,8 +3740,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on sum insured, policy duration, age of the the insured person',
+        coverage: ' ₹50,000-₹5,00,000 ',
         details: [
           'COVID-19 hospitalization & medical expenses',
           'Covers trip cancellation and curtailment due to COVID',
@@ -3732,7 +3752,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'ICICI Lombard',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Icicilom',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3740,8 +3760,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹350/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the insured, sum insured, policy duration',
+        coverage: '₹5 Lakhs',
         details: [
           'COVID-19 medical & quarantine expenses abroad',
           'Trip cancellation, missed flight and hotel rebooking cover',
@@ -3752,7 +3772,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'HDFC ERGO',
-        subtitle: 'Travel Insurance Plan',
+        // subtitle: 'Travel Insurance Plan',
         icon: 'Hdfcergo',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3760,8 +3780,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹1 Crore', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹552/7 days*',
-        coverage: 'Up to ₹1 Crore',
+        starting: 'Depends on age of the insured, sum insured, policy duration',
+        coverage: '₹50,000 to ₹5,00,000 ',
         details: [
           'COVID-19 hospitalization expenses covered up to USD 1M',
           'Trip cancellation/delay cover due to positive test results',
@@ -3772,7 +3792,7 @@ export const travelPlansData: Record<string, PlanData> = {
       },
       {
         title: 'Oriental Insurance',
-        subtitle: 'Overseas Mediclaim Policy',
+        // subtitle: 'Overseas Mediclaim Policy',
         icon: 'Orintal',
         iconBg: 'bg-blue-50',
         iconColor: 'text-[#2D3691]',
@@ -3780,8 +3800,8 @@ export const travelPlansData: Record<string, PlanData> = {
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300/7 days*',
-        coverage: 'Up to ₹50 Lakhs',
+        starting: 'Depends on age of the insured, sum insured, policy duration',
+        coverage: ' ₹50,000 to ₹5,00,000',
         details: [
           'COVID-19 treatment & medical expense cover',
           'Trip cancellation/curtailment due to COVID infection',

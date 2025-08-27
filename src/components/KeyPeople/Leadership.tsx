@@ -32,7 +32,7 @@ const Leadership = () => {
                   alt="Literacy Hero"
                   width={600}
                   height={600}
-                  className="w-80 h-auto mr-10"   // keep proportions
+                  className="w-80 h-auto lg:mr-10"   // keep proportions
                   priority
                 />
               </div>

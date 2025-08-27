@@ -165,7 +165,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India ',
+        title: 'United India Insurance ',
         subtitle: ' Personal Accident Individual Policy',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -332,7 +332,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
         ],
       },
       {
-        title: 'United India',
+        title: 'United India Insurance',
         subtitle: 'Personal Accident Insurance Plan',
         icon: 'United',
         iconBg: 'bg-blue-50',
@@ -496,7 +496,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Student Personal Accident Cover',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -657,7 +657,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance Plan',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -818,7 +818,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance for Drivers & Conductors',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -978,9 +978,9 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Policy (Individual)',
-    icon: 'fas fa-shield-alt',
+    icon: 'United',
     iconBg: 'bg-blue-50',
     iconColor: 'text-[#2D3691]',
     tags: [
@@ -1157,7 +1157,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance Policy',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -1340,7 +1340,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance Policy',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -1528,7 +1528,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -1715,7 +1715,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -1901,7 +1901,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Policy',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -2084,7 +2084,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance Policy',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -2271,7 +2271,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Policy (Individual)',
     icon: 'United',
     iconBg: 'bg-blue-50',
@@ -2454,7 +2454,7 @@ plans: [
     ],
   },
   {
-    title: 'United India',
+    title: 'United India Insurance',
     subtitle: 'Personal Accident Insurance Policy',
     icon: 'United',
     iconBg: 'bg-blue-50',

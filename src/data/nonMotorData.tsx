@@ -748,7 +748,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
         ],
         keyBenefits: [
-            { image:HomeProtection, title: "All-Round Protection", desc: "Covers home and belongings from fire, theft and disasters." },
+            { image: HomeProtection, title: "All-Round Protection", desc: "Covers home and belongings from fire, theft and disasters." },
             { image: HomeRelief, title: "Financial Relief", desc: "Reduces expenses during unexpected losses." },
             { image: HomeClaims, title: "Easy Claims", desc: "Quick claims and 24/7 online access." },
         ],
@@ -2265,7 +2265,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             { question: "What does it cover?", answer: "Covers death (accidents, disease, disasters) and permanent total disability; excludes theft, intentional harm and pre-existing conditions." },
             { question: "How is the premium calculated?", answer: "Usually ~4% of market value annually, with possible discounts under schemes." },
             { question: "Are there government-supported schemes?", answer: "Yes, many state and central schemes subsidise premiums for farmers." },
-            { question: "Which insurers offer it in India?", answer: "New India, Oriental, United India, National, SBI General, ICICI Lombard, Bajaj Allianz, HDFC ERGO and others." },
+            { question: "Which insurers offer it in India?", answer: "New India, Oriental, United India Insurance, National, SBI General, ICICI Lombard, Bajaj Allianz, HDFC ERGO and others." },
             { question: "What documents are needed?", answer: "Proposal form, veterinary health certificate, cattle photos and ear-tag ID." },
         ],
         resources: [
@@ -2297,7 +2297,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         hero: {
             title: "Protect Your Assets from Natural Disasters",
             subtitle: "Covers losses from storms, floods and heavy rains to keep your business secure ",
-            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
         subheading: "Comprehensive STFI coverage to protect homes, businesses and industries from severe weather-related losses.",
@@ -2849,7 +2849,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India",
+                title: "United India Insurance",
                 subtitle: "Valuable Documents Insurance",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3029,7 +3029,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "United India",
+                title: "United India Insurance",
                 subtitle: "Contractors’ Plant & Machinery Policy",
                 icon: "United",
                 iconBg: "bg-blue-50",
@@ -3041,11 +3041,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.25%–0.65% of insured sum/year",
                 coverage: "Insured as per machinery replacement cost",
                 details: [
-                    "Covers breakdown of boilers, cranes, pumps, compressors, etc.",
+                    'Comprehensive cover for accidental damage to civil construction projects',
                     "Protection against mechanical, electrical or accidental damage",
                     "Includes transportation, erection and commissioning risks",
                     "Suitable add-ons: hire charges, dismantling cover",
-                    "Dedicated support for quick claim handling"
+                    ' Multi-component: principal, contractor & subcontractor can be jointly insured'
+
                 ]
             },
             {
@@ -3064,7 +3065,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     "Covers mobile/static equipment breakdown and start-up failures",
                     "Includes mechanical, electrical and inherent defects",
                     "Covers erection, dismantling, testing and commissioning risks",
-                    "Optional add-ons: hire charges, third-party liability, own loss",
+                    "Rapid claim settlement for minimal downtime",
                     "Fast claims with expert engineers and surveyors"
                 ]
             },
@@ -3081,11 +3082,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.25%–0.7% of insured amount/year",
                 coverage: "Replacement value by machinery asset",
                 details: [
-                    "Covers mechanical/electrical breakdown of plant machinery",
+                    "Covers accidental damage/loss to construction work on-site",
+                    "Third-party liability protection for bodily injury/property damage",
                     "Includes damage during transport, erection, commissioning",
                     "Optional hire charges and business interruption cover",
-                    "Covers impact, explosion, fire and accidental damages",
-                    "Hassle-free digital claims experience"
+                    "Coverage includes principal's, contractor's and subcontractor's interests",
+                    "Policy aligned with project duration for robust protection",
+                    "Hassle-free digital claims experience",
+                    "Designed for efficient claims and project continuity"
                 ]
             },
             {
@@ -3150,7 +3154,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         hero: {
             title: "Protect Your Business from Third-Party Risks",
             subtitle: "Coverage for injury, property damage and legal costs — stay secure, stay compliant",
-            button: { text: "Get a Quote", color: "bg-[#2D3691]", textColor: "text-white" }
+            button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
         subheading: "Comprehensive liability cover ensuring financial protection and compliance against third-party claims for injury, death or property damage.",
@@ -3197,7 +3201,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Third-party injury, accidental death, property damage covered",
                     "Legal defense & retroactive protection on renewals",
-                    "Multi-location coverage under one premium",
+                    "Available for non-industrial, industrial & statutory PL Act risks",
                     "Add-ons: pollution risk, transport liability, natural calamity exposures"
                 ]
             },
@@ -3214,9 +3218,10 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Approx. ₹6,000 – ₹50,000+ annually",
                 coverage: "Industrial and non-industrial liability coverage",
                 details: [
-                    "Covers bodily injury, property damage, legal costs",
-                    "Multi-site coverage & customizable extensions",
-                    "Add-ons: pollution, tenancy, events"
+                    'PSU-backed core protection: bodily injury, property damage, legal costs',
+                    'Options for industrial and non-industrial operations',
+                    'Multi-site coverage & customizable extensions (pollution, tenancy, events)'
+
                 ]
             },
             {
@@ -3234,6 +3239,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Covers third-party injury, death & property damage",
                     "Includes legal defense, investigation & settlement costs",
+                    "Flexible structure with limits for “Any One Accident” (AOA) & “Any One Year” (AOY)",
                     "Add-ons: goods in custody, food & beverage, sports facilities, pollution, act of God",
                     "Discounts for higher excess"
                 ]
@@ -3251,9 +3257,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Typically ₹10,000 – ₹60,000/year",
                 coverage: "Industrial, non-industrial & event-based exposures",
                 details: [
-                    "Protects against third-party injury, death, property damage",
-                    "Legal costs, settlements, court expenses covered",
-                    "Add-ons: pollution liability, tenant’s liability, product liability, professional cover"
+                    ' Protects against third-party injury, death, property damage from operations',
+
+
+                    'Legal costs, settlements, court expenses covered',
+
+
+                    'Optional add-ons: pollution liability, tenant’s liability, product liability, professional cover',
+
+
+                    'Suitable for industrial, non-industrial & event-based exposures'
+
                 ]
             },
             {
@@ -3639,11 +3653,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
     "erection-all-risk-ear": {
         title: "Election All Risk Insurance",
         icon: ElectionInsurance,
-        description: "Comprehensive coverage for equipment, staff and liabilities during elections.",
+        description: "Comprehensive coverage for equipment, staff and liabilities during elections",
 
         hero: {
             title: "Protect Your Business from the Uncertainty of Election Season.",
-            subtitle: "Comprehensive coverage for equipment, staff and liabilities during elections.",
+            subtitle: "Comprehensive coverage for equipment, staff and liabilities during elections",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
@@ -3651,7 +3665,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         keyBenefits: [
             { image: EarCov, title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths and other essential assets." },
-            { image:EarLiab, title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
+            { image: EarLiab, title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
             { image: EarAcc, title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
         ],
 
@@ -3673,7 +3687,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     "Covers plant, machinery, stock during unrest",
                     "Optional add-ons: third-party liability for public injury or damage",
                     "Wide coverage for temporary sites, booths and transit phases",
-                    "Fast claims support post-incident"
+                    "Fast claims support to restore operations post-incident"
                 ]
             },
             {
@@ -3691,9 +3705,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Covers destruction/damage during violent or unlawful election events",
                     "Legal liability for property damage to third parties",
-                    "Transit & temporary structure coverage optional",
-                    "Optional riot & strike extension with debris removal",
-                    "Nationwide PSU-backed support"
+                    "Can include transit and temporary structure coverage",
+                    "Optional riot & strike extension with debris-removal cover",
+                    "Nationwide support with PSU reliability"
                 ]
             },
             {
@@ -3706,11 +3720,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05–0.15% annually",
+                starting: "~0.05–0.15% of sum insured annually",
                 coverage: "Tailored up to ₹100 Cr+",
                 details: [
-                    "Covers assets, sites, temporary setups during election unrest",
-                    "Includes third-party liability for injury/property damage",
+                    "Covers assets, sites and temporary setups affected during election-related unrest",
+                    "Third-party liability included for property damage or injuries",
                     "Add-ons: strikes, riots, terrorism, political violence",
                     "Joint coverage for contractor, principal or event manager"
                 ]
@@ -3728,11 +3742,20 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.05–0.2% of insured value",
                 coverage: "Market value based—up to ₹200 Cr",
                 details: [
-                    "Covers political violence, civil commotion, election disturbances",
-                    "Damage to machinery, equipment, temporary installations",
-                    "Third-party liability for public harm/property damage",
-                    "Optional: terrorism, debris removal, transit cover",
-                    "Quick claims aligned to event timelines"
+                    ' Broad protection against political violence, civil commotion and election disturbances',
+
+
+                    'Includes damage to machinery, equipment and temporary installations',
+
+
+                    'Third-party liability section for public harm/property damage',
+
+
+                    'Optional extensions: terrorism, debris removal, site transit cover',
+
+
+                    'Quick claims process aligned to event timelines  ',
+
                 ]
             },
             {
@@ -3749,9 +3772,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 coverage: "Custom up to ₹100 Cr",
                 details: [
                     "Loss/damage due to election rioting, strikes, political acts",
-                    "Protects property, equipment, voter booths",
+                    "Protects property, equipment and temporary voter booths",
                     "Adds third-party liability for public damage/injury",
-                    "Flexible term aligned to polling schedules"
+                    "Flexible term durations aligned with polling schedules"
                 ]
             },
             {
@@ -3767,11 +3790,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.05–0.15% per year",
                 coverage: "Up to ₹100 Cr+",
                 details: [
-                    "Asset protection from political volatility during elections",
-                    "Includes machinery, stalls, booths, temporary structures",
-                    "Third-party liability for unrest-related damages",
-                    "Optional: terrorism, debris cleanup, transit risks",
-                    "Ideal for poll workers, agencies, governments"
+                    ' Protects against asset damage from political volatility during elections',
+
+
+                    'Includes machinery, stalls, temporary structures and booths',
+
+
+                    'Covers third-party liability for return to unrest',
+
+
+                    'Optional add-ons: terrorism, debris cleanup, transit risks',
+
+                    'Ideal for poll workers, agencies, governments'
+
                 ]
             }
         ],
@@ -3891,7 +3922,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "ICICI Lombard",
                 subtitle: "Property Add-on Glass Cover",
-                icon: "IciciLom",
+                icon: "Icicilom",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
                 tags: [
@@ -3978,11 +4009,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
     "fidelity-insurance": {
         "title": "Fidelity Insurance",
         "icon": FidelityInsurance,
-        "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud and embezzlement.",
+        "description": "Protect your business from financial losses caused by employee dishonesty, including theft, fraud and embezzlement",
 
         "hero": {
             "title": "Safeguard Your Business from Employee Dishonesty",
-            "subtitle": "Shield your business against employee theft, fraud and embezzlement with comprehensive fidelity coverage.",
+            "subtitle": "Shield your business against employee theft, fraud and embezzlement with comprehensive fidelity coverage",
             "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
         },
 
@@ -4009,8 +4040,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "coverage": "Up to the specified limit per employee or role",
                 "details": [
                     "Covers direct financial loss due to employee theft, fraud or embezzlement",
-                    "Flexible coverage: individual, position-based or floater",
-                    "Ideal for high-risk roles like cashiers, accountants and storekeepers",
+                    ' Ideal for high-risk roles like cashiers, storekeepers, accountants',
+                    'Flexible naming: individual employee or position-based or floater',
+
                     "Designed for businesses with weak internal controls",
                     "Quick claims processing to reduce financial impact"
                 ]
@@ -4028,11 +4060,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "~0.1–0.5% of sum insured",
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
-                    "Protects against pecuniary loss from employee dishonesty",
-                    "Covers both office-based and transit-related losses",
-                    "Can insure individual employees or groups",
-                    "Add-ons for transit or off-premises work",
-                    "PSU-backed reliability with wide branch network"
+                    ' Protects against pecuniary loss from employee dishonesty in office or transit',
+                    'Can insure individual employees or groups under one policy',
+                    'PSU-backed reliability and wide branch network',
+                    'Covers direct loss of money or goods handled by employees',
+                    'Add-ons for transit or off-premises work'
+
                 ]
             },
             {
@@ -4049,10 +4082,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
                     "Covers financial loss from employee fraud or misappropriation",
-                    "Position-wise and floater basis supported",
+                    "Supports both position-wise and floater basis for roles",
                     "Covers loss during employment until policy expiry",
-                    "Ideal for roles like cashiers, storekeepers, accountants",
-                    "Timely PSU-grade claim settlements"
+                    'PSU-grade process and timely claim settlements',
+                    'Suitable for cash-handling staff, storekeepers, accountants'
+
                 ]
             },
             {
@@ -4068,10 +4102,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "~0.1–0.5% of sum insured",
                 "coverage": "Individual or position-based limits up to ₹10 Cr",
                 "details": [
-                    "Covers monetary loss due to employee dishonesty or fraud",
-                    "Named or floater basis coverage",
-                    "Premium depends on internal controls and audits",
-                    "Best for businesses seeking risk mitigation in key roles"
+                    'Covers monetary loss due to employee dishonesty or fraud',
+                    'Cover for trusted positions: cashier, storekeeper, etc. under named or floater format',
+                    'Premium influenced by internal controls and audit systems',
+                    'Ideal for firms seeking risk mitigation for key roles'
+
                 ]
             },
             {
@@ -4087,11 +4122,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "~0.1–0.5% annually",
                 "coverage": "Custom per employee or position",
                 "details": [
-                    "Covers financial loss from employee theft, fraud or dishonesty",
-                    "Includes collateral, money and assets mishandled by staff",
-                    "Optional terrorism-related dishonesty coverage",
-                    "Covers acts during tenure and up to 12 months post-termination",
-                    "24/7 claims support"
+                    'Protects against financial loss from employee fraud, theft or dishonesty',
+                    'Covers collateral, money and assets mishandled by authorised staff',
+                    'Option to include terrorism-related dishonesty at extra premium',
+                    'Covers dishonest acts during tenure and up to 12 months post-termination',
+                    '24/7 in-house claims support for swift settlement'
+
                 ]
             },
             {
@@ -4107,11 +4143,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "~0.1–0.5% of sum insured",
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
-                    "Covers direct loss due to employee larceny, embezzlement or fraud",
-                    "Named or position-based coverage",
-                    "Ideal for cash-handling roles",
-                    "Loss covered only during service period",
-                    "Nationwide PSU support"
+                    'Covers direct loss of money due to employee larceny, embezzlement or fraud',
+                    'Named employee or position coverage—ideal for cash-handling roles',
+                    'PSU security & strong nationwide branch support',
+                    'Simple wording makes it easy to explain and implement',
+                    'Covers loss during service period only',
                 ]
             }
         ],
@@ -4151,27 +4187,27 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
     "multimedia-liability-insurance": {
         "title": "Multimedia Liability Insurance",
         icon: MultimediaLiability,
-        "description": "Coverage for defamation, copyright infringement and other media-related liabilities.",
+        "description": "Coverage for defamation, copyright infringement and other media-related liabilities",
 
         "hero": {
             "title": "Protect Your Business from Multimedia Risks",
-            "subtitle": "Comprehensive coverage for defamation, intellectual property infringement and other media-related liabilities.",
+            "subtitle": "Coverage for defamation, copyright infringement and other media-related liabilities",
             "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
         },
 
         "subheading": "Specialized protection for businesses, agencies and content creators against legal liabilities from print, digital and broadcast media operations.",
 
         "keyBenefits": [
-            { image: MultimediaPro, "title": "Defamation Protection", "desc": "Covers legal costs related to defamation, libel and slander claims." },
-            { image: MultimediaCopy, "title": "Copyright & Trademark Coverage", "desc": "Safeguards against intellectual property infringement lawsuits." },
-            { image: MultimediaRisk, "title": "Comprehensive Media Risk", "desc": "Covers liabilities from print, digital, broadcast and social media." }
+            { image: MultimediaPro, "title": "Defamation Protection", "desc": "Covers legal costs related to defamation claims." },
+            { image: MultimediaCopy, "title": "Copyright & Trademark Coverage", "desc": "Safeguards against infringement lawsuits." },
+            { image: MultimediaRisk, "title": "Comprehensive Media Risk", "desc": "Protects against liabilities arising from digital, print and broadcast media." }
         ],
 
         "plans": [
             {
                 "title": "Iffco Tokio",
                 "subtitle": "Creative Media Liability Cover",
-                "icon": "IffcoTokio",
+                "icon": "Iffcotokio",
                 "iconBg": "bg-blue-50",
                 "iconColor": "text-[#F26422]",
                 "tags": [
@@ -4181,10 +4217,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "From ₹15,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
-                    "Covers copyright infringement, defamation and privacy violations",
-                    "Includes legal defense costs, settlements and court awards",
-                    "Ideal for agencies, content creators and digital marketers",
-                    "Optional add-ons for advertising injury and content claims"
+                    ' Protects against copyright infringement, defamation and privacy violations in multimedia content',
+
+
+                    'Covers legal defense costs, settlements and court awards',
+
+
+                    'Ideal for agencies, content creators and digital marketers',
+
+
+                    ' Optional add-ons for advertising injury and content-related claims'
+
                 ]
             },
             {
@@ -4200,10 +4243,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "Approx. ₹12,000 – ₹50,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
-                    "Covers libel, slander, defamation and image rights",
-                    "Protection for print, digital, broadcast and social media projects",
-                    "Optional extension for data privacy and cyber liabilities",
-                    "Includes legal defense and claim settlement costs"
+                    ' Shields media professionals from claims due to libel, slander, defamation and image rights',
+                    'Covers cost of legal defense and claim settlements',
+
+                    'Flexible cover for print, digital, broadcast and social media projects',
+
+
+                    'Optional extension for data privacy or cyber-related liabilities'
+
                 ]
             },
             {
@@ -4219,10 +4266,16 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹12,000 – ₹45,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
-                    "Protects against intellectual property infringement and reputational risks",
-                    "Includes legal expenses, settlements and third-party claims",
-                    "Add-ons for privacy breaches and product disparagement",
-                    "Suitable for agencies, influencers and publishers"
+                    'Protects against intellectual property infringement and reputational risks',
+
+
+                    'Covers legal expenses, settlements and third-party claims',
+
+
+                    'Suits agencies, influencers, publishers and broadcasters',
+
+                    'Add-on options for privacy breach and product disparagement'
+
                 ]
             },
             {
@@ -4238,10 +4291,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹20,000 – ₹60,000/year*",
                 "coverage": "₹10 L – ₹10 Cr",
                 "details": [
-                    "Covers copyright, trademark, defamation and privacy breaches",
-                    "Part of ICICI's cyber liability suite",
-                    "Tailored for agencies, app developers and publishers",
-                    "Optional extensions for advertising and social media campaigns"
+                    ' Covers multimedia errors including copyright, trademark, defamation and privacy breaches—under their cyber liability suite',
+                    'Legal defense, settlements and award costs included',
+
+
+                    'Tailored for content agencies, app developers and online publishers',
+
+                    'Optional extensions for advertising and social media campaigns'
+
                 ]
             },
             {
@@ -4257,7 +4314,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹18,000 – ₹55,000/year*",
                 "coverage": "₹10 L – ₹10 Cr",
                 "details": [
-                    "Covers defamation, privacy invasion, copyright/trademark infringement",
+                    "Protects against defamation, invasion of privacy, copyright/trademark infringement",
                     "Includes legal defense and claim payment",
                     "Optional add-ons for advertising injury and data breaches",
                     "Ideal for production houses, PR agencies and digital media"
@@ -4266,7 +4323,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 "title": "Oriental Insurance",
                 "subtitle": "Multimedia Liability Insurance",
-                "icon": "Oriental",
+                "icon": "Orintal",
                 "iconBg": "bg-blue-50",
                 "iconColor": "text-[#F26422]",
                 "tags": [
@@ -4276,7 +4333,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹12,000 – ₹50,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
-                    "Covers defamation, IP violations and media negligence",
+                    "Guards against media-related legal liabilities: defamation, IP violations, media negligence",
                     "Suitable for print, digital, broadcast and event media",
                     "Extensions for privacy breaches and advertising content",
                     "Includes defense costs and third-party claims"
@@ -4323,7 +4380,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         "hero": {
             "title": "Protect Against Kidnap, Ransom & Extortion Threats",
-            "subtitle": "Comprehensive financial protection, crisis management and global coverage for individuals and businesses.",
+            "subtitle": "Coverage for detention, ransom demands and extortion events",
             "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
         },
 
@@ -4349,11 +4406,19 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹4–12 Lakh*",
                 "coverage": "Up to ₹40 Cr*",
                 "details": [
-                    "Covers ransom/extortion payments, medical & personal accident",
-                    "Loss of ransom in transit and wrongful detention",
-                    "Includes negotiator fees, legal expenses and crisis consultants",
-                    "Covers product, cyber and criminal extortion events",
-                    "24/7 emergency response and global support"
+                    '  Covers ransom/extortion payments, loss of ransom in transit, plus medical & personal accident',
+
+
+                    'Provides for crisis consultants, negotiator fees and legal expenses',
+
+
+                    'Includes wrongful detention coverage',
+
+                    'Covers product, cyber and criminal extortion events',
+
+
+                    '24/7 emergency response and global support'
+
                 ]
             },
             {
@@ -4369,11 +4434,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "3.3k–10.5k per employee/year*",
                 "coverage": "₹8–40 Cr*",
                 "details": [
-                    "Covers ransom/extortion, delivery loss, wrongful detention",
-                    "Includes political violence and threat-only events",
-                    "Crisis response consultancy and legal defense",
-                    "Options for trauma, PR expenses and evacuation",
-                    "Customizable limits for employees, families and assets"
+                    'Covers ransom/extortion, delivery loss, wrongful detention and disappearance',
+                    'Includes crisis response consultancy and legal defense',
+                    'Covers political violence and threat-only events',
+                    'Option for trauma, PR expenses and evacuation',
+                    'Customizable limits for employees, families and assets',
+
                 ]
             },
             {
@@ -4389,11 +4455,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹4.29–₹12.87 Lakh/year*",
                 "coverage": "₹40 Cr*",
                 "details": [
-                    "Comprehensive cover for ransom, extortion, detention and hijack",
+                    "Comprehensive cover: ransom, extortion, wrongful detention and hijack",
                     "Covers ransom in transit and delivery failures",
                     "Includes crisis management consulting and negotiation",
-                    "Legal liability and personal accident coverage",
-                    "Add-ons for business interruption and PR expenses"
+                    '  Includes legal liability & personal accident protection',
+
+
+                    'Option for business interruption and PR expense add-ons'
+
                 ]
             },
             {
@@ -4409,11 +4478,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "₹3–10 Lakh/year* per executive",
                 "coverage": "₹8–40 Cr",
                 "details": [
-                    "Covers ransom, extortion and cyber extortion threats",
-                    "Includes negotiators, crisis consultants and legal costs",
-                    "Wrongful detention and hostage crisis coverage",
-                    "Additional expenses for medical, travel, PR and salary continuation",
-                    "Popular with contractors and executives in high-risk zones"
+                    'Covers ransom and extortion including cyber extortion threats',
+                    'Includes negotiators, crisis consultants and legal costs',
+                    'Covers wrongful detention and hostage crisis',
+                    'Additional expenses: medical, travel, salary continuation, PR',
+                    'Popular with contractors and executives in high-risk zones'
+
                 ]
             },
             {
@@ -4451,8 +4521,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "details": [
                     "Covers ransom, extortion and wrongful detention",
                     "Includes ransom delivery/transit, personal accident and legal fees",
-                    "Crisis management, medical and evacuation costs covered",
-                    "Optional PR, business interruption and political violence cover",
+                    ' Crisis management, medical, and evacuation costs covered',
+                    'Optional PR, business interruption, and political violence cover',
+
                     "Confidential issuance with code names for insured individuals"
                 ]
             }
@@ -4498,7 +4569,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         "hero": {
             "title": "Protect Your Crop, Secure Your Future",
-            "subtitle": "Coverage against natural disasters, pests and crop failure.",
+            "subtitle": "Comprehensive coverage against natural disasters, pests and crop failure",
             "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
         },
 
@@ -4524,7 +4595,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "2% (Kharif), 1.5% (Rabi), 5% (Commercial/Horticulture)",
                 "coverage": "Sum insured based on full cost of cultivation",
                 "details": [
-                    "Protects against drought, floods, hailstorms, pests, diseases",
+                    "Protects against yield losses from drought, floods, unseasonal rain, hailstorms, pests, diseases",
                     "Supports area-based and individual loss models",
                     "Covers post-harvest losses within two weeks of harvest",
                     "Available for food grains, oilseeds and horticultural crops",
@@ -4544,13 +4615,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "Actuarial (2%–5% of sum insured)",
                 "coverage": "Based on input cost (manure, labor, seedlings, etc.)",
                 "details": [
-                    "Covers plants, trees, fruits and field crops from fire, flood and riots",
-                    "Protection against natural disasters and standing crop losses",
-                    "Optional theft, pest damage or irrigation mishap cover"
+                    'Covers plants, trees, fruits and field crops from fire, lightning, flood and riots',
+                    'Insures against both standing crop losses and natural disasters',
+                    'Ideal for horticulture and plantation crops',
+
+
+                    'Optional cover for theft, pest damage or irrigation mishaps'
+
                 ]
             },
             {
-                "title": "United India",
+                "title": "United India Insurance",
                 "subtitle": "Field & Tree Crop Protection",
                 "icon": "United",
                 "iconBg": "bg-blue-50",
@@ -4562,9 +4637,16 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "Actuarial (2%–5% of sum insured)",
                 "coverage": "Based on cost of cultivation & crop season",
                 "details": [
-                    "Shields field crops & plantations from natural perils",
-                    "Covers post-harvest losses due to weather",
-                    "Customizable for pests, diseases, flood and storms"
+                    'Shields field crops and horticultural plantations from natural perils',
+
+                    'Covers both standing crop and post-harvest losses (weather-dependent)',
+
+
+                    'Customizable for pests, diseases, flood and storms',
+
+
+                    'PSU reliability with regional and individual coverage'
+
                 ]
             },
             {
@@ -4580,10 +4662,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "Actuarial (crop & region-specific)",
                 "coverage": "Based on weather index representing crop value",
                 "details": [
-                    "Pays indemnity for adverse weather triggers",
-                    "Covers food grains, oilseeds, commercial crops",
-                    "Quick payouts using verified weather data",
-                    "Minimal documentation required"
+                    ' Pays indemnity for adverse weather triggers—rainfall deficit/excess, temperature extremes, wind, humidity',
+
+
+                    'Covers defined perils across food grains, oilseeds, commercial crops',
+
+
+                    'Quick payouts based on verifiable weather data, reducing delay',
+
+
+                    'Minimal documentation—server data-driven approach'
+
                 ]
             },
             {
@@ -4599,9 +4688,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "Actuarial (based on crop & location)",
                 "coverage": "Based on crop input cost/value",
                 "details": [
-                    "Covers yield loss due to weather, pests or diseases",
-                    "Payouts aligned with area or farm-level assessments",
-                    "Premiums based on historical weather data"
+                    'Covers yield losses due to adverse weather, pests or plant diseases',
+
+
+                    'Suitable for rain-dependent and irrigated crops',
+
+
+                    'Payouts aligned with area-level or farm-level assessments',
+
+
+                    'Premiums based on historical weather and hypothesis of risk'
+
                 ]
             },
             {
@@ -4617,9 +4714,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "2% (Kharif), 1.5% (Rabi), 5% (Commercial/Horticulture)",
                 "coverage": "Full crop value as per PMFBY guidelines",
                 "details": [
-                    "Standard PMFBY coverage under govt mandate",
-                    "Covers yield loss and post-harvest damage",
-                    "Includes third-party crop losses"
+                    ' Offers standard PMFBY coverage under government mandate',
+
+
+                    'Covers yield loss, post-harvest damage',
+
+
+                    'Covers third-party crop losses via flood/insurance models',
+
+
+                    'PSU-backed claim settlement under government scheme'
+
                 ]
             }
         ],
@@ -4690,8 +4795,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "~0.2%–0.5% of insured value/year",
                 "coverage": "Customized; up to agreed market value",
                 "details": [
-                    "Covers accidental loss or damage to art, collectibles and antiques",
-                    "Insures artworks in transit, display or storage—including exhibitions",
+                    ' Covers accidental loss or damage to art, collectibles and antiques',
+                    'Insures artworks in transit, display or storage—including exhibitions',
+
                     "Agreed-value basis ensures full payout without depreciation",
                     "Worldwide territorial coverage (within policy schedule)",
                     "Simple claims process tailored for high-value pieces"
@@ -4710,14 +4816,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 "starting": "~0.2%–0.6% of sum insured/year",
                 "coverage": "Up to market value of the collection",
                 "details": [
-                    "Protects against fire, theft, accidental breakage and natural disasters",
+                    'Protects against fire, theft, accidental breakage and natural disasters',
                     "Covers artworks during movement—transit insurance included",
                     "Agreed-value settlement ensures complete valuation support",
                     "Extension options: display coverage, packing/unpacking"
                 ]
             },
             {
-                "title": "United India",
+                "title": "United India Insurance",
                 "subtitle": "Artwork and Antique Insurance",
                 "icon": "United",
                 "iconBg": "bg-blue-50",
@@ -4851,8 +4957,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Varies by selected sections and sum insured",
                 coverage: "Up to ₹50,000 for property damage in Plan I",
                 details: [
-                    "Covers farm assets, livestock and personal accidents",
-                    "Insures pumpsets, animal-driven carts and household contents",
+                    '  Comprehensive coverage for farm assets, livestock and personal accident.',
+
+
+                    'Insures agricultural pumpsets, animal-driven carts and household contents.',
+
                     "Optional tractor and farm equipment coverage",
                     "Personal accident cover for insured and family",
                     "Flexible sum insured options for each section",
@@ -4892,7 +5001,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 coverage: "E.g., ₹100 for Class I construction; ₹5 per ₹100 sum insured for fire",
                 details: [
                     "Fire and allied peril cover for buildings and contents",
-                    "Farm produce protection (excluding open storage)",
+                    "Coverage for farm produce (excluding open storage).",
                     "Covers burglary, livestock and pumpsets",
                     "Optional animal-driven cart and tractor coverage",
                     "Extras like pedal cycles & TV/VCR coverage",
@@ -4911,11 +5020,20 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Based on selected sections and sum insured",
                 coverage: "Flexible sum insured options",
                 details: [
-                    "Covers crops, livestock and farm assets",
-                    "Personal accident cover for insured and family",
-                    "Optional tractor & farm equipment cover",
-                    "Residential structures & household contents protection",
-                    "Customisable coverage options",
+                    ' Coverage for crops, livestock and agricultural assets.',
+
+
+                    'Personal accident cover for the insured and family.',
+
+
+                    'Optional coverage for tractors and farm equipment.',
+
+
+                    'Protection for residential structures and household contents.',
+
+
+                    'Flexible sum insured options across various sections'
+
                 ],
             },
             {
@@ -4931,11 +5049,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "Actuarial rates based on crop & location",
                 coverage: "Sum insured based on crop value and yield",
                 details: [
-                    "Protects against yield loss from calamities, pests & diseases",
-                    "Includes weather index-based insurance options",
-                    "Ideal for individual farmers & institutions",
-                    "Claims via crop-cutting experiments",
-                    "Coverage tailored to crop type and region",
+                    ' Coverage for yield loss due to natural calamities, pests and diseases.',
+
+
+                    'Yield-based insurance with weather index options.',
+
+
+                    'Suitable for individual farmers and agricultural institutions.',
+
+
+                    'Claims assessed through crop-cutting experiments.',
+                    'Coverage for specific crops and regions.',
+
                 ],
             },
         ],
@@ -5032,24 +5157,6 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 ]
             },
             {
-                title: "ICICI Lombard",
-                subtitle: "Bharat Laghu Udyam Suraksha Policy (₹5–50 Cr risk)",
-                icon: "Icicilom",
-                iconBg: "bg-blue-50",
-                iconColor: "text-[#F26422]",
-                tags: [
-                    { text: "Medium-scale businesses", bg: "bg-blue-100", color: "text-[#F26422]" },
-                    { text: "Custom cover", bg: "bg-yellow-100", color: "text-yellow-800" }
-                ],
-                starting: "~0.1%–0.3% of sum insured",
-                coverage: "₹5–50 Cr",
-                details: [
-                    "Covers large business assets—buildings, plant, machinery, stock up to ₹50 Cr",
-                    "Includes temporary stocks, start-up expenses and debris removal",
-                    "Tailored for medium-scale enterprises"
-                ]
-            },
-            {
                 title: "New India Assurance",
                 subtitle: "Corporate–Office Package",
                 icon: "NewIndia",
@@ -5062,7 +5169,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 starting: "~0.1%–0.4% of sum insured",
                 coverage: "Custom by asset value",
                 details: [
-                    "Covers fire, burglary, all-risk, legal liability, data restoration and in-transit cash",
+                    "Covers fire, burglary, all-risk, legal liability, data restoration and in‑transit cash",
                     "Includes personal accident, fidelity, cheque forgery, glass damage",
                     "Add-ons: earthquake, terrorism, loss of rent, tenant’s liability"
                 ]
@@ -5070,7 +5177,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "United India Insurance",
                 subtitle: "Corporate/Office Package Insurance",
-                icon: "UnitedIndia",
+                icon: "United",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
                 tags: [
@@ -5106,7 +5213,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "Oriental Insurance",
                 subtitle: "Business Package Policy",
-                icon: "Orinted",
+                icon: "Orintal",
                 iconBg: "bg-blue-100",
                 iconColor: "text-[#F26422]",
                 tags: [
@@ -5210,7 +5317,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Shields businesses from political events impacting foreign receivables",
                     "Covers political violence, expropriation, currency inconvertibility",
-                    "Suited for exporters, overseas projects and international lenders"
+                    "Supported by PSU credibility and global claim processing"
                 ]
             },
             {
@@ -5284,7 +5391,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 details: [
                     "Offers protection against buyer default due to political or economic events",
                     "Covers political violence, civil unrest, expropriation, currency controls",
-                    "Tailored for exporters and overseas service providers"
+                    "Flexible policy based on risk geography and transaction size"
                 ]
             }
         ],
@@ -5538,7 +5645,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         hero: {
             title: "When Cargo Delays, Don’t Delay Your Startup",
-            subtitle: "Link Marine Cargo with Delay in Startup Insurance to keep projects on schedule.",
+            subtitle: "Link Marine Cargo with Delay in Startup Insurance to keep projects on schedule",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
@@ -5549,17 +5656,17 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 image: DelayRev,
                 title: "Covers Revenue Loss",
-                desc: "Compensates for income lost when project timelines are disrupted due to cargo-related delays."
+                desc: "Protects against income lost due to project delays caused by cargo issues."
             },
             {
                 image: DelayMarine,
                 title: "Linked to Marine Cargo Risks",
-                desc: "Extends protection to delays arising from damaged, lost or late-arriving cargo."
+                desc: "Extends coverage to delays from damaged, lost or late-arriving cargo."
             },
             {
                 image: DelayTrack,
                 title: "Keeps Projects on Track",
-                desc: "Ensures financial stability even when shipping disruptions impact your schedules."
+                desc: "Ensures financial stability even when shipments disrupt timelines."
             }
         ],
 
@@ -5618,7 +5725,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     "Shields income loss when cargo issues delay commissioning",
                     "Marine Cargo linkage covers inland & overseas transit risks",
                     "Options for waiting-period deferral to match startup schedule",
-                    "Extensive claims network backed by government assurance"
+                    "Government-backed reliability with extensive claims network"
                 ]
             },
             {
@@ -5643,7 +5750,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 title: "HDFC ERGO",
                 subtitle: "Daily loss cover from cargo delays",
-                icon: "HdfcErgo",
+                icon: "Hdfcergo",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
                 tags: [

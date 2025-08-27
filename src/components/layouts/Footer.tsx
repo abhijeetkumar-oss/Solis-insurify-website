@@ -153,8 +153,8 @@ const Footer = () => {
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaEnvelope className="mr-3" />
                                 <span>
-                                    <a href="mailto:solis@solisinsurify.in" className="hover:underline">
-                                        solis@solisinsurify.in
+                                    <a href="mailto:solisinsurify@solisinsurify.com" className="hover:underline">
+                                        solisinsurify@solisinsurify.com
                                     </a>
                                 </span>
                             </li>
@@ -228,7 +228,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <p className="text-gray-400 text-sm text-center">
-                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer/read policy brochure carefully before concluding sale.
+                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer policy brochure carefully before concluding sale.
                     </p>
                 </div>
                 <div className="border-t border-[#374151] pt-12 mt-4">

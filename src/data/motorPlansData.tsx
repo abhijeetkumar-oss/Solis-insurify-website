@@ -121,7 +121,7 @@ const motorPlansData: Record<string, PlanData> = {
       ]
     },
     {
-      title: 'United India',
+      title: 'United India Insurance',
       subtitle: 'Bike Secure Plan',
       icon: 'United',
       iconBg: 'bg-blue-50',
@@ -288,7 +288,7 @@ const motorPlansData: Record<string, PlanData> = {
       ]
     },
     {
-      title: "United India",
+      title: "United India Insurance",
       subtitle: "Private Car Insurance Policy",
       icon: "United",
       iconBg: "bg-blue-50",
@@ -472,7 +472,7 @@ const motorPlansData: Record<string, PlanData> = {
       ],
     },
     {
-      title: 'United India',
+      title: 'United India Insurance',
       subtitle: 'Motor Commercial Vehicle Policy',
       icon: 'United',
       iconBg: 'bg-blue-50',

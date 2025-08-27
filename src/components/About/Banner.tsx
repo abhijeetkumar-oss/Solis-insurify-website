@@ -51,7 +51,7 @@ const Banner: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center md:items-center justify-between gap-8">
 
           {/* Text Column */}
-          <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
+          <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug text-center lg:text-left">
             <span className="text-[#F26422]">VALUES POWERING </span><br />
             <span className="text-[#2A3390] lg:whitespace-nowrap font-black">INSURANCE EXCELLENCE</span>
           </h1>
@@ -67,7 +67,7 @@ const Banner: React.FC = () => {
               alt="Literacy Hero"
               width={600}
               height={600}
-              className="w-80 h-auto mr-10"   // makes it smaller but keeps proportions
+              className="w-80 h-auto lg:mr-10"   // makes it smaller but keeps proportions
               priority
             />
           </div>
