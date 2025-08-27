@@ -187,13 +187,13 @@ export default function Grievance() {
 
             {/* Step 1 */}
             <div className="flex flex-col md:flex-row items-center mb-12">
-              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right">
+              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-left">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">Acknowledgement</h3>
-                <p className="text-gray-600 lg:whitespace-nowrap">
+                <p className="text-gray-600">
                   We will acknowledge your complaint within 2 working days of receipt.
                 </p>
               </div>
-              <div className="w-12 h-12 bg-[#F26422] rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">
+              <div className="w-12 h-12 bg-[#F26422] rounded-full flex items-center justify-center text-white font-bold z-10 my-0 md:my-0">
                 1
               </div>
               <div className="md:w-1/2 md:pl-12 md:text-left">
@@ -209,7 +209,7 @@ export default function Grievance() {
 
             {/* Step 2 */}
             <div className="flex flex-col md:flex-row items-center mb-12">
-              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right order-1 md:order-1">
+              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-left order-1 md:order-1">
                 <div className="bg-white rounded-lg shadow-md p-6 ">
                   <div className="flex justify-end">
                     <FaSearch className="text-[#2D3691] text-2xl mb-4" />
@@ -237,7 +237,7 @@ export default function Grievance() {
 
             {/* Step 3 */}
             <div className="flex flex-col md:flex-row items-center">
-              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right">
+              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-left">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">
                   Escalation (If Unsatisfied)
                 </h3>
