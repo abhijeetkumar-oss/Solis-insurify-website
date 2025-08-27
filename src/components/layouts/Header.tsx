@@ -130,7 +130,7 @@ const Header: React.FC = () => {
                     aria-label="SolisInsurify home"
                     onClick={() => setMobileOpen(false)}
                   >
-                    <Image src={Logo} alt="Logo" className="w-28" />
+                    <Image src={Logo} alt="Logo" className="w-24" />
                   </Link>
                   <button
                     onClick={() => setMobileOpen(false)}

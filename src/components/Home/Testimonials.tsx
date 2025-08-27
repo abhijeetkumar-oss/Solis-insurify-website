@@ -69,7 +69,7 @@ function renderStars(rating: number) {
 }
 
 const Testimonials: React.FC = () => (
-  <section className="py-16 bg-gray-50">
+  <section className="py-16 bg-gray-50 z-10">
     <div className="container mx-auto px-6">
       <div className="text-center mb-12">
         <h2 className="text-3xl font-bold text-[#2D3691] mb-4">What Our Clients Say</h2>
@@ -78,7 +78,7 @@ const Testimonials: React.FC = () => (
         </p>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4 ">
         <Swiper
           modules={[Pagination, Autoplay]}
           pagination={{ clickable: true }}
@@ -89,7 +89,7 @@ const Testimonials: React.FC = () => (
         >
           {testimonials.map((t, idx) => (
             <SwiperSlide key={idx}>
-              <div className="bg-white rounded-xl shadow-md p-8 md:p-10 h-full">
+              <div className="bg-white rounded-xl shadow-md p-8 md:p-10 h-full ">
                 <div className="flex flex-col md:flex-row items-center md:items-start gap-6">
                   <div className="relative w-24 h-24 rounded-full overflow-hidden flex-shrink-0">
                     <Image

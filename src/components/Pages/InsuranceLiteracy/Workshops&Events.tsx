@@ -73,16 +73,16 @@ const UpcomingWorkshops = () => {
                                     <button onClick={handlePrevMonth} className="text-gray-500 hover:text-gray-700  ">
                                         <FaChevronLeft />
                                     </button>
-                                    <h2 className="text-[14px] text-base font-regular text-gray-500 mx-2 lg:mx-4">
+                                    <h2 className="text-[11px] lg:text-[18px] font-regular text-gray-500 mx-2 lg:mx-4">
                                         {months[currentMonth]} {currentYear}
                                     </h2>
                                     <button onClick={handleNextMonth} className="text-gray-500 hover:text-gray-700  cursor-not-allowed">
                                         <FaChevronRight />
                                     </button>
                                 </div>
-                                <div className="flex space-x-5">
+                                <div className="flex space-x-1 lg:space-x-5">
                                     <select
-                                        className="bg-[#F7F8FA] border border-gray-300 rounded-xl px-2 lg:px-4 py-2 pr-4 text-[14px] text-base text-gray-700 font-regular focus:outline-none focus:ring-2 focus:ring-[#2D3691] shadow-none transition-all duration-200"
+                                        className="bg-[#F7F8FA] border border-gray-300 rounded-xl px-2 lg:px-4 py-2 pr-4 text-[12px] lg:text-[18px] text-gray-700 font-regular focus:outline-none focus:ring-2 focus:ring-[#2D3691] shadow-none transition-all duration-200"
                                         value={selectedFilters.type}
                                         onChange={e => setSelectedFilters({ ...selectedFilters, type: e.target.value })}
                                     >
@@ -91,7 +91,7 @@ const UpcomingWorkshops = () => {
                                         <option value="virtual">Virtual</option>
                                     </select>
                                     <select
-                                        className="bg-[#F7F8FA] border border-gray-300 rounded-xl px-2 lg:px-4 py-2 text-[14px] text-base text-gray-700 font-regular focus:outline-none focus:ring-2 focus:ring-[#2D3691] shadow-none transition-all duration-200"
+                                        className="bg-[#F7F8FA] border border-gray-300 rounded-xl px-2 lg:px-4 py-2 text-[12px] lg:text-[18px]  text-gray-700 font-regular focus:outline-none focus:ring-2 focus:ring-[#2D3691] shadow-none transition-all duration-200"
                                         value={selectedFilters.location}
                                         onChange={e => setSelectedFilters({ ...selectedFilters, location: e.target.value })}
                                     >

@@ -330,7 +330,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
                   topOpen || productsActive ? 'text-[#F26422]' : 'text-gray-900'
                 } hover:text-[#F26422]`}
               >
-                <div className="flex items-center w-full">
+                <div className="flex items-center w-full whitespace-nowrap">
                   <span>Products & Services</span>
                   <span className="ml-34">
                     <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
