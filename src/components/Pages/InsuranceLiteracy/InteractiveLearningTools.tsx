@@ -138,7 +138,7 @@ export default function InteractiveLearningTools() {
                 </div>
                 {/* Tutorial 3 */}
                 <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
-                  <Link href="https://www.youtube.com/shorts/EgXLa7_yvQs" target="_blank" className="block">
+                  <Link href="https://www.youtube.com/shorts/8XL_jbM-2Ow" target="_blank" className="block">
                     <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
                       <div className="w-full h-56 relative p-4">
                         <Image src={lifesecond} alt="IndusInd Credit Card Insurance" fill className="object-cover" priority />
