@@ -20,7 +20,7 @@ import "react-datepicker/dist/react-datepicker.css";
 import FaqAccordion from './Faq';
 import hdfcHealth from '../../../../public/images/Video Thumbnails/hdfc health thumbnail.png'
 import hdfcLife from '../../../../public/images/Video Thumbnails/hdfc life thumbnail.png'
-import credit from '../../../../public/images/Video Thumbnails/indusind bank credit card humbnail.jpg'
+import lifesecond from '../../../../public/images/Video Thumbnails/hdfc life second.png'
 import india from '../../../../public/images/Video Thumbnails/indiafirst life insurance thumbnail.jpg'
 import Travel from '../../../../public/images/Video Thumbnails/Insurify_Thumbnail_Travel Far worry less.jpg'
 
@@ -73,11 +73,14 @@ export default function InteractiveLearningTools() {
     <section className="py-16 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Interactive Learning Tools</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto">
+          <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
+            Interactive Learning Tools
+          </h2>
+          <p className="text-gray-600 mx-auto text-center whitespace-nowrap w-full">
             Explore our range of interactive tools designed to make insurance concepts easier to understand.
           </p>
         </div>
+
         <div className="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
           <div className="border-b border-gray-200">
             <div className="flex overflow-x-auto">
@@ -138,12 +141,12 @@ export default function InteractiveLearningTools() {
                   <Link href="https://www.youtube.com/shorts/EgXLa7_yvQs" target="_blank" className="block">
                     <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
                       <div className="w-full h-56 relative p-4">
-                        <Image src={credit} alt="IndusInd Credit Card Insurance" fill className="object-cover" priority />
+                        <Image src={lifesecond} alt="IndusInd Credit Card Insurance" fill className="object-cover" priority />
                       </div>
                       <div className="p-4">
-                        <h4 className="text-lg font-bold text-gray-800">IndusInd Credit Card Insurance</h4>
+                        <h4 className="text-lg font-bold text-gray-800">HDFC Life Insurance</h4>
                         <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of IndusInd Credit Card Insurance.
+                          Watch this short video to understand the benefits of HDFC life insurance.
                         </p>
                       </div>
                     </div>

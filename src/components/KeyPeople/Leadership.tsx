@@ -4,8 +4,8 @@ import React from "react";
 import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
-import Sir from "../../../public/images/sirimg.jpg";
-import Rahul from "../../../public/images/rahul.jpg";
+import Sir from "../../../public/images/Sachin_Sir.jpg";
+import Rahul from "../../../public/images/Rahul_Sir.jpg";
 import KeyImg from "../../../public/images/key-people.svg";
 import {FaCheckCircle} from "react-icons/fa";
 const Leadership = () => {
@@ -48,7 +48,7 @@ const Leadership = () => {
                   Meet Our Leadership Team
                 </h1>
                 <p className="w-full text-gray-700 text-lg">
-                  At Solis Insurify IMF Pvt. Ltd., we are driven by a passionate team of leaders, each bringing a wealth of experience and knowledge to guide our mission of providing comprehensive insurance solutions.
+                  At <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>, we are driven by a passionate team of leaders, each bringing a wealth of experience and knowledge to guide our mission of providing comprehensive insurance solutions.
                 </p>
               </div>
             </div>
@@ -75,7 +75,7 @@ const Leadership = () => {
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
-                      Mr. Sachin Manchanda is the visionary Director of Solis Insurify IMF Pvt. Ltd., with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
+                      Mr. Sachin Manchanda is the visionary Director of <span className="text-gray-900 font-bold"> Solis Insurify IMF Pvt. Ltd.,</span>, with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
                       Under his leadership, Solis Insurify has grown into a leading insurance broker, focusing on empowering underserved communities through education and innovative insurance solutions.
                     </p>
                   </div>
@@ -84,12 +84,12 @@ const Leadership = () => {
                     <ul className="text-left grid grid-cols-1 md:grid-cols-2 gap-2">
                       <li className="flex items-center text-gray-700">
                          <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        {/* <i className="fas fa-check-circle text-[#F26422] "></i> */}
                         Entrepreneurship
                       </li>
                       <li className="flex items-center text-gray-700">
                           <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        {/* <i className="fas fa-check-circle text-[#F26422] "></i> */}
                         Philanthropy & Community Service
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -125,8 +125,8 @@ const Leadership = () => {
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
-                      Mr. Rahul Koul is the CEO of Solis Insurify IMF Pvt. Ltd.,
-                      bringing extensive experience in business development, operations management and strategic alliances. He has successfully led companies like Iribl and Turtlemint, contributing to their growth and success.
+                      Mr. Rahul Koul is the CEO of <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>,
+                      bringing extensive experience in business development, operations management and strategic alliances. He has successfully led companies like IRIBL and Turtlemint, contributing to their growth and success.
                     </p>
                   </div>
                   <div>
@@ -134,7 +134,7 @@ const Leadership = () => {
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 ">
                       <li className="flex items-center text-gray-700">
                           <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        <i className="fas fa-check-circle text-[#F26422] mr-2"></i>
+                        {/* <i className="fas fa-check-circle text-[#F26422] mr-2"></i> */}
                         Strategic Alliances
                       </li>
                       <li className="flex items-center text-gray-700">

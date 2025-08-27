@@ -31,7 +31,7 @@ export default function Grievance() {
           </h1>
           <div className="w-20 h-1 bg-[#F26422] mx-auto mb-6" />
           <p className="text-gray-600 max-w-7xl mx-auto">
-            With Solis Insurify IMF Pvt. Ltd, we believe that transparent, efficient and
+            With <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>, we believe that transparent, efficient and
             customer-oriented service is the key to a successful insurance experience. Our
             services, policies and processes are designed to meet your needs and we take
             complaints seriously and try to resolve them quickly.
@@ -145,12 +145,12 @@ export default function Grievance() {
                 Visit our website and fill the form:
               </p>
               <a
-                href="https://www.solisinsurify.com/grievance"
+                href="https://www.solisinsurify.com/grievance-policy"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#2D3691] text-[14px] block text-center hover:underline"
               >
-                www.solisinsurify.com/grievance
+                www.solisinsurify.com/grievance-policy
               </a>
             </div>
 
@@ -168,9 +168,8 @@ export default function Grievance() {
                 <br />
                 Solis Insurify IMF Pvt. Ltd
                 <br />
-                [Ground Floor, Plot No 127, Sector 44,]
-                <br />
-                [Gurugram, Haryana, 122003]
+                Ground Floor, Plot No 127, Sector 44,
+                Gurugram, Haryana, 122003
               </address>
             </div>
           </div>
@@ -190,7 +189,7 @@ export default function Grievance() {
             <div className="flex flex-col md:flex-row items-center mb-12">
               <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">Acknowledgement</h3>
-                <p className="text-gray-600">
+                <p className="text-gray-600 whitespace-nowrap">
                   We will acknowledge your complaint within 2 working days of receipt.
                 </p>
               </div>
@@ -303,7 +302,7 @@ export default function Grievance() {
             Our Commitment to You
           </h2>
           <p className="text-gray-600 max-w-3xl mx-auto">
-            Solis Insurify IMF Pvt. Ltd believes in customer trust &amp; satisfaction are at the
+            <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd</span> believes in customer trust &amp; satisfaction are at the
             heart of our services. We continuously work to improve our processes and ensure your
             voice is heard and respected.
           </p>

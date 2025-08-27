@@ -60,7 +60,7 @@ const UpcomingWorkshops = () => {
             <div className="container mx-auto px-6">
                 <div className="text-center mb-12">
                     <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Upcoming Workshops & Events</h2>
-                    <p className="text-gray-600 max-w-2xl mx-auto">
+                    <p className="text-gray-600 max-w-2xl mx-auto whitespace-nowrap">
                         Join our educational sessions to enhance your understanding of insurance and make informed decisions.
                     </p>
                 </div>

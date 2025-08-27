@@ -1,18 +1,22 @@
 "use client";
 import Image from "next/image";
-import React, { useState, useRef } from "react";
+import React, { useState, useRef, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { FaChevronDown, FaChevronUp, FaCalendarAlt, FaArrowRight } from "react-icons/fa";
 
 const insuranceTypes = [
   "Health Insurance",
   "Life Insurance",
-  "Auto Insurance",
-  "Home Insurance",
+  "Motor Insurance",
+  "Group Insurance",
+  "Personal Accident Insurance",
+  "Travel Insurance",
   "Business Insurance",
   "Other Insurance",
 ];
 
 const GetForm: React.FC = () => {
+  const pathname = usePathname(); // 👈 get current path
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const [selectedType, setSelectedType] = useState("");
   const [name, setName] = useState("");
@@ -24,6 +28,27 @@ const GetForm: React.FC = () => {
   const [pincode, setPincode] = useState("");
 
   const dateInputRef = useRef<HTMLInputElement>(null);
+
+  // 👇 set default insurance type based on pathname
+  useEffect(() => {
+    if (pathname.includes("life-insurance")) {
+      setSelectedType("Life Insurance");
+    } else if (pathname.includes("health-insurance")) {
+      setSelectedType("Health Insurance");
+    } else if (pathname.includes("motor-insurance")) {
+      setSelectedType("Motor Insurance");
+    } else if (pathname.includes("group-insurance")) {
+      setSelectedType("Group Insurance");
+    } else if (pathname.includes("personal-accidental")) {
+      setSelectedType("Personal Accident Insurance");
+    }else if (pathname.includes("travel-insurance")) {
+      setSelectedType("Travel Insurance");
+    }else if (pathname.includes("business-insurance")) {
+      setSelectedType("Business Insurance");
+    } else {
+      setSelectedType(""); 
+    }
+  }, [pathname]);
 
   // Validation function
   const validate = () => {
@@ -116,7 +141,7 @@ const GetForm: React.FC = () => {
             value={name}
             onChange={e => setName(e.target.value)}
             placeholder="First Name"
-            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900  placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.name && <div className="text-red-500 text-xs mt-1">{errors.name}</div>}
         </div>
@@ -126,7 +151,7 @@ const GetForm: React.FC = () => {
             value={lastname}
             onChange={e => setlastName(e.target.value)}
             placeholder="Last Name"
-            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+            className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:text-gray-300 text-sm sm:text-base"
           />
           {errors.lastname && <div className="text-red-500 text-xs mt-1">{errors.lastname}</div>}
         </div>
@@ -144,7 +169,7 @@ const GetForm: React.FC = () => {
             className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 text-left focus:outline-none focus:ring-2 focus:ring-[#a5acff] cursor-pointer flex justify-between items-center bg-transparent text-sm sm:text-base"
           >
             <span className={selectedType ? "text-gray-900" : "text-gray-300"}>
-              {selectedType || "SELECT INSURANCE"}
+              {selectedType || "Select Insurance"}
             </span>
             {isDropdownOpen ? <FaChevronUp className="text-gray-500" /> : <FaChevronDown className="text-gray-500" />}
           </button>
@@ -176,8 +201,8 @@ const GetForm: React.FC = () => {
           type="text"
           value={pincode}
           onChange={e => setPincode(e.target.value.replace(/\D/, ""))} // Only numbers
-          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
-          placeholder="PINCODE"
+          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 pr-10 sm:pr-12 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900  placeholder:text-gray-300 text-sm sm:text-base"
+          placeholder="Enter Pincode"
           maxLength={6}
           autoComplete="off"
           inputMode="numeric"
@@ -210,7 +235,7 @@ const GetForm: React.FC = () => {
           onChange={e => setPhone(e.target.value.replace(/\D/, ""))}
           maxLength={10}
           placeholder="Phone Number"
-          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900  placeholder:text-gray-300 text-sm sm:text-base"
         />
         {errors.phone && <div className="text-red-500 text-xs mt-1">{errors.phone}</div>}
       </div>
@@ -222,7 +247,7 @@ const GetForm: React.FC = () => {
           value={email}
           onChange={e => setEmail(e.target.value)}
           placeholder="Email"
-          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:uppercase placeholder:text-gray-300 text-sm sm:text-base"
+          className="w-full border border-gray-500 rounded-lg px-3 sm:px-4 py-2 sm:py-3 focus:outline-none focus:ring-2 focus:ring-[#a5acff] bg-transparent text-gray-900 placeholder:text-gray-300 text-sm sm:text-base"
         />
         {errors.email && <div className="text-red-500 text-xs mt-1">{errors.email}</div>}
       </div>

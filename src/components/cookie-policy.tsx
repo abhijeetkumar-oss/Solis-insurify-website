@@ -109,19 +109,19 @@ const CookiePolicyPage = () => {
               <p>
                 Email:{" "}
                 <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">
-                  solis@solisinsurify.in
+                  solisinsurify@solisinsurify.com
                 </a>
               </p>
               <p>
                 Phone:{" "}
                 <a href="tel:+919899476000" className="text-[#2D3691] underline">
-                  9899-476000
+                  +919899-476000
                 </a>
               </p>
               <p>
                 Website:{" "}
                 <a href="/" className="text-[#2D3691] underline">
-                  www.solisinsurify.in
+                  www.solisinsurify.com
                 </a>
               </p>
             </address>

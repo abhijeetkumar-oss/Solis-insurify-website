@@ -173,7 +173,7 @@ const TravelInsuranceDetail = () => {
     ],
     contact: {
       phone: "+91 9899476000",
-      hours: "Monday to Friday, 9am to 6pm"
+      hours: "Monday to Saturday, 10:00 AM – 6:30 PM"
     }
   };
 

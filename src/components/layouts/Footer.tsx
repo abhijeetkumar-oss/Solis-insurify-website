@@ -101,7 +101,7 @@ const Footer = () => {
                             </li> */}
                             <li>
                                 <Link href="/insurance-literacy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Insurance Literacy
+                                    Insurance Awareness
                                 </Link>
                             </li>
                             <li>
@@ -132,17 +132,17 @@ const Footer = () => {
                     <div className="text-left">
                         <h4 className="text-lg font-bold mb-6">Address</h4>
                         <ul className="space-y-3">
-                         <li className="flex items-start text-gray-400 hover:text-white transition-colors duration-300">
-  <a
-    href="https://www.google.com/maps?q=Ground+Floor,+Plot+No+127,+Sector+44,+Gurugram,+Haryana+122003"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-flex items-start"
-  >
-    <FaMapMarkerAlt size={26} className="mr-3" />
-    <span className="text-left underline">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
-  </a>
-</li>
+                            <li className="flex items-start text-gray-400 hover:text-white transition-colors duration-300">
+                                <a
+                                    href="https://www.google.com/maps?q=Ground+Floor,+Plot+No+127,+Sector+44,+Gurugram,+Haryana+122003"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-start"
+                                >
+                                    <FaMapMarkerAlt size={26} className="mr-3" />
+                                    <span className="text-left underline">Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</span>
+                                </a>
+                            </li>
 
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaPhoneAlt className="mr-3" />
@@ -179,7 +179,7 @@ const Footer = () => {
                                 {/* <FaMapMarkerAlt className="mt-1 mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" /> */}
                                 <h4 className="text-lg font-bold mb-4">Solis Insurify IMF Pvt. Ltd.</h4>
                             </li>
-                            <li className="flex items-start text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+                            <li className="flex items-start text-gray-400  transition-colors duration-300">
                                 <FaIdCard className="mt-1 mr-3" />
                                 <li className="text-left">
                                     <span className="block">IRDAI License No.:</span>
@@ -187,7 +187,7 @@ const Footer = () => {
                                 </li>
 
                             </li>
-                            <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+                            <li className="flex items-center text-gray-400  transition-colors duration-300">
                                 <FaUser className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
                                 <li className="text-left">
                                     <span className="block">Principal Officer:</span>
@@ -203,7 +203,7 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaEnvelope className="mr-3 text-gray-400 group-hover:text-white lg:block" />
-                              <span className="text-[12px] md:text-[13px] lg:text-[12px] xl:text-[18px]">
+                                <span className="text-[12px] md:text-[13px] lg:text-[12px] xl:text-[18px]">
                                     <a href="mailto:rahulkoul@solisinsurify.in" className="hover:underline">
                                         rahulkoul@solisinsurify.in
                                     </a>
@@ -234,11 +234,29 @@ const Footer = () => {
                 <div className="border-t border-[#374151] pt-12 mt-4">
                     <div className="flex flex-col md:flex-row justify-between items-center text-gray-400">
                         <p className="mb-4 md:mb-0 ">&copy; {year} Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
-                        <div className="flex space-x-6">
-                            <a href="/privacy-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Privacy Policy</a>
-                            <a href="/terms-and-conditions" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Terms and Conditions</a>
-                            <a href="cookie-policy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 text-sm cursor-pointer">Cookie Policy</a>
+                        <div className="flex space-x-2 text-sm">
+                            <a
+                                href="/privacy-policy"
+                                className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
+                            >
+                                Privacy Policy
+                            </a>
+                            <span className="text-gray-400">|</span>
+                            <a
+                                href="/terms-and-conditions"
+                                className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
+                            >
+                                Terms and Conditions
+                            </a>
+                            <span className="text-gray-400">|</span>
+                            <a
+                                href="/cookie-policy"
+                                className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
+                            >
+                                Cookie Policy
+                            </a>
                         </div>
+
                     </div>
                 </div>
             </div>

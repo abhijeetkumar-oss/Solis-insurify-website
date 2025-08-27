@@ -3,8 +3,8 @@
 import React from "react";
 import Image from "next/image";
 import { FaLinkedinIn, FaTwitter, FaEnvelope } from "react-icons/fa";
-import Rahul from "../../../public/images/rahul.jpg";
-import Sachin from '../../../public/images/sirimg.jpg';
+import Rahul from "../../../public/images/Rahul_Sir.jpg";
+import Sachin from '../../../public/images/Sachin_Sir.jpg';
 
 // ...imports unchanged
 

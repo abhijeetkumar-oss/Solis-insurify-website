@@ -156,20 +156,29 @@ const AdvisoryServices = () => {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-6">
             <div className="text-center mb-4">
-              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Expert Advisory Services</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
-                In addition to offering insurance products, we provide expert advisory services to ensure that you choose the best insurance solutions tailored to your needs. Our advisory services help individuals and businesses navigate the complex world of insurance with ease and confidence. Our expert advisory services are designed to help you navigate the complex world of insurance, ensuring you make informed decisions that best suit your needs.
+              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
+                Expert Advisory Services
+              </h2>
+              <p className="text-gray-600 mx-auto max-w-6xl text-lg leading-relaxed">
+                In addition to offering insurance products, we provide expert advisory
+                services to ensure that you choose the best insurance solutions tailored
+                to your needs. Our advisory services help individuals and businesses
+                navigate the complex world of insurance with ease and confidence. Our
+                expert advisory services are designed to help you navigate the complex
+                world of insurance, ensuring you make informed decisions that best suit
+                your needs.
               </p>
             </div>
           </div>
         </section>
+
 
         {/* Educational Resources */}
         <section className="py-16 bg-gray-50">
           <div className="mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Key Advisory Services Include</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
+              <p className="text-gray-600 max-w-2xl mx-auto whitespace-nowrap">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
             </div>
             <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {ducationalResources.map(resource => (
@@ -197,7 +206,7 @@ const AdvisoryServices = () => {
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Advisory Process</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">We follow a structured approach to ensure you receive the most effective insurance advice tailored to your specific situation.</p>
+              <p className="text-gray-600 max-w-2xl mx-auto ">We follow a structured approach to ensure you receive the most effective insurance advice tailored to your specific situation.</p>
             </div>
             <div className="max-w-5xl mx-auto">
               {/* Step 1 */}
@@ -313,9 +322,14 @@ const AdvisoryServices = () => {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Areas of Expertise</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">Our adisory team specializes in various insurance domains to provide comprehensive guidance for all your needs.</p>
+              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
+                Our Areas of Expertise
+              </h2>
+              <p className="text-gray-600 mx-auto text-center whitespace-nowrap">
+                Our advisory team specializes in various insurance domains to provide comprehensive guidance for all your needs.
+              </p>
             </div>
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 xl:px-8 gap-8">
               {services.map((service, index) => (
                 <div

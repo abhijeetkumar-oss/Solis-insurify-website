@@ -15,7 +15,7 @@ const CallToAction: React.FC = () => {
             <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
               Ready to Simplify Your Insurance Search
             </h2>
-            <p className="text-black/80 text-lg mb-8">
+            <p className="text-black/80 text-lg mb-8 whitespace-nowrap">
               Get in touch with our insurance experts today and discover how we
               can help protect what matters most to you.
             </p>
