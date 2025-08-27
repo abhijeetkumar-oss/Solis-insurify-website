@@ -99,74 +99,61 @@ export default function InteractiveLearningTools() {
           </div>
           <div className="p-6">
             {/* --- Video Tutorials --- */}
-            {activeTab === 'workshops' && (
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {/* Tutorial 1 */}
-                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
-                  <Link href="https://www.youtube.com/shorts/nTdCQ6B4XKQ" target="_blank" className="block">
-                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
-                      <div className="w-full h-56 relative p-4">
-                        <Image src={hdfcHealth} alt="HDFC Health" fill className="object-cover" priority />
-                      </div>
-                      <div className="p-4">
-                        <h4 className="text-lg font-bold text-gray-800">HDFC Health Insurance</h4>
-                        <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of HDFC health insurance.
-                        </p>
-                      </div>
-                    </div>
-                  </Link>
+         {activeTab === 'workshops' && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Workshop Card */}
+          {[
+            {
+              href: 'https://www.youtube.com/shorts/nTdCQ6B4XKQ',
+              src: hdfcHealth,
+              alt: 'HDFC Health Insurance',
+              title: 'HDFC Health Insurance',
+              desc: 'Watch this short video to understand the benefits of HDFC health insurance.'
+            },
+            {
+              href: 'https://www.youtube.com/shorts/l1onR-ZqWWo',
+              src: hdfcLife,
+              alt: 'HDFC Life Insurance',
+              title: 'HDFC Life Insurance',
+              desc: 'Watch this short video to understand the benefits of HDFC life insurance.'
+            },
+            {
+              href: 'https://www.youtube.com/shorts/EgXLa7_yvQs',
+              src: credit,
+              alt: 'IndusInd Credit Card Insurance',
+              title: 'IndusInd Credit Card Insurance',
+              desc: 'Watch this short video to understand the benefits of IndusInd Credit Card Insurance.'
+            },
+            {
+              href: 'https://www.youtube.com/shorts/kXcNRh8EgCc',
+              src: Travel,
+              alt: 'HDFC Travel Insurance',
+              title: 'HDFC Travel Insurance',
+              desc: 'Watch this short video to understand the benefits of HDFC travel insurance.'
+            }
+          ].map((item, idx) => (
+            <div key={idx} className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
+              <Link href={item.href} target="_blank" className="block">
+                <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
+                  <div className="w-full h-56 relative p-4">
+                    <Image
+                      src={item.src}
+                      alt={item.alt}
+                      fill
+                      className="object-contain md:object-cover"
+                      priority
+                    />
+                  </div>
+                  <div className="p-4">
+                    <h4 className="text-lg font-bold text-gray-800">{item.title}</h4>
+                    <p className="text-gray-600 text-sm mt-2">{item.desc}</p>
+                  </div>
                 </div>
-                {/* Tutorial 2 */}
-                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
-                  <Link href="https://www.youtube.com/shorts/l1onR-ZqWWo" target="_blank" className="block">
-                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
-                      <div className="w-full h-56 relative p-4">
-                        <Image src={hdfcLife} alt="HDFC Life" fill className="object-cover" priority />
-                      </div>
-                      <div className="p-4">
-                        <h4 className="text-lg font-bold text-gray-800">HDFC Life Insurance</h4>
-                        <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of HDFC life insurance.
-                        </p>
-                      </div>
-                    </div>
-                  </Link>
-                </div>
-                {/* Tutorial 3 */}
-                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
-                  <Link href="https://www.youtube.com/shorts/EgXLa7_yvQs" target="_blank" className="block">
-                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
-                      <div className="w-full h-56 relative p-4">
-                        <Image src={credit} alt="IndusInd Credit Card Insurance" fill className="object-cover" priority />
-                      </div>
-                      <div className="p-4">
-                        <h4 className="text-lg font-bold text-gray-800">IndusInd Credit Card Insurance</h4>
-                        <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of IndusInd Credit Card Insurance.
-                        </p>
-                      </div>
-                    </div>
-                  </Link>
-                </div>
-                {/* Tutorial 4 */}
-                <div className="bg-gray-50 shadow-md rounded-lg overflow-hidden w-full max-w-sm">
-                  <Link href="https://www.youtube.com/shorts/kXcNRh8EgCc" target="_blank" className="block">
-                    <div className="bg-white shadow-md rounded-lg overflow-hidden w-full max-w-sm hover:shadow-lg transition-shadow duration-200">
-                      <div className="w-full h-56 relative p-4">
-                        <Image src={Travel} alt="HDFC Travel Insurance" fill className="object-cover" priority />
-                      </div>
-                      <div className="p-4">
-                        <h4 className="text-lg font-bold text-gray-800">HDFC Travel Insurance</h4>
-                        <p className="text-gray-600 text-sm mt-2">
-                          Watch this short video to understand the benefits of HDFC travel insurance.
-                        </p>
-                      </div>
-                    </div>
-                  </Link>
-                </div>
-              </div>
-            )}
+              </Link>
+            </div>
+          ))}
+        </div>
+      )}
             {/* --- Calculators --- */}
             {activeTab === 'calculators' && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

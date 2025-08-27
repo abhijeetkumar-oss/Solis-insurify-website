@@ -31,7 +31,7 @@ const Footer = () => {
                         <p className="text-gray-400 text-left mb-6 text-start">
                            Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
                         </p>
-                        <div className="flex flex-col sm:flex-row gap-4">
+                        <div className="flex  flex-row gap-4">
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                <FaFacebookF />
                             </a>

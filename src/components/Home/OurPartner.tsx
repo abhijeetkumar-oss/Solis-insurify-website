@@ -27,15 +27,31 @@ import Rel from "../../../public/images/ourpartner/reliance.png";
 import Uni from "../../../public/images/ourpartner/united.png";
 
 const partners: StaticImageData[] = [
-  Icici, Aditya, Star, Bajaj, Care, Hdfc, Icicipro, Iffco, India, Life, Mani, Max, New, Niva, Rel, Uni, Orintal,
+  Icici,
+  Aditya,
+  Star,
+  Bajaj,
+  Care,
+  Hdfc,
+  Icicipro,
+  Iffco,
+  India,
+  Life,
+  Mani,
+  Max,
+  New,
+  Niva,
+  Rel,
+  Uni,
+  Orintal,
 ];
 
 // repeat for smooth marquee
 const marqueePartners: StaticImageData[] = [...partners, ...partners, ...partners];
 
 // sizing
-const CARD_WIDTH = 160;   // each slide's intrinsic width (works with variableWidth)
-const CARD_HEIGHT = 110;
+const CARD_WIDTH = 160; // each slide's intrinsic width (works with variableWidth)
+const CARD_HEIGHT = 80;
 const LOGO_MAX_WIDTH = 160;
 const LOGO_MAX_HEIGHT = 60;
 
@@ -44,23 +60,22 @@ const sliderSettings: Settings = {
   dots: false,
   infinite: true,
   autoplay: true,
-  autoplaySpeed: 0,          // continuous marquee
-  speed: 1000,               // movement rate (lower = faster with cssEase: linear)
+  autoplaySpeed: 0, // continuous marquee
+  speed: 1000, // movement rate (lower = faster with cssEase: linear)
   cssEase: "linear",
-  pauseOnHover: true,       // <-- prevent hover pause
-  pauseOnFocus: false,       // <-- prevent focus pause
-  pauseOnDotsHover: false,   // <-- prevent dots hover pause
+  pauseOnHover: true,
+  pauseOnFocus: false,
+  pauseOnDotsHover: false,
   swipe: false,
   draggable: false,
 
-  // keep slides from being cropped at 1024px
   variableWidth: true,
   slidesToScroll: 1,
 
   responsive: [
     { breakpoint: 1280, settings: { variableWidth: true } },
     { breakpoint: 1024, settings: { variableWidth: true } },
-    { breakpoint: 640,  settings: { variableWidth: true } },
+    { breakpoint: 640, settings: { variableWidth: true } },
   ],
 };
 
@@ -68,8 +83,9 @@ const OurPartner: React.FC = () => {
   const sliderRef = useRef<Slider | null>(null);
 
   const forcePlay = () => {
-    // ensure autoplay keeps running if any hover/focus quirk fires
-    try { sliderRef.current?.slickPlay(); } catch {}
+    try {
+      sliderRef.current?.slickPlay();
+    } catch {}
   };
 
   return (
@@ -80,7 +96,8 @@ const OurPartner: React.FC = () => {
             Trusted by Leading Insurance Partners
           </h2>
           <p className="text-gray-600 max-w-full mx-auto">
-            We work with the industry's most reputable insurance providers to bring you the best coverage options
+            We work with the industry's most reputable insurance providers to
+            bring you the best coverage options
           </p>
         </div>
 
@@ -88,10 +105,10 @@ const OurPartner: React.FC = () => {
         <div onMouseEnter={forcePlay} onMouseLeave={forcePlay}>
           <Slider ref={sliderRef} {...sliderSettings} className="partner-slider">
             {marqueePartners.map((logo, idx) => (
-              <div key={idx} style={{ width: CARD_WIDTH }}>
-                {/* Card background (you can keep your gap utilities via .partner-slider) */}
+              <div key={idx} style={{ width: CARD_WIDTH }} className="px-4">
+                {/* Each logo card */}
                 <div
-                  className="flex items-center justify-center gap-2 p-2"
+                  className="flex items-center justify-center p-0 border border-gray-100 rounded-md bg-white shadow-sm"
                   style={{ height: CARD_HEIGHT }}
                 >
                   <Image
@@ -100,7 +117,10 @@ const OurPartner: React.FC = () => {
                     width={LOGO_MAX_WIDTH}
                     height={LOGO_MAX_HEIGHT}
                     className="object-contain"
-                    style={{ maxWidth: LOGO_MAX_WIDTH, maxHeight: LOGO_MAX_HEIGHT }}
+                    style={{
+                      maxWidth: LOGO_MAX_WIDTH,
+                      maxHeight: LOGO_MAX_HEIGHT,
+                    }}
                     priority
                   />
                 </div>
