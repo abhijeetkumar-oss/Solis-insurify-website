@@ -47,13 +47,15 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
               "
             >
               {/* Desktop-only background image layer */}
-              <div
-                className="hidden lg:block absolute lg:inset-0 bg-cover bg-center z-0"
-                style={{ backgroundImage: `url(${slide.image})` }}   // quotes optional, this is fine
-                aria-hidden="true"
-              />
+           {/* Mobile background (gray only) */}
+<div className="absolute inset-0 z-0 bg-gray-200 lg:hidden" aria-hidden="true" />
 
-
+{/* Desktop background (image only) */}
+<div
+  className="hidden lg:block absolute inset-0 z-0 bg-cover bg-center"
+  style={{ backgroundImage: `url(${slide.image})` }}
+  aria-hidden="true"
+/>
               {/* Foreground content (always visible) */}
               <div className="relative z-10 px-4 sm:px-8 md:px-10 max-w-full w-full text-center lg:text-left">
                 <h1 className="font-[900] text-2xl sm:text-3xl md:text-3xl lg:text-[50px] leading-tight mb-4 lg:mt-0 mt-10">
@@ -88,7 +90,7 @@ const BannerCarousel: React.FC<BannerCarouselProps> = ({
       {/* Insurance Form Modal */}
      {showInsuranceForm && GetFormComponent && (
   <div
-    className="fixed inset-0 z-[999] flex items-center justify-center bg-black/40 backdrop-blur-sm"
+    className="fixed inset-0 z-[999] flex items-center justify-center  backdrop-blur-sm"
     onClick={() => setShowInsuranceForm(false)} // closes when clicking outside
   >
     <div

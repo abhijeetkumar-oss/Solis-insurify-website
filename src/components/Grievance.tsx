@@ -44,24 +44,33 @@ export default function Grievance() {
           <p className="text-[#2D3691] mb-4">
             Our grievance redressal policy is designed to:
           </p>
-          <ul className="text-left space-y-2 text-gray-600 ml-6">
-            <li className="flex items-start">
-              <FaCheckCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Ensure prompt and fair resolution of customer complaints.</span>
-            </li>
-            <li className="flex items-start">
-              <FaCheckCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Maintain transparency and accountability in our communication.</span>
-            </li>
-            <li className="flex items-start">
-              <FaCheckCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Strengthen customer trust and satisfaction.</span>
-            </li>
-            <li className="flex items-start">
-              <FaCheckCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Observe all IRDAI and other legal and regulatory requirements.</span>
-            </li>
-          </ul>
+       <ul className="text-left space-y-2 text-gray-600 ml-6">
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaCheckCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Ensure prompt and fair resolution of customer complaints.</span>
+  </li>
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaCheckCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Maintain transparency and accountability in our communication.</span>
+  </li>
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaCheckCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Strengthen customer trust and satisfaction.</span>
+  </li>
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaCheckCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Observe all IRDAI and other legal and regulatory requirements.</span>
+  </li>
+</ul>
+
         </div>
 
         {/* What is a Grievance Section */}
@@ -73,24 +82,33 @@ export default function Grievance() {
             A grievance is any kind of dissatisfaction or complaint that a customer may have
             regarding:
           </p>
-          <ul className="text-left space-y-2 text-gray-600 ml-6">
-            <li className="flex items-start">
-              <FaExclamationCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Insurance advice or product information</span>
-            </li>
-            <li className="flex items-start">
-              <FaExclamationCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Documentation or claims process</span>
-            </li>
-            <li className="flex items-start">
-              <FaExclamationCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Service quality or delays</span>
-            </li>
-            <li className="flex items-start">
-              <FaExclamationCircle className="text-[#2D3691] mt-1 mr-2" />
-              <span>Miscommunication or unethical conduct</span>
-            </li>
-          </ul>
+        <ul className="text-left space-y-2 text-gray-600 ml-6">
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaExclamationCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Insurance advice or product information</span>
+  </li>
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaExclamationCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Documentation or claims process</span>
+  </li>
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaExclamationCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Service quality or delays</span>
+  </li>
+  <li className="flex items-start">
+    <span className="flex-none w-6 h-6 mt-1 mr-2 inline-flex items-center justify-center">
+      <FaExclamationCircle className="text-[#2D3691] w-5 h-5" />
+    </span>
+    <span>Miscommunication or unethical conduct</span>
+  </li>
+</ul>
+
         </div>
 
         {/* How to Register a Grievance Section */}
@@ -176,8 +194,8 @@ export default function Grievance() {
         </div>
 
         {/* Our Redressal Process Section */}
-        <div className="mt-12">
-          <h2 className="text-3xl font-bold text-[#2D3691] mb-8 text-center">
+        <div className="mt-12 lg:block hidden">
+          <h2 className="text-3xl font-bold text-[#2D3691] mb-8 text-center ">
             Our Redressal Process
           </h2>
 
@@ -187,13 +205,13 @@ export default function Grievance() {
 
             {/* Step 1 */}
             <div className="flex flex-col md:flex-row items-center mb-12">
-              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right">
+              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-left">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">Acknowledgement</h3>
-                <p className="text-gray-600 whitespace-nowrap">
-                  We will acknowledge your complaint within 2 working days of receipt.
+                <p className="text-gray-600">
+                  We will acknowledge your complaint within two working days of receipt.
                 </p>
               </div>
-              <div className="w-12 h-12 bg-[#F26422] rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">
+              <div className="w-12 h-12 bg-[#F26422] rounded-full flex items-center justify-center text-white font-bold z-10 my-0 md:my-0">
                 1
               </div>
               <div className="md:w-1/2 md:pl-12 md:text-left">
@@ -209,7 +227,7 @@ export default function Grievance() {
 
             {/* Step 2 */}
             <div className="flex flex-col md:flex-row items-center mb-12">
-              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right order-1 md:order-1">
+              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-left order-1 md:order-1">
                 <div className="bg-white rounded-lg shadow-md p-6 ">
                   <div className="flex justify-end">
                     <FaSearch className="text-[#2D3691] text-2xl mb-4" />
@@ -224,7 +242,7 @@ export default function Grievance() {
               <div className="w-12 h-12 bg-[#F26422] rounded-full flex items-center justify-center text-white font-bold z-10 my-4 md:my-0 order-2 md:order-2">
                 2
               </div>
-              <div className="md:w-1/2 md:pl-12 md:text-left order-3 md:order-3">
+              <div className="md:w-1/2 md:pl-12 md:text-left lg:text-left text-center order-3 md:order-3">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">
                   Investigation &amp; Resolution
                 </h3>
@@ -237,7 +255,7 @@ export default function Grievance() {
 
             {/* Step 3 */}
             <div className="flex flex-col md:flex-row items-center">
-              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-right">
+              <div className="md:w-1/2 md:pr-12 mb-6 md:mb-0 md:text-left lg:text-left text-center">
                 <h3 className="text-xl font-semibold text-gray-800 mb-2">
                   Escalation (If Unsatisfied)
                 </h3>

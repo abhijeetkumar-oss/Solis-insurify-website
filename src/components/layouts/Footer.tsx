@@ -31,7 +31,7 @@ const Footer = () => {
                         <p className="text-gray-400 text-left mb-6 text-start">
                             Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
                         </p>
-                        <div className="flex flex-col sm:flex-row gap-4">
+                        <div className="flex  flex-row gap-4">
                             <a href="https://www.facebook.com/profile.php?id=61575472327942" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer" target="_blank" rel="noopener noreferrer">
                                 <FaFacebookF />
                             </a>
@@ -100,7 +100,7 @@ const Footer = () => {
                                 </Link>
                             </li> */}
                             <li>
-                                <Link href="/insurance-literacy" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                <Link href="/insurance-awareness" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Insurance Awareness
                                 </Link>
                             </li>
@@ -203,7 +203,7 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaEnvelope className="mr-3 text-gray-400 group-hover:text-white lg:block" />
-                                <span className="text-[12px] md:text-[13px] lg:text-[12px] xl:text-[18px]">
+                                <span className="text-[16px] md:text-[14px] lg:text-[12px] xl:text-[18px]">
                                     <a href="mailto:rahulkoul@solisinsurify.in" className="hover:underline">
                                         rahulkoul@solisinsurify.in
                                     </a>

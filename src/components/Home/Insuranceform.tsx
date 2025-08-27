@@ -5,8 +5,10 @@ import { FaChevronDown, FaChevronUp, FaArrowRight } from "react-icons/fa";
 const insuranceTypes: string[] = [
   "Health Insurance",
   "Life Insurance",
-  "Auto Insurance",
-  "Home Insurance",
+  "Motor Insurance",
+  "Group Insurance",
+  "Personal Accident Insurance",
+  "Travel Insurance",
   "Business Insurance",
   "Other Insurance",
 ];
@@ -313,7 +315,7 @@ const InsuranceForm: React.FC = () => {
               <button
                 type="submit"
                 disabled={submitting}
-                className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
+                className="bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
               >
                 {submitting ? "Submitting..." : <>Submit <FaArrowRight className="ml-2" /></>}
               </button>

@@ -21,7 +21,7 @@ const Leadership = () => {
               <div className="w-full md:w-1/2 text-center md:text-left">
                 <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
                   <span className="text-[#F26422]">VISIONARIES INSPIRING </span><br />
-                  <span className="text-[#2A3390] whitespace-nowrap font-black">OUR FUTURE</span>
+                  <span className="text-[#2A3390] lg:whitespace-nowrap font-black">OUR FUTURE</span>
                 </h1>
               </div>
 
@@ -75,7 +75,7 @@ const Leadership = () => {
                   </div>
                   <div className="mb-6">
                     <p className="text-gray-700 mb-4">
-                      Mr. Sachin Manchanda is the visionary Director of <span className="text-gray-900 font-bold"> Solis Insurify IMF Pvt. Ltd.,</span>, with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
+                      Mr. Sachin Manchanda is the visionary Director of <span className="text-gray-900 font-bold"> Solis Insurify IMF Pvt. Ltd.</span>, with over 30 years of experience in diverse sectors like technology, real estate, insurance and philanthropy.
                       Under his leadership, Solis Insurify has grown into a leading insurance broker, focusing on empowering underserved communities through education and innovative insurance solutions.
                     </p>
                   </div>

@@ -25,7 +25,7 @@ export default function InsuranceTabsSection() {
                 activeTab === "life"
                   ? "bg-white shadow-md text-[#2D3691]"
                   : "text-gray-600 hover:bg-gray-200"
-              } cursor-pointer whitespace-nowrap`}
+              } cursor-pointer lg:whitespace-nowrap`}
             >
               Life Insurance
             </button>
@@ -35,7 +35,7 @@ export default function InsuranceTabsSection() {
                 activeTab === "health"
                   ? "bg-white shadow-md text-[#2D3691]"
                   : "text-gray-600 hover:bg-gray-200"
-              } cursor-pointer whitespace-nowrap`}
+              } cursor-pointer lg:whitespace-nowrap`}
             >
               Health Insurance
             </button>
@@ -45,7 +45,7 @@ export default function InsuranceTabsSection() {
                 activeTab === "other"
                   ? "bg-white shadow-md text-[#2D3691]"
                   : "text-gray-600 hover:bg-gray-200"
-              } cursor-pointer whitespace-nowrap`}
+              } cursor-pointer lg:whitespace-nowrap`}
             >
               Other Insurance
             </button>
@@ -89,7 +89,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-left text-gray-700">No medical check-up up to a certain age</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
                 </div>
               </div>
             </div>
@@ -127,7 +127,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-gray-700">Family floater options available</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
                 </div>
               </div>
             </div>
@@ -165,7 +165,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-gray-700">Tax benefits under Section 80C</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
                 </div>
               </div>
             </div>
@@ -197,7 +197,7 @@ export default function InsuranceTabsSection() {
           <span className="text-gray-700">Bonus accumulation options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>
@@ -230,7 +230,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Partial withdrawal options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>
@@ -263,7 +263,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Partial withdrawal options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>
@@ -302,7 +302,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Option to receive lump sum or annuity</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>
@@ -340,7 +340,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-left text-gray-700">Add-on covers for additional protection</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
                 </div>
               </div>
             </div>
@@ -372,7 +372,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Coverage for damage during theft</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>
@@ -411,7 +411,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Coverage for all modes of transport</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>
@@ -450,7 +450,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Professional indemnity options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer">Learn More</button>
+      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
     </div>
   </div>
 </div>

@@ -176,7 +176,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
               </div>
               <p className="text-black text-lg mb-6">{hero.subtitle}</p>
               <button
-                className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
+                className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer`}
                 onClick={() => setShowInsuranceForm(true)}
               >
                 {hero.button.text}
@@ -267,22 +267,26 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                   <div className="p-6 border-gray-500">
                     <div className="flex flex-col md:flex-row items-start">
                       {/* Icon / Image */}
-                      <div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4`}>
-                        {ImgSrc ? (
-                          <Image
-                            src={ImgSrc}
-                            alt={`${item.title} logo`}
-                            width={40}
-                            height={40}
-                            className="h-16 w-auto object-contain"
-                            priority={false}
-                          />
-                        ) : IconCmp ? (
-                          React.createElement(IconCmp, { className: `${item.iconColor ?? ''} text-2xl` })
-                        ) : (
-                          <FaStar className={`${item.iconColor ?? ''} text-2xl`} />
-                        )}
-                      </div>
+                    {/* Icon / Image */}
+<div className={`w-16 h-16 ${item.iconBg ?? ''} rounded-full flex items-center justify-center mr-4 overflow-hidden shrink-0`}>
+  {ImgSrc ? (
+    // NEW: fixed-size inner wrapper so the image can’t resize the layout
+    <div className="relative w-12 h-12 md:w-14 md:h-14">
+      <Image
+        src={ImgSrc}
+        alt={`${item.title} logo`}
+        fill
+        className="object-contain"
+        priority={false}
+      />
+    </div>
+  ) : IconCmp ? (
+    React.createElement(IconCmp, { className: `${item.iconColor ?? ''} text-2xl` })
+  ) : (
+    <FaStar className={`${item.iconColor ?? ''} text-2xl`} />
+  )}
+</div>
+
 
                       {/* Content */}
                       <div className="flex flex-col">
@@ -315,7 +319,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                     )}
                     <div className="mt-auto flex justify-center md:justify-end">
                       <button
-                        className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button whitespace-nowrap cursor-pointer`}
+                        className={`${hero.button.color} ${hero.button.textColor} px-4 py-2 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer`}
                         onClick={() => setShowInsuranceForm(true)}
                       >
                         {hero.button.text}

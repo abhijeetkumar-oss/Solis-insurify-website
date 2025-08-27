@@ -80,7 +80,7 @@ export default function InsuranceLiteracy() {
                     <div className="w-full md:w-1/2 text-center md:text-left">
                         <h1 className="text-xl md:text-3xl lg:text-5xl font-black text-gray-900 leading-snug">
                             <span className="text-[#F26422]">KNOW INSURANCE </span><br />
-                            <span className="text-[#2A3390] whitespace-nowrap font-black">GROW SECURE</span>
+                            <span className="text-[#2A3390] lg:whitespace-nowrap font-black">GROW SECURE</span>
                         </h1>
 
                     </div>
@@ -110,7 +110,7 @@ export default function InsuranceLiteracy() {
                         <p className="text-gray-600 mx-auto text-lg leading-relaxed max-w-5xl">
                             At <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>,
                             we are on a mission to enhance insurance awareness across India, especially in
-                            underserved communities. Our dedicated insurance literacy campaigns aim to educate
+                            underserved communities. Our dedicated insurance awareness campaigns aim to educate
                             individuals and businesses about the importance of insurance and how to select the
                             best policies.
                         </p>
@@ -125,7 +125,7 @@ export default function InsuranceLiteracy() {
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Key Initiatives</h2>
                         <p className="text-gray-600 max-w-2xl mx-auto">
-                            Our dedicated insurance literacy campaigns aim to educate individuals and businesses about the importance of insurance and how to select the appropriate policies.
+                            Our dedicated insurance awareness campaigns aim to educate individuals and businesses about the importance of insurance and how to select the appropriate policies.
                         </p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -172,7 +172,7 @@ export default function InsuranceLiteracy() {
                 <div className="container mx-auto px-6">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Educational Resources</h2>
-                        <p className="text-gray-600 max-w-2xl mx-auto whitespace-nowrap">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
+                        <p className="text-gray-600 max-w-2xl mx-auto lg:whitespace-nowrap">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                         {educationalResources.map(resource => (
