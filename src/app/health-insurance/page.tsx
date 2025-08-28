@@ -59,7 +59,6 @@ export default function Page() {
         }}
       />
       <HealthInsuranceLanding />
-      <ScrollToTop />
     </Layout>
   );
 }

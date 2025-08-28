@@ -53,7 +53,6 @@ export default function TermsAndConditionsRoute() {
           }}
         />
         <TermsAndConditionsPage />
-        <ScrollToTop />
       </Layout>
     </div>
   );

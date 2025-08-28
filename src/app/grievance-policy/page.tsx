@@ -53,7 +53,6 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Grievance />
-      <ScrollToTop />
     </Layout>
   );
 }

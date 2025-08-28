@@ -235,7 +235,7 @@ export const nonMotorPages: Record<string, PlanData> = {
         description: "Secure your assets against fire with comprehensive coverage for your home, office or business.",
         hero: {
             title: "Secure Your Assets Against Fire",
-            subtitle: "Get comprehensive coverage against fire damage for your home, office or business.",
+            subtitle: "Get comprehensive coverage against fire damage for your home, office or business",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
         },
 
@@ -2975,7 +2975,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         hero: {
             title: "Safeguard Your Site Assets",
-            subtitle: "Covers equipment damage, theft and breakdowns.",
+            subtitle: "Covers equipment damage, theft and breakdowns",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
@@ -3479,11 +3479,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
     "contractor-all-risk-car": {
         title: "Contractor All Risk Insurance",
         icon: WorkmanCompensation,
-        description: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
+        description: "Protect your construction projects against accidents, damage and third-party claims—from start to finish",
 
         hero: {
-            title: "Secure every step of your construction journey.",
-            subtitle: "Protect your construction projects against accidents, damage and third-party claims—from start to finish.",
+            title: "Secure every step of your construction journey",
+            subtitle: "Protect your construction projects against accidents, damage and third-party claims—from start to finish",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
@@ -3620,11 +3620,11 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         faq: [
             { question: "What is Contractor’s All Risk Insurance?", answer: "CAR Insurance covers construction projects against accidental physical damage to works, materials and third-party liabilities during execution." },
             { question: "Who should buy this policy?", answer: "Contractors, builders, civil engineers, infrastructure developers and project owners involved in construction or renovation projects." },
-            { question: "What does the policy typically cover?", answer: "Damage to works, equipment, materials; third-party injury/property damage; loss due to fire, storms, theft, collapse, negligence; optional add-ons like debris removal, terrorism, earthquake." },
+            { question: "What does the policy typically cover?", answer: "Damage to construction works, equipment and materials, third-party injury or property damage, loss due to fire, storms, theft, collapse or negligence, optional add-ons: debris removal, terrorism, earthquake, surrounding property." },
             { question: "Is third-party liability included?", answer: "Yes, CAR policies include a section for third-party liability—covering injury and property damage caused to others." },
-            { question: "What is the policy period?", answer: "Usually valid for the full duration of the project—from mobilization to completion or handover, with extension options." },
-            { question: "How is the premium calculated?", answer: "Based on total contract value, nature of construction, project duration, risk exposure and add-ons. Typically 0.1%–0.3% of project cost." },
-            { question: "Does it cover damage caused by natural disasters?", answer: "Yes, with relevant add-ons for earthquakes, floods and storms." }
+            { question: "What is the policy period?", answer: "The policy is usually valid for the full duration of the project—from site mobilization to completion or handover. Extensions can be added if the project timeline shifts." },
+            { question: "How is the premium calculated?", answer: "Premium is based on the total contract value, nature of construction, project duration, risk exposure and selected add-ons. Typically, it ranges from 0.1% to 0.3% of the project cost." },
+            { question: "Does it cover damage caused by natural disasters?", answer: "Yes, with appropriate add-ons. Events like earthquakes, floods and storms can be covered under extensions to the base policy." }
         ],
 
         content: "Contractor All Risk Insurance safeguards construction projects from accidental damage, equipment loss and third-party liabilities, ensuring uninterrupted progress until completion.",
@@ -4154,11 +4154,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         "faq": [
             { "question": "What is Fidelity Insurance?", "answer": "Fidelity Insurance protects businesses from financial losses caused by employee dishonesty, including theft, fraud or embezzlement." },
-            { "question": "Who should buy Fidelity Insurance?", "answer": "Any business with employees handling cash, assets or sensitive data should consider Fidelity Insurance." },
-            { "question": "What does it typically cover?", "answer": "Covers theft of cash/goods, embezzlement, forgery and fraudulent accounting." },
-            { "question": "Can all employees be covered under one policy?", "answer": "Yes. You can choose named, position or floater basis." },
-            { "question": "How is the premium calculated?", "answer": "Based on number of employees, type of roles, internal controls and sum insured (generally 0.1–0.5%)." },
-            { "question": "Does it cover fraud discovered after the employee leaves?", "answer": "Yes, within 12 months post-termination if loss occurred during employment." }
+            { "question": "Who should buy Fidelity Insurance?", "answer": "Businesses of all sizes, especially those with employees handling cash, assets or sensitive information should consider Fidelity Insurance." },
+            { "question": "What risks are covered under Fidelity Insurance?", "answer": "It typically covers theft of cash or goods by employees, embezzlement or misappropriation, forgery or fraudulent accounting and losses discovered during or after the employee’s tenure (within policy terms)." },
+            { "question": "Can I cover all my employees under one policy?", "answer": "Yes. You can opt for named Basis which includes specific individuals, position basis which includes roles (e.g., cashier, storekeeper) and floater basis which includes a group of employees under one sum insured." },
+            { "question": "How is the premium calculated?", "answer": "Premium depends on the number of employees covered, type of roles and responsibilities, internal control measures, chosen sum insured. Generally, premiums range from 0.1% to 0.5% of the total coverage amount." },
+            // { "question": "Does it cover fraud discovered after the employee leaves?", "answer": "Premium depends on the number of employees covered, type of roles and responsibilities, internal control measures, chosen sum insured. Generally, premiums range from 0.1% to 0.5% of the total coverage amount." },
+            { "question": "What documents are required to file a claim?", "answer": "You will typically need proof of loss (audit report, internal inquiry), FIR or complaint (if criminal), employee records, claim form and loss details." },
+            { "question": "Does it cover fraud discovered after the employee leaves?", "answer": "Yes, most policies cover fraudulent acts discovered within 12 months of termination, provided the loss occurred during the insured employment period." },
         ],
 
         "content": "Fidelity Insurance offers peace of mind by safeguarding your business from losses caused by employee dishonesty, whether intentional or accidental. With flexible coverage formats and customizable limits, it is a crucial tool for protecting assets and maintaining trust in your workforce.",
@@ -4342,12 +4344,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         ],
 
         "faq": [
-            { "question": "What is Multimedia Liability Insurance?", "answer": "It covers businesses against defamation, copyright infringement and other media-related legal liabilities." },
-            { "question": "Who needs this insurance?", "answer": "Businesses, content creators, agencies and media professionals in print, digital or broadcast sectors." },
-            { "question": "What does it cover?", "answer": "Defamation, intellectual property infringement, advertising errors and other legal claims." },
-            { "question": "Why is it important?", "answer": "It protects against expensive lawsuits and legal costs from media-related issues." },
-            { "question": "Does it cover social media risks?", "answer": "Yes, it can include coverage for social media content risks like defamation and IP infringement." },
-            { "question": "Is legal defense included?", "answer": "Yes, policies typically cover legal defense costs for covered claims." }
+            { "question": "What is Multimedia Liability Insurance?", "answer": "Multimedia Liability Insurance covers businesses against risks like defamation, copyright infringement and other media-related legal liabilities." },
+            { "question": "Who needs this insurance?", "answer": "Businesses, content creators, media agencies and individuals involved in producing or distributing digital, print or broadcast media." },
+            { "question": "What does this insurance cover?", "answer": "It covers defamation, infringement of intellectual property rights, advertising errors and other media-related legal claims." },
+            { "question": "Why is Multimedia Liability Insurance important?", "answer": "It helps protect against costly lawsuits and legal fees arising from media-related issues that can damage your business or reputation." },
+            { "question": " Does Multimedia Liability Insurance cover social media risks?", "answer": "Yes, it can cover risks associated with social media content, including defamation, privacy violations and copyright infringement." },
+            { "question": "Is legal defense included in this insurance?", "answer": "Yes, the policy typically includes coverage for legal defense costs in the event of a lawsuit related to media content." }
         ],
 
         "content": "Multimedia Liability Insurance offers comprehensive protection against legal liabilities in the creation and distribution of media content—covering print, digital, broadcast and social channels.",
@@ -4939,7 +4941,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         description: "Comprehensive protection for farmers covering crops, livestock, equipment, property and personal accidents under one convenient policy.",
         hero: {
             title: "Comprehensive Protection for Your Farming Business",
-            subtitle: "Coverage for crops, livestock, equipment and more, all in one policy.",
+            subtitle: "Coverage for crops, livestock, equipment and more, all in one policy",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
         },
         subheading: "Safeguard your farming livelihood with all-in-one coverage tailored to your specific agricultural needs.",
@@ -5427,7 +5429,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 image: MutualBoost,
                 title: "Boosts Investor Trust",
-                desc: "Enhances credibility and confidence with robust risk transfer and compliance support."
+                desc: "Enhances credibility and confidence in your fund."
             },
             {
                 image: MutualBusiness,
@@ -5557,27 +5559,27 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 question: "What is Mutual Fund Assets Insurance?",
                 answer:
-                    "It protects mutual fund assets from operational risks like fraud, errors, system failures, cyber threats and vendor‑related disruptions. It does not cover market movements."
+                    "It protects mutual fund assets from operational risks like fraud, errors and cyber threats."
             },
             {
                 question: "Who should buy this insurance?",
                 answer:
-                    "Mutual fund managers and Asset Management Companies seeking to safeguard assets and operations from non‑market risks."
+                    "Mutual fund managers and asset management companies seeking to safeguard their investments."
             },
             {
                 question: "What risks does it cover?",
                 answer:
-                    "Employee dishonesty, operational errors, cyberattacks on asset data, system failures and third‑party/vendor risks."
+                    "Employee dishonesty, cyberattacks, system failures and third-party vendor risks."
             },
             {
                 question: "Does it cover market losses?",
                 answer:
-                    "No. It specifically covers non‑market operational risks and excludes losses purely due to market volatility."
+                    "No, it protects against non-market operational risks only."
             },
             {
                 question: "How is the premium determined?",
                 answer:
-                    "Premium depends on coverage amount, fund size, risk appetite, controls in place and selected extensions."
+                    "Premium depends on coverage amount, fund size and specific risk exposures."
             }
         ],
 

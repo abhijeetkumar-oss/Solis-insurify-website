@@ -61,7 +61,6 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <InsuranceLiteracy />
-      <ScrollToTop />
     </Layout>
   );
 }

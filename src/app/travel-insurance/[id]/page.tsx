@@ -39,7 +39,6 @@ export default async function TravelPlanPage({ params }: Props) {
           faq={plan.faq}
           resources={plan.resources}
         />
-         <ScrollToTop/>
       </Layout>
     </main>
   );

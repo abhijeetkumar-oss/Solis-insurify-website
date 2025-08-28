@@ -47,7 +47,6 @@ export default function LifePage() {
         }}
       />
       <LifeInsuranceLanding />
-      <ScrollToTop />
     </Layout>
   );
 }

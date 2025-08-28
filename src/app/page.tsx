@@ -221,7 +221,6 @@ export default function Home() {
       <OurPartner />
       <CTASection />
       <CallToAction />
-      <ScrollToTop />
     </Layout>
   );
 }
