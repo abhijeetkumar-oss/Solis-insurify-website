@@ -24,7 +24,7 @@ const testimonials: Testimonial[] = [
   {
     img: LOCAL_AVATARthree,
     quote:
-      "I purchased life insurance through Insurify and was impressed by how quick and transparent the entire process was. Their team answered all my queries patiently. I highly recommend it!",
+      "I connected with Solis Insurify and was impressed by how their team answered all my queries patiently. I highly recommend it!",
     name: "— Ramesh Verma, Mumbai",
     profession: "Chartered Accountant",
     rating: 4.5,
@@ -32,7 +32,7 @@ const testimonials: Testimonial[] = [
   {
     img: LOCAL_AVATARtwo,
     quote:
-      "When I was hospitalised unexpectedly, Insurify’s health insurance claim process was smooth and hassle-free. They settled the claim faster than expected.",
+      "When I was hospitalised unexpectedly, I was clueless about claim procedure of insurance. I navigated the website of Solis Insurify and found the smooth process of it on its website. Kudos to its team for the commendable work.",
     name: "— Shruti Rao, Bengaluru",
     profession: "Logistics Business Owner",
     rating: 5,
