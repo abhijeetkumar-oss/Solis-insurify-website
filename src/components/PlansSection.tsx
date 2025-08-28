@@ -228,7 +228,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
           <h2 className="text-[#2D3691] text-2xl md:text-3xl font-bold text-center mb-6">Key Benefits</h2>
           <div className="lg:w-2/3 mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
             {keyBenefits.map((benefit, idx) => (
-              <div key={idx} className="text-center border-gray-100 bg-white rounded-xl p-8 shadow-lg">
+              <div key={idx} className="text-center border border-gray-100 bg-white rounded-xl p-8 shadow-md">
                 <div className="flex justify-center mb-4">
                   {benefit.image ? (
                     <Image

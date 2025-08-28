@@ -142,7 +142,7 @@ const healthPlansData: Record<string, PlanData> = {
           { text: '₹5–25 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Cashless', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹₹8,215/year*',
+        starting: '₹8,215/year*',
         coverage: '₹2 Lakhs–2 Crores',
         details: [
           'Chronic care management with day 1 cover',

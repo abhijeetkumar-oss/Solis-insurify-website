@@ -943,7 +943,7 @@ Peace of mind knowing your future is financially secure.
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'From ₹2,500/month*',
+        starting: '₹2,500/month*',
         coverage: 'Based on your premium and underwriting policies',
         details: [
           'Assured returns at maturity, no market risks',
@@ -983,7 +983,7 @@ Peace of mind knowing your future is financially secure.
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'From ₹2,000/month*',
+        starting: '₹2,000/month*',
         coverage: 'Depends on premium',
         details: [
           '  Dual benefits: guaranteed maturity + life cover',

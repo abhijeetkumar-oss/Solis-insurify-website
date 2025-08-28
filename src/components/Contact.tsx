@@ -161,7 +161,7 @@ const ContactSection: React.FC = () => {
                           href="mailto:solis@solisinsurify.in"
                           className="hover:underline text-gray-700"
                         >
-                          solis@solisinsurify.in
+                          solis@solisinsurify.com
                         </a>
                       </p>
                     </div>

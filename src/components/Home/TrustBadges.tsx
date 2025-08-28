@@ -5,7 +5,8 @@ import {
   FaShieldAlt,
   FaCheckCircle,
   FaAward,
-  FaClock
+  FaClock,
+  FaTag
 } from "react-icons/fa";
 
 const badges = [
@@ -22,7 +23,7 @@ const badges = [
     label: "A+ Rated Services",
   },
   {
-    icon: <FaClock className="text-3xl text-[#2D3691] mr-3" />,
+    icon: <FaTag className="text-3xl text-[#2D3691] mr-3" />,
     label: "Transparent Pricing",
   },
 ];
