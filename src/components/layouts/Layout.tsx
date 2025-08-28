@@ -20,7 +20,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       </div>
       <WhatsAppButton />
       <DisableRightClick />
-      <ScrollToTop />
+      <ScrollToTop/>
      <Footer />
     </>
   );

@@ -803,7 +803,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Up to 100% Turnover Cover", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "% of Insured Turnover", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: % of insured turnover",
+                starting: " % of insured turnover",
                 coverage: "Up to 100% of declared turnover per policy period",
                 details: [
                     "Protects against buyer insolvency or delayed payments",
@@ -823,7 +823,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Domestic & Export Receivables", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.10–0.30% of turnover",
+                starting: "0.10% of turnover",
                 coverage: "Declared per-shipment or total annual receivable",
                 details: [
                     "Covers non-payment, insolvency, political events",
@@ -843,7 +843,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Annual Open Policy", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.10–0.30% of credit turnover",
+                starting: "0.10% of credit turnover",
                 coverage: "Up to declared annual receivables",
                 details: [
                     "Guards against buyer insolvency and protracted defaults",
@@ -883,7 +883,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Domestic & Export Credit Sales", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.10–0.30% of sales",
+                starting: "0.10% of sales",
                 coverage: "Based on declared credit sales",
                 details: [
                     "Guards against buyer default and insolvency",
@@ -903,7 +903,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Domestic & Export Portfolios", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.10–0.30% of credit turnover",
+                starting: "0.10% of credit turnover",
                 coverage: "Declared turnover-based receivables",
                 details: [
                     "Covers insolvency, non-payment, protracted default",
@@ -1160,7 +1160,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% of Fees", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of annual fees",
+                starting: "0.1% of annual fees",
                 coverage: "₹10 lakh to ₹5 crore per claim/policy",
                 details: [
                     "Protects against negligence-related financial losses",
@@ -1180,7 +1180,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% of Turnover", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of turnover",
+                starting: "0.1% of turnover",
                 coverage: "₹10 lakh to ₹5 crore per incident/policy",
                 details: [
                     "Guards against errors, omissions, professional negligence",
@@ -1240,7 +1240,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10 Lakh to ₹5 Crore", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% of Fees/Turnover", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of fees or turnover",
+                starting: "0.1% of fees or turnover",
                 coverage: "₹10 lakh to ₹5 crore",
                 details: [
                     "Covers claims for professional negligence and omissions",
@@ -1308,7 +1308,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Stock & Transit", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% of Value", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Sum insured as declared per section (stock, transit, premises)",
                 details: [
                     "Covers stock (gold, diamonds, bullion) in showcases, safes, strongrooms, premises",
@@ -1328,7 +1328,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Shop & Transit Cover", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.15–0.35% of Value", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.15–0.35% of insured value",
+                starting: "0.15% of insured value",
                 coverage: "Based on declared sums for each section",
                 details: [
                     "Covers shop stock in premises, safes, display windows, lockers",
@@ -1348,7 +1348,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "IRDAI-Regulated", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% of Value", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Declared value per section (stock, transit)",
                 details: [
                     "Covers stock & contents in premises for fire, burglary, allied perils",
@@ -1368,7 +1368,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Stock & Fixtures Cover", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% of Value", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Declared amounts per section (stock, equipment, transit)",
                 details: [
                     "Covers jewellery stock in premises, safes, display windows",
@@ -1388,7 +1388,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "0.12–0.30% of Value", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Flexible Add-ons", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.12–0.30% of insured value",
+                starting: "0.12% of insured value",
                 coverage: "Declared values per section",
                 details: [
                     "Protects stock in shop premises, display, safes under fire, theft, riot",
@@ -1408,7 +1408,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "0.1–0.3% of Value", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Strong Regional Support", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Declared sums per section",
                 details: [
                     "Covers stock, bullion, gems in shop, safe, window display",
@@ -1476,7 +1476,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Structure & Contents", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured sum",
+                starting: "0.1% of insured sum",
                 coverage: "Declared values for building, contents, glass and neon",
                 details: [
                     "Covers shop structure & contents, including furniture, stock & fixtures",
@@ -1496,7 +1496,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Pan-India Support", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Based on declared values per risk section",
                 details: [
                     "Covers fire, burglary, riots & allied perils on premises and contents",
@@ -1516,7 +1516,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Sectional Cover", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured amount",
+                starting: "0.1% of insured amount",
                 coverage: "Declared sums per asset category",
                 details: [
                     "Covers shop premises, stock, fixtures & fittings against fire, theft & allied perils",
@@ -1536,7 +1536,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Liability Included", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.15–0.35% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.15–0.35% of insured value",
+                starting: "0.15% of insured value",
                 coverage: "Declared values for building, contents, cash, fixtures, signs",
                 details: [
                     "Structure & contents protected against fire, burglary, flood, earthquake, fraud",
@@ -1556,7 +1556,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "0.12–0.30% Premium", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Flexible Add-ons", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.12–0.30% of insured value",
+                starting: "0.12% of insured value",
                 coverage: "Declared sums for structure, contents, signage, cash",
                 details: [
                     "Protects shop premises, stock, signage, fixtures & fittings",
@@ -1576,7 +1576,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Regional Support", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.3% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.3% of insured sum",
+                starting: "0.1% of insured sum",
                 coverage: "Sections based on declared values",
                 details: [
                     "Covers building, stock, contents from fire, theft, riot, flood & other perils",
@@ -1643,7 +1643,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "24/7 Claim Support", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.5% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1%–0.5% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Sum insured based on machinery value",
                 details: [
                     "Covers sudden/accidental breakdown of boilers, machinery, plant equipment",
@@ -1663,7 +1663,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Nationwide Support", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.4% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1%–0.4% of insured sum",
+                starting: "0.1% of insured sum",
                 coverage: "Declared sum insured per machinery & equipment",
                 details: [
                     "Protects against internal explosion, electrical and mechanical breakdown",
@@ -1683,7 +1683,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Optional Liability", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.5% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1%–0.5% of insured value",
+                starting: "0.1% of insured value",
                 coverage: "Sum insured declared per equipment category",
                 details: [
                     "Covers sudden and unforeseen breakdowns of boilers and machinery",
@@ -1703,7 +1703,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Comprehensive Cover", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.12–0.45% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.12%–0.45% of insured sum",
+                starting: "0.12% of insured sum",
                 coverage: "Declared sum insured based on machinery values",
                 details: [
                     "Comprehensive coverage for breakdowns and accidental damage",
@@ -1723,7 +1723,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Flexible Add-ons", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.4% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1%–0.4% of insured amount",
+                starting: "0.1% of insured amount",
                 coverage: "Declared value per machinery and equipment",
                 details: [
                     "Covers accidental breakdowns of boilers, pressure vessels, plant machinery",
@@ -1743,7 +1743,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Nationwide Claims", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "0.1–0.4% Premium", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1%–0.4% of insured sum",
+                starting: "0.1% of insured sum",
                 coverage: "Sum insured as declared per asset",
                 details: [
                     "Covers sudden and accidental damage to boilers and machinery",
@@ -1810,7 +1810,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Global Liability Cover", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "₹20K–₹1L/year", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹20,000–₹1,00,000/year*",
+                starting: "₹20,000/year*",
                 coverage: "₹10 L – ₹50 Cr+ (customized per client)",
                 details: [
                     "Covers negligent acts, errors, omissions by IT/ITeS consultants & vendors",
@@ -1830,7 +1830,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Retroactive Cover Option", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "₹10K–₹2.5L+/year", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "0.1–0.25% of annual fees",
+                starting: "0.1% of annual fees",
                 coverage: "₹10 L – ₹10 Cr",
                 details: [
                     "Safeguards professionals from negligent advice",
@@ -1850,7 +1850,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Civil Liability Extension", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹12,000–₹2,50,000/year*",
+                starting: "₹12,000/year*",
                 coverage: "₹10 L – ₹10 Cr",
                 details: [
                     "Covers negligence, wrongful acts, breach of professional duty",
@@ -1870,7 +1870,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Media Liability Add-on", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "₹15K–₹3L+/year", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹15,000–₹3,00,000+/year*",
+                starting: "₹15,000/year*",
                 coverage: "₹10 L – ₹50 Cr",
                 details: [
                     "Covers professional negligence, errors, omissions across industries",
@@ -1890,7 +1890,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Healthcare & Legal", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "₹15K–₹3L/year", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹15,000–₹3,00,000/year*",
+                starting: "₹15,000/year*",
                 coverage: "₹10 L – ₹50 Cr",
                 details: [
                     "Protects professionals against negligent advice or services",
@@ -1909,7 +1909,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "₹12K–₹2.5L/year", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹12,000–₹2,50,000/year*",
+                starting: "₹12,000/year*",
                 coverage: "₹10 L – ₹10 Cr",
                 details: [
                     "Covers financial loss to clients due to your errors or omissions",
@@ -1977,7 +1977,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Contractors & Subcontractors", bg: "bg-yellow-100", color: "text-yellow-800" },
                     { text: "0.5%–3% of Wages", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Typically 0.5%–3% of total wages",
+                starting: " 0.5% of total wages",
                 coverage: "Statutory limits as per the Workmen’s Compensation Act",
                 details: [
                     "Covers legal liability for employee injury or death at work",
@@ -1997,7 +1997,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Pan-India Support", bg: "bg-yellow-100", color: "text-yellow-800" },
                     { text: "0.5%–2.5% Payroll", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Generally 0.5%–2.5% of total payroll",
+                starting: "0.5% of total payroll",
                 coverage: "As mandated by law and policy declaration",
                 details: [
                     "Protects employers against claims from employee injury, illness or death",
@@ -2017,7 +2017,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Contract Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
                     { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Around 0.5%–3% of total wages",
+                starting: "0.5% of total wages",
                 coverage: "Statutory limits under Workmen’s Compensation Act",
                 details: [
                     "Covers employer liability for bodily injury or death of employees",
@@ -2037,7 +2037,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers All Worker Types", bg: "bg-yellow-100", color: "text-yellow-800" },
                     { text: "0.5%–2.5% Wages", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Usually 0.5%–2.5% of total wages paid",
+                starting: "0.5% of total wages paid",
                 coverage: "Legal statutory limits as per Indian laws",
                 details: [
                     "Covers employee injury, disability or death during work",
@@ -2057,7 +2057,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Occupational Disease Cover", bg: "bg-yellow-100", color: "text-yellow-800" },
                     { text: "0.5%–3% Payroll", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Approx. 0.5%–3% of total payroll",
+                starting: "0.5% of total payroll",
                 coverage: "Statutory limits per Workmen’s Compensation Act",
                 details: [
                     "Protects employers against liability from employee injury or death",
@@ -2077,7 +2077,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Casual Workers", bg: "bg-yellow-100", color: "text-yellow-800" },
                     { text: "0.5%–3% Wages", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Typically 0.5%–3% of total wages",
+                starting: "0.5% of total wages",
                 coverage: "Statutory limits as per applicable laws",
                 details: [
                     "Employer liability cover for employee injuries, disabilities and death",
@@ -2144,7 +2144,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Calf Insurance", bg: "bg-green-100", color: "text-green-800" },
                     { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
                 ],
-                starting: "Approx. 3%–6% of sum insured per annum",
+                starting: "3% of sum insured per annum",
                 coverage: "Sum insured per animal as declared",
                 details: [
                     "Covers death and accidental loss of cattle (cow, buffalo, bull, etc.)",
@@ -2164,7 +2164,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Disaster & Theft Cover", bg: "bg-green-100", color: "text-green-800" },
                     { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
                 ],
-                starting: "Typically 3%–7% of sum insured annually",
+                starting: "3% of sum insured annually",
                 coverage: "Declared sum insured per head of cattle",
                 details: [
                     "Covers accidental death, disease, theft and natural disasters",
@@ -2184,7 +2184,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Straying Loss", bg: "bg-green-100", color: "text-green-800" },
                     { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
                 ],
-                starting: "Around 3%–6% of insured value yearly",
+                starting: "3% of insured value yearly",
                 coverage: "Sum insured based on cattle value",
                 details: [
                     "Protection against death due to accidents, diseases and natural calamities",
@@ -2204,7 +2204,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Grazing Risk", bg: "bg-green-100", color: "text-green-800" },
                     { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
                 ],
-                starting: "Usually 3%–6% of insured amount annually",
+                starting: "3% of insured amount annually",
                 coverage: "Declared sum insured per cattle",
                 details: [
                     "Covers accidental death, disease, theft & natural calamities",
@@ -2224,7 +2224,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Transit Risk Cover", bg: "bg-green-100", color: "text-green-800" },
                     { text: "3%–7% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
                 ],
-                starting: "Approx. 3%–7% of insured value per year",
+                starting: "3% of insured value per year",
                 coverage: "Sum insured declared per animal",
                 details: [
                     "Covers accidental death, disease, theft and natural calamities",
@@ -2244,7 +2244,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Covers Calves & Adults", bg: "bg-green-100", color: "text-green-800" },
                     { text: "3%–6% Premium", bg: "bg-yellow-100", color: "text-yellow-800" },
                 ],
-                starting: "Typically 3%–6% of insured value annually",
+                starting: "3% of insured value annually",
                 coverage: "Sum insured per cattle as declared",
                 details: [
                     "Covers death due to accidents, diseases & natural disasters",
@@ -2312,7 +2312,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹5 lakh to ₹50+ crore Cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.75 – ₹3.5 per ₹1,000 sum insured",
+                starting: "₹0.75 per ₹1,000 sum insured",
                 coverage: "₹5 lakh to ₹50+ crore (customizable)",
                 details: [
                     "Comprehensive protection against storm, flood, cyclone, tempest and inundation",
@@ -2332,7 +2332,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹2 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.60 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.60 – ₹3.2 per ₹1,000 sum insured",
+                starting: "₹0.60 per ₹1,000 sum insured",
                 coverage: "₹2 lakh to ₹100 crore (scalable)",
                 details: [
                     "Covers loss or damage from storm, cyclone, flood and inundation",
@@ -2352,7 +2352,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.75 – ₹3.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.75 – ₹3.5 per ₹1,000 insured amount",
+                starting: "₹0.75 per ₹1,000 insured amount",
                 coverage: "₹1 lakh to ₹75 crore",
                 details: [
                     "Safeguards against storm, flood, tempest, hurricane, etc.",
@@ -2372,7 +2372,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.85 – ₹3.0 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.85 – ₹3.0 per ₹1,000 insured value",
+                starting: "₹0.85 per ₹1,000 insured value",
                 coverage: "₹5 lakh to ₹100 crore",
                 details: [
                     "Covers natural disaster damages: cyclone, flood, heavy rainfall",
@@ -2392,7 +2392,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹2 lakh to ₹50 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.70 – ₹3.2 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.70 – ₹3.2 per ₹1,000 sum insured",
+                starting: "₹0.70 per ₹1,000 sum insured",
                 coverage: "₹2 lakh to ₹50 crore (or more on request)",
                 details: [
                     "Covers physical loss due to storm, cyclone, floods & inundation",
@@ -2412,7 +2412,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.65 – ₹3.25 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.65 – ₹3.25 per ₹1,000 sum insured",
+                starting: "₹0.65 per ₹1,000 sum insured",
                 coverage: "₹1 lakh to ₹100 crore (flexible)",
                 details: [
                     "Covers flood, storm, cyclone and inundation events",
@@ -2479,7 +2479,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹5 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.50 – ₹2.5 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.50 – ₹2.5 per ₹1,000 sum insured",
+                starting: "₹0.50 per ₹1,000 sum insured",
                 coverage: "₹5 lakh to ₹100 crore+ (flexible)",
                 details: [
                     "Covers total/partial damage to structure & contents due to earthquakes",
@@ -2499,7 +2499,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹2 lakh to ₹100 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.45 – ₹2.75 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.45 – ₹2.75 per ₹1,000 insured value",
+                starting: "₹0.45 per ₹1,000 insured value",
                 coverage: "₹2 lakh to ₹100 crore+",
                 details: [
                     "Protects against shock, tremor and volcanic eruptions",
@@ -2519,7 +2519,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1 lakh to ₹75 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.55 – ₹2.65 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.55 – ₹2.65 per ₹1,000 sum insured",
+                starting: "₹0.55 per ₹1,000 sum insured",
                 coverage: "₹1 lakh to ₹75 crore",
                 details: [
                     "Covers damage from seismic activity & volcanic eruption",
@@ -2539,7 +2539,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹5 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.60 – ₹2.80 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.60 – ₹2.80 per ₹1,000 insured amount",
+                starting: "₹0.60 per ₹1,000 insured amount",
                 coverage: "₹5 lakh to ₹100 crore",
                 details: [
                     "Provides full protection against earthquake shocks & volcanic impact",
@@ -2559,7 +2559,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹2 lakh to ₹50 crore+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.50 – ₹2.70 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.50 – ₹2.70 per ₹1,000 sum insured",
+                starting: "₹0.50 per ₹1,000 sum insured",
                 coverage: "₹2 lakh to ₹50 crore+",
                 details: [
                     "Comprehensive coverage for ground shaking, lava damage and structural failure",
@@ -2579,7 +2579,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1 lakh to ₹100 crore", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹0.45 – ₹2.60 per ₹1,000", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹0.45 – ₹2.60 per ₹1,000 sum insured",
+                starting: "₹0.45 per ₹1,000 sum insured",
                 coverage: "₹1 lakh to ₹100 crore",
                 details: [
                     "Covers losses due to tremors, volcanic eruptions, fire following quake",
@@ -2647,7 +2647,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Full replacement value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.15 %–0.5 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.15 %–0.5 % of sum insured",
+                starting: "0.15 % of sum insured",
                 coverage: "Declared full replacement value of boiler/tunnel works",
                 details: [
                     "Covers sudden breakdown of boilers, pressure vessels, tunnel equipment",
@@ -2667,7 +2667,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Declared project value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.2 %–0.6 % of insured amount",
+                starting: "0.2% of insured amount",
                 coverage: "Declared project value per engineering schedule",
                 details: [
                     "Comprehensive cover for boiler, tunnel and civil engineering works",
@@ -2687,7 +2687,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per equipment & structure", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.55 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.2 %–0.55 % of insured sum",
+                starting: "0.2% of insured sum",
                 coverage: "Declared values per equipment and structure",
                 details: [
                     "Covers accidental damage to boilers, tunnel excavation & lining",
@@ -2707,7 +2707,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Declared project/manufacturing value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.25 %–0.7 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.25 %–0.7 % of sum insured",
+                starting: "0.25% of sum insured",
                 coverage: "Policy limit based on declared project/manufacturing value",
                 details: [
                     "Broad protection for boilers, tunnels and allied works",
@@ -2727,7 +2727,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Declared asset value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.2 %–0.6 % of insured value",
+                starting: "0.2% of insured value",
                 coverage: "Declared asset value per asset or project works",
                 details: [
                     "Covers mechanical breakdown in boilers, pressure vessels, tunnels",
@@ -2745,9 +2745,9 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                 iconColor: "text-[#F26422]",
                 tags: [
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
-                    { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
+                    { text: "0.2% premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.2 %–0.6 % of total insured value",
+                starting: "0.2% of total insured value",
                 coverage: "Sum insured per asset and construction schedule",
                 details: [
                     "Side-by-side cover for boilers, tunneling and civil works",
@@ -2818,7 +2818,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Up to ₹10 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹2,000–₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹2,000–₹6,000/year",
+                starting: "₹2,000/year",
                 coverage: "Up to ₹10 lakh per policy (customizable)",
                 details: [
                     "Insures legal papers, contracts, certificates, bonds and title deeds",
@@ -2838,7 +2838,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹5–25 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹1,500–₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹1,500–₹7,000/year",
+                starting: "₹1,500/year",
                 coverage: "₹5 lakh to ₹25 lakh",
                 details: [
                     "Protects title deeds, share certificates, trust documents and legal papers",
@@ -2858,7 +2858,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1–20 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹1,200–₹5,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹1,200–₹5,500/year",
+                starting: "₹1,200/year",
                 coverage: "₹1 lakh to ₹20 lakh",
                 details: [
                     "Covers accidental loss/damage to documents (originals & copies)",
@@ -2878,7 +2878,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1–30 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹1,800–₹8,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹1,800–₹8,000/year",
+                starting: "₹1,800/year",
                 coverage: "₹1 lakh to ₹30 lakh",
                 details: [
                     "Covers critical documents: contracts, share certificates, title deeds",
@@ -2898,7 +2898,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1–25 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹1,500–₹7,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹1,500–₹7,500/year",
+                starting: "₹1,500/year",
                 coverage: "₹1 lakh to ₹25 lakh",
                 details: [
                     "Insures vital records: legal, financial, share and title documents",
@@ -2918,7 +2918,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹1–25 lakh cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹1,200–₹7,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹1,200–₹7,000/year",
+                starting: "₹1,200/year",
                 coverage: "₹1 lakh to ₹25 lakh",
                 details: [
                     "Insures original legal documents, certificates, bonds, deeds",
@@ -2998,7 +2998,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2%–0.6% of insured value/year",
+                starting: "~0.2% of insured value/year",
                 coverage: "Declared value per plant/equipment",
                 details: [
                     "Covers sudden breakdown of plant, equipment, tools during operation",
@@ -3018,7 +3018,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2%–0.7% of declared value/year",
+                starting: "~0.2% of declared value/year",
                 coverage: "Based on agreed replacement value",
                 details: [
                     "Comprehensive protection for static & mobile machinery",
@@ -3038,7 +3038,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.25%–0.65% of insured sum/year",
+                starting: "~0.25% of insured sum/year",
                 coverage: "Insured as per machinery replacement cost",
                 details: [
                     'Comprehensive cover for accidental damage to civil construction projects',
@@ -3059,7 +3059,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.3%–0.8% of sum insured/year",
+                starting: "~0.3% of sum insured/year",
                 coverage: "Declared factory replacement value",
                 details: [
                     "Covers mobile/static equipment breakdown and start-up failures",
@@ -3079,7 +3079,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.25%–0.7% of insured amount/year",
+                starting: "~0.25% of insured amount/year",
                 coverage: "Replacement value by machinery asset",
                 details: [
                     "Covers accidental damage/loss to construction work on-site",
@@ -3102,7 +3102,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Per asset & construction schedule", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.2 %–0.6 % premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2%–0.75% of sum insured/year",
+                starting: "~0.2% of sum insured/year",
                 coverage: "Declared asset value per equipment",
                 details: [
                     "Covers sudden breakdown, fire, explosion, electrical faults",
@@ -3176,7 +3176,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹35Cr coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹10K–₹40K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Approx. ₹10,000 – ₹40,000/year",
+                starting: "₹10,000/year",
                 coverage: "Third-party bodily injury & property damage with legal defense",
                 details: [
                     "Covers third-party injury, death & property damage",
@@ -3196,7 +3196,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹5Cr coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "0.05%–0.2% premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ₹5,000 – ₹50,000+/year",
+                starting: "₹5,000/year",
                 coverage: "Non-industrial, industrial & statutory PL Act risks",
                 details: [
                     "Third-party injury, accidental death, property damage covered",
@@ -3215,7 +3215,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹6K–₹50K+/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Approx. ₹6,000 – ₹50,000+ annually",
+                starting: "₹6,000 annually",
                 coverage: "Industrial and non-industrial liability coverage",
                 details: [
                     'PSU-backed core protection: bodily injury, property damage, legal costs',
@@ -3234,7 +3234,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹50Cr coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹10K–₹60K+/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ₹10,000 – ₹60,000+/year",
+                starting: "₹10,000/year",
                 coverage: "AOA/AOY configurable limits",
                 details: [
                     "Covers third-party injury, death & property damage",
@@ -3254,7 +3254,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹50Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹10K–₹60K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ₹10,000 – ₹60,000/year",
+                starting: "₹10,000/year",
                 coverage: "Industrial, non-industrial & event-based exposures",
                 details: [
                     ' Protects against third-party injury, death, property damage from operations',
@@ -3280,7 +3280,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10L – ₹5Cr+ coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹6K–₹50K/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Approx. ₹6,000 – ₹50,000+ annually",
+                starting: "₹6,000 annually",
                 coverage: "PSU-level third-party liability coverage",
                 details: [
                     "Covers bodily injury & property damage",
@@ -3373,7 +3373,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹15,000 – ₹10 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹2,000 – ₹5,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Approx ₹2,000 – ₹5,000/year",
+                starting: "₹2,000/year",
                 coverage: "₹15,000 – ₹10 L",
                 details: [
                     "Covers pump set, motor and electrical panel against fire and theft",
@@ -3393,7 +3393,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹20,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹2,000 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹2,000 – ₹6,000/year",
+                starting: "₹2,000/year",
                 coverage: "₹20,000 – ₹5 L",
                 details: [
                     "Comprehensive cover against theft, fire, lightning and breakdowns",
@@ -3413,7 +3413,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹1,800 – ₹4,500/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹1,800 – ₹4,500/year",
+                starting: "₹1,800/year",
                 coverage: "₹10,000 – ₹5 L",
                 details: [
                     "Covers damage from natural disasters, fire, lightning and theft",
@@ -3433,7 +3433,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹15,000 – ₹5 L coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "₹2,000 – ₹6,000/year", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "₹2,000 – ₹6,000/year",
+                starting: "₹2,000/year",
                 coverage: "₹15,000 – ₹5 L",
                 details: [
                     "Covers all risks related to theft, fire, lightning and accidental damage",
@@ -3506,7 +3506,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ~0.1–0.3% of contract value",
+                starting: "~0.1 of contract value",
                 coverage: "Custom, corresponding to total contract value",
                 details: [
                     "Covers accidental physical damage to construction works, buildings, bridges, tunnels",
@@ -3526,7 +3526,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Contract/work value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ~0.1–0.3% of sum insured",
+                starting: "~0.1% of sum insured",
                 coverage: "Equivalent to contract/work value",
                 details: [
                     "Section I: Material damage to works-in-progress",
@@ -3546,7 +3546,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Based on project cost", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Generally ~0.1–0.3% of contract value",
+                starting: "~0.1% of contract value",
                 coverage: "Based on project cost",
                 details: [
                     "Comprehensive accidental damage cover for civil projects",
@@ -3565,7 +3565,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to project value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ~0.1–0.3% of contract value",
+                starting: "~0.1% of contract value",
                 coverage: "Up to total contract/project value",
                 details: [
                     "Protects civil works from accidental on-site damage",
@@ -3585,7 +3585,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Full contract/project valuation", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Generally ~0.1–0.3% of insured value",
+                starting: "~0.1% of insured value",
                 coverage: "Up to full contract/project valuation",
                 details: [
                     "Covers accidental damage/loss to construction work",
@@ -3605,7 +3605,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Equal to contract value", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Typically ~0.1–0.3% of contract value",
+                starting: "~0.1% of contract value",
                 coverage: "Equal to contract cost/project value",
                 details: [
                     "Accidental damage cover for ongoing works",
@@ -3680,7 +3680,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹50 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05–0.15% of sum insured annually",
+                starting: "~0.05% of sum insured annually",
                 coverage: "Custom, up to ₹50 Cr (based on project value)",
                 details: [
                     "Safeguards property/assets from election-time riots, strikes, civil disturbance",
@@ -3700,7 +3700,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05–0.15% per year",
+                starting: "~0.05% per year",
                 coverage: "Up to ₹100 Cr (planable to client scale)",
                 details: [
                     "Covers destruction/damage during violent or unlawful election events",
@@ -3720,7 +3720,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05–0.15% of sum insured annually",
+                starting: "~0.05% of sum insured annually",
                 coverage: "Tailored up to ₹100 Cr+",
                 details: [
                     "Covers assets, sites and temporary setups affected during election-related unrest",
@@ -3739,7 +3739,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹200 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05–0.2% of insured value",
+                starting: "~0.05% of insured value",
                 coverage: "Market value based—up to ₹200 Cr",
                 details: [
                     ' Broad protection against political violence, civil commotion and election disturbances',
@@ -3768,7 +3768,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Approx 0.05–0.2% of sum insured annually",
+                starting: "0.05% of sum insured annually",
                 coverage: "Custom up to ₹100 Cr",
                 details: [
                     "Loss/damage due to election rioting, strikes, political acts",
@@ -3787,7 +3787,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05–0.15% per year",
+                starting: "~0.05% per year",
                 coverage: "Up to ₹100 Cr+",
                 details: [
                     ' Protects against asset damage from political volatility during elections',
@@ -4036,7 +4036,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: Custom per employee/position", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1–0.5% of sum insured annually",
+                "starting": "~0.1% of sum insured annually",
                 "coverage": "Up to the specified limit per employee or role",
                 "details": [
                     "Covers direct financial loss due to employee theft, fraud or embezzlement",
@@ -4057,7 +4057,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1–0.5% of sum insured",
+                "starting": "~0.1% of sum insured",
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
                     ' Protects against pecuniary loss from employee dishonesty in office or transit',
@@ -4078,7 +4078,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "Approx 0.1–0.5% annually",
+                "starting": "~0.1% annually",
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
                     "Covers financial loss from employee fraud or misappropriation",
@@ -4099,7 +4099,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: Up to ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1–0.5% of sum insured",
+                "starting": "~0.1% of sum insured",
                 "coverage": "Individual or position-based limits up to ₹10 Cr",
                 "details": [
                     'Covers monetary loss due to employee dishonesty or fraud',
@@ -4119,7 +4119,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: Custom", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1–0.5% annually",
+                "starting": "~0.1% annually",
                 "coverage": "Custom per employee or position",
                 "details": [
                     'Protects against financial loss from employee fraud, theft or dishonesty',
@@ -4140,7 +4140,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1–0.5% of sum insured",
+                "starting": "~0.1% of sum insured",
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
                     'Covers direct loss of money due to employee larceny, embezzlement or fraud',
@@ -4216,7 +4216,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: From ₹15,000/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "From ₹15,000/year*",
+                "starting": "₹15,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
                     ' Protects against copyright infringement, defamation and privacy violations in multimedia content',
@@ -4242,7 +4242,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "Approx. ₹12,000 – ₹50,000/year*",
+                "starting": "₹12,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
                     ' Shields media professionals from claims due to libel, slander, defamation and image rights',
@@ -4265,7 +4265,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹12k – ₹45k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹12,000 – ₹45,000/year*",
+                "starting": "₹12,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
                     'Protects against intellectual property infringement and reputational risks',
@@ -4290,7 +4290,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹20k – ₹60k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹20,000 – ₹60,000/year*",
+                "starting": "₹20,000/year*",
                 "coverage": "₹10 L – ₹10 Cr",
                 "details": [
                     ' Covers multimedia errors including copyright, trademark, defamation and privacy breaches—under their cyber liability suite',
@@ -4313,7 +4313,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹10 L – ₹10 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹18k – ₹55k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹18,000 – ₹55,000/year*",
+                "starting": "₹18,000/year*",
                 "coverage": "₹10 L – ₹10 Cr",
                 "details": [
                     "Protects against defamation, invasion of privacy, copyright/trademark infringement",
@@ -4332,7 +4332,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹10 L – ₹5 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹12k – ₹50k/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹12,000 – ₹50,000/year*",
+                "starting": "₹12,000/year*",
                 "coverage": "₹10 L – ₹5 Cr",
                 "details": [
                     "Guards against media-related legal liabilities: defamation, IP violations, media negligence",
@@ -4433,7 +4433,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹8–40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: 3.3–10.5k/employee/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "3.3k–10.5k per employee/year*",
+                "starting": "3.3k per employee/year*",
                 "coverage": "₹8–40 Cr*",
                 "details": [
                     'Covers ransom/extortion, delivery loss, wrongful detention and disappearance',
@@ -4454,7 +4454,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹4.29–₹12.87 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹4.29–₹12.87 Lakh/year*",
+                "starting": "₹4.29 Lakh/year*",
                 "coverage": "₹40 Cr*",
                 "details": [
                     "Comprehensive cover: ransom, extortion, wrongful detention and hijack",
@@ -4477,7 +4477,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹3–10 Lakh/year* per executive",
+                "starting": "₹3 Lakh/year* per executive",
                 "coverage": "₹8–40 Cr",
                 "details": [
                     'Covers ransom and extortion including cyber extortion threats',
@@ -4498,7 +4498,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹8–40 Cr", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹3–13 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹3–13 Lakh/year*",
+                "starting": "₹3 Lakh/year*",
                 "coverage": "₹8–40 Cr",
                 "details": [
                     "Reimburses ransom/extortion payments and transit losses",
@@ -4518,7 +4518,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: Up to ₹40 Cr*", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ₹3–10 Lakh/year*", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "₹3–10 Lakh/year* per person",
+                "starting": "₹3 Lakh/year* per person",
                 "coverage": "Up to ₹40 Cr*",
                 "details": [
                     "Covers ransom, extortion and wrongful detention",
@@ -4794,7 +4794,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Worldwide coverage", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.2%–0.5% of insured value/year",
+                "starting": "~0.2% of insured value/year",
                 "coverage": "Customized; up to agreed market value",
                 "details": [
                     ' Covers accidental loss or damage to art, collectibles and antiques',
@@ -4815,7 +4815,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Transit coverage included", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "0.2%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.2%–0.6% of sum insured/year",
+                "starting": "~0.2% of sum insured/year",
                 "coverage": "Up to market value of the collection",
                 "details": [
                     'Protects against fire, theft, accidental breakage and natural disasters',
@@ -4834,7 +4834,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "PSU-backed reliability", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.2%–0.5% of insured amount/year",
+                "starting": "~0.2% of insured amount/year",
                 "coverage": "Up to full agreed market value",
                 "details": [
                     "Insures fine art, antiques and collectibles in homes, offices or galleries",
@@ -4853,7 +4853,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Agreed-value basis", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "₹20k–₹50k/year for ₹1 Cr value", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~₹20,000–₹50,000/year for ₹1 Cr value",
+                "starting": "~₹20,000/year for ₹1 Cr value",
                 "coverage": "Up to ₹10 Cr+ depending on appraised value",
                 "details": [
                     "Covers art pieces, antiques and collectibles against accidental damage, theft, fire and natural perils",
@@ -4872,7 +4872,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Display & transit cover", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "0.25%–0.6% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.25%–0.6% of insured value/year",
+                "starting": "~0.25% of insured value/year",
                 "coverage": "Up to market value as agreed",
                 "details": [
                     "Protects against loss or damage at home, gallery, transit or exhibition",
@@ -4891,7 +4891,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "PSU-backed claims", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "0.2%–0.5% premium", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.2%–0.5% of insured value/year",
+                "starting": "~0.2% of insured value/year",
                 "coverage": "Custom up to market value",
                 "details": [
                     "Covers accidental damage, theft, fire and natural perils for artwork and antiques",
@@ -5124,7 +5124,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "MSME Focused", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Quick claims", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.1%–0.3% of sum insured",
+                starting: "~0.1% of sum insured",
                 coverage: "Up to ₹5 Cr",
                 details: [
                     "Protection for building, machinery, stock and plant against fire and perils",
@@ -5142,7 +5142,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Custom coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Wide protection", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.1%–0.4% of sum insured",
+                starting: "~0.1% of sum insured",
                 coverage: "Custom by asset value",
                 details: [
                     "Covers fire, burglary, all-risk, legal liability, data restoration and in‑transit cash",
@@ -5160,7 +5160,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Modular add-ons", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Comprehensive cover", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.1%–0.4% of sum insured",
+                starting: "~0.1% of sum insured",
                 coverage: "Based on insured assets",
                 details: [
                     "Comprehensive protection: fire, theft, all-risk equipment cover, liability",
@@ -5178,7 +5178,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Flexible protection", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Fast claim", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "From ₹10,000+ for ₹1 Cr asset value",
+                starting: "₹10,000+ for ₹1 Cr asset value",
                 coverage: "Customizable to suit MSMEs",
                 details: [
                     "Covers fire, theft, natural perils, burglary, cash, debris removal",
@@ -5196,7 +5196,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "All-in-one cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Tailored for SMEs", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.1%–0.4% of sum insured",
+                starting: "~0.1% of sum insured",
                 coverage: "Based on asset sum insured",
                 details: [
                     "All-in-one cover: fire, burglary, machinery breakdown, money, fidelity",
@@ -5269,7 +5269,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Export-focused", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Global co-insurance", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2–0.5% of turnover",
+                starting: "~0.2% of turnover",
                 coverage: "Up to insured turnover",
                 details: [
                     "Protects against non-payment by overseas buyers due to political events",
@@ -5288,7 +5288,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Global claim processing", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2–0.6% of insured amount",
+                starting: "~0.2% of insured amount",
                 coverage: "Custom, based on exposure",
                 details: [
                     "Shields businesses from political events impacting foreign receivables",
@@ -5306,7 +5306,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Combined coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2–0.6% of turnover",
+                starting: "~0.2% of turnover",
                 coverage: "Based on export value per contract",
                 details: [
                     "Combines commercial and political risk coverage under one policy",
@@ -5325,7 +5325,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "High-risk country cover", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Receivables protection", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.3–0.7% of turnover",
+                starting: "~0.3% of turnover",
                 coverage: "Turnover-based or individual contract value",
                 details: [
                     "Intended for non-payment due to political violence, war, government restrictions",
@@ -5344,7 +5344,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Customizable by industry", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Cross-border projects", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.3–0.7% of exposure",
+                starting: "~0.3% of exposure",
                 coverage: "Up to foreign receivables or project value",
                 details: [
                     "Protects exporters from default due to political instability abroad",
@@ -5362,7 +5362,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Risk-geography tailored", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Flexible contract basis", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.2–0.6% of coverage",
+                starting: "~0.2% of coverage",
                 coverage: "Per contract or turnover basis",
                 details: [
                     "Offers protection against buyer default due to political or economic events",
@@ -5487,7 +5487,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Vendor failures", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Institutional focus", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium starting at ₹1.7 lakh",
+                starting: "₹1.7 lakh",
                 coverage: "Coverage up to ₹4 crore",
                 details: [
                     "Safeguards assets from internal fraud and external cyber threats",
@@ -5525,7 +5525,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "AMC‑tailored", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Digital‑first", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium starting at ₹2.2 lakh",
+                starting: "₹2.2 lakh",
                 coverage: "Coverage up to ₹5 crore",
                 details: [
                     "Comprehensive asset protection including employee fraud",
@@ -5544,7 +5544,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "PSU trust", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Vendor extensions", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium starting at ₹1.9 lakh",
+                starting: " ₹1.9 lakh",
                 coverage: "Coverage up to ₹4 crore",
                 details: [
                     "Covers financial losses from employee dishonesty and cyber breaches",

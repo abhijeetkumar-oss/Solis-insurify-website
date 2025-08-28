@@ -321,7 +321,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'at 600/year*',
+        starting: '600/year*',
         coverage: '₹2–15 Lakhs',
         details: [
           '100% sum assured for accidental death or permanent disability',
@@ -341,7 +341,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'at ₹650/year*',
+        starting: '₹650/year*',
         coverage: '₹2–20 Lakhs',
         details: [
           ' Full payout on accidental death or permanent disability',
@@ -361,7 +361,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'at ₹950/year*',
+        starting: '₹950/year*',
         coverage: '₹10–50 Lakhs ',
         details: [
           'Fixed lump-sum payout on accidental death or permanent disability',
@@ -381,7 +381,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'at ₹999/year*',
+        starting: '₹999/year*',
         coverage: '₹10–60 Lakhs',
         details: [
           'Covers accidental death, disability and lifestyle protection',
@@ -401,7 +401,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
           { text: '1 Cr', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '5 Years', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'at ₹300/year*',
+        starting: '₹300/year*',
         coverage: '₹1–10 Lakhs',
         details: [
           'Affordable accident cover for individuals and families',

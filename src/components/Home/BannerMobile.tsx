@@ -20,14 +20,15 @@ const BannerMobile: React.FC<Props> = ({
     onButton1Click,
 }) => {
     return (
-        <section className="block lg:hidden bg-white p-4 mt-20">
+        <section className="block lg:hidden bg-white p-2 mt-20">
             <div className="flex flex-row items-center justify-between">
                 {/* Text Left */}
-                <div className="flex-1 text-left">
-                    <h1 className="font-[900] text-[14px] leading-snug mb-2">{heading}</h1>
-                    <p className="text-[12px] mb-1">{subheading}</p>
-                    <p className="text-[10px] font-medium">{paraheading}</p>
+                <div className="flex-2 text-left md:pl-8">
+                    <h1 className="font-[900] text-[14px] md:text-[24px] leading-snug mb-1">{heading}</h1>
+                    <p className="text-[11px] md:text-[14px] mb-2">{subheading}</p>
+                    <p className="text-[12px] md:text-[16px] font-bold">{paraheading}</p>
                 </div>
+
 
                 {/* Image Right */}
                 <div className="flex-1 flex justify-end">
@@ -40,7 +41,7 @@ const BannerMobile: React.FC<Props> = ({
             </div>
 
             {/* Buttons Bottom */}
-            <div className="mt-6 flex flex-col gap-2">
+            <div className="mt-5 flex flex-col gap-2 md:mb-10">
                 <button
                     className="bg-[#F26422] text-white px-4 py-2 rounded-md text-xs font-semibold hover:bg-orange-600 transition"
                     onClick={onButton1Click}
