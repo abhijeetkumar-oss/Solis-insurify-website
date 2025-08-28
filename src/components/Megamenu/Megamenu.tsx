@@ -332,7 +332,7 @@ export default function MegaMenu({ onNavigate }: MegaMenuProps) {
               >
                 <div className="flex items-center w-full whitespace-nowrap">
                   <span>Products & Services</span>
-                  <span className="ml-34">
+                  <span className="ml-25">
                     <ToggleIcon isOpen={topOpen} catRouteActive={productsActive} />
                   </span>
                 </div>

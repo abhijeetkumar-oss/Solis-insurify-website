@@ -222,7 +222,7 @@ const ContactSection: React.FC = () => {
 
               {/* Contact Form */}
               <div className="bg-gray-50 rounded-xl p-8">
-                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry Form</h3>
 
                 <form onSubmit={handleSubmit}>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
