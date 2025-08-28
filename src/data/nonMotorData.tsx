@@ -4531,12 +4531,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         "faq": [
             { "question": "What is Kidnap, Ransom & Extortion (K&R) Insurance?", "answer": "Provides financial protection and expert support in cases of kidnapping, ransom demands, extortion and unlawful detention." },
-            { "question": "Who should consider this policy?", "answer": "Corporate executives, high-net-worth individuals, journalists, NGO workers, diplomats and companies with global or remote operations." },
-            { "question": "What does it typically cover?", "answer": "Ransom/extortion payments, ransom delivery loss, crisis consultants, legal expenses, personal accident, trauma counseling and evacuation." },
-            { "question": "Is ransom reimbursed or paid directly?", "answer": "Insurers reimburse after the insured pays and submits a claim with verification—direct payment by insurers is rare." },
-            { "question": "Does it cover threats or attempted extortion?", "answer": "Yes, it covers credible threats and attempted extortion, including security and crisis management costs." },
-            { "question": "Is coverage worldwide?", "answer": "Yes, most policies offer global coverage, with some exclusions like active war zones." },
-            { "question": "Is identity kept confidential?", "answer": "Yes, with discreet handling of all claims and policy details to protect privacy and security." }
+            { "question": "Who should consider this policy?", "answer": "Corporate executives, high-net-worth individuals, journalists, NGO workers, diplomats and companies with global or remote operations should strongly consider K&R coverage." },
+            { "question": "What does the policy typically cover?", "answer": "Ransom and extortion payments, loss during ransom delivery, crisis response consultants and negotiator fees, legal expenses and liability and personal accident, trauma counseling and evacuation." },
+            { "question": "Is ransom reimbursed or paid directly?", "answer": "Insurers do not directly pay ransoms. The insured party typically pays the ransom and the amount is later reimbursed upon claim submission and verification." },
+            { "question": "Does the policy cover threats or attempted extortion?", "answer": "Yes, most K&R policies cover credible threats and attempted extortion, including associated costs like security measures and crisis management." },
+            { "question": " Will my coverage apply globally?", "answer": "Yes. Most K&R policies provide worldwide coverage, including travel to high-risk countries—though some exclusions (like active war zones) may apply." },
+            { "question": "Is my identity kept confidential under this policy?", "answer": "Yes, the policy ensures confidentiality, with all claims and details handled discreetly to protect your privacy and security." }
         ],
 
         "content": "Kidnap, Ransom & Extortion (K&R) Insurance safeguards individuals and businesses from the severe financial and operational risks of kidnapping, ransom demands and extortion events—backed by expert crisis management and global support.",
@@ -4730,12 +4730,12 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         ],
 
         "faq": [
-            { "question": "What is Crop Insurance?", "answer": "Crop insurance protects farmers from financial losses due to crop damage caused by natural disasters, pests and diseases." },
-            { "question": "Which crops are covered?", "answer": "Food grains, oilseeds, commercial crops like cotton and sugarcane and horticultural crops like fruits and vegetables." },
-            { "question": "What risks are covered?", "answer": "Drought, flood, hail, cyclone, unseasonal rain, pests, plant diseases, fire and storm damage. Some plans also cover post-harvest losses." },
-            { "question": "Who can buy crop insurance?", "answer": "Farmers, cooperatives, agribusinesses and agricultural producers of all scales." },
-            { "question": "How is the premium calculated?", "answer": "Based on crop type, risk level, coverage amount and historical yield data." },
-            { "question": "What is the claim process?", "answer": "Claims are processed via weather data, crop-cutting experiments or area-based assessments; some policies offer fast weather-index payouts." },
+            { "question": "What is Crop Insurance?", "answer": "Crop insurance protects farmers against financial losses due to crop failure or damage caused by natural calamities, pests and diseases." },
+            { "question": "Which crops are covered?", "answer": "Most policies cover food grains, oilseeds, commercial crops (like cotton or sugarcane) and horticultural crops (like fruits and vegetables)." },
+            { "question": "What risks are covered?", "answer": "Drought, flood, hail, cyclone and unseasonal rain, pests and plant diseases, fire, lightning and storm damage Some plans also cover post-harvest losses." },
+            { "question": "Who can buy crop insurance?", "answer": "Farmers, growers and agricultural producers of all sizes, including individual farmers, cooperatives and agribusinesses can purchase crop insurance." },
+            { "question": "How is the premium calculated?", "answer": "The premium is based on factors such as the type of crop, the area’s risk level, the coverage amount and the historical yield or production data." },
+            { "question": "What is the claim process?", "answer": "Claims are processed based on weather data, crop-cutting experiments or area-based assessments. Some policies offer fast payouts via weather index triggers." },
             { "question": "Is there a deadline to apply?", "answer": "Yes, usually before the planting season or a cut-off date set by the insurer." }
         ],
 
@@ -4769,7 +4769,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         "hero": {
             "title": "Protect Your Priceless Art Collection",
-            "subtitle": "Comprehensive coverage for loss, theft, damage and restoration of artworks.",
+            "subtitle": "Comprehensive coverage for loss, theft, damage and restoration of artworks",
             "button": { "text": "Get a Quote", "color": "bg-[#F26422]", "textColor": "text-white" }
         },
 
@@ -4902,7 +4902,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
         "faq": [
             { "question": "What is Art Insurance?", "answer": "Art insurance provides coverage for valuable artworks against risks like theft, damage, loss and accidental destruction, ensuring protection for collectors and galleries." },
-            { "question": "What types of art are covered under the policy?", "answer": "Paintings, sculptures, photographs, antiques and other valuable artwork, including those on display, in storage or in transit." },
+            { "question": "What types of art are covered under the policy?", "answer": "The policy typically covers paintings, sculptures, photographs, antiques and other valuable artwork, including those on display, in storage or in transit." },
             { "question": "Do I need an appraisal to get my artwork insured?", "answer": "Yes, an appraisal is usually required to determine the value of the artwork and set the appropriate coverage amount." },
             { "question": "Does the policy cover art during transit or exhibition?", "answer": "Yes, most art insurance policies cover artworks during transit and while on display at exhibitions or galleries." },
             { "question": "Is theft covered under art insurance?", "answer": "Yes, art insurance covers theft, including stolen artwork from galleries, private collections or while in transit." },
@@ -5036,47 +5036,21 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
 
                 ],
             },
-            {
-                title: "HDFC ERGO",
-                subtitle: "Agriculture Crop Insurance Policy",
-                icon: "Hdfcergo",
-                iconBg: "bg-blue-50",
-                iconColor: "text-[#F26422]",
-                tags: [
-                    { text: "Yield-Based Protection", bg: "bg-green-100", color: "text-green-800" },
-                    { text: "Weather Index Option", bg: "bg-yellow-100", color: "text-yellow-800" },
-                ],
-                starting: "Actuarial rates based on crop & location",
-                coverage: "Sum insured based on crop value and yield",
-                details: [
-                    ' Coverage for yield loss due to natural calamities, pests and diseases.',
-
-
-                    'Yield-based insurance with weather index options.',
-
-
-                    'Suitable for individual farmers and agricultural institutions.',
-
-
-                    'Claims assessed through crop-cutting experiments.',
-                    'Coverage for specific crops and regions.',
-
-                ],
-            },
+         
         ],
         keyBenefits: [
             { image: FarmerCov, title: "All-in-One Coverage", desc: "Protection for crops, livestock, equipment and property." },
             { image: FarmerRisk, title: "Risk Mitigation", desc: "Safeguards against natural disasters, theft and accidents." },
-            { image: FarmerOptions, title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers." },
+            { image: FarmerOptions, title: "Flexible Options", desc: "Tailored to meet the specific needs of farmers and their operations." },
         ],
         faq: [
-            { question: "What is a Farmer Package Policy?", answer: "A comprehensive plan that covers crops, livestock, machinery and property under one policy." },
-            { question: "Who can buy this policy?", answer: "Farmers, farm owners, tenant farmers and agricultural businesses." },
-            { question: "What does the policy typically cover?", answer: "Crops, livestock, equipment, residential & farm structures, personal accident and liability risks." },
-            { question: "Is crop damage due to weather included?", answer: "Yes, damage from drought, floods, storms and hail is typically covered." },
-            { question: "Can I customize my policy?", answer: "Yes, coverage can be tailored to your farm’s specific risks and needs." },
-            { question: "What is the policy duration?", answer: "Typically one year, renewable annually." },
-            { question: "How do I file a claim?", answer: "Notify the insurer, submit a claim form with documents and allow inspection for assessment." },
+            { question: "What is a Farmer Package Policy?", answer: "A Farmer Package Policy is a comprehensive insurance plan that covers various farming assets like crops, livestock, machinery and farm property under a single policy." },
+            { question: "Who can buy this policy?", answer: "Individual farmers, farm owners, tenant farmers and agricultural businesses involved in farming operations can buy this policy." },
+            { question: "What does the policy typically cover?", answer: "It usually covers crops, livestock, farm equipment, residential and farm structures, personal accident and liability risks associated with farming activities." },
+            { question: "Is crop damage due to weather included?", answer: "Yes, most Farmer Package Policies include coverage for crop damage caused by weather events like drought, floods, storms and hail, depending on the policy terms." },
+            { question: "Can I customize my policy based on my farm needs?", answer: "Yes, the policy is flexible and can be tailored to cover specific     risks based on your farm’s size, operations and assets." },
+            { question: "What is the policy duration?", answer: " The typical duration of a Farmer Package Policy is one year, with the option to renew annually." },
+            { question: "How do I file a claim?", answer: " Notify the insurer immediately, submit a completed claim form with supporting documents and allow inspection. The insurer will assess the loss and process the claim as per policy terms." },
         ],
         resources: [
             {
@@ -5791,22 +5765,22 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             {
                 question: "What is Delay in Startup Insurance?",
                 answer:
-                    "It covers financial loss if your project is delayed due to events like cargo damage, shipment delays or equipment loss."
+                    "It's coverage that compensates for financial loss if your project is delayed due to events like cargo damage, shipment delays or equipment loss."
             },
             {
                 question: "How is it linked to Marine Cargo Insurance?",
                 answer:
-                    "It can be triggered by losses covered under Marine Cargo Insurance — such as late, lost or damaged shipments that delay project commissioning."
+                    "Delay in Startup Insurance can be triggered by losses covered under Marine Cargo Insurance — such as late, lost or damaged shipments that delay project commissioning."
             },
             {
                 question: "Who needs this insurance?",
                 answer:
-                    "Businesses relying on imported equipment, materials or machinery for new projects — including construction, energy and manufacturing sectors."
+                    " Businesses that depend on imported equipment, materials or machinery for new projects — like construction, energy or manufacturing sectors."
             },
             {
                 question: "What risks are typically covered?",
                 answer:
-                    "Delays due to marine cargo damage, customs issues, transit accidents or port strikes — if they lead to measurable revenue loss."
+                    "Delays due to marine cargo damage, customs issues, transit accidents or port strikes — if they lead to a measurable revenue loss."
             },
             {
                 question: "Does Marine Cargo Insurance alone cover delay losses?",
