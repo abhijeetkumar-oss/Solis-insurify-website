@@ -115,7 +115,7 @@ const CookiePolicyPage = () => {
               <p>
                 Phone:{" "}
                 <a href="tel:+919899476000" className="text-[#2D3691] underline">
-                  +919899-476000
+                  +91 9899476000
                 </a>
               </p>
               <p>

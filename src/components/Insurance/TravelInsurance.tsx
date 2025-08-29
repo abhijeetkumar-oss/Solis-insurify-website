@@ -97,7 +97,7 @@ const TravelInsuranceDetail = () => {
     description: "Protect your group with our comprehensive insurance plans tailored for all sizes and industries.",
     hero: {
       title: "The Safest Way to Travel the World",
-      subtitle: "Comprehensive coverage for your domestic and international journeys—because your peace of mind should travel with you.",
+      subtitle: "Comprehensive coverage for your domestic and international journeys—because your peace of mind should travel with you",
       button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" },
     },
     keyBenefits: [
