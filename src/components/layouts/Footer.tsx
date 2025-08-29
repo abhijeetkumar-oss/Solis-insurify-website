@@ -228,7 +228,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <p className="text-gray-400 text-sm text-center">
-                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer policy brochure carefully before concluding sale.
+                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer to the policy brochure carefully before concluding sale.
                     </p>
                 </div>
                 <div className="border-t border-[#374151] pt-12 mt-4">

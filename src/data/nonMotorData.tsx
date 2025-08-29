@@ -5106,7 +5106,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Business asset-based coverage", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Affordable premium", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Affordable; instant issuance",
+                starting: "₹2.25 per ₹1,000 of sum insured (applicable to fire & allied perils)",
                 coverage: "Based on value of business assets",
                 details: [
                     "Covers fire, burglary, natural disasters & electronic equipment damage",
@@ -5449,7 +5449,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Cyber + Fraud", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Regulatory support", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium starting at ₹2 lakh",
+                starting: "₹2 lakh",
                 coverage: "Coverage up to ₹5 crore",
                 details: [
                     "Comprehensive cover for operational errors, fraud and cyber risks",
@@ -5468,7 +5468,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Flexible terms", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium starting at ₹1.8 lakh",
+                starting: "₹1.8 lakh",
                 coverage: "Coverage up to ₹4 crore",
                 details: [
                     "Protection against employee dishonesty and system failures",
@@ -5506,7 +5506,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Tech risks", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Add‑ons", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium starting at ₹2.5 lakh",
+                starting: "₹2.5 lakh",
                 coverage: "Coverage up to ₹6 crore",
                 details: [
                     "Robust coverage against operational and technology risks",
@@ -5657,7 +5657,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Marine-linked", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Revenue protection", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium from ₹2 lakh",
+                starting: "₹2 lakh",
                 coverage: "Coverage up to ₹5 crore",
                 details: [
                     "Revenue protection when startup timelines stall due to cargo issues",
@@ -5676,7 +5676,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "PSU-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Flexible indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium from ₹2.2 lakh",
+                starting: "₹2.2 lakh",
                 coverage: "Coverage up to ₹5 crore",
                 details: [
                     "Covers pre-revenue and operational loss from shipment delays",
@@ -5695,7 +5695,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Government-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Flexible waiting periods", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium from ₹1.8 lakh",
+                starting: "₹1.8 lakh",
                 coverage: "Coverage up to ₹4 crore",
                 details: [
                     "Shields income loss when cargo issues delay commissioning",
@@ -5714,7 +5714,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Daily indemnity", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Add-on options", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium from ₹2.5 lakh",
+                starting: "₹2.5 lakh",
                 coverage: "Coverage up to ₹6 crore",
                 details: [
                     "Customizable delay cover with daily indemnity benefits",
@@ -5733,7 +5733,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Flexible terms", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Digital-first", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium from ₹2.3 lakh",
+                starting: "₹2.3 lakh",
                 coverage: "Coverage up to ₹6 crore",
                 details: [
                     "Daily loss cover from project commencement delays due to cargo",
@@ -5752,7 +5752,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Government-backed", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Extended indemnity", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "Premium from ₹2 lakh",
+                starting: "₹2 lakh",
                 coverage: "Coverage up to ₹4 crore",
                 details: [
                     "Covers post-commissioning revenue shortfall from shipment delays",
