@@ -7,7 +7,7 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  // 🔵 Global, site-wide schemas (put here once)
+  // 🔵 Global JSON-LD objects (unchanged)
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -37,36 +37,30 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${inter.variable}`}>
       <head>
-        {/* ✅ Google Site Verification */}
+        {/* ✅ Site verification */}
         <meta
           name="google-site-verification"
           content="rEcTQz4x9eA5-QysLVV0pkkkqJZ41kKHId4rBHpJN5U"
         />
 
-        {/* ✅ Google Analytics (gtag.js) */}
+        {/* ✅ GA loader ONCE */}
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T09ZN8MYW" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-9T09ZN8MYW');
-            `,
-          }}
-        />
+       
 
-        {/* ✅ Global JSON-LD (in <head>) */}
+        {/* ✅ Global JSON-LD in <head> */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd).replace(/</g, "\\u003c") }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd).replace(/</g, "\\u003c") }}
-        />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {/* one page_view per navigation */}
+      
+        {children}
+      </body>
     </html>
   );
 }
+
+// Put this import AFTER the component definition up top to avoid hoist issues
+
