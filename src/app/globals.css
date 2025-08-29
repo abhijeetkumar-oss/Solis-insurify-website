@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #fff;
+    --foreground: #ededed;
+  }
+}
+/* Scope to just this carousel */
+/* ---- Swiper dots: scoped to this carousel only ---- */
+.orange-swiper {
+  /* Active bullet color (preferred way) */
+  --swiper-theme-color: #F26422;
+  --swiper-pagination-color: #F26422;
+  /* Optional: inactive look + sizing/spacing */
+  --swiper-pagination-bullet-inactive-color: #bfc1c5; /* gray-200 */
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  --swiper-pagination-bullet-size: 10px;
+  --swiper-pagination-bullet-horizontal-gap: 6px;
+
+}
+
+@layer utilities {
+  /* Chrome, Safari, Opera */
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  /* Firefox */
+  .no-scrollbar { scrollbar-width: none; }
+  /* IE/Edge (legacy) */
+  .no-scrollbar { -ms-overflow-style: none; }
+}
+
+
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+}
+@media (max-width: 640px) {
+  .orange-swiper .swiper-pagination {
+    margin-top: 20px; /* Push dots down */
+    position: relative; /* Ensure it stays in normal flow */
+  }
+}
+
