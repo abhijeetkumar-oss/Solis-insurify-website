@@ -359,7 +359,7 @@ Baggage cover: up to ₹20,000 only
     hero: {
       title: 'One Policy. Global Protection',
       subtitle:
-        'International coverage for unexpected delays and medical emergencies.',
+        'International coverage for unexpected delays and medical emergencies',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -482,7 +482,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹68.64 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹₹18 per day*',
+        starting: '₹18 per day*',
         coverage: 'Up to USD 500,000 for worldwide including USA/Canada plans',
         details: [
           'Emergency medical & hospitalization',
@@ -559,7 +559,7 @@ Personal Liability: Up to USD 250,000
     hero: {
       title: 'One Trip. Total Protection',
       subtitle:
-        'One trip, full coverage—protect yourself from the unexpected.',
+        'One trip, full coverage—protect yourself from the unexpected',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -573,7 +573,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹85.8 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: '₹300*',
+        starting: 'Based on destination, trip duration, age and sum insured',
         coverage: 'Medical: USD 50,000- USD 500,000 | Baggage: USD 500- USD 1,000 | Passport: USD 200 | Hijack Distress Allowance: USD 700 (Gold 500) | Personal Accident: USD 15,000-USD 25,000',
         details: [
           'Emergency medical coverage up to ₹85.8 lakh',
@@ -933,7 +933,7 @@ Personal Liability: Up to USD 250,000
     hero: {
       title: 'Explore the World, Stay Protected',
       subtitle:
-        'Student travel insurance for health, travel and peace of mind.',
+        'Student travel insurance for health, travel and peace of mind',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -1112,7 +1112,7 @@ Personal Liability: Up to USD 250,000
     title: 'Senior Citizen Travel Insurance',
     icon: Senior,
     subheading:
-      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future',
     hero: {
       title: 'Trusted Travel Insurance for Seniors',
       subtitle:
@@ -1501,7 +1501,7 @@ Personal Liability: Up to USD 250,000
           { text: "Starts ₹450/7 days", bg: "bg-green-100", color: "text-green-800" },
         ],
         coverage: "Depends on age, destination, duration of travel and the specific coverage options selected",
-        starting: "$50,000- $500,000",
+        starting: "$50,000",
         details: [
           "Covers medical emergencies including hospitalization abroad",
           "Trip cancellation, delay & baggage loss covered",
@@ -1877,7 +1877,7 @@ Personal Liability: Up to USD 250,000
           { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹450/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        starting: '₹300*',
+        starting: 'Based on destination, trip duration, age and sum insured',
         coverage: 'Medical: USD 50,000- USD 500,000 | Baggage: USD 500- USD 1,000 | Passport: USD 200 | Hijack Distress Allowance: USD 700 (Gold 500) | Personal Accident: USD 15,000-USD 25,000',
         details: [
           "Coverage for medical emergencies during Hajj, Umrah & Char Dham",
@@ -2042,11 +2042,11 @@ Personal Liability: Up to USD 250,000
     title: 'Adventure Travel Insurance',
     icon: Adventure,
     subheading:
-      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future',
     hero: {
-      title: 'Insurance for the Fearless.',
+      title: 'Insurance for the Fearless',
       subtitle:
-        'Adventure-ready insurance that keeps up with you.',
+        'Adventure-ready insurance that keeps up with you',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -2223,7 +2223,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: ' USD 50,000-USD 500,000',
+        starting: ' USD 50,000',
         coverage: 'Depends on travel destination, age of traveler, trip duration',
         details: [
           'Covers medical emergencies and hospitalisation abroad',
@@ -2243,7 +2243,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'USD 50,000-USD 500,000',
+        starting: 'USD 50,000',
         coverage: 'age band, trip band and destination country.',
         details: [
           'Comprehensive cover for medical and dental emergencies',
@@ -2943,11 +2943,11 @@ Personal Liability: Up to USD 250,000
     title: 'Baggage Loss & Delay Cover',
     icon: Baggage,
     subheading:
-      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future.',
+      'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future',
     hero: {
       title: 'Travel Insurance for Baggage Loss & Delay',
       subtitle:
-        'Protect your journey from unexpected baggage troubles with Solis Insurify’s trusted insurance partners.',
+        'Protect your journey from unexpected baggage troubles with Solis Insurify’s trusted insurance partners',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
@@ -3501,7 +3501,7 @@ Personal Liability: Up to USD 250,000
     hero: {
       title: 'Secure Journeys, Protected Returns',
       subtitle:
-        'Comprehensive coverage for accidental death and repatriation across the globe.',
+        'Comprehensive coverage for accidental death and repatriation across the globe',
       button: { text: 'Get a Quote', color: 'bg-[#F26422]', textColor: 'text-white' },
     },
     plans: [
