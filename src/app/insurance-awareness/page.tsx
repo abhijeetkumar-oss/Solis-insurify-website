@@ -53,13 +53,6 @@ export default function ContactPage() {
 
   return (
     <Layout>
-      {/* JSON-LD (loads in head after hydration) */}
-      <Script
-        id="ld-insurance-awareness"
-        type="application/ld+json"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <InsuranceLiteracy />
     </Layout>
   );

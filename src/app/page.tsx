@@ -204,14 +204,6 @@ export default function Home() {
 
   return (
     <Layout>
-      {/* JSON-LD: use a plain script so it’s SSR’d and appears in View Source */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(orgJsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
-
       <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
       <TrustBadges />
       <InsuranceForm />

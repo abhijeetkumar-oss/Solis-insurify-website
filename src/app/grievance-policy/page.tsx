@@ -45,13 +45,6 @@ export default function Page() {
 
   return (
     <Layout>
-      {/* Inject JSON-LD from page.tsx */}
-      <Script
-        id="ld-grievance-policy"
-        type="application/ld+json"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <Grievance />
     </Layout>
   );

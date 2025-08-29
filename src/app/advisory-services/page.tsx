@@ -53,12 +53,6 @@ export default function AdvisoryPage() {
   return (
     <Layout>
       {/* JSON-LD: render as a plain script so it’s present in the server HTML */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
       <AdvisoryServices />
     </Layout>
   );

@@ -45,11 +45,6 @@ export default function Page() {
 
   return (
     <Layout>
-      {/* JSON-LD appears in initial HTML */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson).replace(/</g, '\\u003c') }}
-      />
       <MotorInsuranceDetail />
     </Layout>
   );

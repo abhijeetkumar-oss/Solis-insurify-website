@@ -45,13 +45,6 @@ export default function TermsAndConditionsRoute() {
   return (
     <div className="mt-12">
       <Layout>
-        {/* SSR JSON-LD so it appears in View Source and isn’t duplicated */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-          }}
-        />
         <TermsAndConditionsPage />
       </Layout>
     </div>

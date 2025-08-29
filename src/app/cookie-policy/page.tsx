@@ -47,12 +47,6 @@ export default function PrivacyPolicyPage() {
 
   return (
     <Layout>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(ldJson).replace(/</g, '\\u003c'),
-        }}
-      />
       <div className='mt-12'>
       <CookiePolicyPage />
     </div>

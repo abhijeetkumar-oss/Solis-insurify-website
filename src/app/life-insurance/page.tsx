@@ -37,15 +37,6 @@ export default function LifePage() {
 
   return (
     <Layout>
-      {/* JSON-LD per Next.js guidance */}
-      <Script
-        id="ld-json-life"
-        type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c'),
-        }}
-      />
       <LifeInsuranceLanding />
     </Layout>
   );

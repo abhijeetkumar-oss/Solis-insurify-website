@@ -53,13 +53,6 @@ export default function ContactPage() {
 
   return (
     <Layout>
-      {/* JSON-LD (loads in head after hydration) */}
-      <Script
-        id="ld-key-people"
-        type="application/ld+json"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
      <Leadership />
     </Layout>
   );
