@@ -121,11 +121,11 @@ export default function InteractiveLearningTools() {
                     desc: 'Watch this short video to understand the benefits of HDFC life insurance.'
                   },
                   {
-                    href: 'https://www.youtube.com/shorts/EgXLa7_yvQs',
+                    href: 'https://www.youtube.com/shorts/8XL_jbM-2Ow',
                     src: lifesecond,
-                    alt: 'IndusInd Credit Card Insurance',
+                    alt: 'HDFC Life Insurance',
                     title: 'IndusInd Credit Card Insurance',
-                    desc: 'Watch this short video to understand the benefits of IndusInd Credit Card Insurance.'
+                    desc: 'Watch this short video to understand the benefits of HDFC Life Insurance.'
                   },
                   {
                     href: 'https://www.youtube.com/shorts/kXcNRh8EgCc',
