@@ -3476,7 +3476,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             }
         ]
     },
-    "contractor-all-risk-car": {
+    "contractor-all-risk": {
         title: "Contractor All Risk Insurance",
         icon: WorkmanCompensation,
         description: "Protect your construction projects against accidents, damage and third-party claims—from start to finish",
@@ -3651,7 +3651,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         ]
     },
     "erection-all-risk-ear": {
-        title: "Election All Risk Insurance",
+        title: "Erection All Risk Insurance",
         icon: ElectionInsurance,
         description: "Comprehensive coverage for equipment, staff and liabilities during elections",
 
@@ -3779,7 +3779,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             },
             {
                 title: "Oriental Insurance",
-                subtitle: "Election All Risk Insurance",
+                subtitle: "Erection All Risk Insurance",
                 icon: "Orintal",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
@@ -4565,7 +4565,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         ]
     },
     "crop-insurance": {
-        "title": "Crop Insurance Policy",
+        "title": "Crop Insurance",
         "icon": CropInsurancePolicy,
         "description": "Comprehensive coverage to protect farmers from financial losses caused by natural disasters, pests and crop failure, ensuring income stability and food security.",
 
@@ -4765,7 +4765,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "content": "Crop Insurance provides farmers with financial protection against losses from natural disasters, pests and crop failure. It ensures income stability, supports post-harvest damage claims and offers quick payouts under weather-indexed schemes. Suitable for all types of farmers, agribusinesses and cooperatives, these policies reduce financial risks in agriculture."
     },
     "art-insurance": {
-        "title": "Art Insurance Policy",
+        "title": "Art Insurance",
         icon: Artinsurance,
         "description": "Comprehensive coverage for valuable artworks against loss, theft, damage and restoration costs, with worldwide protection whether in storage, transit or display.",
 
