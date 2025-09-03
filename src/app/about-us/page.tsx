@@ -24,7 +24,7 @@ export const metadata: Metadata = {
       "Learn more about Solis Insurify, a customer-first insurance advisory platform offering health, life, term, motor, travel and business insurance plans.",
     images: [
       {
-        url: "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+        url: "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
         width: 1200,
         height: 630,
         alt: "Solis Insurify",
@@ -33,7 +33,28 @@ export const metadata: Metadata = {
   },
 };
 
-export default function AboutUsPage() {
+export default function AboutPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "About Us | Solis Insurify – Trusted Insurance Solutions in India",
+    url: "https://www.solisinsurify.com/about-us",
+    description:
+      "Learn more about Solis Insurify, a customer-first insurance advisory platform offering health, life, term, motor, travel and business insurance plans.",
+    mainEntity: {
+      "@type": "Organization",
+      name: "Solis Insurify",
+      url: "https://www.solisinsurify.com/",
+      logo:
+        "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+      sameAs: [
+        "https://www.facebook.com/solisinsurify",
+        "https://www.instagram.com/solisinsurify",
+        "https://www.linkedin.com/company/solis-insurify",
+        "https://www.youtube.com/@SolisInsurify"
+      ],
+    },
+  };
 
   return (
     <Layout>

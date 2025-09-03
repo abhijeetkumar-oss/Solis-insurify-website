@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       "Review the Terms and Conditions of Solis Insurify IMF Pvt. Ltd. for our insurance advisory services. Understand our role as an IRDAI-licensed broker, user obligations, data privacy practices, and more.",
     images: [
       {
-        url: "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+        url: "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
         width: 1200,
         height: 630,
         alt: "Solis Insurify",

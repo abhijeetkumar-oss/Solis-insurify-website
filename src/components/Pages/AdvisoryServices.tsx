@@ -177,24 +177,29 @@ const AdvisoryServices = () => {
         <section className="py-16 bg-gray-50">
           <div className="mx-auto px-6">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Key Advisory Services Include</h2>
+              <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Our Key Advisory Services</h2>
               <p className="text-gray-600 max-w-2xl mx-auto lg:lg:whitespace-nowrap">Access our comprehensive collection of resources designed to help you understand insurance better.</p>
             </div>
             <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {ducationalResources.map(resource => (
                 <div key={resource.id} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
-                  <div className="p-6">
-                    <div className="flex items-center mb-4">
-                      <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mr-4">
-                        {iconMap[resource.icon]}
-                      </div>
-                      <h3 className="text-start text-lg font-bold text-gray-700">{resource.title}</h3>
-                    </div>
-                    <p className="text-left text-gray-600 mb-4">{resource.description}</p>
-                    <button className="text-[#2D3691] font-medium hover:text-[#F26422] transition-colors duration-300 flex items-center cursor-pointer lg:whitespace-nowrap">
-                      {/* Learn More <FaArrowRight className="ml-2" /> */}
-                    </button>
-                  </div>
+                 <div className="p-6 text-center">
+  {/* Icon */}
+  <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mx-auto mb-4">
+    {iconMap[resource.icon]}
+  </div>
+
+  {/* Title */}
+  <h3 className="text-lg font-bold text-gray-700 mb-2">
+    {resource.title}
+  </h3>
+
+  {/* Description */}
+  <p className="text-gray-600 mb-4">
+    {resource.description}
+  </p>
+</div>
+
                 </div>
               ))}
             </div>
@@ -225,23 +230,38 @@ const AdvisoryServices = () => {
                     </div>
                     <h3 className="text-2xl font-bold text-gray-700">Initial Consultation</h3>
                   </div>
-                  <p className="text-justify text-gray-600 mb-4">
+                  <p className="lg:text-justify text-left text-gray-600 mb-4">
                     We begin with a comprehensive consultation to understand your specific needs, goals and concerns. This helps us create a foundation for personalised recommendations.
                   </p>
-                  <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-left text-gray-600">In-depth discussion of your current situation</span>
-                    </li>
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-left text-gray-600">Identification of key risk areas</span>
-                    </li>
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className=" text-left text-gray-600">Assessment of existing insurance coverage</span>
-                    </li>
-                  </ul>
+               <ul className="space-y-3">
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-left text-gray-600 ml-3">
+      In-depth discussion of your current situation
+    </p>
+  </li>
+
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-left text-gray-600 ml-3">
+      Identification of key risk areas
+    </p>
+  </li>
+
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-left text-gray-600 ml-3">
+      Assessment of existing insurance coverage
+    </p>
+  </li>
+</ul>
+
                 </div>
               </div>
               {/* Step 2 */}
@@ -253,23 +273,34 @@ const AdvisoryServices = () => {
                     </div>
                     <h3 className="text-2xl font-bold text-gray-700 text-start">Risk Analysis Development</h3>
                   </div>
-                  <p className="text-justify text-gray-600 mb-4">
+                  <p className="lg:text-justify text-left text-gray-600 mb-4">
                     Our experts conduct a thorough analysis of your risk profile and develop a comprehensive strategy to address your insurance needs.
                   </p>
-                  <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-gray-600">Detailed risk assessment</span>
-                    </li>
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-gray-600">Gap analysis of current coverage</span>
-                    </li>
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-gray-600">Custom strategy development</span>
-                    </li>
-                  </ul>
+                  <ul className="space-y-3">
+  <li className="flex items-start">
+    {/* Icon in its own div */}
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    {/* Text */}
+    <p className="text-gray-600 ml-3">Detailed risk assessment</p>
+  </li>
+
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-gray-600 ml-3">Gap analysis of current coverage</p>
+  </li>
+
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-gray-600 ml-3">Custom strategy development</p>
+  </li>
+</ul>
+
                 </div>
                 <div className="md:order-2 order-1">
                   <img
@@ -295,23 +326,40 @@ const AdvisoryServices = () => {
                     </div>
                     <h3 className="text-2xl font-bold text-gray-700"> Solutions & Implementation</h3>
                   </div>
-                  <p className="text-justify text-gray-600 mb-4">
+                  <p className="lg:text-justify text-left text-gray-600 mb-4">
                     We present tailored insurance solutions and guide you through the implementation process, ensuring a seamless transition to your new coverage.
                   </p>
-                  <ul className="space-y-2">
-                    <li className="flex items-start">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-left text-gray-600">Presentation of customized insurance options</span>
-                    </li>
-                    <li className="flex items-start text-left">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-left text-gray-600">Clear explanation of coverage details and benefits</span>
-                    </li>
-                    <li className="flex items-start text-left">
-                      <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                      <span className="text-left text-gray-600">Assistance with application and implementation</span>
-                    </li>
-                  </ul>
+                  <ul className="space-y-3">
+  <li className="flex items-start">
+    {/* Icon in its own div */}
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    {/* Text */}
+    <p className="text-gray-600 ml-3">
+      Presentation of customized insurance options
+    </p>
+  </li>
+
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-gray-600 ml-3">
+      Clear explanation of coverage details and benefits
+    </p>
+  </li>
+
+  <li className="flex items-start">
+    <div className="flex-shrink-0 w-4 h-4 mt-1">
+      <FaCheckCircle className="text-[#F26422] w-full h-full" />
+    </div>
+    <p className="text-gray-600 ml-3">
+      Assistance with application and implementation
+    </p>
+  </li>
+</ul>
+
                 </div>
               </div>
             </div>
@@ -330,31 +378,37 @@ const AdvisoryServices = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 xl:px-8 gap-8">
-              {services.map((service, index) => (
-                <div
-                  key={index}
-                  className="bg-white rounded-xl shadow-md p-6 transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
-                >
-                  {/* Icon and Title in flex row */}
-                  <div className="flex items-center mb-4">
-                    <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mr-4 ">
-                      {iconMap[service.icon]}
-                    </div>
-                    <h3 className="text-xl font-bold text-gray-700">{service.title}</h3>
-                  </div>
-                  <p className="text-left text-gray-600 mb-4">{service.description}</p>
-                  <ul className="space-y-2 mb-2">
-                    {service.points.map((point, idx) => (
-                      <li className="flex items-start" key={idx}>
-                        <FaCheck className="text-[#F26422] mt-1 mr-3" />
-                        <span className="text-gray-600">{point}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
+           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 xl:px-8 gap-8">
+  {services.map((service, index) => (
+    <div
+      key={index}
+      className="bg-white rounded-xl shadow-md p-6 transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
+    >
+      {/* Icon + Title: stacked on mobile, row on md+ */}
+      <div className="flex flex-col md:flex-row items-center md:items-start mb-4">
+        <div className="w-16 h-16 bg-[#2D3691]/10 rounded-full flex items-center justify-center mb-3 md:mb-0 md:mr-4">
+          {iconMap[service.icon]}
+        </div>
+        <h3 className="text-xl font-bold text-gray-700 text-center md:text-left lg:text-center lg:mt-4">
+          {service.title}
+        </h3>
+      </div>
+
+      {/* Description */}
+      <p className="text-left text-gray-600 mb-4">{service.description}</p>
+
+      {/* Points */}
+      <ul className="space-y-2 mb-2">
+        {service.points.map((point, idx) => (
+          <li className="flex items-start" key={idx}>
+            <FaCheck className="text-[#F26422] mt-1 mr-3" />
+            <span className="text-gray-600">{point}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ))}
+</div>
           </div>
         </section>
 

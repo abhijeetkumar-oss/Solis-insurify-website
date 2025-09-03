@@ -373,7 +373,7 @@ Baggage cover: up to ₹20,000 only
           { text: '₹85.8 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'Premium structure is adjustable, not fixed per day',
+        starting: 'Structure is adjustable, not fixed per day',
         coverage: 'Medical: US $100,000 (~₹80–85 lakh) | Baggage: US $1,000 (~₹75–85 k) | Passport: US $200 (~₹17–18 k) | Personal Accident: US $25,000 (~₹20–21 lakh) | Third-party Liability: US $100,000 (~₹80–85 lakh)',
         details: [
           'Emergency medical & hospitalisation worldwide',
@@ -393,7 +393,7 @@ Baggage cover: up to ₹20,000 only
           { text: '₹42.9L–₹4.29Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹800–₹2,800/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'Premium varies on age of traveler(s), duration of trip, destination(s), discounts appli',
+        starting: 'Varies on age of traveler(s), duration of trip, destination(s)',
         coverage: `Medical/Repatriation: Up to USD 500,000 (Supreme plan);
 Personal Accident: Up to USD 50,000 (Supreme tier); 
 Baggage Loss: Up to USD 1,000;
@@ -633,7 +633,7 @@ Personal Liability: Up to USD 250,000
           { text: 'Up to ₹69 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹700–₹2,200/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'Premiums are quote-based and trip-specific',
+        starting: 'Quote-based and trip-specific',
         coverage: 'USD-based sums apply | Baggage:  USD 1,000',
         details: [
           'Emergency overseas medical & hospitalisation',
@@ -653,7 +653,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹85.8L–₹2.15Cr Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹1,000–₹3,000/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'Premiums depend highly on factors like destination, trip duration, age and sum insured.',
+        starting: 'Depend on factors like destination, trip duration, age and sum insured.',
         coverage: 'Medical: USD 40,000 to USD 1,000,000 | Baggage: USD 1,000 (~₹85,000)',
         details: [
           'Global medical and evacuation cover',
@@ -673,7 +673,7 @@ Personal Liability: Up to USD 250,000
           { text: 'Up to ₹69 Lakh Medical', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '₹900–₹2,500/day*', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'Premiums depend on age of traveler, destination, duration of trip, coverage amount',
+        starting: 'Depend on age of traveler, destination, duration of trip, coverage amount',
         coverage: 'Medical: $15,000 and $500,000 | Baggage: $1,000',
         details: [
           'Emergency overseas medical/hospital costs',
@@ -1917,7 +1917,7 @@ Personal Liability: Up to USD 250,000
           { text: "₹5 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹300/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        starting: 'Premiums are quote-based and trip-specific',
+        starting: 'Quote-based and trip-specific',
         coverage: 'USD-based sums apply | Baggage:  USD 1,000',
         details: [
           "Ideal for Char Dham and other Indian pilgrimages",
@@ -1930,7 +1930,7 @@ Personal Liability: Up to USD 250,000
       {
         title: "ICICI Lombard",
         subtitle: "Travel Secure Pilgrimage Plan",
-        icon: "Icicilombard",
+        icon: "Icicilom",
         iconBg: "bg-blue-50",
         iconColor: "text-[#2D3691]",
         tags: [
@@ -1957,7 +1957,7 @@ Personal Liability: Up to USD 250,000
           { text: "₹25 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹550/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        starting: 'Premiums depend highly on factors like destination, trip duration, age and sum insured.',
+        starting: 'Depends on factors like destination, trip duration, age and sum insured.',
         coverage: 'Medical: USD 40,000 to USD 1,000,000 | Baggage: USD 1,000 (~₹85,000)',
         details: [
           "Comprehensive protection for domestic and international pilgrimages",
@@ -1977,7 +1977,7 @@ Personal Liability: Up to USD 250,000
           { text: "₹10 Lakhs", bg: "bg-blue-100", color: "text-blue-800" },
           { text: "₹400/trip", bg: "bg-green-100", color: "text-green-800" },
         ],
-        starting: 'Premiums depend on age of traveler, destination, duration of trip, coverage amount',
+        starting: 'Depends on age of traveler, destination, duration of trip, coverage amount',
         coverage: 'Medical: $15,000 and $500,000 | Baggage: $1,000',
         details: [
           "Tailored coverage for Char Dham, Hajj and Umrah pilgrims",
@@ -2223,7 +2223,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: ' USD 50,000',
+        starting: 'Depends on age of the travelers, duration of the trip destination countries, sum insured and selected add-ons',
         coverage: 'Depends on travel destination, age of traveler, trip duration',
         details: [
           'Covers medical emergencies and hospitalisation abroad',
@@ -2243,7 +2243,7 @@ Personal Liability: Up to USD 250,000
           { text: '₹75 Lakhs', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: 'Weekly', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'USD 50,000',
+        starting: 'Depends on age of the travelers, duration of the trip destination countries, sum insured and selected add-ons',
         coverage: 'age band, trip band and destination country.',
         details: [
           'Comprehensive cover for medical and dental emergencies',
@@ -2652,8 +2652,8 @@ Personal Liability: Up to USD 250,000
           { text: '₹50 Lakhs – ₹2 Crores', bg: 'bg-blue-100', color: 'text-blue-800' },
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
-        starting: 'USD 50,000- USD 500,000',
-        coverage: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
+        starting: 'Depends on age of the traveler, destination, duration of travel, coverage tier',
+        coverage: 'USD 50,000–USD 500,000',
         details: [
           'Cashless hospitalization in over 150 countries',
           'Medical evacuation, repatriation, & compassionate visit cover',
@@ -2728,7 +2728,7 @@ Personal Liability: Up to USD 250,000
     ],
 
     keyBenefits: [
-      { image: MedicalCoverage, title: 'Emergency Coverage', desc: 'Covers sudden illness, accidents and hospitalization while abroad.' },
+      { image: MedicalCoverage, title: 'Emergency Coverage', desc: 'Covers sudden illness, accidents, hospitalization while abroad.' },
       { image: MedicalCashless, title: 'Cashless Hospitals', desc: 'Access cashless treatment at partner hospitals worldwide.' },
       { image: MedicalEvacuation, title: 'Medical Evacuation', desc: 'Includes airlift or transport to the nearest facility or home in emergencies.' },
     ],
@@ -3536,7 +3536,7 @@ Personal Liability: Up to USD 250,000
           { text: '7 Days', bg: 'bg-green-100', color: 'text-green-800' },
         ],
         starting: 'Depends on destination country, duration of the trip, age of the traveler, selected plan tier',
-        coverage: ' $1,250-$25,000',
+        coverage: ' USD 1,250-USD 25,000',
         details: [
           'Accidental death benefit up to plan limit',
           'Cost of repatriation of mortal remains included',
