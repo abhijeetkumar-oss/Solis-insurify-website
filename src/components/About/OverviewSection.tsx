@@ -30,7 +30,7 @@ const AboutSection: React.FC = () => {
                 <button
                   key={tab.key}
                   onClick={() => setActiveTab(tab.key)}
-                  className={`pb-4 px-[4px] sm:px-6 py-1.5 sm:py-2 text-sm sm:text-md lg:text-lg font-medium transition-colors duration-300 ${activeTab === tab.key
+                  className={`pb-4 px-[4px] sm:px-6 py-1.5 sm:py-2 text-[13px] lg:text-lg font-medium transition-colors duration-300 ${activeTab === tab.key
                     ? "text-[#2D3691] border-b-2 border-[#2D3691]"
                     : "text-gray-500 hover:text-[#2D3691]"
                     }`}

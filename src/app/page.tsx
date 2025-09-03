@@ -18,6 +18,11 @@ import Bannertwo from "../../public/images/bannertwo.jpg";
 import Bannerthree from "../../public/images/bannerthree.jpg";
 import Bannerfour from "../../public/images/bannerfour.jpg";
 import Bannerfive from "../../public/images/bannerfive.jpg";
+import BannerMobileImg1 from "../../public/images/Insurify_Banners.webp";
+import BannerMobileImg2 from "../../public/images/Insurify_Banners2.webp";
+import BannerMobileImg3 from "../../public/images/Insurify_Banners3.webp";
+import BannerMobileImg4 from "../../public/images/Insurify_Banners4.webp";
+import BannerMobileImg5 from "../../public/images/Insurify_Banners5.webp";
 // ✅ Page-level SEO (title, description, canonical, robots, OG)
 export const metadata: Metadata = {
   title: "Solis Insurify – Insurance for Life, Health, Motor, Travel & Business",
@@ -46,6 +51,7 @@ export const metadata: Metadata = {
 const slidesData: BannerSlide[] = [
   {
     image: Bannertwo.src,
+    mobileImage: BannerMobileImg2.src,
     heading: (
       <>
         <span>
@@ -69,6 +75,7 @@ const slidesData: BannerSlide[] = [
   },
     {
     image: Banner.src,
+     mobileImage: BannerMobileImg1.src,
     heading: (
       <>
         <span>
@@ -94,6 +101,7 @@ const slidesData: BannerSlide[] = [
   },
   {
     image: Bannerthree.src,
+    mobileImage: BannerMobileImg3.src,
     heading: (
       <>
         <span>
@@ -117,6 +125,7 @@ const slidesData: BannerSlide[] = [
   },
   {
     image: Bannerfour.src,
+    mobileImage: BannerMobileImg4.src,
     heading: (
       <>
         <span>
@@ -142,6 +151,7 @@ const slidesData: BannerSlide[] = [
   },
   {
     image: Bannerfive.src,
+    mobileImage: BannerMobileImg5.src,
     heading: (
       <>
         <span>

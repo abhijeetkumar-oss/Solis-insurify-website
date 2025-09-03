@@ -146,7 +146,7 @@ const ContactSection: React.FC = () => {
                       <h4 className="font-medium text-gray-700 text-left">Phone Number</h4>
                       <p className="text-gray-600">
                         <a href="tel:+919899476000" className="hover:underline text-gray-700">
-                          +919899476000
+                          +91 9899476000
                         </a>
                       </p>
                     </div>
@@ -161,7 +161,7 @@ const ContactSection: React.FC = () => {
                           href="mailto:solis@solisinsurify.in"
                           className="hover:underline text-gray-700"
                         >
-                          solis@solisinsurify.com
+                          solisinsurify@solisinsurify.com
                         </a>
                       </p>
                     </div>
@@ -222,7 +222,7 @@ const ContactSection: React.FC = () => {
 
               {/* Contact Form */}
               <div className="bg-gray-50 rounded-xl p-8">
-                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry Form</h3>
 
                 <form onSubmit={handleSubmit}>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">

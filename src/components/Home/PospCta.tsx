@@ -22,7 +22,7 @@ const CTASection: React.FC = () => {
 
             <div className="flex flex-col sm:flex-row items-start md:items-center gap-4">
               <a
-                href="https://dev.d1w5e7d5gihezd.amplifyapp.com/"
+                href="https://www.agent.solisinsurify.com/agent/signup"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-[#F26422] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300 lg:whitespace-nowrap"

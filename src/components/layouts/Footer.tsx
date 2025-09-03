@@ -134,7 +134,7 @@ const Footer = () => {
                         <ul className="space-y-3">
                             <li className="flex items-start text-gray-400 hover:text-white transition-colors duration-300">
                                 <a
-                                    href="https://www.google.com/maps?q=Ground+Floor,+Plot+No+127,+Sector+44,+Gurugram,+Haryana+122003"
+                                    href="https://www.google.com/maps/place/Solis+Insurify+IMF+Private+Limited/@28.451025,77.073177,15z/data=!4m6!3m5!1s0x45df2573eff5dff:0x41a65ef75f8e909e!8m2!3d28.4510254!4d77.0731766!16s%2Fg%2F11xr_nkbkk?hl=en&entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-flex items-start"
@@ -228,7 +228,7 @@ const Footer = () => {
                 </div>
                 <div>
                     <p className="text-gray-400 text-sm text-center">
-                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer policy brochure carefully before concluding sale.
+                        Insurance is the subject matter of the solicitation. For more details on policy terms, conditions, exclusions and limitations, please refer to the policy brochure carefully before concluding sale.
                     </p>
                 </div>
                 <div className="border-t border-[#374151] pt-12 mt-4">

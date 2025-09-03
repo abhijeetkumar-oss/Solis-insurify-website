@@ -37,20 +37,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${inter.variable}`}>
       <head>
-        {/* ✅ Site verification */}
+        {/* ✅ Google Site Verification */}
         <meta
           name="google-site-verification"
           content="rEcTQz4x9eA5-QysLVV0pkkkqJZ41kKHId4rBHpJN5U"
         />
 
-        {/* ✅ GA loader ONCE */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T09ZN8MYW" />
-       
-
-        {/* ✅ Global JSON-LD in <head> */}
+        {/* ✅ Google Analytics (gtag.js) */}
         <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd).replace(/</g, "\\u003c") }}
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-9T09ZN8MYW"
+        ></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-9T09ZN8MYW');
+            `,
+          }}
         />
       </head>
       <body className="antialiased">
@@ -61,6 +67,3 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
-
-// Put this import AFTER the component definition up top to avoid hoist issues
-
