@@ -3650,7 +3650,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             }
         ]
     },
-    "erection-all-risk-ear": {
+    "erection-all-risk": {
         title: "Erection All Risk Insurance",
         icon: ElectionInsurance,
         description: "Comprehensive coverage for equipment, staff and liabilities during elections",

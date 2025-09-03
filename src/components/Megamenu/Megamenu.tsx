@@ -172,7 +172,7 @@ const categories: Category[] = [
       'Public Liability Insurance': 'public-liability-insurance',
       'Agriculture Pump Set Insurance': 'agriculture-pump-set-insurance',
       'Contractor All Risk Insurance (CAR)': 'contractor-all-risk',
-      'Erection All Risk Insurance (EAR)': 'erection-all-risk-ear',
+      'Erection All Risk Insurance (EAR)': 'erection-all-risk',
       'Plate & Glass Insurance': 'plate-glass-insurance',
       'Fidelity Guarantee Insurance': 'fidelity-insurance',
       'Mutual Fund Assets Insurance': 'mutual-fund-assets-insurance',
