@@ -41,18 +41,23 @@ const OurValues: React.FC = () => (
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
         {values.map((val, idx) => (
-          <div
-            key={val.title}
-            className="bg-white rounded-xl shadow-md p-8 transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
-          >
-            <div className="flex items-center mb-4">
-              <div className="w-12 h-12 rounded-full bg-[#F26422]/10 flex items-center justify-center mr-4">
-                {val.icon}
-              </div>
-              <h3 className="text-xl font-bold text-gray-700">{val.title}</h3>
-            </div>
-            <p className="text-left text-gray-600 leading-relaxed">{val.description}</p>
-          </div>
+         <div
+  key={val.title}
+  className="bg-white rounded-xl shadow-md p-8 transition-transform duration-300 hover:shadow-lg hover:-translate-y-1"
+>
+  {/* New separate flex container for header */}
+  <div className="flex items-center mb-4">
+    {/* Icon wrapper */}
+    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#F26422]/10 flex items-center justify-center mr-4">
+      {val.icon}
+    </div>
+    {/* Title wrapper */}
+    <h3 className="text-xl font-bold text-gray-700">{val.title}</h3>
+  </div>
+  {/* Description */}
+  <p className="text-left text-gray-600 leading-relaxed">{val.description}</p>
+</div>
+
         ))}
       </div>
     </div>

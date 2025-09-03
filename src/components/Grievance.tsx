@@ -302,7 +302,7 @@ export default function Grievance() {
               </div>
               <div className="flex items-center">
                 <FaPhoneAlt className="mr-3 text-xl" />
-                <a href="tel:+91XXXXXXXXXX" className="hover:underline">
+                <a href="tel:+919899476000" className="hover:underline">
                   +91 9899476000
                 </a>
               </div>

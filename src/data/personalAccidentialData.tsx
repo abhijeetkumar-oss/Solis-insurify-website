@@ -1105,7 +1105,7 @@ export const personalAccidentialPlan: Record<string, PlanData> = {
     ],
   },
    'traffic-travel-insurance': {
-    title: 'Traffic/Travel Insurance',
+    title: 'Traffic & Travel Insurance',
     icon: Traffic,
     subheading:
       'India’s leading term insurance providers, carefully selected by Solis Insurify to secure your family’s future',
