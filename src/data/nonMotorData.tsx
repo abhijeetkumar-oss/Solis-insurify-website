@@ -272,7 +272,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Up to ₹10 Lakh + Structure", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Starts ~₹7,175", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹7,175*",
+                starting: "Depends on sum insured, property type, location, construction material, safety features",
                 coverage: "Up to ₹10 lakh (contents) + structure value",
                 details: [
                     "Structure + contents; contents auto-covered at 20% of structure sum insured",
@@ -292,7 +292,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Tariff-Based Premium", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Tariff-based",
+                starting: "Tariff-based",
                 coverage: "Based on declared building + contents value",
                 details: [
                     "Covers fire & allied perils, gas explosion, electrical risks",
@@ -352,7 +352,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Flexible Coverage", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tariff-Based", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Tariff-based",
+                starting: "Tariff-based",
                 coverage: "Per declared property value; All-India Fire Tariff",
                 details: [
                     "Covers fire, storm, lightning, explosion & allied perils",
@@ -458,7 +458,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Single & Open Cover Options", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Varies—based on cargo type, route, declared value",
+                starting: "Varies—based on cargo type, route, declared value",
                 coverage: "Single transit (value declared per shipment)",
                 details: [
                     'Covers single‐voyage cargo against collision, sinking, fire, jettison, etc.',
@@ -479,7 +479,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Covers Vessels & Machinery", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Sum Insured", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Tariff‑based—calculated using industry norms (e.g., 0.12–0.25% of cargo value)",
+                starting: "Tariff‑based—calculated using industry norms (e.g., 0.12–0.25% of cargo value)",
                 coverage: "Loss or damage to vessels, machinery and related interests",
                 details: [
                     'Covers fire, explosion, hijack, theft, water damage, handling losses',
@@ -499,7 +499,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Domestic & International", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Custom Premiums", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Tariff‑based—typically 0.10–0.30% of annual declared turnover",
+                starting: "Tariff‑based—typically 0.10–0.30% of annual declared turnover",
                 coverage: " Up to declared annual shipment value",
                 details: [
                     'Covers multi-mode cargo hazards: fire, theft, accidents, water ingress',
@@ -519,7 +519,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Up to ₹50 Crore Sum Insured", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Flexible Cover Options", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium : Basic at tariff rates, All‑Risk slightly higher; ~0.15–0.35% of cargo value depending on risk",
+                starting: "Basic at tariff rates, All‑Risk slightly higher; ~0.15–0.35% of cargo value depending on risk",
                 coverage: "Specific Voyage: per‑shipment declared value",
                 details: [
                     ' Guards cargo during transit for fire, explosion, theft, hijack, water ingress, loading/unloading damage',
@@ -540,7 +540,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Hull & Cargo Combined", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Tailored Premiums", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Tariff‑based—typically ~0.12–0.30% of cargo value",
+                starting: "Tariff‑based—typically ~0.12–0.30% of cargo value",
                 coverage: "Up to declared value per voyage or annually",
                 details: [
                     'Covers fire, explosion, theft, water damage, loading/unloading errors',
@@ -559,7 +559,7 @@ export const nonMotorPages: Record<string, PlanData> = {
                     { text: "Hull, Cargo, & Liability", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "IRDAI Approved", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "Premium: Tariff-based",
+                starting: "Tariff-based",
                 coverage: "Based on declared per‑voyage or annual value",
                 details: [
                     ' Insures cargo in transit: fire, theft, hijack, explosion, water damage',
@@ -1200,7 +1200,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "₹10 Lakh to ₹5 Crore+", bg: "bg-blue-100", color: "text-blue-800" },
                     { text: "Special Pricing for Doctors", bg: "bg-green-100", color: "text-green-800" },
                 ],
-                starting: "₹2,360/year* for ₹1 cr SI (doctor)",
+                starting: "₹2,360/year*",
                 coverage: "₹10 lakh to ₹5 crore (larger limits possible)",
                 details: [
                     "Covers legal liability, defence costs, third-party suits",
@@ -3476,7 +3476,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             }
         ]
     },
-    "contractor-all-risk-car": {
+    "contractor-all-risk": {
         title: "Contractor All Risk Insurance",
         icon: WorkmanCompensation,
         description: "Protect your construction projects against accidents, damage and third-party claims—from start to finish",
@@ -3506,7 +3506,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Custom (total contract value)", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.1–0.3%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.1 of contract value",
+                starting: "~0.1% of contract value",
                 coverage: "Custom, corresponding to total contract value",
                 details: [
                     "Covers accidental physical damage to construction works, buildings, bridges, tunnels",
@@ -3650,23 +3650,23 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
             }
         ]
     },
-    "erection-all-risk-ear": {
-        title: "Election All Risk Insurance",
+    "erection-all-risk": {
+        title: "Erection All Risk Insurance",
         icon: ElectionInsurance,
         description: "Comprehensive coverage for equipment, staff and liabilities during elections",
 
         hero: {
-            title: "Protect Your Business from the Uncertainty of Election Season.",
-            subtitle: "Comprehensive coverage for equipment, staff and liabilities during elections",
+            title: "Building Confidence into Every Structure",
+            subtitle: "Erection All Risk Insurance for seamless project protection",
             button: { text: "Get a Quote", color: "bg-[#F26422]", textColor: "text-white" }
         },
 
         subheading: "Specialized insurance protection against risks faced during election operations—covering assets, staff, liabilities and unforeseen incidents from setup to result day.",
 
         keyBenefits: [
-            { image: EarCov, title: "Coverage for Equipment & Setup", desc: "Protection for EVMs, booths and other essential assets." },
-            { image: EarLiab, title: "Liability Protection", desc: "Covers legal liabilities arising from election-related incidents." },
-            { image: EarAcc, title: "Accident & Transit Cover", desc: "Secures staff and materials during travel and handling." }
+            { image: EarCov, title: "Accident Cover", desc: "Protects against sudden mishaps." },
+            { image: EarLiab, title: "Natural Perils Cover", desc: "Safeguards against floods, storms, earthquakes." },
+            { image: EarAcc, title: "Business Confidence", desc: "Protects stakeholders and ensures smooth project delivery." }
         ],
 
         plans: [
@@ -3680,14 +3680,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹50 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05% of sum insured annually",
-                coverage: "Custom, up to ₹50 Cr (based on project value)",
+                starting: " Depends on Project Size & Duration, Nature of Machinery/Equipment, Erection Method & Safety Standards, Geographic Risk Zone, Claims History / Contractor Profile, Add-On Covers, Deductibles / Excess Chosen",
+                coverage: "Depends on Project value, Erection & Commissioning Costs, Civil Engineering Works, Location & Risk Exposure, Third-Party Liability Add-Ons",
                 details: [
-                    "Safeguards property/assets from election-time riots, strikes, civil disturbance",
-                    "Covers plant, machinery, stock during unrest",
-                    "Optional add-ons: third-party liability for public injury or damage",
-                    "Wide coverage for temporary sites, booths and transit phases",
-                    "Fast claims support to restore operations post-incident"
+                    "Covers material damage from unloading to commissioning",
+                    "Includes protection against fire, theft, natural perils and accidents",
+                    "Third-party liability for property and personal injury",
+                    "Flexible add-ons for specific project needs",
+                    
                 ]
             },
             {
@@ -3700,14 +3700,14 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05% per year",
-                coverage: "Up to ₹100 Cr (planable to client scale)",
+                starting: " Depends on Project Size & Duration, Nature of Machinery/Equipment, Erection Method & Safety Standards, Geographic Risk Zone, Claims History / Contractor Profile, Add-On Covers, Deductibles / Excess Chosen",
+                coverage: "Depends on Project value, Erection & Commissioning Costs, Civil Engineering Works, Location & Risk Exposure, Third-Party Liability Add-Ons",
                 details: [
-                    "Covers destruction/damage during violent or unlawful election events",
-                    "Legal liability for property damage to third parties",
-                    "Can include transit and temporary structure coverage",
-                    "Optional riot & strike extension with debris-removal cover",
-                    "Nationwide support with PSU reliability"
+                    "Comprehensive protection for erection & installation works",
+                    "Covers accidental damage, natural calamities and transit risks",
+                    "Strong PSU backing with nationwide service",
+                    "Third-party liability extensions available",
+                 
                 ]
             },
             {
@@ -3720,13 +3720,13 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05% of sum insured annually",
-                coverage: "Tailored up to ₹100 Cr+",
+                starting: "Depends on Project Size & Duration, Nature of Machinery/Equipment, Erection Method & Safety Standards, Geographic Risk Zone, Claims History / Contractor Profile, Add-On Covers, Deductibles / Excess Chosen",
+                coverage: " Depends on Project value, Erection & Commissioning Costs, Civil Engineering Works, Location & Risk Exposure, Third-Party Liability Add-Ons",
                 details: [
-                    "Covers assets, sites and temporary setups affected during election-related unrest",
-                    "Third-party liability included for property damage or injuries",
-                    "Add-ons: strikes, riots, terrorism, political violence",
-                    "Joint coverage for contractor, principal or event manager"
+                    "Covers project sites, machinery and equipment",
+                    "Protection against unforeseen material damage during erection",
+                    "Public sector reliability with wide claims network",
+                    "Flexible liability cover for contractors & principals"
                 ]
             },
             {
@@ -3739,22 +3739,21 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹200 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05% of insured value",
-                coverage: "Market value based—up to ₹200 Cr",
+                starting: "Depends on Project Size & Duration, Nature of Machinery/Equipment, Erection Method & Safety Standards, Geographic Risk Zone, Claims History / Contractor Profile, Add-On Covers, Deductibles / Excess Chosen",
+                coverage: "Depends on Project value, Erection & Commissioning Costs, Civil Engineering Works, Location & Risk Exposure, Third-Party Liability Add-Ons",
                 details: [
-                    ' Broad protection against political violence, civil commotion and election disturbances',
+                    'End-to-end protection: storage, erection, testing & commissioning',
 
 
-                    'Includes damage to machinery, equipment and temporary installations',
+                    'Covers fire, explosion, theft, negligence and natural disasters',
 
 
-                    'Third-party liability section for public harm/property damage',
+                    'Fast claims settlement with expert risk advisory',
 
 
-                    'Optional extensions: terrorism, debris removal, site transit cover',
+                    'Optional third-party liability up to high limits',
 
-
-                    'Quick claims process aligned to event timelines  ',
+                   
 
                 ]
             },
@@ -3768,18 +3767,18 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.2%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "0.05% of sum insured annually",
-                coverage: "Custom up to ₹100 Cr",
+                starting: "Depends on Project Size & Duration, Nature of Machinery/Equipment, Erection Method & Safety Standards, Geographic Risk Zone, Claims History / Contractor Profile, Add-On Covers, Deductibles / Excess Chosen",
+                coverage: "Depends on Project value, Erection & Commissioning Costs, Civil Engineering Works, Location & Risk Exposure, Third-Party Liability Add-Ons",
                 details: [
-                    "Loss/damage due to election rioting, strikes, political acts",
-                    "Protects property, equipment and temporary voter booths",
-                    "Adds third-party liability for public damage/injury",
-                    "Flexible term durations aligned with polling schedules"
+                    "Protection for construction machinery, equipment & structures",
+                    "Covers material damage and accidental risks at site",
+                    "Wide add-on options for tailored coverage",
+                    "Reliable claims handling and strong financial backing"
                 ]
             },
             {
                 title: "Oriental Insurance",
-                subtitle: "Election All Risk Insurance",
+                subtitle: "Erection All Risk Insurance",
                 icon: "Orintal",
                 iconBg: "bg-blue-50",
                 iconColor: "text-[#F26422]",
@@ -3787,33 +3786,47 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { text: "Coverage: Up to ₹100 Cr+", bg: "bg-blue-100", color: "text-[#F26422]" },
                     { text: "Premium: ~0.05–0.15%", bg: "bg-yellow-100", color: "text-yellow-800" }
                 ],
-                starting: "~0.05% per year",
-                coverage: "Up to ₹100 Cr+",
+                starting: "Depends on Project Size & Duration, Nature of Machinery/Equipment, Erection Method & Safety Standards, Geographic Risk Zone, Claims History / Contractor Profile, Add-On Covers, Deductibles / Excess Chosen",
+                coverage: "Depends on Project value, Erection & Commissioning Costs, Civil Engineering Works, Location & Risk Exposure, Third-Party Liability Add-Ons",
                 details: [
-                    ' Protects against asset damage from political volatility during elections',
+                    'Covers unforeseen physical loss or damage during erection',
 
 
-                    'Includes machinery, stalls, temporary structures and booths',
+                    'Includes fire, flood, storm and accident protection',
 
 
-                    'Covers third-party liability for return to unrest',
+                    'Optional extensions for third-party liability',
 
 
-                    'Optional add-ons: terrorism, debris cleanup, transit risks',
-
-                    'Ideal for poll workers, agencies, governments'
+                    'Backed by a trusted PSU legacy',
 
                 ]
             }
         ],
 
-        faq: [
-            { question: "What is Election All Risk Insurance?", answer: "A specialized policy covering risks related to conducting elections, including equipment, personnel and liabilities." },
-            { question: "What does the policy cover?", answer: "Covers EVMs, polling booths, transit risks, accidental damage, third-party liability and employee injury." },
-            { question: "Who can buy this policy?", answer: "Election commissions, government bodies and authorized agencies involved in election operations." },
-            { question: "Is transit of election materials covered?", answer: "Yes, the policy includes coverage for loss or damage during transit." },
-            { question: "Are temporary polling stations covered?", answer: "Yes, damage to or loss from temporary setups like booths or storage units is typically covered." }
-        ],
+      faq: [
+  { 
+    question: "What is Erection All Risk (EAR) Insurance?", 
+    answer: "It’s a project insurance that protects machinery, equipment and civil works during erection, testing and commissioning." 
+  },
+  { 
+    question: "Who should buy EAR Insurance?", 
+    answer: "Contractors, project owners, principals and financiers involved in machinery erection and large installations." 
+  },
+  { 
+    question: "What does it cover?", 
+    answer: "Covers accidental damage, fire, theft, natural calamities, faulty operation and third-party liability." 
+  },
+  { 
+    question: "How is the premium decided?", 
+    answer: "Premium depends on project value, duration, location, equipment type and add-on covers chosen." 
+  },
+  { 
+    question: "What is the sum insured?", 
+    answer: "The sum insured equals the total erected value – including equipment cost, freight, duties, erection and civil work." 
+  }
+],
+
 
         content: "Election All Risk Insurance ensures comprehensive protection for election operations, covering critical assets, liabilities and transit risks to maintain smooth, secure polling processes.",
 
@@ -4078,7 +4091,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: ₹1 L – ₹10 Cr+", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1% annually",
+                "starting": "~0.1% of sum insured annually",
                 "coverage": "₹1 L to ₹10 Cr+",
                 "details": [
                     "Covers financial loss from employee fraud or misappropriation",
@@ -4119,7 +4132,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
                     { "text": "Coverage: Custom", "bg": "bg-blue-100", "color": "text-[#F26422]" },
                     { "text": "Premium: ~0.1–0.5%", "bg": "bg-yellow-100", "color": "text-yellow-800" }
                 ],
-                "starting": "~0.1% annually",
+                "starting": "~0.1% of sum insured annually",
                 "coverage": "Custom per employee or position",
                 "details": [
                     'Protects against financial loss from employee fraud, theft or dishonesty',
@@ -4565,7 +4578,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         ]
     },
     "crop-insurance": {
-        "title": "Crop Insurance Policy",
+        "title": "Crop Insurance",
         "icon": CropInsurancePolicy,
         "description": "Comprehensive coverage to protect farmers from financial losses caused by natural disasters, pests and crop failure, ensuring income stability and food security.",
 
@@ -4765,7 +4778,7 @@ Liability Insurance (Protection & Indemnity) – covers third-party risks.
         "content": "Crop Insurance provides farmers with financial protection against losses from natural disasters, pests and crop failure. It ensures income stability, supports post-harvest damage claims and offers quick payouts under weather-indexed schemes. Suitable for all types of farmers, agribusinesses and cooperatives, these policies reduce financial risks in agriculture."
     },
     "art-insurance": {
-        "title": "Art Insurance Policy",
+        "title": "Art Insurance",
         icon: Artinsurance,
         "description": "Comprehensive coverage for valuable artworks against loss, theft, damage and restoration costs, with worldwide protection whether in storage, transit or display.",
 

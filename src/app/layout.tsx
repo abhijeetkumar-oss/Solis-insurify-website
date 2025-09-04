@@ -7,6 +7,33 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // 🔵 Global JSON-LD objects (unchanged)
+  const orgJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Solis Insurify",
+    url: "https://www.solisinsurify.com/",
+    logo: "https://www.solisinsurify.com/logo.png",
+    sameAs: [
+      "https://www.facebook.com/solisinsurify",
+      "https://www.instagram.com/solisinsurify",
+      "https://www.linkedin.com/company/solis-insurify",
+      "https://www.youtube.com/@SolisInsurify",
+    ],
+  };
+
+  const siteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Solis Insurify",
+    url: "https://www.solisinsurify.com/",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: "https://www.solisinsurify.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string",
+    },
+  };
+
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${inter.variable}`}>
       <head>
@@ -32,7 +59,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {/* one page_view per navigation */}
+      
+        {children}
+      </body>
     </html>
   );
 }

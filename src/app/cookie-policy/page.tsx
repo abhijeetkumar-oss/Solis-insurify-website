@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
       name: 'Solis Insurify',
       url: 'https://www.solisinsurify.com/',
       logo:
-        'https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
+        'https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
       sameAs: [
         'https://www.facebook.com/solisinsurify',
         'https://www.instagram.com/solisinsurify',
@@ -47,12 +47,6 @@ export default function PrivacyPolicyPage() {
 
   return (
     <Layout>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(ldJson).replace(/</g, '\\u003c'),
-        }}
-      />
       <div className='mt-12'>
       <CookiePolicyPage />
     </div>

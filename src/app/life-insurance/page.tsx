@@ -25,7 +25,7 @@ export default function LifePage() {
       name: 'Solis Insurify',
       url: 'https://www.solisinsurify.com/',
       logo:
-        'https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
+        'https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
       sameAs: [
         'https://www.facebook.com/solisinsurify',
         'https://www.instagram.com/solisinsurify',
@@ -37,15 +37,6 @@ export default function LifePage() {
 
   return (
     <Layout>
-      {/* JSON-LD per Next.js guidance */}
-      <Script
-        id="ld-json-life"
-        type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c'),
-        }}
-      />
       <LifeInsuranceLanding />
     </Layout>
   );

@@ -294,7 +294,7 @@ const PlansSection: React.FC<PlansSectionProps> = ({
                         <p className="text-sm text-gray-600 mb-1">{item.subtitle}</p>
                         {item.starting && (
                           <div className="text-sm text-gray-500">
-                            Starting at <span className="text-orange-500 font-bold">{item.starting}</span>
+                            Premium: <span className="text-orange-500 font-bold">{item.starting}</span>
                           </div>
                         )}
                       </div>

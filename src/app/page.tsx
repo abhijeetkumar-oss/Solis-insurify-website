@@ -38,7 +38,7 @@ export const metadata: Metadata = {
       "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
     images: [
       {
-        url: "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+        url: "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
         width: 1200,
         height: 630,
         alt: "Solis Insurify",
@@ -101,7 +101,7 @@ const slidesData: BannerSlide[] = [
   },
   {
     image: Bannerthree.src,
-    mobileImage: BannerMobileImg3.src,
+    mobileImage: BannerMobileImg4.src,
     heading: (
       <>
         <span>
@@ -125,7 +125,7 @@ const slidesData: BannerSlide[] = [
   },
   {
     image: Bannerfour.src,
-    mobileImage: BannerMobileImg4.src,
+    mobileImage: BannerMobileImg3.src,
     heading: (
       <>
         <span>
@@ -184,7 +184,7 @@ export default function Home() {
     alternateName: "SolisInsurify",
     url: "https://www.solisinsurify.com/",
     logo:
-      "https://insurify-web-latest.d20kg0w6sctiky.amplifyapp.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
+      "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
     description:
       "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
     contactPoint: [
@@ -214,14 +214,6 @@ export default function Home() {
 
   return (
     <Layout>
-      {/* JSON-LD: use a plain script so it’s SSR’d and appears in View Source */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(orgJsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
-
       <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
       <TrustBadges />
       <InsuranceForm />

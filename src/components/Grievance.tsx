@@ -144,7 +144,9 @@ export default function Grievance() {
               <h3 className="text-xl font-semibold text-center mb-3">Phone</h3>
               <p className="text-gray-600 text-center mb-2">Call our customer care:</p>
               <p className="text-[#2D3691] font-medium text-center mb-2">
+                <a href="tel:+919899476000" className="hover:underline">
                 +91 9899476000
+                </a>
               </p>
               <p className="text-gray-500 text-[14px] text-center">
                 Timings: 10:00 AM – 6:30 PM
@@ -163,12 +165,12 @@ export default function Grievance() {
                 Visit our website and fill the form:
               </p>
               <a
-                href="https://www.solisinsurify.com/grievance-policy"
+                href="https://www.solisinsurify.com/contact-us"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#2D3691] text-[14px] block text-center hover:underline"
               >
-                www.solisinsurify.com/grievance-policy
+                www.solisinsurify.com/contact-us
               </a>
             </div>
 
@@ -184,7 +186,7 @@ export default function Grievance() {
               <address className="text-gray-600 text-[14px] text-center not-italic">
                 <strong>Grievance Redressal Officer</strong>
                 <br />
-                Solis Insurify IMF Pvt. Ltd
+                Solis Insurify IMF Pvt. Ltd.
                 <br />
                 Ground Floor, Plot No 127, Sector 44,
                 Gurugram, Haryana, 122003
@@ -300,7 +302,7 @@ export default function Grievance() {
               </div>
               <div className="flex items-center">
                 <FaPhoneAlt className="mr-3 text-xl" />
-                <a href="tel:+91XXXXXXXXXX" className="hover:underline">
+                <a href="tel:+919899476000" className="hover:underline">
                   +91 9899476000
                 </a>
               </div>
@@ -320,7 +322,7 @@ export default function Grievance() {
             Our Commitment to You
           </h2>
           <p className="text-gray-600 max-w-3xl mx-auto">
-            <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd</span> believes in customer trust &amp; satisfaction are at the
+            <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span> believes in customer trust &amp; satisfaction are at the
             heart of our services. We continuously work to improve our processes and ensure your
             voice is heard and respected.
           </p>
