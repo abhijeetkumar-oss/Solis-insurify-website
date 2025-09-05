@@ -1,5 +1,6 @@
 // app/page.tsx
 import type { Metadata } from "next";
+import Script from "next/script";
 
 import Layout from "@/components/layouts/Layout";
 import BannerCarousel, { BannerSlide } from "@/components/Home/HomeBanner";
@@ -13,6 +14,7 @@ import CTASection from "@/components/Home/PospCta";
 import CallToAction from "@/components/Home/CallToAction";
 import ScrollToTop from "@/components/ScrollToTop";
 import GetForm from "@/components/Form";
+
 import Banner from "../../public/images/bannerone.jpg";
 import Bannertwo from "../../public/images/bannertwo.jpg";
 import Bannerthree from "../../public/images/bannerthree.jpg";
@@ -23,6 +25,7 @@ import BannerMobileImg2 from "../../public/images/Insurify_Banners2.webp";
 import BannerMobileImg3 from "../../public/images/Insurify_Banners3.webp";
 import BannerMobileImg4 from "../../public/images/Insurify_Banners4.webp";
 import BannerMobileImg5 from "../../public/images/Insurify_Banners5.webp";
+
 // ✅ Page-level SEO (title, description, canonical, robots, OG)
 export const metadata: Metadata = {
   title: "Solis Insurify – Insurance for Life, Health, Motor, Travel & Business",
@@ -33,7 +36,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.solisinsurify.com/",
-    title: "Solis Insurify – Insurance for Life, Health, Motor, Travel & Business",
+    title:
+      "Solis Insurify – Insurance for Life, Health, Motor, Travel & Business",
     description:
       "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
     images: [
@@ -61,21 +65,26 @@ const slidesData: BannerSlide[] = [
         </span>
       </>
     ),
-    subheading: <span className="text-black">A plan that grows with your needs and safeguards your future</span>,
+    subheading: (
+      <span className="text-black">
+        A plan that grows with your needs and safeguards your future
+      </span>
+    ),
     paraheading: (
       <>
         <span className="text-black tracking-wide">Just </span>
         <span className="text-[#2D3691]">
-          ₹475 per month <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
+          ₹475 per month{" "}
+          <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
     button1: "Get a Quote",
     button2: "Contact Us",
   },
-    {
+  {
     image: Banner.src,
-     mobileImage: BannerMobileImg1.src,
+    mobileImage: BannerMobileImg1.src,
     heading: (
       <>
         <span>
@@ -86,13 +95,16 @@ const slidesData: BannerSlide[] = [
       </>
     ),
     subheading: (
-      <span className="text-black">Protect your vehicle from unexpected loss</span>
+      <span className="text-black">
+        Protect your vehicle from unexpected loss
+      </span>
     ),
     paraheading: (
       <>
         <span className="text-black tracking-wide">Starting at </span>
         <span className="text-[#2D3691]">
-          ₹15,000 per year <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
+          ₹15,000 per year{" "}
+          <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -111,12 +123,17 @@ const slidesData: BannerSlide[] = [
         </span>
       </>
     ),
-    subheading: <span className="text-black">Shield yourself against life’s sudden shocks and setbacks</span>,
+    subheading: (
+      <span className="text-black">
+        Shield yourself against life’s sudden shocks and setbacks
+      </span>
+    ),
     paraheading: (
       <>
         <span className="text-black tracking-wide">Plans from </span>
         <span className="text-[#2D3691]">
-          ₹999 per year <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
+          ₹999 per year{" "}
+          <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -136,13 +153,16 @@ const slidesData: BannerSlide[] = [
       </>
     ),
     subheading: (
-      <span className="text-black">Wherever you travel, your safety, comfort and coverage goes with you</span>
+      <span className="text-black">
+        Wherever you travel, your safety, comfort and coverage goes with you
+      </span>
     ),
     paraheading: (
       <>
         <span className="text-black  tracking-wide">Plans from </span>
         <span className="text-[#2D3691]">
-          ₹2499/International Trip*<span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
+          ₹2499/International Trip*
+          <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -161,12 +181,17 @@ const slidesData: BannerSlide[] = [
         </span>
       </>
     ),
-    subheading: <span className="text-black">Medical emergencies are manageable, financially and emotionally</span>,
+    subheading: (
+      <span className="text-black">
+        Medical emergencies are manageable, financially and emotionally
+      </span>
+    ),
     paraheading: (
       <>
         <span className="text-black  tracking-wide">Premium from </span>
         <span className="text-[#2D3691]">
-          ₹399/month*<span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
+          ₹399/month*
+          <span className="text-xs text-gray-500 ml-1">(T&amp;C apply)</span>
         </span>
       </>
     ),
@@ -176,7 +201,7 @@ const slidesData: BannerSlide[] = [
 ];
 
 export default function Home() {
-  // ✅ Organization JSON-LD (rendered as a plain <script>)
+  // ✅ Organization JSON-LD
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -214,6 +239,14 @@ export default function Home() {
 
   return (
     <Layout>
+      {/* ✅ Schema injection into <head> */}
+      <Script
+        id="org-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+      />
+
       <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
       <TrustBadges />
       <InsuranceForm />
