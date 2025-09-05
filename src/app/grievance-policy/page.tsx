@@ -19,7 +19,6 @@ export const metadata: Metadata = {
       "At Solis Insurify, we value your feedback. Learn how to register a grievance and our commitment to resolving concerns promptly and transparently.",
   },
 };
-
 export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
@@ -44,8 +43,17 @@ export default function Page() {
   };
 
   return (
+    <>
+    {/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     <Layout>
       <Grievance />
     </Layout>
+    </>
   );
 }

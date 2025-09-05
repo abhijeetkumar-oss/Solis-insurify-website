@@ -1,5 +1,6 @@
 // app/terms-and-conditions/page.tsx
 import type { Metadata } from "next";
+import Script from "next/script";
 import Layout from "@/components/layouts/Layout";
 import ScrollToTop from "@/components/ScrollToTop";
 import TermsAndConditionsPage from "@/components/terms-and-conditions";
@@ -43,10 +44,19 @@ export default function TermsAndConditionsRoute() {
   };
 
   return (
+    <>
+    {/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     <div className="mt-12">
       <Layout>
         <TermsAndConditionsPage />
       </Layout>
     </div>
+    </>
   );
 }

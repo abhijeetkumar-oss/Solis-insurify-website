@@ -1,6 +1,4 @@
-
-
-
+import Script from "next/script";
 import type { Metadata } from 'next';
 import Layout from '@/components/layouts/Layout';
 import GroupInsuranceDetail from '@/components/Insurance/GroupInsurance';
@@ -46,8 +44,17 @@ export default function Page() {
   };
 
   return (
+    <>
+     {/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }}
+      />
     <Layout>
        <GroupInsuranceDetail />
     </Layout>
+    </>
   );
 }

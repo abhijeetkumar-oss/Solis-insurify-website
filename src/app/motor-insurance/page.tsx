@@ -1,5 +1,6 @@
 // app/motor-insurance/page.tsx
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import Layout from '@/components/layouts/Layout';
 import MotorInsuranceDetail from '@/components/Insurance/MotorInsurance';
 import ScrollToTop from '@/components/ScrollToTop';
@@ -44,8 +45,17 @@ export default function Page() {
   };
 
   return (
+    <>
+     {/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }}
+      />
     <Layout>
       <MotorInsuranceDetail />
     </Layout>
+    </>
   );
 }

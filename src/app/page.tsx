@@ -238,15 +238,15 @@ export default function Home() {
   };
 
   return (
-    <Layout>
-      {/* ✅ Schema injection into <head> */}
-      <Script
+    <>
+    {/* ✅ Schema injection into <head> */}
+     <Script
         id="org-schema"
         type="application/ld+json"
         strategy="beforeInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
       />
-
+    <Layout>
       <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
       <TrustBadges />
       <InsuranceForm />
@@ -257,5 +257,6 @@ export default function Home() {
       <CTASection />
       <CallToAction />
     </Layout>
+    </>
   );
 }
