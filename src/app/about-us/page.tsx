@@ -1,5 +1,6 @@
 // app/about-us/page.tsx
 import type { Metadata } from "next";
+import Script from "next/script";
 // (No need to import Head; don't render <head> manually)
 
 import Banner from "@/components/About/Banner";
@@ -51,12 +52,19 @@ export default function AboutPage() {
         "https://www.facebook.com/solisinsurify",
         "https://www.instagram.com/solisinsurify",
         "https://www.linkedin.com/company/solis-insurify",
-        "https://www.youtube.com/@SolisInsurify"
+        "https://www.youtube.com/@SolisInsurify",
       ],
     },
   };
 
   return (
+    <>{/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     <Layout>
       <div className="min-h-screen bg-white">
         <Banner />
@@ -66,5 +74,6 @@ export default function AboutPage() {
         <CallToAction />
       </div>
     </Layout>
+    </>
   );
 }

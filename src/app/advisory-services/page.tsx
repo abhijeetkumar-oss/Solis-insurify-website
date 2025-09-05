@@ -1,5 +1,6 @@
 // app/advisory-services/page.tsx
 import type { Metadata } from "next";
+import Script from "next/script";
 import Layout from "@/components/layouts/Layout";
 import AdvisoryServices from "@/components/Pages/AdvisoryServices";
 import ScrollToTop from "@/components/ScrollToTop";
@@ -51,9 +52,18 @@ export default function AdvisoryPage() {
   };
 
   return (
+    <>
+    {/* JSON-LD: render as a plain script so it’s present in the server HTML */}
+       {/* ✅ Inject JSON-LD schema into <head> */}
+       <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     <Layout>
-      {/* JSON-LD: render as a plain script so it’s present in the server HTML */}
       <AdvisoryServices />
     </Layout>
+    </>
   );
 }

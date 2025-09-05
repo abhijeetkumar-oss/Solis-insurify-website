@@ -36,8 +36,16 @@ export default function LifePage() {
   };
 
   return (
-    <Layout>
+    <>
+    <Script
+        id="about-schema"
+        type="application/ld+json"
+        strategy="beforeInteractive"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+    <Layout> {/* ✅ Inject JSON-LD schema into <head> */}
       <LifeInsuranceLanding />
     </Layout>
+    </>
   );
 }
