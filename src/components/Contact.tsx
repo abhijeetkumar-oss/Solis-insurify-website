@@ -133,7 +133,7 @@ const ContactSection: React.FC = () => {
                   <div className="flex items-start">
                     <FaMapMarkerAlt className="mt-1 text-[#F26422] mr-4" size={20} />
                     <div>
-                      <h4 className="font-medium text-gray-700 text-left">Contact Us</h4>
+                      <h4 className="font-medium text-gray-700 text-left">Address</h4>
                       <p className="text-left text-gray-600">
                         Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003
                       </p>

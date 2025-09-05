@@ -165,12 +165,12 @@ export default function Grievance() {
                 Visit our website and fill the form:
               </p>
               <a
-                href="https://www.solisinsurify.com/grievance-policy"
+                href="https://www.solisinsurify.com/contact-us"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#2D3691] text-[14px] block text-center hover:underline"
               >
-                www.solisinsurify.com/grievance-policy
+                www.solisinsurify.com/contact-us
               </a>
             </div>
 
