@@ -217,13 +217,6 @@ export interface PlanData {
     resources: Resource[];
     subheading?: string;
     content: string;
-
-    // ✅ SEO fields
-    metaTitle?: string;
-    metaDescription?: string;
-    canonical?: string;
-    robots?: string;
-    schema?: Record<string, any>;
 }
 
 // Ensure all entries use the same shape (PlanData) since you render <PlansSection {...data} />
@@ -396,45 +389,6 @@ export const nonMotorPages: Record<string, PlanData> = {
             },
         ],
         content: "Comprehensive fire insurance plans to protect your home, office or business from fire-related losses.",
-        // ✅ SEO
-        metaTitle: "Fire Insurance Plans for Homes & Businesses | Solis Insurify",
-        metaDescription:
-            "Protect your property from fire damage with customized insurance from Solis Insurify. Get best premiums and quick claim support.",
-        canonical: "https://www.solisinsurify.com/fire-insurance",
-        robots: "index, follow",
-        schema: {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            name: "Solis Insurify",
-            alternateName: "SolisInsurify",
-            url: "https://www.solisinsurify.com",
-            logo: "https://www.ourdomain.com/path-to-logo.png",
-            description:
-                "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
-            contactPoint: [
-                {
-                    "@type": "ContactPoint",
-                    telephone: "+91-9899476000",
-                    contactType: "customer service",
-                    areaServed: "IN",
-                    availableLanguage: ["English", "Hindi"],
-                },
-            ],
-            address: {
-                "@type": "PostalAddress",
-                streetAddress: "Plot No 127, Sector 44 Rd, Sector 44",
-                addressLocality: "Gurugram",
-                addressRegion: "Haryana",
-                postalCode: "122003",
-                addressCountry: "IN",
-            },
-            sameAs: [
-                "https://www.facebook.com/solisinsurify",
-                "https://www.instagram.com/solisinsurify",
-                "https://www.linkedin.com/company/solis-insurify",
-                "https://x.com/SolisInsurify",
-            ],
-        }
     },
     "marine-insurance": {
         title: "Marine Insurance",
