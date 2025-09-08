@@ -32,7 +32,7 @@ const files = [
 ];
 
 export default function InteractiveLearningTools() {
-  const [activeTab, setActiveTab] = useState('workshops');
+  const [activeTab, setActiveTab] = useState('guides');
   const [play, setPlay] = useState(false);
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
   const router = useRouter();
@@ -85,7 +85,7 @@ export default function InteractiveLearningTools() {
           <div className="border-b border-gray-200">
             <div className="flex overflow-x-auto">
               {[
-                { key: 'workshops', label: 'Video Tutorials' },
+                // { key: 'workshops', label: 'Video Tutorials' },
                 { key: 'guides', label: 'Downloadable Guides' },
                 { key: 'learn', label: 'Learn' },
                 { key: 'faq', label: 'FAQ' },
