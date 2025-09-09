@@ -21,16 +21,14 @@ interface Blog {
 }
 
 interface BlogDetailPageProps {
-    params: {
-        slug: string;
-    };
+  params: Promise<{ slug: string }>;
 }
 
 // ✅ Dynamic SEO meta tags
 export async function generateMetadata(
     { params }: BlogDetailPageProps
 ): Promise<Metadata> {
-    const { slug } = params;
+    const { slug } = await params; // ✅ await the promise
 
     const allBlogsRes = await fetch(
         'https://agent-backend.solisinsurify.com/website/blogs',
@@ -53,7 +51,7 @@ export async function generateMetadata(
         description: blog.metaDescription || '',
         alternates: {
             canonical:
-                blog.canonicalUrl?.replace(/<[^>]+>/g, '') || // strip <link> wrapper
+                blog.canonicalUrl?.replace(/<[^>]+>/g, '') ||
                 `https://www.solisinsurify.com/blog/${blog.slug}`,
         },
         robots: blog.metaRobots
@@ -76,7 +74,7 @@ export async function generateMetadata(
 }
 
 export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
-    const { slug } = params;
+    const { slug } = await params; // ✅ await the promise
 
     const allBlogsRes = await fetch(
         'https://agent-backend.solisinsurify.com/website/blogs',
@@ -233,9 +231,7 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
              [&>li]:mb-2"
                                 dangerouslySetInnerHTML={{ __html: blog.content }}
                             />
-
                         </article>
-
                     </div>
                 </div>
             </Layout>
