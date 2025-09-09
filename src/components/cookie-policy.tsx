@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const CookiePolicyPage = () => {
-  const IRDAI_LICENCE = "[Licence Number]"; // 🔄 Replace with actual licence number
+  const IRDAI_LICENCE = "IMF09490920250842"; // 🔄 Replace with actual licence number
 
   return (
     <section className="py-16 bg-gray-50">
