@@ -18,14 +18,14 @@ export default function AdminLoginPage() {
 
   return (
     <main className="max-w-sm mx-auto mt-20">
-      <h1 className="text-xl font-semibold mb-4">Admin Login</h1>
+      <h1 className="text-xl font-semibold mb-4 text-gray-700">Admin Login</h1>
       <form onSubmit={onSubmit} className="space-y-3">
         <input
           type="password"
           value={pwd}
           onChange={(e) => setPwd(e.target.value)}
           placeholder="Password"
-          className="border p-2 w-full"
+          className="border p-2 w-full text-gray-600"
         />
         {error && <p className="text-red-500 text-sm">{error}</p>}
         <button className="bg-black text-white px-4 py-2 rounded">Login</button>
