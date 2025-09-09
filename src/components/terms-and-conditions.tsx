@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const TermsAndConditionsPage = () => {
-  const IRDAI_LICENCE = "[Licence Number]"; // TODO: replace with your actual licence no.
+  const IRDAI_LICENCE = "IMF09490920250842"; // TODO: replace with your actual licence no.
 
   return (
     <section className="py-16 bg-gray-50">

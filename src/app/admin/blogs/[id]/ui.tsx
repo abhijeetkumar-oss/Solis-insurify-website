@@ -19,14 +19,10 @@ export default function EditForm({ blog }: { blog: any }) {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
 
-    // normalize fields
     fd.set('imageMode', imageMode);
     fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
 
     if (coverImages) Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
-
-    // Sanity (optional): ensure editors present
-    // console.log('content:', fd.get('content')); console.log('sortContent:', fd.get('sortContent'));
 
     const res = await fetch(`/api/admin/blogs?id=${blog.id}`, {
       method: 'PATCH',
@@ -37,7 +33,6 @@ export default function EditForm({ blog }: { blog: any }) {
   }
 
   function openPreview() {
-    // Build data from the current form state
     const formEl = formRef.current;
     if (!formEl) return;
 
@@ -47,7 +42,6 @@ export default function EditForm({ blog }: { blog: any }) {
       data[key] = value;
     });
 
-    // If new images were selected, use previewable blob URLs; else use existing images
     if (coverImages && coverImages.length > 0) {
       data.coverImages = Array.from(coverImages).map((file) => URL.createObjectURL(file));
     } else {
@@ -66,8 +60,8 @@ export default function EditForm({ blog }: { blog: any }) {
   }
 
   return (
-    <main className="max-w-5xl mx-auto p-6">
-      <h1 className="text-xl font-semibold mb-4">Edit Blog</h1>
+    <main className="max-w-5xl mx-auto p-6 text-gray-700">
+      <h1 className="text-xl font-semibold mb-4 text-gray-800">Edit Blog</h1>
 
       <form ref={formRef} className="space-y-8" onSubmit={onSubmit}>
         {/* Basic */}
@@ -76,33 +70,33 @@ export default function EditForm({ blog }: { blog: any }) {
             <input
               name="title"
               defaultValue={blog.title}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Title"
               required
             />
             <input
               name="slug"
               defaultValue={blog.slug}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Slug"
               required
             />
             <input
               name="author"
               defaultValue={blog.author || ''}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Author"
             />
             <input
               name="category"
               defaultValue={blog.category || ''}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Category"
             />
             <input
               name="tags"
               defaultValue={Array.isArray(blog.tags) ? blog.tags.join(', ') : blog.tags || ''}
-              className="border p-2 rounded md:col-span-2"
+              className="border p-2 rounded md:col-span-2 text-gray-700"
               placeholder="Tags (comma or JSON)"
             />
           </div>
@@ -110,8 +104,6 @@ export default function EditForm({ blog }: { blog: any }) {
 
         {/* Content */}
         <section className="space-y-4">
-          {/* IMPORTANT: initialValue must be passed; the editor is controlled
-              and will set its hidden input + visual content on mount & when this changes */}
           <RichTextEditor
             name="sortContent"
             label="Short Content"
@@ -128,41 +120,41 @@ export default function EditForm({ blog }: { blog: any }) {
 
         {/* SEO */}
         <section className="space-y-4">
-          <h2 className="text-lg font-semibold">SEO Settings</h2>
+          <h2 className="text-lg font-semibold text-gray-800">SEO Settings</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <input
               name="metaTitle"
               defaultValue={blog.metaTitle || ''}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Meta Title"
             />
             <input
               name="metaDescription"
               defaultValue={blog.metaDescription || ''}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Meta Description"
             />
             <input
               name="canonicalUrl"
               defaultValue={blog.canonicalUrl || ''}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Canonical URL"
             />
             <input
               name="metaRobots"
               defaultValue={blog.metaRobots || ''}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder='Meta Robots (e.g., "index,follow")'
             />
             <input
               name="customH1"
               defaultValue={blog.customH1 || ''}
-              className="border p-2 rounded md:col-span-2"
+              className="border p-2 rounded md:col-span-2 text-gray-700"
               placeholder="Custom H1 (optional)"
             />
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 text-gray-700">
             <input
               id="enableCustomSchema"
               type="checkbox"
@@ -170,8 +162,8 @@ export default function EditForm({ blog }: { blog: any }) {
               onChange={(e) => setEnableSchema(e.target.checked)}
               className="h-4 w-4"
             />
-            <label htmlFor="enableCustomSchema" className="select-none">
-              Enable Custom Schema (JSON‑LD)
+            <label htmlFor="enableCustomSchema" className="select-none text-gray-700">
+              Enable Custom Schema (JSON-LD)
             </label>
             <input type="hidden" name="enableCustomSchema" value={enableSchema ? 'true' : 'false'} />
           </div>
@@ -179,19 +171,19 @@ export default function EditForm({ blog }: { blog: any }) {
           <textarea
             name="customSchema"
             defaultValue={blog.customSchema || ''}
-            className="border p-2 rounded w-full min-h-[120px]"
-            placeholder="Paste JSON‑LD here"
+            className="border p-2 rounded w-full min-h-[120px] text-gray-700"
+            placeholder="Paste JSON-LD here"
           />
         </section>
 
         {/* Images */}
         <section className="space-y-2">
-          <h2 className="text-lg font-semibold">Cover Images</h2>
+          <h2 className="text-lg font-semibold text-gray-800">Cover Images</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <select
               value={imageMode}
               onChange={(e) => setImageMode(e.target.value as 'append' | 'replace')}
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
             >
               <option value="append">Append new images</option>
               <option value="replace">Replace all with new images</option>
@@ -203,11 +195,16 @@ export default function EditForm({ blog }: { blog: any }) {
                   ? blog.coverImageAlts.join(', ')
                   : blog.coverImageAlts || ''
               }
-              className="border p-2 rounded"
+              className="border p-2 rounded text-gray-700"
               placeholder="Image alt texts (comma or JSON)"
             />
           </div>
-          <input type="file" multiple onChange={(e) => setCoverImages(e.target.files)} />
+          <input
+            type="file"
+            multiple
+            onChange={(e) => setCoverImages(e.target.files)}
+            className="text-gray-700"
+          />
         </section>
 
         {/* Action buttons */}
@@ -218,7 +215,7 @@ export default function EditForm({ blog }: { blog: any }) {
           <button
             className="bg-blue-600 text-white px-4 py-2 rounded"
             type="button"
-            onClick={openPreview}  // <-- no reset; pulls values via FormData
+            onClick={openPreview}
           >
             Preview
           </button>
@@ -228,7 +225,6 @@ export default function EditForm({ blog }: { blog: any }) {
         </div>
       </form>
 
-      {/* Preview Modal */}
       <BlogPreviewModal show={showPreview} onClose={() => setShowPreview(false)} data={previewData} />
     </main>
   );

@@ -119,13 +119,13 @@ const Footer = () => {
                                     Grievance Policy
                                 </Link>
                             </li>
+                             <li>
+                                {/* <Link href="/blog" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">Blogs</Link> */}
+                            </li>
                             <li>
                                 <Link href="/contact-us" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Contact Us
                                 </Link>
-                            </li>
-                            <li>
-                                {/* <a href="/blog" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">Blogs</a> */}
                             </li>
                         </ul>
                     </div>
@@ -183,7 +183,7 @@ const Footer = () => {
                                 <FaIdCard className="mt-1 mr-3" />
                                 <li className="text-left">
                                     <span className="block">IRDAI License No.:</span>
-                                    <span className="block text-white mt-1">Pending Approval</span>
+                                    <span className="block text-white mt-1">IMF09490920250842</span>
                                 </li>
 
                             </li>

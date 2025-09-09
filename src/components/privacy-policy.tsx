@@ -123,7 +123,7 @@ const PrivacyPolicyPage = () => {
             <p>If you have questions about this Privacy Policy, please contact:</p>
             <address className="not-italic mt-3 space-y-1">
               <p>Solis Insurify IMF Pvt. Ltd.</p>
-              <p>License: Pending Approval</p>
+              <p>License: IMF09490920250842</p>
               <p>Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
               <p>Email: <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">solisinsurify@solisinsurify.com</a></p>
               <p>Phone: <a href="tel:+919899476000" className="text-[#2D3691] underline">+91 9899476000</a></p>
