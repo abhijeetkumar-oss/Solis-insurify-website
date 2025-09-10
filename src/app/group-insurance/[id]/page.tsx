@@ -82,5 +82,5 @@ export default async function GroupPlanPage({ params }: Props) {
 }
 
 export async function generateStaticParams() {
-    return Object.keys(groupPlansData).map(slug => ({ slug }));
+  return Object.keys(groupPlansData).map(id => ({ id }));
 }
