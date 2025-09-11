@@ -1,5 +1,4 @@
 'use client';
-
 import { useState } from 'react';
 
 export default function AdminLoginPage() {
@@ -8,12 +7,33 @@ export default function AdminLoginPage() {
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
-    const res = await fetch('/api/admin/session', {
-      method: 'POST',
-      body: JSON.stringify({ password: pwd }),
-    });
-    if (res.ok) window.location.href = '/admin/blogs';
-    else setError('Invalid password');
+    setError('');
+
+    try {
+      // ✅ Matches your curl request
+      const res = await fetch('https://agent-backend.solisinsurify.com/website/admin/session', {
+        method: 'POST',
+        headers: {
+          'accept': '*/*',
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ password: pwd }),
+      });
+
+      const data = await res.json();
+
+      if (res.ok && data.token) {
+        // ✅ Save token for future admin requests
+        localStorage.setItem('adminToken', data.token);
+        // redirect to admin blogs
+        window.location.href = '/admin/blogs';
+      } else {
+        setError(data.message || 'Invalid password');
+      }
+    } catch (err) {
+      console.error(err);
+      setError('Something went wrong. Try again.');
+    }
   }
 
   return (
@@ -28,7 +48,9 @@ export default function AdminLoginPage() {
           className="border p-2 w-full text-gray-600"
         />
         {error && <p className="text-red-500 text-sm">{error}</p>}
-        <button className="bg-black text-white px-4 py-2 rounded">Login</button>
+        <button type="submit" className="bg-black text-white px-4 py-2 rounded">
+          Login
+        </button>
       </form>
     </main>
   );
