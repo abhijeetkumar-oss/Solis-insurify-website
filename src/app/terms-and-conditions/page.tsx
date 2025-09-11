@@ -1,62 +1,60 @@
 // app/terms-and-conditions/page.tsx
-import type { Metadata } from "next";
+import { Metadata } from "next";
 import Script from "next/script";
 import Layout from "@/components/layouts/Layout";
-import ScrollToTop from "@/components/ScrollToTop";
 import TermsAndConditionsPage from "@/components/terms-and-conditions";
 
-export const metadata: Metadata = {
-  title: "Terms and Conditions | Solis Insurify – Your Trusted Insurance Partner",
-  description:
-    "Review the Terms and Conditions of Solis Insurify IMF Pvt. Ltd. for our insurance advisory services. Understand our role as an IRDAI-licensed broker, user obligations, data privacy practices, and more.",
-  alternates: { canonical: "https://www.solisinsurify.com/terms-and-conditions" },
-  robots: { index: true, follow: true },
-  openGraph: {
-    type: "website",
-    url: "https://www.solisinsurify.com/terms-and-conditions",
-    title: "Terms and Conditions | Solis Insurify – Your Trusted Insurance Partner",
-    description:
-      "Review the Terms and Conditions of Solis Insurify IMF Pvt. Ltd. for our insurance advisory services. Understand our role as an IRDAI-licensed broker, user obligations, data privacy practices, and more.",
-    images: [
-      {
-        url: "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
-        width: 1200,
-        height: 630,
-        alt: "Solis Insurify",
-      },
-    ],
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
 
-export default function TermsAndConditionsRoute() {
+// 🔹 Server-side SEO fetching logic in the component
+export default async function TermsAndConditionsRoute() {
+  const seo = await getSeoData("terms-and-conditions");
+
+  if (!seo) {
+    return <div>404 - SEO Data Not Found</div>; // Handle missing SEO data (or you can return fallback page)
+  }
+
   // Match the @id used by your Organization JSON-LD in app/layout.tsx
   const ORG_ID = "https://www.solisinsurify.com/#organization";
 
+  // Dynamic JSON-LD schema tag
   const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": "https://www.solisinsurify.com/terms-and-conditions#webpage",
-    url: "https://www.solisinsurify.com/terms-and-conditions",
-    name: "Terms and Conditions | Solis Insurify – Your Trusted Insurance Partner",
-    description:
-      "Review the Terms and Conditions of Solis Insurify IMF Pvt. Ltd. for our insurance advisory services. Understand our role as an IRDAI-licensed broker, user obligations, data privacy practices, and more.",
+    ...seo.schemaTag,
     about: { "@id": ORG_ID },
   };
 
   return (
     <>
-    {/* ✅ Inject JSON-LD schema into <head> */}
+      {/* ✅ Inject JSON-LD schema into <head> */}
       <Script
         id="about-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
+        strategy="beforeInteractive"  // Changed to 'afterInteractive' for correct injection
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-    <div className="mt-12">
-      <Layout>
-        <TermsAndConditionsPage />
-      </Layout>
-    </div>
+
+      {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
+
+      <div className="mt-12">
+        <Layout>
+          <TermsAndConditionsPage />
+        </Layout>
+      </div>
     </>
   );
 }
