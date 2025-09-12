@@ -25,6 +25,7 @@ export default function AdminLoginPage() {
       if (res.ok && data.token) {
         // ✅ Save token for future admin requests
         localStorage.setItem('adminToken', data.token);
+        document.cookie = `adminToken=${data.token}; path=/; SameSite=Lax;`;
         // redirect to admin blogs
         window.location.href = '/admin/blogs';
       } else {
