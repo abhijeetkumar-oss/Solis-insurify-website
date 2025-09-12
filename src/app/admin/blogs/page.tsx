@@ -8,11 +8,13 @@ async function absoluteUrl(path: string) {
 }
 
 export default async function BlogsList() {
-  const url = await absoluteUrl('/api/admin/blogs');
+  const url = `https://agent-backend.solisinsurify.com/website/blogs/all`;
 
   let blogs: any[] = [];
   try {
     const r = await fetch(url, { cache: 'no-store' });
+    blogs = await r.json();
+
 
     if (!r.ok) {
       console.error(`❌ Failed to fetch blogs: ${r.status} ${r.statusText}`);
