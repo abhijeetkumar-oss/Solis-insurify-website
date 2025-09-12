@@ -24,7 +24,7 @@ export default function EditForm({ blog }: { blog: any }) {
 
     if (coverImages) Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
 
-    const res = await fetch(`/api/admin/blogs?id=${blog.id}`, {
+    const res = await fetch(`https://agent-backend.solisinsurify.com/api/admin/blogs?id=${blog.id}`, {
       method: 'PATCH',
       body: fd,
     });
