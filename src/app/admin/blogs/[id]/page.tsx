@@ -18,7 +18,7 @@
 import EditForm from "../[id]/ui";
 
 async function getBlog(id: string) {
-  const r = await fetch(`${process.env.INSURIFY_API_BASE_URL}/website/blogs/all`, {
+  const r = await fetch(`https://agent-backend.solisinsurify.com/website/blogs/all`, {
     cache: "no-store",
   });
   const all = await r.json();
