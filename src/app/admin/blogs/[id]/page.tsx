@@ -12,6 +12,7 @@
 //   if (!blog) return <div className="p-6">Not found</div>;
 //   return <EditForm blog={blog} />;
 // }
+//add
 
 
 import EditForm from "../[id]/ui";
