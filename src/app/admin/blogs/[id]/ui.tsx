@@ -24,12 +24,28 @@ export default function EditForm({ blog }: { blog: any }) {
 
     if (coverImages) Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
 
-    const res = await fetch(`/api/admin/blogs?id=${blog.id}`, {
-      method: 'PATCH',
-      body: fd,
-    });
-    if (res.ok) window.location.href = '/admin/blogs';
-    else alert('Failed to update blog');
+    try {
+      const res = await fetch(
+        `https://agent-backend.solisinsurify.com/website/blogs/${blog.id}`,
+        {
+          method: 'PATCH',
+          headers: {
+            'x-admin-token': 'SolisInsurifyAdmin', // 🔑 required
+          },
+          body: fd,
+        }
+      );
+
+      if (res.ok) {
+        window.location.href = '/admin/blogs';
+      } else {
+        const errText = await res.text();
+        alert('Failed to update blog: ' + errText);
+      }
+    } catch (err) {
+      console.error(err);
+      alert('Network error while updating blog.');
+    }
   }
 
   function openPreview() {
@@ -43,7 +59,9 @@ export default function EditForm({ blog }: { blog: any }) {
     });
 
     if (coverImages && coverImages.length > 0) {
-      data.coverImages = Array.from(coverImages).map((file) => URL.createObjectURL(file));
+      data.coverImages = Array.from(coverImages).map((file) =>
+        URL.createObjectURL(file)
+      );
     } else {
       data.coverImages = blog.coverImages || [];
     }
@@ -54,9 +72,28 @@ export default function EditForm({ blog }: { blog: any }) {
 
   async function onDelete() {
     if (!confirm('Delete this blog?')) return;
-    const res = await fetch(`/api/admin/blogs?id=${blog.id}`, { method: 'DELETE' });
-    if (res.ok) window.location.href = '/admin/blogs';
-    else alert('Failed to delete');
+
+    try {
+      const res = await fetch(
+        `https://agent-backend.solisinsurify.com/website/blogs/${blog.id}`,
+        {
+          method: 'DELETE',
+          headers: {
+            'x-admin-token': 'SolisInsurifyAdmin',
+          },
+        }
+      );
+
+      if (res.ok) {
+        window.location.href = '/admin/blogs';
+      } else {
+        const errText = await res.text();
+        alert('Failed to delete blog: ' + errText);
+      }
+    } catch (err) {
+      console.error(err);
+      alert('Network error while deleting blog.');
+    }
   }
 
   return (
@@ -95,7 +132,11 @@ export default function EditForm({ blog }: { blog: any }) {
             />
             <input
               name="tags"
-              defaultValue={Array.isArray(blog.tags) ? blog.tags.join(', ') : blog.tags || ''}
+              defaultValue={
+                Array.isArray(blog.tags)
+                  ? blog.tags.join(', ')
+                  : blog.tags || ''
+              }
               className="border p-2 rounded md:col-span-2 text-gray-700"
               placeholder="Tags (comma or JSON)"
             />
@@ -162,10 +203,17 @@ export default function EditForm({ blog }: { blog: any }) {
               onChange={(e) => setEnableSchema(e.target.checked)}
               className="h-4 w-4"
             />
-            <label htmlFor="enableCustomSchema" className="select-none text-gray-700">
+            <label
+              htmlFor="enableCustomSchema"
+              className="select-none text-gray-700"
+            >
               Enable Custom Schema (JSON-LD)
             </label>
-            <input type="hidden" name="enableCustomSchema" value={enableSchema ? 'true' : 'false'} />
+            <input
+              type="hidden"
+              name="enableCustomSchema"
+              value={enableSchema ? 'true' : 'false'}
+            />
           </div>
 
           <textarea
@@ -182,7 +230,9 @@ export default function EditForm({ blog }: { blog: any }) {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <select
               value={imageMode}
-              onChange={(e) => setImageMode(e.target.value as 'append' | 'replace')}
+              onChange={(e) =>
+                setImageMode(e.target.value as 'append' | 'replace')
+              }
               className="border p-2 rounded text-gray-700"
             >
               <option value="append">Append new images</option>
@@ -219,13 +269,21 @@ export default function EditForm({ blog }: { blog: any }) {
           >
             Preview
           </button>
-          <button type="button" onClick={onDelete} className="bg-red-600 text-white px-4 py-2 rounded">
+          <button
+            type="button"
+            onClick={onDelete}
+            className="bg-red-600 text-white px-4 py-2 rounded"
+          >
             Delete
           </button>
         </div>
       </form>
 
-      <BlogPreviewModal show={showPreview} onClose={() => setShowPreview(false)} data={previewData} />
+      <BlogPreviewModal
+        show={showPreview}
+        onClose={() => setShowPreview(false)}
+        data={previewData}
+      />
     </main>
   );
 }

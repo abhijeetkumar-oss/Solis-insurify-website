@@ -14,11 +14,43 @@ export default function NewBlogPage() {
     // normalize boolean checkbox
     fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
 
-    if (coverImages) Array.from(coverImages).forEach(f => fd.append('coverImages', f));
+    // add uploaded cover images
+    if (coverImages) {
+      Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
+    }
 
-    const res = await fetch('/api/admin/blogs', { method: 'POST', body: fd });
-    if (res.ok) window.location.href = '/admin/blogs';
-    else alert('Failed to create blog');
+    // 🔹 add schema JSON-LD
+    const schema = {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: fd.get('title') || 'Untitled Blog',
+      author: fd.get('author') || 'Unknown'
+    };
+    fd.set('schema', JSON.stringify(schema));
+
+    try {
+      const res = await fetch(
+        'https://agent-backend.solisinsurify.com/website/blogs',
+        {
+          method: 'POST',
+          headers: {
+            'x-admin-token': 'SolisInsurifyAdmin' // ✅ REQUIRED header
+            // ❌ no Content-Type → browser will set correct multipart boundary
+          },
+          body: fd
+        }
+      );
+
+      if (res.ok) {
+        window.location.href = '/admin/blogs';
+      } else {
+        const errText = await res.text();
+        alert('Failed to create blog: ' + errText);
+      }
+    } catch (err) {
+      console.error(err);
+      alert('Network error. Please try again.');
+    }
   }
 
   return (
@@ -104,13 +136,10 @@ export default function NewBlogPage() {
               onChange={(e) => setEnableSchema(e.target.checked)}
               className="h-4 w-4"
             />
-            <label
-              htmlFor="enableCustomSchema"
-              className="select-none text-gray-700"
-            >
+            <label htmlFor="enableCustomSchema" className="select-none text-gray-700">
               Enable Custom Schema (JSON-LD)
             </label>
-            {/* mirrored boolean for non-JS clients; we still normalize in onSubmit */}
+            {/* hidden field for non-JS fallback */}
             <input
               type="hidden"
               name="enableCustomSchema"
@@ -141,9 +170,7 @@ export default function NewBlogPage() {
           />
         </section>
 
-        <button className="bg-black text-white px-4 py-2 rounded">
-          Save
-        </button>
+        <button className="bg-black text-white px-4 py-2 rounded">Save</button>
       </form>
     </main>
   );
