@@ -26,7 +26,6 @@ export default function BlogPagee() {
     fetch('https://agent-backend.solisinsurify.com/website/blogs')
       .then(res => res.json())
       .then((data: any[]) => {
-        // 🔹 Normalize response into Blog[]
         const mapped: Blog[] = data.map(blog => ({
           id: blog.id,
           slug: blog.slug,
@@ -40,7 +39,6 @@ export default function BlogPagee() {
           content: blog.content,
         }));
 
-        // 🔹 Sort latest first by default
         const sorted = mapped.sort(
           (a, b) =>
             new Date(b.publishedDate).getTime() -
@@ -51,14 +49,19 @@ export default function BlogPagee() {
       .catch(err => console.error('Blog fetch error:', err));
   }, []);
 
-  // 🔹 Build category list
+  const latestBlog = blogs[0];
+
+  // 🔹 Remove latest blog from list
+  const remainingBlogs = latestBlog ? blogs.slice(1) : blogs;
+
   const allCategories: string[] = [
     'All',
-    ...new Set(blogs.map(b => b.category).filter((c): c is string => Boolean(c))),
+    ...new Set(
+      remainingBlogs.map(b => b.category).filter((c): c is string => Boolean(c))
+    ),
   ];
 
-  // 🔹 Apply filter & sort
-  const filteredBlogs = blogs
+  const filteredBlogs = remainingBlogs
     .filter(blog => (activeFilter === 'All' ? true : blog.category === activeFilter))
     .sort((a, b) => {
       if (sortBy === 'Latest')
@@ -69,7 +72,6 @@ export default function BlogPagee() {
     });
 
   const displayedBlogs = filteredBlogs.slice(0, visibleCount);
-  const latestBlog = blogs[0];
 
   return (
     <>
@@ -86,7 +88,7 @@ export default function BlogPagee() {
                 key={filter}
                 onClick={() => {
                   setActiveFilter(filter);
-                  setVisibleCount(6); // reset count on filter
+                  setVisibleCount(6);
                 }}
                 className={`px-4 py-1.5 rounded-full text-sm font-medium transition ${
                   activeFilter === filter
