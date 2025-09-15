@@ -6,34 +6,60 @@ interface Blog {
   id?: string | number;
   slug: string;
   title: string;
-  author?: string; // 🔹 make optional
+  author?: string;
   coverImages?: string[];
   coverImageAlts?: string[];
-  publishedDate: string;
+  publishedDate?: string;
   sortContent?: string;
+  content?: string;
 }
 
 interface HeroSectionProps {
   blog: Blog | null;
 }
 
+// 🔹 Utility to strip HTML
+function stripHtml(html: string = ''): string {
+  return html
+    .replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, '')
+    .replace(/<style[\s\S]*?>[\s\S]*?<\/style>/gi, '')
+    .replace(/<\/?[^>]+(>|$)/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// 🔹 Utility to truncate text
+function truncate(text: string = '', max: number = 300): string {
+  if (text.length <= max) return text;
+  return text.slice(0, max).replace(/\s+\S*$/, '') + '…';
+}
+
 export default function HeroSection({ blog }: HeroSectionProps) {
   if (!blog) return null;
 
-  const image = blog.coverImages?.[0] || '/fallback.jpg';
-  const imageAlt = blog.coverImageAlts?.[0] || blog.title;
-  const publishedDate = blog.publishedDate
+  // ✅ Use coverImages array (first image) & fallback
+  const image: string = blog.coverImages?.[0] || '/fallback.jpg';
+  const imageAlt: string = blog.coverImageAlts?.[0] || blog.title;
+
+  // ✅ Create teaser text (200 chars max)
+  const teaser: string = truncate(
+    stripHtml(blog.sortContent || blog.content || ''),
+    300
+  );
+
+  // ✅ Format published date
+  const publishedDate: string = blog.publishedDate
     ? new Date(blog.publishedDate).toLocaleDateString('en-US', {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric',
-    })
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+      })
     : '';
 
   return (
     <section className="bg-white pl-2 pt-10 pb-10 mt-30">
       {/* Breadcrumb */}
-      <div className="max-w-7xl mx-auto mb-4 text-sm text-gray-600 pl-4 lg:pl-0">
+      <div className="max-w-7xl mx-auto mb-4 text-sm text-gray-600 pl-4 ">
         <Link href="/" className="hover:underline hover:text-yellow-400">
           Home
         </Link>
@@ -42,23 +68,21 @@ export default function HeroSection({ blog }: HeroSectionProps) {
       </div>
 
       {/* Heading */}
-      <div className="max-w-7xl mx-auto text-4xl md:text-5xl font-regular mb-12 pl-4 lg:pl-0 text-gray-800">
+      <div className="max-w-7xl mx-auto text-4xl md:text-5xl font-regular mb-12 pl-4 text-gray-800">
         Blogs
       </div>
 
       {/* Blog Highlight */}
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start gap-10 p-4 rounded">
         {/* Blog Image */}
-        <div className="w-full md:w-[460px] text-gray-700">
-          <div className="relative w-full md:w-[460px] h-[300px]">
-            <Image
-              src={image}
-              alt={imageAlt}
-              fill
-              className="rounded-lg object-cover"
-            />
-          </div>
-
+        <div className="w-full md:w-[460px]">
+          <Image
+            src={image}
+            alt={imageAlt}
+            width={460}
+            height={300}
+            className="rounded-lg w-full h-auto object-cover"
+          />
         </div>
 
         {/* Blog Content */}
@@ -73,12 +97,8 @@ export default function HeroSection({ blog }: HeroSectionProps) {
             {blog.title}
           </h1>
 
-          {blog.sortContent && (
-            <p
-              className="text-gray-700 mb-6 leading-relaxed"
-              dangerouslySetInnerHTML={{ __html: blog.sortContent }}
-            />
-          )}
+          {/* ✅ Plain text teaser (max 200 chars) */}
+          <p className="text-gray-700 mb-6 leading-relaxed">{teaser}</p>
 
           <Link
             href={`/blog/${blog.slug}`}

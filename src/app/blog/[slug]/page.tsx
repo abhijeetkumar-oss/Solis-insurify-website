@@ -21,7 +21,7 @@ interface Blog {
 }
 
 interface BlogDetailPageProps {
-  params: Promise<{ slug: string }>;
+    params: Promise<{ slug: string }>;
 }
 
 // ✅ Dynamic SEO meta tags
@@ -219,19 +219,24 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                         </aside>
 
                         {/* Main Content */}
-                        <article className="order-1 lg:order-2 w-full lg:w-2/3">
-                            <div
-                                className="prose prose-gray max-w-none text-gray-700
+                        <article
+                            className="order-1 lg:order-2 w-full lg:w-2/3 
+             max-h-[80vh] overflow-y-auto pr-4
+             prose prose-gray max-w-none text-gray-700
              leading-relaxed
              prose-headings:font-bold prose-headings:text-gray-900
              prose-strong:font-bold prose-strong:text-gray-900
              [&>p]:mb-4
              [&>ul]:mb-4 [&>ul]:list-disc [&>ul]:pl-6
              [&>ol]:mb-4 [&>ol]:list-decimal [&>ol]:pl-6
-             [&>li]:mb-2"
-                                dangerouslySetInnerHTML={{ __html: blog.content }}
-                            />
-                        </article>
+             [&>li]:mb-2
+             [scrollbar-width:none]             /* Firefox */
+             [-ms-overflow-style:none]          /* IE/Edge */
+             [&::-webkit-scrollbar]:hidden"     /* Chrome/Safari */
+                            dangerouslySetInnerHTML={{ __html: blog.content }}
+                        />
+
+
                     </div>
                 </div>
             </Layout>
