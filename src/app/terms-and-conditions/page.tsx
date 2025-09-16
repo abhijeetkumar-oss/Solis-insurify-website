@@ -1,5 +1,4 @@
 // app/terms-and-conditions/page.tsx
-import { Metadata } from "next";
 import Script from "next/script";
 import Layout from "@/components/layouts/Layout";
 import TermsAndConditionsPage from "@/components/terms-and-conditions";
