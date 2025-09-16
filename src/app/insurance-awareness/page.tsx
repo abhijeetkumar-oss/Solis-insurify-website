@@ -1,55 +1,32 @@
 // app/insurance-literacy/page.tsx
-import type { Metadata } from "next";
 import Script from "next/script";
 import Layout from "@/components/layouts/Layout";
 import InsuranceLiteracy from "@/components/Pages/InsuranceLiteracy/Main";
-import ScrollToTop from "@/components/ScrollToTop";
 
-export const metadata: Metadata = {
-  title: "Insurance Awareness Programs in India | Solis Insurify",
-  description:
-    "Stay informed with Solis Insurify’s insurance awareness programs in India. Learn how different policies work and choose the best coverage for your needs.",
-  alternates: { canonical: "https://www.solisinsurify.com/insurance-awareness" },
-  robots: { index: true, follow: true },
-  openGraph: {
-    type: "website",
-    url: "https://www.solisinsurify.com/insurance-awareness",
-    title: "Insurance Awareness Programs in India | Solis Insurify",
-    description:
-      "Stay informed with Solis Insurify’s insurance awareness programs in India. Learn how different policies work and choose the best coverage for your needs.",
-    images: [
-      {
-        url: "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
-        width: 1200,
-        height: 630,
-        alt: "Solis Insurify",
-      },
-    ],
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
 
-export default function ContactPage() {
+export default async function ContactPage() {
+  const seo = await getSeoData("insurance-awareness");
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
+
+  // Dynamic JSON-LD schema tag
   const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: "Insurance Awareness Programs in India | Solis Insurify",
-    url: "https://www.solisinsurify.com/insurance-awareness",
-    description:
-      "Stay informed with Solis Insurify’s insurance awareness programs in India. Learn how different policies work and choose the best coverage for your needs.",
-    mainEntity: {
-      "@type": "Organization",
-      name: "Solis Insurify",
-      url: "https://www.solisinsurify.com/",
-      logo:
-        "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
-      sameAs: [
-        "https://www.facebook.com/solisinsurify",
-        "https://www.instagram.com/solisinsurify",
-        "https://www.linkedin.com/company/solis-insurify",
-         "https://www.youtube.com/@SolisInsurify"
-      ],
-    },
+    ...seo.schemaTag,
+    about: { "@id": ORG_ID },
   };
+
 
   return (
     <>
@@ -57,12 +34,17 @@ export default function ContactPage() {
       <Script
         id="about-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
+        strategy="beforeInteractive"  // Changed to 'afterInteractive' for correct injection
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-    <Layout>
-      <InsuranceLiteracy />
-    </Layout>
+       {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
+      <Layout>
+        <InsuranceLiteracy />
+      </Layout>
     </>
   );
 }

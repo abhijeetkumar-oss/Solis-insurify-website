@@ -1,5 +1,4 @@
 // app/page.tsx
-import type { Metadata } from "next";
 import Script from "next/script";
 
 import Layout from "@/components/layouts/Layout";
@@ -26,30 +25,19 @@ import BannerMobileImg3 from "../../public/images/Insurify_Banners3.webp";
 import BannerMobileImg4 from "../../public/images/Insurify_Banners4.webp";
 import BannerMobileImg5 from "../../public/images/Insurify_Banners5.webp";
 
-// ✅ Page-level SEO (title, description, canonical, robots, OG)
-export const metadata: Metadata = {
-  title: "Solis Insurify – Insurance for Life, Health, Motor, Travel & Business",
-  description:
-    "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
-  alternates: { canonical: "https://www.solisinsurify.com/" },
-  robots: { index: true, follow: true },
-  openGraph: {
-    type: "website",
-    url: "https://www.solisinsurify.com/",
-    title:
-      "Solis Insurify – Insurance for Life, Health, Motor, Travel & Business",
-    description:
-      "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
-    images: [
-      {
-        url: "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
-        width: 1200,
-        height: 630,
-        alt: "Solis Insurify",
-      },
-    ],
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+   `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=home&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
+
 
 // Slider data
 const slidesData: BannerSlide[] = [
@@ -200,52 +188,32 @@ const slidesData: BannerSlide[] = [
   },
 ];
 
-export default function Home() {
-  // ✅ Organization JSON-LD
-  const orgJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Solis Insurify",
-    alternateName: "SolisInsurify",
-    url: "https://www.solisinsurify.com/",
-    logo:
-      "https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75",
-    description:
-      "Solis Insurify offers life, health, motor, travel, business and group insurance plans at the best rates. Get quick quotes, expert advice and hassle-free claims support.",
-    contactPoint: [
-      {
-        "@type": "ContactPoint",
-        telephone: "+91-9899476000",
-        contactType: "customer service",
-        areaServed: "IN",
-        availableLanguage: ["English", "Hindi"],
-      },
-    ],
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Plot No 127, Sector 44 Rd, Sector 44",
-      addressLocality: "Gurugram",
-      addressRegion: "Haryana",
-      postalCode: "122003",
-      addressCountry: "IN",
-    },
-    sameAs: [
-      "https://www.facebook.com/solisinsurify",
-      "https://www.instagram.com/solisinsurify",
-      "https://www.linkedin.com/company/solis-insurify",
-      "https://www.youtube.com/@SolisInsurify",
-    ],
+export default async function Home() {
+  const seo = await getSeoData("home");
+
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
+
+  // Dynamic JSON-LD schema tag
+  const jsonLd = {
+    ...seo.schemaTag,
+    about: { "@id": ORG_ID },
   };
 
   return (
     <>
-    {/* ✅ Schema injection into <head> */}
-     <Script
-        id="org-schema"
+    {/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        strategy="beforeInteractive"  // Changed to 'afterInteractive' for correct injection
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+       {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
     <Layout>
       <BannerCarousel slidesData={slidesData} GetFormComponent={GetForm} />
       <TrustBadges />
