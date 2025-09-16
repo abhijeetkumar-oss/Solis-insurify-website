@@ -203,7 +203,7 @@ const TravelInsuranceDetail = () => {
       </Head>
       {/* Breadcrumb */}
       <section className="relative">
-        <div className="bg-[#FFF4E7] py-16">
+        <div className="bg-[#FFF4E7] py-16 lg:py-20">
           {/* Shared container for identical width/alignment */}
           <div className="w-full lg:w-2/3 mx-auto px-4">
             <nav className="py-8" aria-label="Breadcrumb">
