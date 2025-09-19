@@ -32,7 +32,7 @@ export default async function ContactPage() {
       <Script
         id="about-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"  // Changed to 'afterInteractive' for correct injection
+        strategy="beforeInteractive" 
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
        {/* SEO meta tags */}

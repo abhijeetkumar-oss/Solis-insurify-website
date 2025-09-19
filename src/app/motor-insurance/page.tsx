@@ -3,45 +3,29 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import Layout from '@/components/layouts/Layout';
 import MotorInsuranceDetail from '@/components/Insurance/MotorInsurance';
-import ScrollToTop from '@/components/ScrollToTop';
 
-export const metadata: Metadata = {
-  title: { absolute: 'Motor Insurance | Car, Bike & Commercial Vehicle Plans – Solis Insurify' },
-  description:
-    'Check car, bike, and commercial vehicle insurance plans on Solis Insurify. Choose the best coverage, premiums, and benefits for your needs',
-  robots: { index: true, follow: true },
-  // full URL so you don’t depend on metadataBase
-  alternates: { canonical: 'https://www.solisinsurify.com/motor-insurance' },
-  openGraph: {
-    type: 'website',
-    url: 'https://www.solisinsurify.com/motor-insurance',
-    title: 'Motor Insurance | Car, Bike & Commercial Vehicle Plans – Solis Insurify',
-    description:
-      'Check car, bike, and commercial vehicle insurance plans on Solis Insurify. Choose the best coverage, premiums, and benefits for your needs',
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
 
-export default function Page() {
-  const ldJson = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Motor Insurance | Car, Bike & Commercial Vehicle Plans – Solis Insurify',
-    url: 'https://www.solisinsurify.com/motor-insurance',
-    description:
-      'Check car, bike, and commercial vehicle insurance plans on Solis Insurify. Choose the best coverage, premiums, and benefits for your needs',
-    mainEntity: {
-      '@type': 'Organization',
-      name: 'Solis Insurify',
-      url: 'https://www.solisinsurify.com/', // fixed (no stray href=)
-      logo:
-        'https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
-      sameAs: [
-        'https://www.facebook.com/solisinsurify',
-        'https://www.instagram.com/solisinsurify',
-        'https://www.linkedin.com/company/solis-insurify',
-         "https://www.youtube.com/@SolisInsurify"
-      ],
-    },
+export default async function Page() {
+   const seo = await getSeoData("motor-insurance");
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
+
+  // Dynamic JSON-LD schema tag
+  const jsonLd = {
+    ...seo.schemaTag,
+    about: { "@id": ORG_ID },
   };
 
   return (
@@ -50,9 +34,14 @@ export default function Page() {
       <Script
         id="about-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }}
+        strategy="beforeInteractive" 
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+       {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
     <Layout>
       <MotorInsuranceDetail />
     </Layout>

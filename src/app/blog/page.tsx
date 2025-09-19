@@ -1,50 +1,46 @@
 import React from "react";
+import Script from "next/script";
 import BlogPage from "@/components/Blog/BlogPage";
-import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "",
-  description:
-    "",
-  keywords: [""],
-  authors: [{ name: "" }],
-  robots: {
-    index: true,
-    follow: true,
-  },
-  alternates: {
-    canonical: "",
-  },
-  verification: {
-    google: "",
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
 
-const structuredData = {
-  "@context": "https://schema.org",
-  "@type": "Blog",
-  name: "",
-  url: "",
-  logo: "",
-  description:
-    "",
-  publisher: {
-    "@type": "Organization",
-    name: "",
-    logo: {
-      "@type": "ImageObject",
-      url: "",
-    },
-  },
-};
 
-export default function Blog(){
+
+export default async function Blog(){
+   const seo = await getSeoData("blog");
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
+
+  // Dynamic JSON-LD schema tag
+  const jsonLd = {
+    ...seo.schemaTag,
+    about: { "@id": ORG_ID },
+  };
   return (
     <>
-      <script
+     {/* ✅ Inject JSON-LD schema into <head> */}
+      <Script
+        id="about-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        strategy="beforeInteractive"  // Changed to 'afterInteractive' for correct injection
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+       {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
       <BlogPage />
     </>
   );
