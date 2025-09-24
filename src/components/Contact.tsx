@@ -168,7 +168,7 @@ const ContactSection: React.FC = () => {
                   </div>
                 </div>
 
-                <h3 className="text-xl font-bold text-gray-700 mb-4 text-left">Follow Us</h3>
+                <h3 className="text-xl font-bold text-gray-700 mb-4 text-left">Follow Us </h3>
                 <div className="flex space-x-4">
                   <a
                     href="https://www.facebook.com/profile.php?id=61575472327942"

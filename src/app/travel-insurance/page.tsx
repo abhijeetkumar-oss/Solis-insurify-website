@@ -1,61 +1,48 @@
-
-import type { Metadata } from 'next';
 import Script from 'next/script';
 import Layout from '@/components/layouts/Layout';
 import TravelInsuranceDetail from '@/components/Insurance/TravelInsurance';
-import ScrollToTop from '@/components/ScrollToTop';
 
-export const metadata: Metadata = {
-  title: { absolute: 'Travel Insurance Plans in India | Compare & Buy Policies' },
-  description:
-    'Buy travel insurance online in minutes with Solis Insurify. Find the best travel insurance policy with wide cover for your trips in India and abroad. Affordable and secure.',
-  robots: { index: true, follow: true },
-  // full URL so you don’t depend on metadataBase
-  alternates: { canonical: 'https://www.solisinsurify.com/travel-insurance' },
-  openGraph: {
-    type: 'website',
-    url: 'https://www.solisinsurify.com/travel-insurance',
-    title: 'Travel Insurance – Solis Insurify',
-    description:
-      'Buy travel insurance online in minutes with Solis Insurify. Find the best travel insurance policy with wide cover for your trips in India and abroad. Affordable and secure.',
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
+export default async function Page() {
+  const seo = await getSeoData("travel-insurance");
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
 
-export default function Page() {
-  const ldJson = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Travel Insurance – Solis Insurify',
-    url: 'https://www.solisinsurify.com/travel-insurance',
-    description:
-      'Buy travel insurance online in minutes with Solis Insurify. Find the best travel insurance policy with wide cover for your trips in India and abroad. Affordable and secure.',
-    mainEntity: {
-      '@type': 'Organization',
-      name: 'Solis Insurify',
-      url: 'https://www.solisinsurify.com/', // fixed (no stray href=)
-      logo:
-        'https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
-      sameAs: [
-        'https://www.facebook.com/solisinsurify',
-        'https://www.instagram.com/solisinsurify',
-        'https://www.linkedin.com/company/solis-insurify',
-     "https://www.youtube.com/@SolisInsurify"
-      ],
-    },
+  // Dynamic JSON-LD schema tag
+  const jsonLd = {
+    ...seo.schemaTag,
+    about: { "@id": ORG_ID },
   };
 
   return (
     <>
-    {/* ✅ Inject JSON-LD schema into <head> */}
+      {/* ✅ Inject JSON-LD schema into <head> */}
       <Script
         id="about-schema"
         type="application/ld+json"
         strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-    <Layout>
-       <TravelInsuranceDetail />
-    </Layout>
+      {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
+
+      <Layout>
+        <TravelInsuranceDetail />
+      </Layout>
     </>
   );
 }
