@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- About & Contact Pages -->
+  <url>
+    <loc>https://www.solisinsurify.com/about-us</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/contact-us</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/key-people</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/advisory-services</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/insurance-awareness</loc>
+  </url>
+
+  <!-- Policies -->
+  <url>
+    <loc>https://www.solisinsurify.com/privacy-policy</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/grievance-policy</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/terms-and-conditions</loc>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/cookie-policy</loc>
+  </url>
+</urlset>
