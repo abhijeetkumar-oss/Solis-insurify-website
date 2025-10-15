@@ -1,53 +1,29 @@
-// app/health-insurance/page.tsx
-import type { Metadata } from 'next';
 import Script from "next/script";
 import Layout from '@/components/layouts/Layout';
 import HealthInsuranceLanding from '@/components/Insurance/HealthInsurance';
-import ScrollToTop from '@/components/ScrollToTop';
 
-export const metadata: Metadata = {
-  title: {
-    absolute:
-      'Health Insurance Plans in India | Family, Senior Citizen & Individual Coverage – Solis Insurify',
-  },
-  description:
-    'Get the best health insurance plans in India with Solis Insurify. Choose from family health insurance, senior citizen health insurance, and individual coverage. Enjoy cashless hospitalization, top-up plans, and personalized guidance to secure your health and financial future.',
-  robots: { index: true, follow: true },
-  // Use a FULL canonical so you don’t depend on metadataBase elsewhere
-  alternates: { canonical: 'https://www.solisinsurify.com/health-insurance' },
-  openGraph: {
-    type: 'website',
-    url: 'https://www.solisinsurify.com/health-insurance',
-    title:
-      'Health Insurance Plans in India | Family, Senior Citizen & Individual Coverage – Solis Insurify',
-    description:
-      'Get the best health insurance plans in India with Solis Insurify. Choose from family health insurance, senior citizen health insurance, and individual coverage. Enjoy cashless hospitalization, top-up plans, and personalized guidance to secure your health and financial future.',
-  },
-};
+// 🔹 Fetch SEO data from the API inside the component
+async function getSeoData(slug: string) {
+  const res = await fetch(
+    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
+    { cache: "no-store" }
+  );
+  if (!res.ok) {
+    return null;
+  }
+  const data = await res.json();
+  return data?.data?.[0]?.seo?.[0] || null;
+}
 
-export default function Page() {
-  const ldJson = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name:
-      'Health Insurance Plans in India | Family, Senior Citizen & Individual Coverage – Solis Insurify',
-    url: 'https://www.solisinsurify.com/health-insurance',
-    description:
-      'Get the best health insurance plans in India with Solis Insurify. Choose from family health insurance, senior citizen health insurance, and individual coverage. Enjoy cashless hospitalization, top-up plans, and personalized guidance to secure your health and financial future.',
-    mainEntity: {
-      '@type': 'Organization',
-      name: 'Solis Insurify',
-      // NOTE: fixed your JSON-LD typo: removed the stray `href=` in url
-      url: 'https://www.solisinsurify.com/',
-      logo:
-        'https://www.solisinsurify.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Finsurify.b27eb7f1.png&w=1200&q=75',
-      sameAs: [
-        'https://www.facebook.com/solisinsurify',
-        'https://www.instagram.com/solisinsurify',
-        'https://www.linkedin.com/company/solis-insurify',
-        'https://x.com/SolisInsurify',
-      ],
-    },
+export default async function Page() {
+   const seo = await getSeoData("health-insurance");
+  // Match the @id used by your Organization JSON-LD in app/layout.tsx
+  const ORG_ID = "https://www.solisinsurify.com/#organization";
+
+  // Dynamic JSON-LD schema tag
+  const jsonLd = {
+    ...seo.schemaTag,
+    about: { "@id": ORG_ID },
   };
 
   return (
@@ -56,9 +32,15 @@ export default function Page() {
       <Script
         id="about-schema"
         type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }}
+        strategy="beforeInteractive" 
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+       {/* SEO meta tags */}
+      <meta name="description" content={seo.metaDescription} />
+      <meta name="robots" content={seo.metaRobots} />
+      <link rel="canonical" href={seo.canonicalUrl} />
+      <title>{seo.metaTitle}</title>
+    
     <Layout>
       <HealthInsuranceLanding />
     </Layout>
