@@ -19,7 +19,7 @@ import Iffco from "../../../public/images/ourpartner/iffco.png";
 import India from "../../../public/images/ourpartner/india.png";
 import Life from "../../../public/images/ourpartner/life.png";
 import Mani from "../../../public/images/ourpartner/manipal.png";
-import Max from "../../../public/images/ourpartner/max.png";
+import Max from "../../../public/images/ourpartner/1X.png";
 import New from "../../../public/images/ourpartner/newindia.png";
 import Niva from "../../../public/images/ourpartner/niva.png";
 import Orintal from "../../../public/images/ourpartner/orintal.png";
