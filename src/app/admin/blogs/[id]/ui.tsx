@@ -8,7 +8,7 @@ export default function EditForm({ blog }: { blog: any }) {
   const formRef = useRef<HTMLFormElement | null>(null);
 
   const [coverImages, setCoverImages] = useState<FileList | null>(null);
-  const [imageMode, setImageMode] = useState<'append' | 'replace'>('append');
+  const [imageMode, setImageMode] = useState<'append' | 'replace'>('replace');
   const [enableSchema, setEnableSchema] = useState<boolean>(!!blog.enableCustomSchema);
 
   // Preview state
@@ -17,12 +17,24 @@ export default function EditForm({ blog }: { blog: any }) {
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const fd = new FormData(e.currentTarget);
+   const fd = new FormData(e.currentTarget);
 
-    fd.set('imageMode', imageMode);
-    fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
+fd.set('imageMode', imageMode);
+fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
 
-    if (coverImages) Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
+// Handle images and alt text correctly
+if (coverImages && coverImages.length > 0) {
+  Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
+
+  // Send alt texts ONLY if new images are being uploaded
+  const altInput = e.currentTarget.coverImageAlts?.value?.trim();
+  if (altInput) fd.set('coverImageAlts', altInput);
+} else if (imageMode === 'replace') {
+  // If user chooses replace but uploads nothing, still reset alts
+  const altInput = e.currentTarget.coverImageAlts?.value?.trim();
+  fd.set('coverImageAlts', altInput || '');
+}
+
 
     try {
       const res = await fetch(
