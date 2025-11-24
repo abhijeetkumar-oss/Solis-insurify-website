@@ -23,12 +23,12 @@ export default function BlogCard({ blog }: BlogCardProps) {
 
   return (
     <div className="bg-white rounded-lg shadow-sm hover:shadow-md transition overflow-hidden">
-      <div className="relative w-full h-48">
+      <div className="relative w-full aspect-[9/3.2] rounded-lg">
         <Image
           src={blog.coverImages?.[0] || '/fallback.jpg'}
           alt={blog.coverImageAlts?.[0] || blog.title}
           fill
-          className="object-cover"
+          className="object-contain"
         />
       </div>
 

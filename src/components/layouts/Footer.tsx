@@ -150,11 +150,11 @@ const Footer = () => {
                                     +91 9899476000
                                 </a>
                             </li>
-                            <li className="flex items-center text-gray-400 hover:text-white transition-colors duration-300">
+                            <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaEnvelope className="mr-3 text-lg text-gray-400" />
                                 <a
                                     href="mailto:solisinsurify@solisinsurify.com"
-                                    className="hover:underline text-sm lg:text-[14px]"
+                                    className="hover:underline  lg:text-[14px]"
                                 >
                                     solisinsurify@solisinsurify.com
                                 </a>
@@ -198,13 +198,11 @@ const Footer = () => {
                                 </li>
 
                             </li>
-                            <li className="flex items-center">
-                                <FaPhoneAlt className="mr-3 text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300" />
-                                <span>
-                                    <a href="tel:+919899476000" className="hover:underline text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 lg:text-[14px]">
-                                        +91 9899476000
-                                    </a>
-                                </span>
+                           <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+                                <FaPhoneAlt className="mr-3" />
+                                <a href="tel:+919899476000" className="hover:underline lg:text-[14px]">
+                                    +91 9899476000
+                                </a>
                             </li>
                             <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaEnvelope className="mr-3 text-gray-400 group-hover:text-white lg:block" />

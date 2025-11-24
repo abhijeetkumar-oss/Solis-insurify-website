@@ -185,14 +185,15 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                                 <ul className="space-y-6">
                                     {recentBlogs.map((b) => (
                                         <li key={b.slug} className="flex gap-4">
-                                            <div className="w-20 h-20 relative flex-shrink-0">
+                                            <div className="relative w-32 aspect-video overflow-hidden rounded-lg bg-white h-[100%]">
                                                 <Image
                                                     src={b.coverImages?.[0] || '/images/default-blog.png'}
                                                     alt={b.coverImageAlts?.[0] || b.title}
                                                     fill
-                                                    className="rounded object-cover"
+                                                    className="rounded object-contain"
                                                 />
                                             </div>
+                                            
                                             <div className="flex-1 text-gray-700">
                                                 <Link href={`/blog/${b.slug}`}>
                                                     <p className="font-[18px] hover:underline leading-snug text-gray-800 line-clamp-2">
@@ -219,22 +220,23 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                         </aside>
 
                         {/* Main Content */}
-                        <article
-                            className="order-1 lg:order-2 w-full lg:w-2/3 
-             max-h-[80vh] overflow-y-auto pr-4
-             prose prose-gray max-w-none text-gray-700
-             leading-relaxed
-             prose-headings:font-bold prose-headings:text-gray-900
-             prose-strong:font-bold prose-strong:text-gray-900
-             [&>p]:mb-4
-             [&>ul]:mb-4 [&>ul]:list-disc [&>ul]:pl-6
-             [&>ol]:mb-4 [&>ol]:list-decimal [&>ol]:pl-6
-             [&>li]:mb-2
-             [scrollbar-width:none]             /* Firefox */
-             [-ms-overflow-style:none]          /* IE/Edge */
-             [&::-webkit-scrollbar]:hidden"     /* Chrome/Safari */
-                            dangerouslySetInnerHTML={{ __html: blog.content }}
-                        />
+                        <article className="order-1 lg:order-2 w-full lg:w-2/3">
+  <div
+    className="
+      prose max-w-none
+      lg:max-h-[80vh] lg:overflow-y-auto   /* 👈 scrollbar ONLY desktop */
+      pr-2
+      leading-relaxed
+      prose-headings:font-bold prose-headings:text-gray-900
+      prose-strong:font-bold prose-strong:text-gray-900
+      [&>p]:mb-4
+      [&>ul]:mb-4 [&>ul]:list-disc [&>ul]:pl-6
+      [&>ol]:mb-4 [&>ol]:list-decimal [&>ol]:pl-6
+      [&>li]:mb-2
+    "
+    dangerouslySetInnerHTML={{ __html: blog.content }}
+  />
+</article>
 
 
                     </div>
