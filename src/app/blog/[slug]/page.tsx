@@ -18,6 +18,9 @@ interface Blog {
     metaDescription?: string;
     canonicalUrl?: string;
     metaRobots?: string;
+    enableCustomSchema?: boolean | string;
+    customSchema?: string | object;
+    schema?: string | object;
 }
 
 interface BlogDetailPageProps {
@@ -91,32 +94,64 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
         );
     }
 
-    // ✅ JSON-LD schema for BlogPosting
-    const schemaData = {
-        '@context': 'https://schema.org',
-        '@type': 'BlogPosting',
-        headline: blog.metaTitle || blog.title,
-        description: blog.metaDescription || '',
-        datePublished: blog.publishedDate,
-        dateModified: new Date().toISOString(),
-        author: {
-            '@type': 'Person',
-            name: blog.author || 'Unknown',
-        },
-        publisher: {
-            '@type': 'Organization',
-            name: 'Solis Insurify',
-            logo: {
-                '@type': 'ImageObject',
-                url: 'https://www.solisinsurify.com/logo.png',
+    // ✅ JSON-LD schema - Use custom schema if enabled, otherwise use default
+    let schemaData: any = null;
+
+    // Check if custom schema is enabled (handle both boolean and string "true")
+    const isCustomSchemaEnabled = blog.enableCustomSchema === true || blog.enableCustomSchema === 'true';
+
+    if (isCustomSchemaEnabled) {
+        // First priority: use schema field from API
+        if (blog.schema) {
+            try {
+                schemaData = typeof blog.schema === 'string'
+                    ? JSON.parse(blog.schema)
+                    : blog.schema;
+            } catch (e) {
+                console.error('Failed to parse blog.schema:', e);
+            }
+        }
+
+        // Second priority: use customSchema field
+        if (!schemaData && blog.customSchema) {
+            try {
+                schemaData = typeof blog.customSchema === 'string'
+                    ? JSON.parse(blog.customSchema)
+                    : blog.customSchema;
+            } catch (e) {
+                console.error('Failed to parse customSchema:', e);
+            }
+        }
+    }
+
+    // Fallback to default schema if no custom schema or custom schema disabled
+    if (!schemaData) {
+        schemaData = {
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: blog.metaTitle || blog.title,
+            description: blog.metaDescription || '',
+            datePublished: blog.publishedDate,
+            dateModified: new Date().toISOString(),
+            author: {
+                '@type': 'Person',
+                name: blog.author || 'Unknown',
             },
-        },
-        mainEntityOfPage: {
-            '@type': 'WebPage',
-            '@id': `https://www.solisinsurify.com/blog/${blog.slug}`,
-        },
-        image: blog.coverImages?.[0] || '',
-    };
+            publisher: {
+                '@type': 'Organization',
+                name: 'Solis Insurify',
+                logo: {
+                    '@type': 'ImageObject',
+                    url: 'https://www.solisinsurify.com/logo.png',
+                },
+            },
+            mainEntityOfPage: {
+                '@type': 'WebPage',
+                '@id': `https://www.solisinsurify.com/blog/${blog.slug}`,
+            },
+            image: blog.coverImages?.[0] || '',
+        };
+    }
 
     return (
         <>
@@ -220,23 +255,52 @@ export default async function BlogDetailPage({ params }: BlogDetailPageProps) {
                         </aside>
 
                         {/* Main Content */}
-                        <article className="order-1 lg:order-2 w-full lg:w-2/3">
-  <div
-    className="
-      prose max-w-none
-      lg:max-h-[80vh] lg:overflow-y-auto   /* 👈 scrollbar ONLY desktop */
-      pr-2
-      leading-relaxed
-      prose-headings:font-bold prose-headings:text-gray-900
-      prose-strong:font-bold prose-strong:text-gray-900
-      [&>p]:mb-4
-      [&>ul]:mb-4 [&>ul]:list-disc [&>ul]:pl-6
-      [&>ol]:mb-4 [&>ol]:list-decimal [&>ol]:pl-6
-      [&>li]:mb-2
-    "
-    dangerouslySetInnerHTML={{ __html: blog.content }}
-  />
-</article>
+                        <article
+                            className="order-1 lg:order-2 w-full lg:w-2/3
+             lg:max-h-[80vh] lg:overflow-y-auto pr-4
+             max-w-none
+             leading-relaxed
+             [&>*]:mb-4
+             [&>p]:mb-4
+             [&>div]:mb-4
+             [&>h1]:mt-6 [&>h1]:mb-4
+             [&>h2]:mt-6 [&>h2]:mb-4
+             [&>h3]:mt-5 [&>h3]:mb-3
+             [&>h4]:mt-4 [&>h4]:mb-3
+             [&>h5]:mt-4 [&>h5]:mb-2
+             [&>h6]:mt-4 [&>h6]:mb-2
+             [&>ul]:mb-4 [&>ul]:list-disc [&>ul]:pl-6
+             [&>ol]:mb-4 [&>ol]:list-decimal [&>ol]:pl-6
+             [&>li]:mb-2
+             [&_img]:my-4 [&_img]:max-w-full [&_img]:h-auto
+             [&_br]:block [&_br]:my-2
+             [&_strong]:font-bold
+             [&_em]:italic
+             [&_u]:underline
+             [scrollbar-width:none]
+             [-ms-overflow-style:none]
+             [&::-webkit-scrollbar]:hidden
+             [&_table]:w-full
+             [&_table]:border-collapse
+             [&_table]:border
+             [&_table]:border-gray-300
+             [&_table]:my-4
+             [&_table]:table
+             [&_table]:block
+             [&_table]:overflow-x-auto
+             [&_th]:border
+             [&_th]:border-gray-300
+             [&_th]:bg-gray-100
+             [&_th]:p-3
+             [&_th]:text-left
+             [&_th]:font-semibold
+             [&_td]:border
+             [&_td]:border-gray-300
+             [&_td]:p-3
+             [&_tr]:border-b
+             [&_tr]:border-gray-300"
+                            dangerouslySetInnerHTML={{ __html: blog.content }}
+                        />
 
 
                     </div>

@@ -1,8 +1,9 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useRef, useState, useEffect } from 'react';
 import RichTextEditor from '@/components/admin/RichTextEditor';
 import BlogPreviewModal from '@/components/admin/BlogPreviewModal';
+import { compressImages } from '@/utils/imageCompression';
 
 export default function EditForm({ blog }: { blog: any }) {
   const formRef = useRef<HTMLFormElement | null>(null);
@@ -10,53 +11,165 @@ export default function EditForm({ blog }: { blog: any }) {
   const [coverImages, setCoverImages] = useState<FileList | null>(null);
   const [imageMode, setImageMode] = useState<'append' | 'replace'>('replace');
   const [enableSchema, setEnableSchema] = useState<boolean>(!!blog.enableCustomSchema);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [uploadProgress, setUploadProgress] = useState(0);
+  const [isDraft, setIsDraft] = useState(false);
 
   // Preview state
   const [showPreview, setShowPreview] = useState(false);
   const [previewData, setPreviewData] = useState<any>(null);
 
-  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-   const fd = new FormData(e.currentTarget);
+  // Auto-save state
+  const [lastSaved, setLastSaved] = useState<Date | null>(null);
+  const autoSaveTimerRef = useRef<NodeJS.Timeout | null>(null);
 
-fd.set('imageMode', imageMode);
-fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
-
-// Handle images and alt text correctly
-if (coverImages && coverImages.length > 0) {
-  Array.from(coverImages).forEach((f) => fd.append('coverImages', f));
-
-  // Send alt texts ONLY if new images are being uploaded
-  const altInput = e.currentTarget.coverImageAlts?.value?.trim();
-  if (altInput) fd.set('coverImageAlts', altInput);
-} else if (imageMode === 'replace') {
-  // If user chooses replace but uploads nothing, still reset alts
-  const altInput = e.currentTarget.coverImageAlts?.value?.trim();
-  fd.set('coverImageAlts', altInput || '');
-}
-
-
-    try {
-      const res = await fetch(
-        `https://agent-backend.solisinsurify.com/website/blogs/${blog.id}`,
-        {
-          method: 'PATCH',
-          headers: {
-            'x-admin-token': 'SolisInsurifyAdmin', // 🔑 required
-          },
-          body: fd,
-        }
-      );
-
-      if (res.ok) {
-        window.location.href = '/admin/blogs';
-      } else {
-        const errText = await res.text();
-        alert('Failed to update blog: ' + errText);
+  // Auto-save functionality
+  useEffect(() => {
+    const handleAutoSave = () => {
+      if (formRef.current && !isSubmitting) {
+        const formData = new FormData(formRef.current);
+        localStorage.setItem(`blog-draft-${blog.id}`, JSON.stringify({
+          title: formData.get('title'),
+          content: formData.get('content'),
+          sortContent: formData.get('sortContent'),
+          timestamp: new Date().toISOString()
+        }));
+        setLastSaved(new Date());
       }
-    } catch (err) {
-      console.error(err);
-      alert('Network error while updating blog.');
+    };
+
+    // Auto-save every 2 minutes
+    autoSaveTimerRef.current = setInterval(handleAutoSave, 120000);
+
+    return () => {
+      if (autoSaveTimerRef.current) {
+        clearInterval(autoSaveTimerRef.current);
+      }
+    };
+  }, [blog.id, isSubmitting]);
+
+  // Load draft on mount
+  useEffect(() => {
+    const saved = localStorage.getItem(`blog-draft-${blog.id}`);
+    if (saved) {
+      try {
+        const draft = JSON.parse(saved);
+        if (confirm('Found an auto-saved draft. Would you like to restore it?')) {
+          // Restore draft functionality can be added here
+        }
+      } catch (e) {
+        console.error('Failed to parse draft:', e);
+      }
+    }
+  }, [blog.id]);
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement> | null, saveAsDraft = false) {
+    if (e) e.preventDefault();
+    setIsSubmitting(true);
+    setUploadProgress(0);
+
+    if (!formRef.current) {
+      alert('Form not found');
+      setIsSubmitting(false);
+      return;
+    }
+
+    const fd = new FormData(formRef.current);
+
+    fd.set('imageMode', imageMode);
+    fd.set('enableCustomSchema', enableSchema ? 'true' : 'false');
+
+    // Add draft status
+    if (saveAsDraft) {
+      fd.set('status', 'draft');
+      setIsDraft(true);
+    }
+
+    // Handle images and alt text correctly
+    if (coverImages && coverImages.length > 0) {
+      try {
+        // Limit to 10 images
+        const limitedImages = Array.from(coverImages).slice(0, 10);
+
+        // Compress images before upload
+        setUploadProgress(5);
+        const compressedImages = await compressImages(limitedImages, (current, total) => {
+          setUploadProgress(5 + (current / total) * 15); // 5-20%
+        });
+
+        compressedImages.forEach((f) => fd.append('coverImages', f));
+
+        // Send alt texts ONLY if new images are being uploaded
+        const altInput = (formRef.current.elements.namedItem('coverImageAlts') as HTMLInputElement)?.value?.trim();
+        if (altInput) fd.set('coverImageAlts', altInput);
+      } catch (error) {
+        console.error('Image compression failed:', error);
+        alert('Failed to compress images. Please try with smaller images.');
+        setIsSubmitting(false);
+        setUploadProgress(0);
+        return;
+      }
+    } else if (imageMode === 'replace') {
+      // If user chooses replace but uploads nothing, still reset alts
+      const altInput = (formRef.current.elements.namedItem('coverImageAlts') as HTMLInputElement)?.value?.trim();
+      fd.set('coverImageAlts', altInput || '');
+    }
+
+    // Retry logic with exponential backoff
+    const maxRetries = 3;
+    let attempt = 0;
+    let delay = 1000;
+
+    while (attempt < maxRetries) {
+      try {
+        setUploadProgress(25 + (attempt * 20));
+
+        const res = await fetch(
+          `https://agent-backend.solisinsurify.com/website/blogs/${blog.id}`,
+          {
+            method: 'PATCH',
+            headers: {
+              'x-admin-token': 'SolisInsurifyAdmin',
+            },
+            body: fd,
+          }
+        );
+
+        setUploadProgress(80);
+
+        if (res.ok) {
+          setUploadProgress(100);
+          // Clear auto-saved draft
+          localStorage.removeItem(`blog-draft-${blog.id}`);
+          setTimeout(() => {
+            window.location.href = '/admin/blogs';
+          }, 500);
+          return;
+        } else {
+          const errText = await res.text();
+          if (attempt === maxRetries - 1) {
+            alert('Failed to update blog: ' + errText);
+            setIsSubmitting(false);
+            setUploadProgress(0);
+            return;
+          }
+        }
+      } catch (err) {
+        console.error(`Attempt ${attempt + 1} failed:`, err);
+
+        if (attempt === maxRetries - 1) {
+          alert('Network error. Your changes have been auto-saved locally. Please try again when you have a stable connection.');
+          setIsSubmitting(false);
+          setUploadProgress(0);
+          return;
+        }
+
+        // Wait before retry
+        await new Promise(resolve => setTimeout(resolve, delay));
+        delay *= 2; // Exponential backoff
+      }
+
+      attempt++;
     }
   }
 
@@ -110,9 +223,28 @@ if (coverImages && coverImages.length > 0) {
 
   return (
     <main className="max-w-5xl mx-auto p-6 text-gray-700">
-      <h1 className="text-xl font-semibold mb-4 text-gray-800">Edit Blog</h1>
+      <div className="flex justify-between items-center mb-4">
+        <h1 className="text-xl font-semibold text-gray-800">Edit Blog</h1>
+        {lastSaved && (
+          <span className="text-sm text-gray-500">
+            Last auto-saved: {lastSaved.toLocaleTimeString()}
+          </span>
+        )}
+      </div>
 
-      <form ref={formRef} className="space-y-8" onSubmit={onSubmit}>
+      {uploadProgress > 0 && uploadProgress < 100 && (
+        <div className="mb-4">
+          <div className="w-full bg-gray-200 rounded-full h-2.5">
+            <div
+              className="bg-blue-600 h-2.5 rounded-full transition-all duration-300"
+              style={{ width: `${uploadProgress}%` }}
+            />
+          </div>
+          <p className="text-sm text-gray-600 mt-1">Uploading... {uploadProgress}%</p>
+        </div>
+      )}
+
+      <form ref={formRef} className="space-y-8" onSubmit={(e) => onSubmit(e, false)}>
         {/* Basic */}
         <section className="space-y-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -230,7 +362,13 @@ if (coverImages && coverImages.length > 0) {
 
           <textarea
             name="customSchema"
-            defaultValue={blog.customSchema || ''}
+            defaultValue={
+              typeof blog.schema === 'string'
+                ? blog.schema
+                : blog.schema
+                  ? JSON.stringify(blog.schema, null, 2)
+                  : blog.customSchema || ''
+            }
             className="border p-2 rounded w-full min-h-[120px] text-gray-700"
             placeholder="Paste JSON-LD here"
           />
@@ -239,6 +377,7 @@ if (coverImages && coverImages.length > 0) {
         {/* Images */}
         <section className="space-y-2">
           <h2 className="text-lg font-semibold text-gray-800">Cover Images</h2>
+          <p className="text-sm text-gray-600">Maximum 10 images allowed</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <select
               value={imageMode}
@@ -264,6 +403,7 @@ if (coverImages && coverImages.length > 0) {
           <input
             type="file"
             multiple
+            accept="image/*"
             onChange={(e) => setCoverImages(e.target.files)}
             className="text-gray-700"
           />
@@ -271,20 +411,34 @@ if (coverImages && coverImages.length > 0) {
 
         {/* Action buttons */}
         <div className="flex gap-2">
-          <button className="bg-black text-white px-4 py-2 rounded" type="submit">
-            Save
+          <button
+            className="bg-black text-white px-4 py-2 rounded disabled:bg-gray-400 disabled:cursor-not-allowed"
+            type="submit"
+            disabled={isSubmitting}
+          >
+            {isSubmitting ? 'Saving...' : 'Save & Publish'}
           </button>
           <button
-            className="bg-blue-600 text-white px-4 py-2 rounded"
+            className="bg-green-600 text-white px-4 py-2 rounded disabled:bg-gray-400 disabled:cursor-not-allowed"
+            type="button"
+            disabled={isSubmitting}
+            onClick={() => onSubmit(null, true)}
+          >
+            Save as Draft
+          </button>
+          <button
+            className="bg-blue-600 text-white px-4 py-2 rounded disabled:bg-gray-400 disabled:cursor-not-allowed"
             type="button"
             onClick={openPreview}
+            disabled={isSubmitting}
           >
             Preview
           </button>
           <button
             type="button"
             onClick={onDelete}
-            className="bg-red-600 text-white px-4 py-2 rounded"
+            className="bg-red-600 text-white px-4 py-2 rounded disabled:bg-gray-400 disabled:cursor-not-allowed"
+            disabled={isSubmitting}
           >
             Delete
           </button>

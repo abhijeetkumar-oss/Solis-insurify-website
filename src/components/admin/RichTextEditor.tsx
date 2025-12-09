@@ -52,55 +52,75 @@ export default function RichTextEditor({
       <input type="hidden" name={name} value={value} readOnly />
 
       <SunEditor
+        // @ts-ignore - SunEditor types are incomplete
         ref={editorRef}
         defaultValue={initialValue}
         onChange={handleChange}
-        setDefaultStyle="font-family:inherit;font-size:16px;line-height:1.6;"
         setOptions={{
           height: editorHeight,
           minHeight: editorMinHeight,
           charCounter: true,
           defaultTag: 'p',
-          // @ts-ignore: not in types but supported by SunEditor
-          paragraphTags: ['p', 'blockquote', 'pre'],
-          formats: ['p', 'blockquote', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'pre'],
+          mode: 'classic',
+          rtl: false,
+          katex: 'window.katex',
+          formats: ['p', 'div', 'blockquote', 'pre', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6'],
+          font: [
+            'Arial',
+            'Arial Black',
+            'Comic Sans MS',
+            'Courier New',
+            'Georgia',
+            'Impact',
+            'Lucida Console',
+            'Lucida Sans Unicode',
+            'Palatino Linotype',
+            'Tahoma',
+            'Times New Roman',
+            'Trebuchet MS',
+            'Verdana'
+          ],
+          fontSize: [8, 9, 10, 11, 12, 14, 16, 18, 20, 22, 24, 26, 28, 36, 48, 72],
+          fontSizeUnit: 'px',
+          colorList: [
+            '#000000', '#333333', '#666666', '#999999', '#cccccc', '#ffffff',
+            '#ff0000', '#ff9900', '#ffff00', '#00ff00', '#00ffff', '#0000ff',
+            '#9900ff', '#ff00ff'
+          ],
           buttonList: [
             ['undo', 'redo'],
-            ['formatBlock', 'paragraphStyle', 'font', 'fontSize'],
-            ['bold', 'underline', 'italic', 'strike', 'subscript', 'superscript', 'removeFormat'],
+            ['formatBlock', 'font', 'fontSize'],
+            ['bold', 'underline', 'italic', 'strike', 'subscript', 'superscript'],
             ['fontColor', 'hiliteColor'],
-            ['align', 'list', 'lineHeight', 'outdent', 'indent'],
-            ['link', 'image', 'video', 'table'],
-            ['horizontalRule'],
-            ['codeView', 'preview', 'fullScreen'],
+            ['removeFormat'],
+            ['outdent', 'indent'],
+            ['align', 'horizontalRule', 'list', 'lineHeight'],
+            ['table', 'link', 'image', 'video'],
+            ['codeView', 'preview', 'print', 'fullScreen'],
           ],
-          imageAccept: 'image/*',
+          imageAccept: '.jpg,.jpeg,.png,.gif,.webp,.svg',
           imageMultipleFile: true,
           imageResizing: true,
+          imageHeightShow: true,
+          imageAlignShow: true,
+          imageSizeOnlyPercentage: false,
+          imageRotation: true,
           imageWidth: 'auto',
-          // @ts-ignore (SunEditor hook types are loose)
-          hooks: {
-            imageUploadBefore: async (files: File[], _info: any, uploadHandler: any) => {
-              try {
-                const fd = new FormData();
-                fd.append('file', files[0]);
-                const res = await fetch('/api/admin/uploads', { method: 'POST', body: fd });
-                const json = await res.json();
-
-                if (!res.ok || !json?.url) {
-                  uploadHandler({ errorMessage: json?.message || 'Upload failed' });
-                  return;
-                }
-
-                uploadHandler({
-                  result: [{ url: json.url, name: files[0].name, size: files[0].size }],
-                });
-              } catch {
-                uploadHandler({ errorMessage: 'Upload failed' });
-              }
-              return undefined; // prevent default
-            },
-          },
+          imageFileInput: true,
+          imageUrlInput: true,
+          videoResizing: true,
+          videoHeightShow: true,
+          videoRatioShow: true,
+          videoAlignShow: true,
+          videoWidth: '100%',
+          lineHeights: [
+            { text: '1', value: 1 },
+            { text: '1.15', value: 1.15 },
+            { text: '1.5', value: 1.5 },
+            { text: '2', value: 2 },
+            { text: '2.5', value: 2.5 },
+            { text: '3', value: 3 },
+          ],
         }}
       />
     </div>
