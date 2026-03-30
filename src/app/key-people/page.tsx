@@ -1,6 +1,6 @@
 import Script from "next/script";
 import Layout from "@/components/layouts/Layout";
-import Leadership from '@/components/KeyPeople/Leadership';
+// import Leadership from '@/components/KeyPeople/Leadership';
 
 // 🔹 Fetch SEO data from the API inside the component
 async function getSeoData(slug: string) {
@@ -42,7 +42,7 @@ export default async function ContactPage() {
       <title>{seo.metaTitle}</title>
 
     <Layout>
-     <Leadership />
+     <div>{/* <Leadership /> */}</div>
     </Layout>
     </>
   );

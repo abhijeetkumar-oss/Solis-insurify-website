@@ -28,7 +28,7 @@ const Header: React.FC = () => {
     { name: 'Products & Services', path: '/products&services' },
     { name: 'Insurance Awareness', path: '/insurance-awareness' },
     { name: 'Advisory Services', path: '/advisory-services' },
-    { name: 'Key People', path: '/key-people' },
+    // { name: 'Key People', path: '/key-people' },
     // { name: 'Contact Us', path: '/contact-us' },
   ];
   return (

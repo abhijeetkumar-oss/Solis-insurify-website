@@ -109,11 +109,11 @@ const Footer = () => {
                                     Advisory Services
                                 </Link>
                             </li>
-                            <li>
+                            {/* <li>
                                 <Link href="/key-people" className="lg:text-[14px] text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Key People
                                 </Link>
-                            </li>
+                            </li> */}
                             <li>
                                 <Link href="/grievance-policy" className="lg:text-[14px] text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Grievance Policy

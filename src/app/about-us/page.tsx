@@ -4,7 +4,7 @@ import Banner from "@/components/About/Banner";
 import Layout from "@/components/layouts/Layout";
 import CallToAction from "@/components/Home/CallToAction";
 import OurValues from "@/components/About/ValuesGrid";
-import TeamGrid from "@/components/About/TeamGrid";
+// import TeamGrid from "@/components/About/TeamGrid";
 import AboutSection from "@/components/About/OverviewSection";
 import ScrollToTop from "@/components/ScrollToTop";
 
@@ -53,7 +53,7 @@ export default async function AboutPage() {
         <Banner />
         <AboutSection />
         <OurValues />
-        <TeamGrid />
+        {/* <TeamGrid /> */}
         <CallToAction />
       </div>
     </Layout>

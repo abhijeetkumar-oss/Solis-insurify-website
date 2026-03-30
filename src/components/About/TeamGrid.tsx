@@ -4,19 +4,19 @@ import React from "react";
 import Image from "next/image";
 import { FaLinkedinIn, FaTwitter, FaEnvelope } from "react-icons/fa";
 // import Rahul from "../../../public/images/Rahul_Sir.jpg";
-import Sachin from '../../../public/images/Sachin_Sir.jpg';
+// import Sachin from '../../../public/images/Sachin_Sir.jpg';
 
 // ...imports unchanged
 
-const teamData = [
-  {
-    name: "Mr. Sachin Manchanda",
-    role: "Chairman",
-    image: Sachin,
-    description: "Visionary Director, Mr. Sachin Manchanda leads Solis Insurify IMF Pvt. Ltd., empowering communities through innovative insurance, education, inclusion.",
-    linkedin: "https://www.linkedin.com/in/sachin-manchanda/",
-    email: "mailto:solis@solisinsurify.in"
-  },
+const teamData: { name: string; role: string; image: any; description: string; linkedin: string; email: string }[] = [
+  // {
+  //   name: "Mr. Sachin Manchanda",
+  //   role: "Chairman",
+  //   image: Sachin,
+  //   description: "Visionary Director, Mr. Sachin Manchanda leads Solis Insurify IMF Pvt. Ltd., empowering communities through innovative insurance, education, inclusion.",
+  //   linkedin: "https://www.linkedin.com/in/sachin-manchanda/",
+  //   email: "mailto:solis@solisinsurify.in"
+  // },
   // {
   //   name: "Mr. Rahul Koul",
   //   role: "CEO & Principal Officer",
