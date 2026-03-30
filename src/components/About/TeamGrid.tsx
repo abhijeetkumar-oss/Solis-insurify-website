@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { FaLinkedinIn, FaTwitter, FaEnvelope } from "react-icons/fa";
-import Rahul from "../../../public/images/Rahul_Sir.jpg";
+// import Rahul from "../../../public/images/Rahul_Sir.jpg";
 import Sachin from '../../../public/images/Sachin_Sir.jpg';
 
 // ...imports unchanged
@@ -17,14 +17,14 @@ const teamData = [
     linkedin: "https://www.linkedin.com/in/sachin-manchanda/",
     email: "mailto:solis@solisinsurify.in"
   },
-  {
-    name: "Mr. Rahul Koul",
-    role: "CEO & Principal Officer",
-    image: Rahul,
-    description: "Mr. Rahul ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
-    linkedin: "https://www.linkedin.com/in/rahul-koul-2790254/",
-    email: "mailto:solis@solisinsurify.in"
-  },
+  // {
+  //   name: "Mr. Rahul Koul",
+  //   role: "CEO & Principal Officer",
+  //   image: Rahul,
+  //   description: "Mr. Rahul ensures our operations run smoothly and efficiently, with a focus on exceptional client service.",
+  //   linkedin: "https://www.linkedin.com/in/rahul-koul-2790254/",
+  //   email: "mailto:solis@solisinsurify.in"
+  // },
 
 ];
 
@@ -37,7 +37,7 @@ const TeamGrid: React.FC = () => (
           Our experienced team of professionals is dedicated to providing exceptional service and innovative insurance solutions.
         </p>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-6 lg:w-1/2 mx-auto">
+      <div className="grid grid-cols-1 gap-6 lg:w-1/3 md:w-1/2 mx-auto">
         {teamData.map((member, index) => (
           <div key={index} className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
             <div className="h-84 overflow-hidden relative">

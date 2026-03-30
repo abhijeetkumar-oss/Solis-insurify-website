@@ -184,21 +184,19 @@ const Footer = () => {
                             </li>
                             <li className="flex items-start text-gray-400  transition-colors duration-300">
                                 {/* <FaIdCard className="mt-1 mr-3" /> */}
-                                <li className="text-left lg:text-[14px]">
+                                <div className="text-left lg:text-[14px]">
                                     <span className="block">IRDAI License No.:</span>
                                     <span className="block text-white  lg:text-[14px]">IMF09490920250842</span>
-                                </li>
-
+                                </div>
                             </li>
+                            {/* Rahul Koul - Principal Officer section commented out
                             <li className="flex items-start text-gray-400  transition-colors duration-300">
-                                {/* <FaUser className="mr-3 mt-1" /> */}
                                 <li className="text-left lg:text-[14px]">
                                     <span className="block">Principal Officer:</span>
                                     <span className="block text-white mt-1 lg:text-[14px]">Mr. Rahul Koul</span>
                                 </li>
-
                             </li>
-                           <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
+                            <li className="flex items-center text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300">
                                 <FaPhoneAlt className="mr-3" />
                                 <a href="tel:+919899476000" className="hover:underline lg:text-[14px]">
                                     +91 9899476000
@@ -212,6 +210,7 @@ const Footer = () => {
                                     </a>
                                 </span>
                             </li>
+                            */}
                             <li>
                                 <span className="font-medium">
                                     Secured by:&nbsp;

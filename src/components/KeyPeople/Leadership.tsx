@@ -5,7 +5,7 @@ import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
 import Sir from "../../../public/images/Sachin_Sir.jpg";
-import Rahul from "../../../public/images/Rahul_Sir.jpg";
+// import Rahul from "../../../public/images/Rahul_Sir.jpg";
 import KeyImg from "../../../public/images/key-people.svg";
 import {FaCheckCircle} from "react-icons/fa";
 const Leadership = () => {
@@ -106,7 +106,7 @@ const Leadership = () => {
               </div>
             </div>
 
-            {/* CEO */}
+            {/* Rahul Koul - CEO section commented out
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
               <div className="flex flex-col md:flex-row text-left">
                 <div className="lg:w-1/4 md:w-1/2 h-auto overflow-hidden">
@@ -134,7 +134,6 @@ const Leadership = () => {
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 ">
                       <li className="flex items-center text-gray-700">
                           <FaCheckCircle className="text-[#F26422] mt-1 mr-3" />
-                        {/* <i className="fas fa-check-circle text-[#F26422] mr-2"></i> */}
                         Strategic Alliances
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -154,6 +153,7 @@ const Leadership = () => {
                 </div>
               </div>
             </div>
+            */}
           </section>
 
           {/* CTA Section */}
