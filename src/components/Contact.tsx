@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import Head from "next/head";
 import {
   FaMapMarkerAlt,
   FaPhoneAlt,
@@ -11,7 +10,7 @@ import {
   FaLinkedinIn,
   FaInstagram,
 } from "react-icons/fa";
-import axios from "axios";
+import { sendEnquiryEmail } from "@/utils/emailjs";
 
 type FormData = {
   name: string;
@@ -37,6 +36,10 @@ const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState<FormData>(initialFormData);
   const [errors, setErrors] = useState<Errors>({});
   const [submitting, setSubmitting] = useState(false);
+  const [alertMsg, setAlertMsg] = useState<{
+    type: "success" | "error";
+    text: string;
+  } | null>(null);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -72,6 +75,7 @@ const ContactSection: React.FC = () => {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    setAlertMsg(null);
     const validationErrors = validate();
     setErrors(validationErrors);
     if (Object.keys(validationErrors).length > 0) return;
@@ -79,32 +83,33 @@ const ContactSection: React.FC = () => {
     try {
       setSubmitting(true);
 
-      // Map contact fields -> website/lead payload
-      const payload = {
+      await sendEnquiryEmail({
         firstName: formData.name,
         lastName: formData.lastName,
         email: formData.email,
-        pincode: "", // not collected on this form
         phone: formData.phone,
-        insuranceType: formData.subject || "General Enquiry",
+        subject: formData.subject,
         message: formData.message,
-      };
+        insuranceType: formData.subject || "General Enquiry",
+        formName: "Contact Us — Enquiry Form",
+      });
 
-      const { data } = await axios.post(
-        "https://agent-backend.solisinsurify.com/website/lead",
-        payload,
-        { headers: { "Content-Type": "application/json", Accept: "*/*" } }
-      );
-
-      alert(`Form submitted successfully!`);
+      setAlertMsg({
+        type: "success",
+        text: "Thank you! Your message has been sent. We’ll get back to you shortly.",
+      });
       setFormData(initialFormData);
       setErrors({});
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error(error);
-      alert(
-        error?.response?.data?.message ||
-          "Error sending message. Please try again."
-      );
+      const e = error as { text?: string; message?: string };
+      setAlertMsg({
+        type: "error",
+        text:
+          e?.text ||
+          e?.message ||
+          "Error sending message. Please try again.",
+      });
     } finally {
       setSubmitting(false);
     }
@@ -115,7 +120,7 @@ const ContactSection: React.FC = () => {
       <section className="py-16 bg-white mt-16">
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[#2D3691] mb-4">Get In Touch</h2>
+            <h1 className="text-3xl font-bold text-[#2D3691] mb-4">Contact Solis Insurify</h1>
             <p className="text-gray-600 max-w-2xl mx-auto">
               Reach out to our team of experts for prompt assistance with your insurance-related queries.
             </p>
@@ -158,7 +163,7 @@ const ContactSection: React.FC = () => {
                       <h4 className="font-medium text-gray-700 text-left">Email</h4>
                       <p className="text-gray-600">
                         <a
-                          href="mailto:solis@solisinsurify.in"
+                          href="mailto:solisinsurify@solisinsurify.com"
                           className="hover:underline text-gray-700"
                         >
                           solisinsurify@solisinsurify.com
@@ -225,6 +230,19 @@ const ContactSection: React.FC = () => {
                 <h3 className="text-xl font-bold text-gray-700 mb-6 text-left">Enquiry Form</h3>
 
                 <form onSubmit={handleSubmit}>
+                  {alertMsg && (
+                    <div
+                      role="alert"
+                      className={`mb-4 rounded-lg border px-4 py-3 text-sm text-left ${
+                        alertMsg.type === "success"
+                          ? "border-green-300 bg-green-50 text-green-700"
+                          : "border-red-300 bg-red-50 text-red-700"
+                      }`}
+                    >
+                      {alertMsg.text}
+                    </div>
+                  )}
+
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div>
                       <label className="block text-gray-700 text-sm font-medium mb-2 text-left">

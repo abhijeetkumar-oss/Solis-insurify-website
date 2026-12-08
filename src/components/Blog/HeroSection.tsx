@@ -93,15 +93,16 @@ export default function HeroSection({ blog }: HeroSectionProps) {
             <span>{publishedDate}</span>
           </div>
 
-          <h1 className="text-2xl md:text-3xl font-regular mb-4 text-gray-800">
+          {/* h2 — the listing page owns its single H1 */}
+          <h2 className="text-2xl md:text-3xl font-regular mb-4 text-gray-800">
             {blog.title}
-          </h1>
+          </h2>
 
           {/* ✅ Plain text teaser (max 200 chars) */}
           <p className="text-gray-700 mb-6 leading-relaxed">{teaser}</p>
 
           <Link
-            href={`/blog/${blog.slug}`}
+            href={`/blog/post?slug=${blog.slug}`}
             className="inline-block border border-gray-800 px-5 py-2 rounded hover:bg-gray-200 transition text-gray-700"
           >
             Read More

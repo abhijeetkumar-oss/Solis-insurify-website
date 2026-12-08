@@ -2,10 +2,9 @@
 
 import { useState } from 'react';
 import Image, { StaticImageData } from "next/image";
-import Head from 'next/head';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import plansData from '../../data/groupPlanData';
+import { groupFaqs } from "../../data/insuranceFaqs";
 
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
@@ -41,7 +40,7 @@ type Plan = {
   premium: string;
 };
 type ServiceItem = {
-  icon: any; // StaticImageData for Next.js
+  icon: string | import("next/image").StaticImageData;
   title: string;
 };
 type FAQ = {
@@ -99,32 +98,7 @@ const service = {
     { icon: Personal, title: 'Personal Accidental' },
     { icon: Top, title: 'Top-up Health' },
   ] as ServiceItem[],
-  faq: [
-    {
-      question: "What is Group Insurance?",
-      answer: "Group insurance provides coverage to a group of people—usually employees—under a single policy, offering uniform benefits at reduced costs."
-    },
-    {
-      question: "Who is eligible for group insurance policies?",
-      answer: "Employees of a company, members of an organization or professional groups are typically eligible for group insurance coverage."
-    },
-    {
-      question: "Can we customize group insurance plans?",
-      answer: "Yes, group insurance plans can be tailored with add-ons and coverage options to suit your team’s specific needs."
-    },
-    {
-      question: "What are the tax benefits of group insurance for employers?",
-      answer: "Premiums paid for group insurance are usually considered a business expense and may be eligible for tax deductions."
-    },
-    {
-      question: "How is the premium calculated in group insurance?",
-      answer: "Premiums are based on group size, age distribution, coverage type and claim history, often resulting in lower per-person costs."
-    },
-    {
-      question: "How do claims work under group insurance?",
-      answer: "Employees can file claims directly with the insurer or through a TPA, with support from the employer for documentation and processing."
-    }
-  ] as FAQ[],
+  faq: groupFaqs,
   resources: [
     {
       image: "https://media.istockphoto.com/id/1226082621/photo/insurance-concept-stack-of-wooden-blocks-with-words-life-health-legal-expenses-business-house.jpg?s=612x612&w=0&k=20&c=5bKk7pRl9jewZM_nmIquyGOj4Q7BVNiYRcJC9H1smfE=",
@@ -154,7 +128,6 @@ const service = {
 const GroupInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
-  const router = useRouter();
 
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
@@ -166,17 +139,9 @@ const GroupInsuranceDetail = () => {
     title: plan.title,
   }));
 
-  const handleCardClick = (id: string) => {
-    router.push(`/group-insurance/${id}`);
-  };
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Head>
-        <title>{service.title} | Solis Insurance</title>
-        <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/business/insurance" />
-      </Head>
       {/* Breadcrumb */}
       <section className="relative">
         <div className="bg-[#FFF4E7] py-16 lg:py-20">
@@ -198,9 +163,13 @@ const GroupInsuranceDetail = () => {
 
             {/* Title + Subtitle now aligned exactly with breadcrumbs */}
             <div className="text-white">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
+              {/* The page keyword is the H1; the slogan below stays the visual headline. */}
+              <h1 className="text-[#2D3691] text-lg md:text-xl font-semibold mb-1 tracking-wide">
+                Group Insurance
               </h1>
+              <h2 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h2>
               <p className="text-black text-lg mb-6">
                 {service.hero.subtitle}
               </p>
@@ -287,10 +256,10 @@ const GroupInsuranceDetail = () => {
           <div className="container mx-auto px-4 sm:px-6 lg:px-12 py-6 text-center lg:w-2/3">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-6">
               {servicesData.map((serviceItem, index) => (
-                <div
+                <Link
                   key={index}
-                  onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  href={`/group-insurance/${serviceItem.id}`}
+                  className="block cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="flex items-center justify-center h-32">
                     <Image
@@ -306,7 +275,7 @@ const GroupInsuranceDetail = () => {
                       {serviceItem.title}
                     </h3>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </div>

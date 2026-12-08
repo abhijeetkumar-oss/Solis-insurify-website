@@ -3,7 +3,8 @@
 type BlogPreviewModalProps = {
   show: boolean;
   onClose: () => void;
-  data: any; // form data object with title, coverImages, sortContent, content, etc.
+  // Form data object with title, coverImages, sortContent, content, etc.
+  data: Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
 };
 
 export default function BlogPreviewModal({ show, onClose, data }: BlogPreviewModalProps) {

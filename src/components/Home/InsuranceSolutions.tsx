@@ -1,7 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 import Image from 'next/image';
-import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import BusinessInsurance from './BusinessInsurance';
 import Lifeicon from '../../../public/images/life.png';
 import Groupicon from '../../../public/images/group.png';
@@ -21,11 +21,6 @@ const servicesData = [
 
 const InsuranceSolutions = () => {
   const [activeInsuranceType, setActiveInsuranceType] = useState('personal');
-  const router = useRouter();
-
-  const handleCardClick = (servicePath: string) => {
-    router.push(servicePath);
-  };
 
   return (
     <section className="py-16 bg-gray-50">
@@ -62,30 +57,30 @@ const InsuranceSolutions = () => {
           </div>
         </div>
 
-        {activeInsuranceType === 'personal' && (
-          <div className="px-12 sm:px-4 md:px-8 lg:px-28">
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
-              {servicesData.map((service, index) => (
-                <div
-                  key={index}
-                  onClick={() => handleCardClick(service.path)}
-                  className="cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition-transform"
-                >
-                  <div className="h-32 flex items-center justify-center">
-                    <Image src={service.icon} alt={service.title} className="w-24 h-24" width={96} height={96} />
-                  </div>
-                  <div className="">
-                    <h3 className="text-sm text-center font-medium text-gray-700">{service.title}</h3>
-                  </div>
+        {/* Both panels stay in the markup and are toggled with a class, so every
+            product link is a real crawlable <a href> regardless of the active tab. */}
+        <div className={`px-12 sm:px-4 md:px-8 lg:px-28 ${activeInsuranceType === 'personal' ? '' : 'hidden'}`}>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
+            {servicesData.map((service, index) => (
+              <Link
+                key={index}
+                href={service.path}
+                className="block cursor-pointer h-42 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition-transform"
+              >
+                <div className="h-32 flex items-center justify-center">
+                  <Image src={service.icon} alt={service.title} className="w-24 h-24" width={96} height={96} />
                 </div>
-              ))}
-            </div>
+                <div className="">
+                  <h3 className="text-sm text-center font-medium text-gray-700">{service.title}</h3>
+                </div>
+              </Link>
+            ))}
           </div>
-        )}
+        </div>
 
-        {activeInsuranceType === 'business' && (
+        <div className={activeInsuranceType === 'business' ? '' : 'hidden'}>
           <BusinessInsurance />
-        )}
+        </div>
       </div>
     </section>
   );

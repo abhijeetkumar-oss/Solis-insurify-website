@@ -1,15 +1,9 @@
 // app/terms-and-conditions/page.tsx
 import React from "react";
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Terms & Conditions | Solis Insurify IMF Pvt. Ltd.",
-  description:
-    "Read the Terms & Conditions for using Solis Insurify IMF Pvt. Ltd.'s website and services as a licensed insurance broker.",
-};
+import Link from "next/link";
 
 const TermsAndConditionsPage = () => {
-  const IRDAI_LICENCE = "IMF09490920250842"; // TODO: replace with your actual licence no.
+  const IRDAI_LICENCE = "IMF09490920250842";
 
   return (
     <section className="py-16 bg-gray-50">
@@ -103,9 +97,9 @@ const TermsAndConditionsPage = () => {
             <h2 className="text-xl font-semibold mb-2">7. Data Privacy</h2>
             <p>
               Your personal data is collected and processed as per our{" "}
-              <a href="/privacy-policy" className="text-[#2D3691] underline">
+              <Link href="/privacy-policy" className="text-[#2D3691] underline">
                 Privacy Policy
-              </a>
+              </Link>
               . By using our services, you consent to our data handling practices outlined there.
             </p>
           </section>
@@ -146,7 +140,7 @@ const TermsAndConditionsPage = () => {
               <p>Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
               <p>
                 Email:{" "}
-                <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">
+                <a href="mailto:solisinsurify@solisinsurify.com" className="text-[#2D3691] underline">
                   solisinsurify@solisinsurify.com
                 </a>
               </p>
@@ -158,9 +152,9 @@ const TermsAndConditionsPage = () => {
               </p>
               <p>
                 Website:{" "}
-                <a href="/" className="text-[#2D3691] underline">
+                <Link href="/" className="text-[#2D3691] underline">
                   www.solisinsurify.com
-                </a>
+                </Link>
               </p>
             </address>
           </section>

@@ -1,0 +1,26 @@
+# Apache config for the Next.js static export on Hostinger shared hosting.
+# Lives in public_html (copied verbatim from public/ into out/ at build).
+
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Canonical host: www. The apex served the same pages with a 200, which is
+# duplicate content — every canonical, sitemap and schema URL uses www.
+RewriteCond %{HTTP_HOST} ^solisinsurify\.com$ [NC]
+RewriteRule ^ https://www.solisinsurify.com%{REQUEST_URI} [L,R=301]
+
+# trailingSlash:true emits /route/index.html — serve it via DirectoryIndex
+DirectoryIndex index.html
+
+# Custom 404 produced by the export
+ErrorDocument 404 /404.html
+
+# Long cache for content-hashed static assets
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2|png|jpg|jpeg|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

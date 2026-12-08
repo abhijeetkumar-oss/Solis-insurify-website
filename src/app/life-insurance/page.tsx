@@ -1,48 +1,45 @@
 // app/life-insurance/page.tsx
-import Script from 'next/script';
-import LifeInsuranceLanding from '@/components/Insurance/LifeInsurance';
-import Layout from '@/components/layouts/Layout';
+import type { Metadata } from "next";
+import Layout from "@/components/layouts/Layout";
+import Reveal from "@/components/embrace/Reveal";
+import { LifeInsurancePage } from "@/components/embrace/LifeInsurancePage";
+import { ContactCTA } from "@/components/embrace/ContactCTA";
+import JsonLd from "@/components/seo/JsonLd";
+import { buildMetadata, PAGE_SEO } from "@/lib/seo";
+import { breadcrumbSchema, faqSchema, serviceSchema, webPageSchema } from "@/lib/schema";
+import { lifeFaqs } from "@/data/insuranceFaqs";
 
-// 🔹 Fetch SEO data from the API inside the component
-async function getSeoData(slug: string) {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-    { cache: "no-store" }
-  );
-  if (!res.ok) {
-    return null;
-  }
-  const data = await res.json();
-  return data?.data?.[0]?.seo?.[0] || null;
-}
-export default async function LifePage() {
-  const seo = await getSeoData("life-insurance");
-  // Match the @id used by your Organization JSON-LD in app/layout.tsx
-  const ORG_ID = "https://www.solisinsurify.com/#organization";
+const seo = PAGE_SEO.lifeInsurance;
 
-  // Dynamic JSON-LD schema tag
-  const jsonLd = {
-    ...seo.schemaTag,
-    about: { "@id": ORG_ID },
-  };
+export const metadata: Metadata = buildMetadata(seo);
 
+export default function Page() {
   return (
     <>
-      {/* ✅ Inject JSON-LD schema into <head> */}
-      <Script
-        id="about-schema"
-        type="application/ld+json"
-        strategy="beforeInteractive"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      <JsonLd
+        data={[
+          webPageSchema({
+            type: "WebPage",
+            name: seo.title,
+            description: seo.description,
+            path: seo.path,
+          }),
+          breadcrumbSchema([{ name: "Life Insurance", path: seo.path }]),
+          serviceSchema({
+            name: "Life Insurance",
+            description: seo.description,
+            path: seo.path,
+            serviceType: "Life insurance advisory and distribution",
+          }),
+          faqSchema(lifeFaqs, seo.path),
+        ]}
       />
-      {/* SEO meta tags */}
-      <meta name="description" content={seo.metaDescription} />
-      <meta name="robots" content={seo.metaRobots} />
-      <link rel="canonical" href={seo.canonicalUrl} />
-      <title>{seo.metaTitle}</title>
-
-      <Layout> {/* ✅ Inject JSON-LD schema into <head> */}
-        <LifeInsuranceLanding />
+      <Layout>
+        <main className="embrace">
+          <Reveal />
+          <LifeInsurancePage />
+          <ContactCTA formName="Life Insurance — Contact section" quoteHref="#quote-form" />
+        </main>
       </Layout>
     </>
   );

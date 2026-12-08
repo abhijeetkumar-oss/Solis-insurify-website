@@ -1,15 +1,9 @@
 // app/cookie-policy/page.tsx
 import React from "react";
-import type { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Cookie Policy | Solis Insurify IMF Pvt. Ltd.",
-  description:
-    "Read the Cookie Policy of Solis Insurify IMF Pvt. Ltd. to understand how cookies and similar technologies are used on our website.",
-};
+import Link from "next/link";
 
 const CookiePolicyPage = () => {
-  const IRDAI_LICENCE = "IMF09490920250842"; // 🔄 Replace with actual licence number
+  const IRDAI_LICENCE = "IMF09490920250842";
 
   return (
     <section className="py-16 bg-gray-50">
@@ -108,7 +102,7 @@ const CookiePolicyPage = () => {
               <p>Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
               <p>
                 Email:{" "}
-                <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">
+                <a href="mailto:solisinsurify@solisinsurify.com" className="text-[#2D3691] underline">
                   solisinsurify@solisinsurify.com
                 </a>
               </p>
@@ -120,9 +114,9 @@ const CookiePolicyPage = () => {
               </p>
               <p>
                 Website:{" "}
-                <a href="/" className="text-[#2D3691] underline">
+                <Link href="/" className="text-[#2D3691] underline">
                   www.solisinsurify.com
-                </a>
+                </Link>
               </p>
             </address>
           </section>

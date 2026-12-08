@@ -1,86 +1,78 @@
-import Script from 'next/script';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Layout from '@/components/layouts/Layout';
-import PlansSection from '../../../components/PlansSection';
+import PlansSection from '@/components/PlansSection';
+import JsonLd from '@/components/seo/JsonLd';
+import { buildMetadata, planDescription } from '@/lib/seo';
+import { breadcrumbSchema, serviceSchema, faqSchema, webPageSchema } from '@/lib/schema';
 import groupPlansData from '@/data/groupPlanData';
-import ScrollToTop from '@/components/ScrollToTop';
 
 interface Props {
-    params: Promise<{ id: string }>;
+  params: Promise<{ id: string }>;
 }
 
-// 🔹 Fetch SEO data for a given slug
-async function getSeoData(slug: string) {
-    const res = await fetch(
-        `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-        { cache: "no-store" }
-    );
-    if (!res.ok) return null;
-    const data = await res.json();
-    return data.data[0]?.seo?.[0] || null;
+// Pre-render every plan page for the static export.
+export function generateStaticParams() {
+  return Object.keys(groupPlansData).map((id) => ({ id }));
 }
 
-// 🔹 Next.js Metadata for SEO
-export async function generateMetadata({ params }: Props) {
-    const { id } = await params;
-    const seo = await getSeoData(id);
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { id } = await params;
+  const plan = groupPlansData[id];
+  if (!plan) return {};
 
-    return {
-        title: seo?.metaTitle,
-        description: seo?.metaDescription,
-        openGraph: {
-            title: seo?.metaTitle,
-            description: seo?.metaDescription,
-        },
-        alternates: {
-            canonical:
-                seo?.canonicalUrl,
-        },
-        robots: seo?.metaRobots || "index, follow",
-    };
+  return buildMetadata({
+    title: `${plan.title} | Group Insurance`,
+    description: planDescription(plan.title, plan.hero?.subtitle, plan.subheading),
+    path: `/group-insurance/${id}`,
+  });
 }
 
 export default async function GroupPlanPage({ params }: Props) {
-    const { id } = await params;
-    const plan = groupPlansData[id];
-    if (!plan) return notFound();
-    const seo = await getSeoData(id);
+  const { id } = await params;
+  const plan = groupPlansData[id];
+  if (!plan) return notFound();
 
-    return (
-        <>
-            {seo?.schemaTag && (
-                <Script
-                    id={`schema-${id}`}
-                    type="application/ld+json"
-                    strategy="beforeInteractive"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify(seo.schemaTag),
-                    }}
-                />
-            )}
-            <main className='mt-14'>
-                <Layout>
-                    <PlansSection
-                        title={plan.title}
-                        icon={plan.icon}
-                        breadcrumbs={[
-                            { label: 'Home', href: '/' },
-                            { label: 'Group Insurance', href: '/group-insurance' },
-                            { label: plan.title },
-                        ]}
-                        hero={plan.hero}
-                        subheading={plan.subheading}
-                        plans={plan.plans}
-                        keyBenefits={plan.keyBenefits}
-                        faq={plan.faq}
-                        resources={plan.resources}
-                    />
-                </Layout>
-            </main>
-        </>
-    );
-}
+  const path = `/group-insurance/${id}`;
+  const description = planDescription(plan.title, plan.hero?.subtitle, plan.subheading);
 
-export async function generateStaticParams() {
-  return Object.keys(groupPlansData).map(id => ({ id }));
+  return (
+    <>
+      <JsonLd
+        data={[
+          webPageSchema({ type: 'WebPage', name: plan.title, description, path }),
+          breadcrumbSchema([
+            { name: "Group Insurance", path: "/group-insurance" },
+            { name: plan.title, path: `/group-insurance/${id}` },
+          ]),
+          serviceSchema({
+            name: plan.title,
+            description,
+            path,
+            serviceType: plan.title,
+          }),
+          faqSchema(plan.faq ?? [], path),
+        ]}
+      />
+      <main className="mt-14">
+        <Layout>
+          <PlansSection
+            title={plan.title}
+            icon={plan.icon}
+            breadcrumbs={[
+              { label: 'Home', href: '/' },
+              { label: 'Group Insurance', href: '/group-insurance' },
+              { label: plan.title },
+            ]}
+            hero={plan.hero}
+            subheading={plan.subheading}
+            plans={plan.plans}
+            keyBenefits={plan.keyBenefits}
+            faq={plan.faq}
+            resources={plan.resources}
+          />
+        </Layout>
+      </main>
+    </>
+  );
 }

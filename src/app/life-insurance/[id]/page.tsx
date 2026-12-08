@@ -1,76 +1,67 @@
-import Script from "next/script";
-import { notFound } from "next/navigation";
-import PlansSection from "../../../components/PlansSection";
-import { lifePlansData } from "../../../data/lifePlansData";
-import Layout from "@/components/layouts/Layout";
-import ScrollToTop from "@/components/ScrollToTop";
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import Layout from '@/components/layouts/Layout';
+import PlansSection from '@/components/PlansSection';
+import JsonLd from '@/components/seo/JsonLd';
+import { buildMetadata, planDescription } from '@/lib/seo';
+import { breadcrumbSchema, serviceSchema, faqSchema, webPageSchema } from '@/lib/schema';
+import { lifePlansData } from '@/data/lifePlansData';
 
-// Explicitly define params as a Promise
 interface Props {
   params: Promise<{ id: string }>;
 }
 
-// 🔹 Fetch SEO data for a given slug
-async function getSeoData(slug: string) {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-    { cache: "no-store" }
-  );
-  if (!res.ok) return null;
-  const data = await res.json();
-  return data.data[0]?.seo?.[0] || null;
+// Pre-render every plan page for the static export.
+export function generateStaticParams() {
+  return Object.keys(lifePlansData).map((id) => ({ id }));
 }
 
-// 🔹 Next.js Metadata for SEO
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const seo = await getSeoData(id);
+  const plan = lifePlansData[id];
+  if (!plan) return {};
 
-  return {
-    title: seo?.metaTitle,
-    description: seo?.metaDescription,
-    openGraph: {
-      title: seo?.metaTitle,
-      description: seo?.metaDescription,
-    },
-    alternates: {
-      canonical:
-        seo?.canonicalUrl ||
-        `${process.env.NEXT_PUBLIC_SITE_URL}/life-insurance/${id}`,
-    },
-    robots: seo?.metaRobots || "index, follow",
-  };
+  return buildMetadata({
+    title: `${plan.title} | Life Insurance`,
+    description: planDescription(plan.title, plan.hero?.subtitle, plan.subheading),
+    path: `/life-insurance/${id}`,
+  });
 }
 
-// 🔹 Page Component
 export default async function LifePlanPage({ params }: Props) {
   const { id } = await params;
   const plan = lifePlansData[id];
   if (!plan) return notFound();
-  const seo = await getSeoData(id);
+
+  const path = `/life-insurance/${id}`;
+  const description = planDescription(plan.title, plan.hero?.subtitle, plan.subheading);
 
   return (
     <>
-      {seo?.schemaTag && (
-        <Script
-          id={`schema-${id}`}
-          type="application/ld+json"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(seo.schemaTag),
-          }}
-        />
-      )}
-
-      {/* ✅ Render your React app into <body> content */}
+      <JsonLd
+        data={[
+          webPageSchema({ type: 'WebPage', name: plan.title, description, path }),
+          breadcrumbSchema([
+            { name: "Life Insurance", path: "/life-insurance" },
+            { name: plan.title, path: `/life-insurance/${id}` },
+          ]),
+          serviceSchema({
+            name: plan.title,
+            description,
+            path,
+            serviceType: plan.title,
+          }),
+          faqSchema(plan.faq ?? [], path),
+        ]}
+      />
       <main className="my-14">
         <Layout>
           <PlansSection
             title={plan.title}
             icon={plan.icon}
             breadcrumbs={[
-              { label: "Home", href: "/" },
-              { label: "Life Insurance", href: "/life-insurance" },
+              { label: 'Home', href: '/' },
+              { label: 'Life Insurance', href: '/life-insurance' },
               { label: plan.title },
             ]}
             hero={plan.hero}
@@ -81,49 +72,7 @@ export default async function LifePlanPage({ params }: Props) {
             resources={plan.resources}
           />
         </Layout>
-        <ScrollToTop />
       </main>
     </>
   );
-
 }
-
-// import { notFound } from 'next/navigation';
-// import PlansSection from '../../../components/PlansSection';
-// import { lifePlansData } from '../../../data/lifePlansData';
-// import Layout from '@/components/layouts/Layout';
-// import ScrollToTop from '@/components/ScrollToTop';
-// // Explicitly define params as a Promise
-// interface Props {
-//   params: Promise<{ id: string }>;
-// }
-// export default async function LifePlanPage({ params }: Props) {
-//   const { id } = await params;
-//   const plan = lifePlansData[id];
-//   if (!plan) return notFound();
-//   // (Optional) server logs for debugging
-//   // console.log("params.id =", id);
-//   // console.log("plansData keys =", Object.keys(plansData));
-//   // console.log("Selected plan =", plan);
-//   return (
-//     <main className='mt-14'>
-//       <Layout>
-//         <PlansSection
-//           title={plan.title}
-//           icon={plan.icon}
-//           breadcrumbs={[
-//             { label: 'Home', href: '/' },
-//             { label: 'Life Insurance', href: '/life-insurance' },
-//             { label: plan.title },
-//           ]}
-//           hero={plan.hero}
-//           subheading={plan.subheading}
-//           plans={plan.plans}
-//           keyBenefits={plan.keyBenefits}
-//           faq={plan.faq}
-//           resources={plan.resources}
-//         />
-//       </Layout>
-//     </main>
-//   );
-// }

@@ -2,9 +2,7 @@
 
 import { useState } from 'react';
 import Image, { StaticImageData } from "next/image";
-import Head from 'next/head';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import motorPlansData from '@/data/motorPlansData';
 
 import Partner from '../Home/OurPartner';
@@ -22,6 +20,7 @@ import Instant from '../../../public/images//Motor Insurance/Instant-Policy-&-Ea
 
 // react-icons for benefit and contact/FAQ icons
 import { FaShieldAlt, FaBriefcase, FaHandHoldingUsd, FaChevronUp, FaChevronDown, FaPhoneAlt, FaComments, FaWallet } from 'react-icons/fa';
+import { motorFaqs } from "../../data/insuranceFaqs";
 
 type Benefit = {
   // icon: keyof typeof iconMap;
@@ -30,7 +29,7 @@ type Benefit = {
   image: StaticImageData;
 };
 type ServiceItem = {
-  icon: any; // StaticImageData
+  icon: string | import("next/image").StaticImageData;
   title: string;
 };
 type FAQ = {
@@ -87,14 +86,7 @@ const service = {
     { icon: Four, title: '4 Wheeler' },
     { icon: Comm, title: 'Commercial' },
   ] as ServiceItem[],
-  faq: [
-    { question: "What is motor insurance?", answer: "Motor insurance is a financial safeguard for your vehicle. It protects you from expenses arising due to accidents, theft, natural disasters or third-party liabilities." },
-    { question: "Is motor insurance mandatory in India?", answer: "Yes, third-party motor insurance is legally mandatory for all vehicles in India under the Motor Vehicles Act." },
-    { question: "What is the difference between third-party and comprehensive insurance?", answer: "Third-party insurance covers only damages to others, while comprehensive insurance covers both third-party liabilities and damages to your own vehicle due to accidents, theft, fire or natural disasters." },
-    { question: "How can I renew my motor insurance policy?", answer: "You can renew it online or offline by providing your policy details, selecting coverage and making the payment before the expiry date." },
-    { question: " What documents are needed to file a motor insurance claim?", answer: "Generally, you need your insurance policy, vehicle registration certificate, driving license, FIR (if applicable) and claim form." },
-    { question: "Can I transfer my no-claim bonus (NCB) to a new vehicle?", answer: "Yes, NCB is linked to the policyholder, not the vehicle and can be transferred when you buy a new car or switch insurers." }
-  ] as FAQ[],
+  faq: motorFaqs,
   resources: [
     {
       image: "https://images.unsplash.com/photo-1558898268-92ae44e7670e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -124,7 +116,6 @@ const service = {
 const MotorInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
-  const router = useRouter();
 
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
@@ -136,17 +127,9 @@ const MotorInsuranceDetail = () => {
     title: plan.title,
   }));
 
-  const handleCardClick = (id: string) => {
-    router.push(`/motor-insurance/${id}`);
-  };
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Head>
-        <title>{service.title} | Solis Insurance</title>
-        <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/business/insurance" />
-      </Head>
       {/* Breadcrumb */}
       <section className="relative">
         <div className="bg-[#FFF4E7] py-16">
@@ -168,9 +151,13 @@ const MotorInsuranceDetail = () => {
 
             {/* Title + Subtitle now aligned exactly with breadcrumbs */}
             <div className="text-white">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
+              {/* The page keyword is the H1; the slogan below stays the visual headline. */}
+              <h1 className="text-[#2D3691] text-lg md:text-xl font-semibold mb-1 tracking-wide">
+                Motor Insurance
               </h1>
+              <h2 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h2>
               <p className="text-black text-lg mb-6">
                 {service.hero.subtitle}
               </p>
@@ -238,10 +225,10 @@ const MotorInsuranceDetail = () => {
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-8 lg:w-2/3 mx-auto">
               {servicesData.map((serviceItem, index) => (
-                <div
+                <Link
                   key={index}
-                  onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  href={`/motor-insurance/${serviceItem.id}`}
+                  className="block cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
                     <Image src={serviceItem.icon} alt={serviceItem.title} width={96} height={96} />
@@ -249,7 +236,7 @@ const MotorInsuranceDetail = () => {
                   <div className="p-2">
                     <h3 className="text-sm text-center font-medium text-gray-700">{serviceItem.title}</h3>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </div>

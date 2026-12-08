@@ -27,7 +27,7 @@ export interface Resource { image: string; title: string; description: string; l
 export interface HeroData { title: string; subtitle: string; button: { text: string; color: string; textColor: string } }
 export interface PlanData {
   title: string;
-  icon: any;
+  icon: string | import("next/image").StaticImageData;
   description: string;
   hero: HeroData;
   plans: Plan[];

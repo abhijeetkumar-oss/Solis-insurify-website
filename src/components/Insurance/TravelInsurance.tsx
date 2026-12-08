@@ -3,9 +3,7 @@
 import { useState } from 'react';
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
-import Head from 'next/head';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import Image, { StaticImageData } from 'next/image';
 import { travelPlansData } from '@/data/travelPlanData';
 import {
@@ -25,6 +23,7 @@ import {
 import Emergency from '../../../public/images/Travel Insurance/Emergency-Medical-Assistance.png';
 import Global from '../../../public/images/Travel Insurance/Global-Coverage.png';
 import Hassle from '../../../public/images/Travel Insurance/Hassle-Free-Claims.png';
+import { travelFaqs } from "../../data/insuranceFaqs";
 
 const iconMap = {
   'fas fa-shield-alt': FaShieldAlt,
@@ -90,7 +89,6 @@ const TravelInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
   const [showAll, setShowAll] = useState(false);
-  const router = useRouter();
 
   const service: Service = {
     title: "Travel Insurance",
@@ -124,32 +122,7 @@ const TravelInsuranceDetail = () => {
       }
     ],
 
-    faq: [
-      {
-        question: "What is covered under a travel insurance policy?",
-        answer: "Travel insurance typically covers medical emergencies, trip cancellations or interruptions, lost baggage, travel delays, personal accidents and passport loss. The coverage varies based on the type of plan you choose."
-      },
-      {
-        question: "Is travel insurance mandatory for international trips?",
-        answer: "Yes, many countries including Schengen, USA, UK and Canada require travel insurance for visa approval. It also ensures you're not financially burdened in case of unexpected events abroad."
-      },
-      {
-        question: "Can I buy travel insurance after starting my trip?",
-        answer: "No, travel insurance must be purchased before your journey begins. Buying after departure may invalidate coverage or restrict claim eligibility."
-      },
-      {
-        question: "Does travel insurance cover COVID-19?",
-        answer: "Yes, most modern travel insurance policies include COVID-19 coverage, including quarantine costs, trip cancellations due to positive results and emergency medical care (subject to policy terms)."
-      },
-      {
-        question: "How do I file a travel insurance claim?",
-        answer: "You can file a claim online or via the insurer’s helpline. Keep your documents—boarding pass, bills, ID proof and policy number—ready. Our team at Solis Insurify can assist you with the process end-to-end."
-      },
-      {
-        question: "Can I extend my travel insurance coverage during the trip?",
-        answer: "Yes, many insurers allow policy extensions if requested before the current policy expires. However, you must not have any pending claims or ongoing emergencies."
-      }
-    ],
+    faq: travelFaqs,
 
     resources: [
       {
@@ -180,27 +153,19 @@ const TravelInsuranceDetail = () => {
   // Build service card data from imported data
   const servicesData: PlanCard[] = Object.entries(travelPlansData).map(([id, plan]) => ({
     id,
-    icon: (plan as any).icon,
-    title: (plan as any).title as string,
+    icon: (plan as { icon: string | import("next/image").StaticImageData; title: string }).icon,
+    title: (plan as { icon?: string | import("next/image").StaticImageData; title: string }).title,
   }));
 
-  const handleCardClick = (id: string) => {
-    router.push(`/travel-insurance/${id}`);
-  };
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
   // Use the actual list we built (servicesData), not service.servicesData
-  const visibleServices = showAll ? servicesData : servicesData.slice(0, VISIBLE_COUNT);
+  const visibleCount = showAll ? servicesData.length : VISIBLE_COUNT;
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Head>
-        <title>{service.title} | Solis Insurance</title>
-        <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/business/travelinsurance" />
-      </Head>
       {/* Breadcrumb */}
       <section className="relative">
         <div className="bg-[#FFF4E7] py-16 lg:py-20">
@@ -222,9 +187,13 @@ const TravelInsuranceDetail = () => {
 
             {/* Title + Subtitle now aligned exactly with breadcrumbs */}
             <div className="text-white">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
+              {/* The page keyword is the H1; the slogan below stays the visual headline. */}
+              <h1 className="text-[#2D3691] text-lg md:text-xl font-semibold mb-1 tracking-wide">
+                Travel Insurance
               </h1>
+              <h2 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h2>
               <p className="text-black text-lg mb-6">
                 {service.hero.subtitle}
               </p>
@@ -289,11 +258,11 @@ const TravelInsuranceDetail = () => {
           </p>
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
-              {visibleServices.map((serviceItem) => (
-                <div
+              {servicesData.map((serviceItem, index) => (
+                <Link
                   key={serviceItem.id}
-                  onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  href={`/travel-insurance/${serviceItem.id}`}
+                  className={`block cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1${index < visibleCount ? "" : " hidden"}`}
                 >
                   <div className="h-32 flex items-center justify-center">
                     <Image
@@ -307,7 +276,7 @@ const TravelInsuranceDetail = () => {
                   <div className="p-2">
                     <h3 className="text-sm text-center font-medium text-gray-700">{serviceItem.title}</h3>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
             {/* View More / View Less */}

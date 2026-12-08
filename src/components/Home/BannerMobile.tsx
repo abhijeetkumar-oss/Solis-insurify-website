@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 type Props = {
     image: string;
@@ -24,7 +25,8 @@ const BannerMobile: React.FC<Props> = ({
             <div className="flex flex-row items-center justify-between">
                 {/* Text Left */}
                 <div className="flex-2 text-left md:pl-8">
-                    <h1 className="font-[900] text-[14px] md:text-[24px] leading-snug mb-1">{heading}</h1>
+                    {/* h2 — see BannerDesktop: one H1 per page, owned by the page. */}
+                    <h2 className="font-[900] text-[14px] md:text-[24px] leading-snug mb-1">{heading}</h2>
                     <p className="text-[11px] md:text-[14px] mb-2">{subheading}</p>
                     <p className="text-[12px] md:text-[16px] font-bold">{paraheading}</p>
                 </div>
@@ -48,12 +50,12 @@ const BannerMobile: React.FC<Props> = ({
                 >
                     {button1}
                 </button>
-                <a
+                <Link
                     href="/contact-us"
                     className="border border-[#F26422] text-[#F26422] px-4 py-2 rounded-md text-xs font-semibold text-center"
                 >
                     {button2}
-                </a>
+                </Link>
             </div>
 
         </section>

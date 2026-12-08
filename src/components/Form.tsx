@@ -3,6 +3,7 @@ import Image from "next/image";
 import React, { useState, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { FaChevronDown, FaChevronUp, FaCalendarAlt, FaArrowRight } from "react-icons/fa";
+import { sendEnquiryEmail } from "@/utils/emailjs";
 
 const insuranceTypes = [
   "Health Insurance",
@@ -27,6 +28,7 @@ const GetForm: React.FC = () => {
   const [errors, setErrors] = useState<{ [key: string]: string }>({});
   const [submitting, setSubmitting] = useState(false);
   const [pincode, setPincode] = useState("");
+  const [formAlert, setFormAlert] = useState<{ type: "success" | "error"; text: string } | null>(null);
 
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -70,24 +72,20 @@ const GetForm: React.FC = () => {
   const submitForm = async () => {
     setSubmitting(true);
     try {
-      const response = await fetch("https://agent-backend.solisinsurify.com/website/lead", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "*/*" },
-        body: JSON.stringify({
-          firstName: name,
-          lastName: lastname,
-          email,
-          pincode,
-          phone,
-          insuranceType: selectedType, // will be "Life Insurance" by default
-          message: "",
-        }),
+      await sendEnquiryEmail({
+        firstName: name,
+        lastName: lastname,
+        email,
+        phone,
+        pincode,
+        insuranceType: selectedType, // will be "Life Insurance" by default
+        formName: "Get a Quote — Banner Form",
       });
 
-      if (!response.ok) throw new Error("Failed to submit");
-
-      await response.json();
-      alert("Form submitted successfully! We’ll contact you shortly.");
+      setFormAlert({
+        type: "success",
+        text: "Form submitted successfully! We’ll contact you shortly.",
+      });
 
       // Reset form fields (keep default selection)
       setName("");
@@ -96,9 +94,13 @@ const GetForm: React.FC = () => {
       setPincode("");
       setPhone("");
       setEmail("");
-    } catch (err) {
+    } catch (err: unknown) {
       console.error(err);
-      alert("Submission failed. Please try again.");
+      const e = err as { text?: string; message?: string };
+      setFormAlert({
+        type: "error",
+        text: e?.text || e?.message || "Submission failed. Please try again.",
+      });
     } finally {
       setSubmitting(false);
     }
@@ -106,6 +108,7 @@ const GetForm: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    setFormAlert(null);
     const validationErrors = validate();
     setErrors(validationErrors);
     if (Object.keys(validationErrors).length === 0) submitForm();
@@ -126,6 +129,19 @@ const GetForm: React.FC = () => {
       <p className="mt-1 text-sm text-gray-500 text-center">
         Tell us a few details and we’ll get back to you shortly.
       </p>
+
+      {formAlert && (
+        <div
+          role="alert"
+          className={`mt-6 rounded-lg border px-4 py-3 text-sm ${
+            formAlert.type === "success"
+              ? "border-green-300 bg-green-50 text-green-700"
+              : "border-red-300 bg-red-50 text-red-700"
+          }`}
+        >
+          {formAlert.text}
+        </div>
+      )}
 
       {/* First Name and Last Name */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mt-8 mb-6">

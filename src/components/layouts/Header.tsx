@@ -22,14 +22,16 @@ const Header: React.FC = () => {
   useEffect(() => {
     setMobileOpen(false);
   }, [pathname]);
-  const navLinks = [
+  const navLinks: { name: string; path: string; external?: boolean }[] = [
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about-us' },
     { name: 'Products & Services', path: '/products&services' },
     { name: 'Insurance Awareness', path: '/insurance-awareness' },
     { name: 'Advisory Services', path: '/advisory-services' },
     // { name: 'Key People', path: '/key-people' },
-    // { name: 'Contact Us', path: '/contact-us' },
+    { name: 'Blog', path: '/blog' },
+    { name: 'IRDAI Order', path: '/doc/irdai-order-solis-insurify.pdf', external: true },
+    { name: 'Contact Us', path: '/contact-us' },
   ];
   return (
     <header
@@ -44,7 +46,7 @@ const Header: React.FC = () => {
             <Link href="/" aria-label="SolisInsurify home">
               <Image
                 src={Logo}
-                alt="SolisInsurify Logo"
+                alt="Solis Insurify logo"
                 className="w-24 sm:w-24 md:w-28 lg:w-32 cursor-pointer"
                 priority
               />
@@ -61,6 +63,16 @@ const Header: React.FC = () => {
                     </li>
                   ) : (
                     <li key={link.name}>
+                      {link.external ? (
+                        <a
+                          href={link.path}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-[16px] text-gray-800 hover:text-[#F26422]"
+                        >
+                          {link.name}
+                        </a>
+                      ) : (
                       <Link
                         href={link.path}
                         className={`font-[16px] ${pathname === link.path ? 'text-[#F26422]' : 'text-gray-800'
@@ -68,6 +80,7 @@ const Header: React.FC = () => {
                       >
                         {link.name}
                       </Link>
+                      )}
                     </li>
                   )
                 )}
@@ -130,7 +143,7 @@ const Header: React.FC = () => {
                     aria-label="SolisInsurify home"
                     onClick={() => setMobileOpen(false)}
                   >
-                    <Image src={Logo} alt="Logo" className="w-24" />
+                    <Image src={Logo} alt="Solis Insurify logo" className="w-24" />
                   </Link>
                   <button
                     onClick={() => setMobileOpen(false)}
@@ -151,6 +164,17 @@ const Header: React.FC = () => {
                         </li>
                       ) : (
                         <li key={link.name}>
+                          {link.external ? (
+                            <a
+                              href={link.path}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-gray-800 hover:text-[#F26422] text-[18px]"
+                              onClick={() => setMobileOpen(false)}
+                            >
+                              {link.name}
+                            </a>
+                          ) : (
                           <Link
                             href={link.path}
                             className={`text-gray-800 hover:text-[#F26422] text-[18px] ${pathname === link.path ? 'text-[#F26422]' : ''
@@ -159,6 +183,7 @@ const Header: React.FC = () => {
                           >
                             {link.name}
                           </Link>
+                          )}
                         </li>
                       )
                     )}

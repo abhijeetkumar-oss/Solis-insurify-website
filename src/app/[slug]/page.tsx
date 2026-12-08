@@ -1,70 +1,63 @@
-import Script from 'next/script';
-import { notFound } from "next/navigation";
-import Layout from "@/components/layouts/Layout";
-import PlansSection from "@/components/PlansSection";
-import { nonMotorPages } from "@/data/nonMotorData";
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import Layout from '@/components/layouts/Layout';
+import PlansSection from '@/components/PlansSection';
+import JsonLd from '@/components/seo/JsonLd';
+import { buildMetadata, planDescription } from '@/lib/seo';
+import { breadcrumbSchema, serviceSchema, faqSchema, webPageSchema } from '@/lib/schema';
+import { nonMotorPages } from '@/data/nonMotorData';
 
-// 1) Route params type (Promise is preserved)
-interface RouteParams {
+interface Props {
   params: Promise<{ slug: string }>;
 }
 
-async function getSeoData(slug: string) {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-    { cache: "no-store" }
-  );
-  if (!res.ok) return null;
-  const data = await res.json();
-  return data.data[0]?.seo?.[0] || null;
+// Pre-render every plan page for the static export.
+export function generateStaticParams() {
+  return Object.keys(nonMotorPages).map((slug) => ({ slug }));
 }
 
-// 🔹 Next.js Metadata for SEO
-export async function generateMetadata({ params }: RouteParams) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const seo = await getSeoData(slug);
+  const plan = nonMotorPages[slug as keyof typeof nonMotorPages];
+  if (!plan) return {};
 
-  return {
-    title: seo?.metaTitle,
-    description: seo?.metaDescription,
-    openGraph: {
-      title: seo?.metaTitle,
-      description: seo?.metaDescription,
-    },
-    alternates: {
-      canonical:
-        seo?.canonicalUrl,
-    },
-    robots: seo?.metaRobots || "index, follow",
-  };
+  return buildMetadata({
+    title: `${plan.title}`,
+    description: planDescription(plan.title, plan.hero?.subtitle, plan.subheading),
+    path: `/${slug}`,
+  });
 }
-// 4) Page component (mark async and await params)
-export default async function NonMotorPlanPage({ params }: RouteParams) {
-  const { slug } = await params;
 
-  // ✅ No NonMotorSeo type used here
+export default async function NonMotorPlanPage({ params }: Props) {
+  const { slug } = await params;
   const plan = nonMotorPages[slug as keyof typeof nonMotorPages];
   if (!plan) return notFound();
-  const seo = await getSeoData(slug);
+
+  const path = `/${slug}`;
+  const description = planDescription(plan.title, plan.hero?.subtitle, plan.subheading);
+
   return (
     <>
-      {seo?.schemaTag && (
-        <Script
-          id={`schema-${slug}`}
-          type="application/ld+json"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(seo.schemaTag),
-          }}
-        />
-      )}
+      <JsonLd
+        data={[
+          webPageSchema({ type: 'WebPage', name: plan.title, description, path }),
+          breadcrumbSchema([{ name: plan.title, path: `/${slug}` }]),
+          serviceSchema({
+            name: plan.title,
+            description,
+            path,
+            serviceType: plan.title,
+          }),
+          faqSchema(plan.faq ?? [], path),
+        ]}
+      />
       <main className="mt-14">
         <Layout>
           <PlansSection
             title={plan.title}
             icon={plan.icon}
             breadcrumbs={[
-              { label: "Home", href: "/" },
+              { label: 'Home', href: '/' },
               { label: plan.title },
             ]}
             hero={plan.hero}
@@ -78,9 +71,4 @@ export default async function NonMotorPlanPage({ params }: RouteParams) {
       </main>
     </>
   );
-}
-
-// 6) Static params
-export function generateStaticParams() {
-  return Object.keys(nonMotorPages).map((slug) => ({ slug }));
 }

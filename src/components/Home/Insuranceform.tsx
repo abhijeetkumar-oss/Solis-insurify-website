@@ -1,6 +1,7 @@
 'use client';
 import React, { useState, useRef, useEffect } from "react";
 import { FaChevronDown, FaChevronUp, FaArrowRight } from "react-icons/fa";
+import { sendEnquiryEmail } from "@/utils/emailjs";
 
 const insuranceTypes: string[] = [
   "Health Insurance",
@@ -63,30 +64,15 @@ const InsuranceForm: React.FC = () => {
 
     try {
       setSubmitting(true);
-      const res = await fetch("https://agent-backend.solisinsurify.com/website/lead", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "*/*" },
-        body: JSON.stringify({
-          firstName: name,
-          lastName: lastname,
-          email,
-          pincode,
-          phone,
-          insuranceType: selectedType,
-          message: "",
-        }),
+      await sendEnquiryEmail({
+        firstName: name,
+        lastName: lastname,
+        email,
+        phone,
+        pincode,
+        insuranceType: selectedType,
+        formName: "Home — Insurance Enquiry Form",
       });
-
-      const text = await res.text();
-      const maybeJson = (() => {
-        try { return JSON.parse(text); } catch { return null; }
-      })();
-
-      if (!res.ok) {
-        const serverMsg =
-          (maybeJson && (maybeJson.message || maybeJson.error)) || text || "Submission failed.";
-        throw new Error(serverMsg);
-      }
 
       // Success UI
       setFormAlert({ type: "success", text: "Form submitted successfully! We’ll contact you shortly." });
@@ -97,8 +83,13 @@ const InsuranceForm: React.FC = () => {
       setPhone("");
       setEmail("");
       setPincode("");
-    } catch (err: any) {
-      setFormAlert({ type: "error", text: err?.message || "Submission failed. Please try again." });
+    } catch (err: unknown) {
+      console.error(err);
+      const e = err as { text?: string; message?: string };
+      setFormAlert({
+        type: "error",
+        text: e?.text || e?.message || "Submission failed. Please try again.",
+      });
     } finally {
       setSubmitting(false);
     }

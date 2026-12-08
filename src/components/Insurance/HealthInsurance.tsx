@@ -2,10 +2,11 @@
 
 import { useState } from 'react';
 import Image, { StaticImageData } from "next/image";
+import Link from 'next/link';
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
-import { useRouter } from 'next/navigation';
 import healthPlansData from '../../data/healthPlanData';
+import { healthFaqs } from '../../data/insuranceFaqs';
 import Medical from '../../../public/images/Health Insurance/Covers-Medical-Bills.png'
 import Cashless from '../../../public/images/Health Insurance/Cashless-Treatment.png'
 import Tax from '../../../public/images/Health Insurance/Tax-Benefits.png'
@@ -72,7 +73,6 @@ const iconMap: { [key: string]: React.ElementType } = {
 export default function HealthInsuranceLanding() {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
-  const router = useRouter();
 
   // You would typically fetch this from your data source
   const service: Service = {
@@ -111,14 +111,7 @@ export default function HealthInsuranceLanding() {
       { icon: "/images/PlanIcon/portbusi.png", title: 'Health (Port Business)' },
       { icon: "/images/PlanIcon/newbusi.png", title: 'Health (New Business)' },
     ],
-    faq: [
-      { question: "What is health insurance and why do I need it?", answer: "Health insurance covers your medical and hospital expenses, protecting you from high healthcare costs. It ensures you get quality treatment without financial stress, giving peace of mind during medical emergencies." },
-      { question: "What is cashless hospitalization?", answer: "It lets you get treated at network hospitals without paying upfront, as the insurer pays directly." },
-      { question: "Can I port my current health insurance policy?", answer: "Yes, you can switch to a new insurer while keeping benefits like waiting periods, for better coverage or service." },
-      { question: "What is covered under health insurance?", answer: "Health insurance typically covers hospitalisation, surgeries, doctor fees, medicines and pre- and post-hospitalisation expenses. Some plans also cover daycare procedures and critical illnesses." },
-      { question: "Are there any tax benefits for buying health insurance?", answer: "NCB is a reward for not making any claims in a policy year, usually given as a discount on your premium or an increase in your sum insured at no extra cost." },
-      { question: "What is a No Claim Bonus (NCB)?", answer: "NCB is a reward for not making any claims in a policy year, usually given as a discount on your premium or an increase in your sum insured at no extra cost." },
-    ],
+    faq: healthFaqs,
     resources: [
       {
         image: "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=1200&auto=format&fit=crop",
@@ -155,9 +148,6 @@ export default function HealthInsuranceLanding() {
     title: plan.title,
   }));
 
-  const handleCardClick = (id: string) => {
-    router.push(`/health-insurance/${id}`);
-  };
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -169,9 +159,9 @@ export default function HealthInsuranceLanding() {
             <nav className="py-8" aria-label="Breadcrumb">
               <ol className="flex items-center space-x-0 text-sm text-gray-600">
                 <li>
-                  <a href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
+                  <Link href="/" className="hover:text-[#2D3691] text-[#2d369194] font-medium">
                     Home
-                  </a>
+                  </Link>
                 </li>
                 <li>
                   <span className="mx-2 text-gray-400">/</span>
@@ -182,9 +172,13 @@ export default function HealthInsuranceLanding() {
 
             {/* Title + Subtitle now aligned exactly with breadcrumbs */}
             <div className="text-white">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
+              {/* The page keyword is the H1; the slogan below stays the visual headline. */}
+              <h1 className="text-[#2D3691] text-lg md:text-xl font-semibold mb-1 tracking-wide">
+                Health Insurance
               </h1>
+              <h2 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h2>
               <p className="text-black text-lg mb-6">
                 {service.hero.subtitle}
               </p>
@@ -250,10 +244,10 @@ export default function HealthInsuranceLanding() {
           <div className="px-12 sm:px-4 md:px-8 lg:px-28 lg:w-1/2 mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
               {servicesData.map((serviceItem, index) => (
-                <div
+                <Link
                   key={index}
-                  onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  href={`/health-insurance/${serviceItem.id}`}
+                  className="block cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
                 >
                   <div className="h-32 flex items-center justify-center">
                     {/* If using public/PlanIcon, use / prefix, else static import for next/image */}
@@ -262,7 +256,7 @@ export default function HealthInsuranceLanding() {
                   <div className="p-2">
                     <h3 className="text-sm text-center font-medium text-gray-700">{serviceItem.title}</h3>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </div>

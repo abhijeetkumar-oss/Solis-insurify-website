@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import Link from "next/link";
 
 const PrivacyPolicyPage = () => {
   return (
@@ -90,7 +91,7 @@ const PrivacyPolicyPage = () => {
             <h2 className="text-xl font-semibold mb-2">9. Disclaimer & “As-Is” Basis
 </h2>
             <p>
-         All content on our site and platform is provided "as-is," without warranties of any kind—express or implied—including accuracy or fitness for a particular purpose. Your use of our services is at your own risk.
+         All content on our site and platform is provided &quot;as-is,&quot; without warranties of any kind—express or implied—including accuracy or fitness for a particular purpose. Your use of our services is at your own risk.
             </p>
           </div>
           <div>
@@ -125,9 +126,9 @@ const PrivacyPolicyPage = () => {
               <p>Solis Insurify IMF Pvt. Ltd.</p>
               <p>License: IMF09490920250842</p>
               <p>Ground Floor, Plot No 127, Sector 44, Gurugram, Haryana 122003</p>
-              <p>Email: <a href="mailto:solis@solisinsurify.in" className="text-[#2D3691] underline">solisinsurify@solisinsurify.com</a></p>
+              <p>Email: <a href="mailto:solisinsurify@solisinsurify.com" className="text-[#2D3691] underline">solisinsurify@solisinsurify.com</a></p>
               <p>Phone: <a href="tel:+919899476000" className="text-[#2D3691] underline">+91 9899476000</a></p>
-              <p>Website: <a href="/" className="text-[#2D3691] underline">www.solisinsurify.com</a></p>
+              <p>Website: <Link href="/" className="text-[#2D3691] underline">www.solisinsurify.com</Link></p>
             </address>
           </div>
         </div>

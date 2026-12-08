@@ -48,7 +48,7 @@ type Plan = {
 };
 type KeyBenefit = {
   icon?: string;
-  image?: any;
+  image?: string | import("next/image").StaticImageData;
   title: string;
   desc: string;
 };
@@ -58,10 +58,10 @@ type HeroSection = { title: string; subtitle: string; button: { text: string; co
 
 type PlansSectionProps = {
   title: string;
-  icon?: any;
+  icon?: string | import("next/image").StaticImageData;
   breadcrumbs: { label: string; href?: string }[];
   hero: HeroSection;
-  FormComponent?: React.ComponentType<any>;
+  FormComponent?: React.ComponentType;
   subheading?: string;
   plans: Plan[];
   keyBenefits: KeyBenefit[];
@@ -125,7 +125,7 @@ const iconMap: Record<string, IconType> = {
 };
 
 // map string token -> imported image
-const imageIconMap: Record<string, any> = {
+const imageIconMap: Record<string, import("next/image").StaticImageData> = {
   Aditya, Manipal, Niva, Relience, Care, Indiafirst, Hdfc, Icici, NewIndia, Orintal, Axix, Icicilom, Pnb, Hdfcergo, Iffcotokio, United, Fire // use icon: 'Aditya' in data to show this PNG
 };
 

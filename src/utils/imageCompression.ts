@@ -45,7 +45,7 @@ export async function compressImage(
         ctx.drawImage(img, 0, 0, width, height);
 
         // Try different quality levels to meet size requirement
-        let quality = 0.9;
+        const quality = 0.9;
         const maxSizeBytes = maxSizeMB * 1024 * 1024;
 
         const tryCompress = (q: number) => {

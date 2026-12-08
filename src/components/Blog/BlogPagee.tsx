@@ -2,19 +2,7 @@
 import { useState, useEffect } from 'react';
 import BlogCard from '@/components/Blog/BlogCard';
 import HeroSection from '../Blog/HeroSection';
-
-interface Blog {
-  id?: string;
-  slug: string;
-  title: string;
-  author?: string;
-  category?: string;
-  coverImages?: string[];
-  coverImageAlts?: string[];
-  publishedDate: string;
-  sortContent?: string;
-  content?: string;
-}
+import { fetchAllBlogs, type Blog } from '@/lib/blogs';
 
 export default function BlogPagee() {
   const [blogs, setBlogs] = useState<Blog[]>([]);
@@ -23,30 +11,14 @@ export default function BlogPagee() {
   const [visibleCount, setVisibleCount] = useState<number>(6);
 
   useEffect(() => {
-    fetch('https://agent-backend.solisinsurify.com/website/blogs')
-      .then(res => res.json())
-      .then((data: any[]) => {
-        const mapped: Blog[] = data.map(blog => ({
-          id: blog.id,
-          slug: blog.slug,
-          title: blog.title,
-          author: blog.author,
-          category: blog.category,
-          coverImages: blog.coverImages,
-          coverImageAlts: blog.coverImageAlts,
-          publishedDate: blog.publishedDate,
-          sortContent: blog.sortContent,
-          content: blog.content,
-        }));
-
-        const sorted = mapped.sort(
-          (a, b) =>
-            new Date(b.publishedDate).getTime() -
-            new Date(a.publishedDate).getTime()
-        );
-        setBlogs(sorted);
-      })
-      .catch(err => console.error('Blog fetch error:', err));
+    let active = true;
+    // Already sorted newest-first; includes the in-repo posts.
+    fetchAllBlogs().then(data => {
+      if (active) setBlogs(data);
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   const latestBlog = blogs[0];

@@ -1,50 +1,23 @@
-import Script from "next/script";
+// app/key-people/page.tsx
+import type { Metadata } from "next";
 import Layout from "@/components/layouts/Layout";
-// import Leadership from '@/components/KeyPeople/Leadership';
+// import Leadership from "@/components/KeyPeople/Leadership";
 
-// 🔹 Fetch SEO data from the API inside the component
-async function getSeoData(slug: string) {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-    { cache: "no-store" }
-  );
-  if (!res.ok) {
-    return null;
-  }
-  const data = await res.json();
-  return data?.data?.[0]?.seo?.[0] || null;
-}
+import { buildMetadata, PAGE_SEO } from "@/lib/seo";
 
-export default async function ContactPage() {
-   const seo = await getSeoData("key-people");
-  // Match the @id used by your Organization JSON-LD in app/layout.tsx
-  const ORG_ID = "https://www.solisinsurify.com/#organization";
+const seo = PAGE_SEO.keyPeople;
 
-  // Dynamic JSON-LD schema tag
-  const jsonLd = {
-    ...seo.schemaTag,
-    about: { "@id": ORG_ID },
-  };
- 
+// The leadership content is intentionally hidden (see commit d0bd969), so this
+// route currently renders nothing. Keep it out of the index — an empty
+// indexable page is a negative quality signal — and out of the sitemap.
+// Remove `noindex` here and the exclusion in scripts/generate-sitemaps.mjs
+// when <Leadership /> is restored.
+export const metadata: Metadata = buildMetadata({ ...seo, noindex: true });
+
+export default function Page() {
   return (
-    <>
-    {/* ✅ Inject JSON-LD schema into <head> */}
-      <Script
-        id="about-schema"
-        type="application/ld+json"
-        strategy="beforeInteractive" 
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-       {/* SEO meta tags */}
-      <meta name="description" content={seo.metaDescription} />
-      <meta name="robots" content={seo.metaRobots} />
-      <link rel="canonical" href={seo.canonicalUrl} />
-      <title>{seo.metaTitle}</title>
-
     <Layout>
-     <div>{/* <Leadership /> */}</div>
+      <div>{/* <Leadership /> */}</div>
     </Layout>
-    </>
   );
 }
-

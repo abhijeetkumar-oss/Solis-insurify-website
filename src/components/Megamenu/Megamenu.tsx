@@ -148,7 +148,9 @@ const categories: Category[] = [
   },
   {
     title: 'Non-motor Insurance',
-    href: '#',
+    // No dedicated hub page for non-motor; send crawlers and users to the
+    // products listing rather than a dead '#' anchor.
+    href: '/products&services',
     subBase: '',
     icon: '/images/meganonmotor.svg',
     slugMap: {

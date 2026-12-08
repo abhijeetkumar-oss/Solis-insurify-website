@@ -56,7 +56,7 @@ export default function BlogCard({ blog }: BlogCardProps) {
         </div>
 
         <Link
-          href={`/blog/${blog.slug}`}
+          href={`/blog/post?slug=${blog.slug}`}
           className="inline-block text-sm border border-gray-700 px-4 py-1.5 rounded hover:bg-gray-800 hover:text-white transition text-gray-600"
         >
           Read More

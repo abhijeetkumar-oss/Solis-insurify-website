@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
 import Advisory from "../../../public/images/advisory-services.svg";
@@ -120,9 +119,6 @@ const ducationalResources = [
 const AdvisoryServices = () => {
   return (
     <div className="min-h-screen bg-white mt-14">
-      <Head>
-        <title>Advisory - solis</title>
-      </Head>
 
       {/* Banner */}
       <section className="relative bg-[#FFF4E7] py-12">

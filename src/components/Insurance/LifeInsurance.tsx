@@ -5,7 +5,6 @@ import Image, { StaticImageData } from "next/image";
 import Partner from "../Home/OurPartner";
 import GetForm from "../Form";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { lifePlansData } from "@/data/lifePlansData";
 import Financial from '../../../public/images/Life Insurance/Financial-Security.png';
 import Tax from '../../../public/images/Life Insurance/Tax-Benefits.png';
@@ -20,6 +19,7 @@ import {
   FaComments
 } from "react-icons/fa";
 import type { IconType } from "react-icons";
+import { lifeFaqs } from "../../data/insuranceFaqs";
 
 // 1) Icon Mapping for react-icons (typed)
 const iconMap = {
@@ -92,33 +92,7 @@ const service: Service = {
       desc: "Offers tax benefits on premiums and payouts under Indian tax laws.",
     },
   ],
-  faq: [
-    {
-      question: "What is life insurance?",
-      answer:
-        "Life insurance is a financial safety net that provides a payout to your family if something happens to you. It helps cover expenses like living costs, debts or education, ensuring your loved ones are protected.",
-    },
-    {
-      question: "Why should I buy a life insurance policy?",
-      answer:
-        "Life insurance provides financial security for your loved ones in case of your untimely death. It helps cover expenses like daily living costs, debts and future goals—ensuring your family stays protected when you're not around.",
-    },
-    {
-      question: "What are the types of life insurance plans available?",
-      answer:
-        "The main types of life insurance plans include Term Insurance (pure protection), ULIPs (investment + protection), Participating Plans (with bonuses), Child Plans (for future goals), Retirement Plans (for post-retirement income) and Guaranteed Plans (fixed returns). Each plan serves different financial needs and life stages, offering flexibility and choice.",
-    },
-    {
-      question: "How does a life insurance policy work?",
-      answer:
-        "You pay regular premiums and if you pass away during the policy term, your nominee receives a payout. Some plans also offer maturity or investment benefits if you outlive the policy.",
-    },
-    {
-      question: "What are the benefits of a life insurance policy?",
-      answer:
-        "Life insurance offers financial security for your family, tax benefits, loan access and peace of mind. Some plans also help with wealth creation, ensuring your loved ones stay protected and can achieve future goals—even in uncertain times.",
-    },
-  ],
+  faq: lifeFaqs,
   resources: [
     {
       title: "Term Insurance Guide",
@@ -151,22 +125,18 @@ const service: Service = {
 // 4) Build Service Card Data from lifePlansData
 const servicesData: PlanCard[] = Object.entries(lifePlansData).map(([id, plan]) => ({
   id,
-  icon: (plan as any).icon, // keep broad to support string | StaticImageData
-  title: (plan as any).title as string,
+  icon: (plan as { icon: string | import("next/image").StaticImageData; title: string }).icon,
+  title: (plan as { icon?: string | import("next/image").StaticImageData; title: string }).title,
 }));
 
 const LifeInsuranceLanding: React.FC = () => {
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
-  const router = useRouter();
 
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
-  const handleCardClick = (id: string) => {
-    router.push(`/life-insurance/${id}`);
-  };
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -191,9 +161,13 @@ const LifeInsuranceLanding: React.FC = () => {
 
             {/* Title + Subtitle now aligned exactly with breadcrumbs */}
             <div className="text-white">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
+              {/* The page keyword is the H1; the slogan below stays the visual headline. */}
+              <h1 className="text-[#2D3691] text-lg md:text-xl font-semibold mb-1 tracking-wide">
+                Life Insurance
               </h1>
+              <h2 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h2>
               <p className="text-black text-lg mb-6">
                 {service.hero.subtitle}
               </p>
@@ -262,10 +236,10 @@ const LifeInsuranceLanding: React.FC = () => {
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-6 gap-8">
               {servicesData.map((serviceItem) => (
-                <div
+                <Link
                   key={serviceItem.id}
-                  onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition-transform"
+                  href={`/life-insurance/${serviceItem.id}`}
+                  className="block cursor-pointer bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 transition-transform"
                 >
                   <div className="flex items-center justify-center h-[120px]">
                     <Image
@@ -281,7 +255,7 @@ const LifeInsuranceLanding: React.FC = () => {
                       {serviceItem.title}
                     </h3>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
           </div>

@@ -26,7 +26,7 @@ const Footer = () => {
             <div className="container mx-auto px-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mb-12">
                     <div>
-                        <Image src={Logo} alt="SolisInsurify Logo" width={96} height={96} className="w-24 mb-2 lg:mb-0" />
+                        <Image src={Logo} alt="Solis Insurify logo" width={96} height={96} className="w-24 mb-2 lg:mb-0" />
                         <br />
                         <p className=" lg:text-[14px] text-gray-400 text-left mb-6 text-start">
                             Your trusted partner for comprehensive solutions. We are committed to protecting what matters most to you.
@@ -94,11 +94,11 @@ const Footer = () => {
                                     About Us
                                 </Link>
                             </li>
-                            {/* <li>
-                                <Link href="/products&services" className="text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
-                                    Product & Service
+                            <li>
+                                <Link href="/products&services" className="lg:text-[14px] text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
+                                    Products &amp; Services
                                 </Link>
-                            </li> */}
+                            </li>
                             <li>
                                 <Link href="/insurance-awareness" className="lg:text-[14px] text-gray-400 hover:text-[#FFFFFF] transition-colors duration-300 cursor-pointer">
                                     Insurance Awareness
@@ -251,26 +251,26 @@ const Footer = () => {
                     <div className="flex flex-col md:flex-row justify-between items-center text-gray-400">
                         <p className="mb-4 md:mb-0 ">&copy; {year} Solis Insurify IMF Pvt. Ltd., All rights reserved.</p>
                         <div className="flex space-x-2 text-sm">
-                            <a
+                            <Link
                                 href="/privacy-policy"
                                 className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
                             >
                                 Privacy Policy
-                            </a>
+                            </Link>
                             <span className="text-gray-400">|</span>
-                            <a
+                            <Link
                                 href="/terms-and-conditions"
                                 className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
                             >
                                 Terms and Conditions
-                            </a>
+                            </Link>
                             <span className="text-gray-400">|</span>
-                            <a
+                            <Link
                                 href="/cookie-policy"
                                 className="text-gray-400 hover:text-white transition-colors duration-300 cursor-pointer"
                             >
                                 Cookie Policy
-                            </a>
+                            </Link>
                         </div>
 
                     </div>

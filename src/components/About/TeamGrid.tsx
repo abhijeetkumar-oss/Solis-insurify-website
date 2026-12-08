@@ -8,7 +8,7 @@ import { FaLinkedinIn, FaTwitter, FaEnvelope } from "react-icons/fa";
 
 // ...imports unchanged
 
-const teamData: { name: string; role: string; image: any; description: string; linkedin: string; email: string }[] = [
+const teamData: { name: string; role: string; image: import("next/image").StaticImageData | string; description: string; linkedin: string; email: string }[] = [
   // {
   //   name: "Mr. Sachin Manchanda",
   //   role: "Chairman",

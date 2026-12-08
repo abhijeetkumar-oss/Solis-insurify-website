@@ -64,8 +64,8 @@ type PlanCard = {
 const servicesData: PlanCard[] = Object.entries(nonMotorPages).map(
   ([id, plan]) => ({
     id,
-    icon: (plan as any).icon as string | StaticImageData,
-    title: (plan as any).title as string,
+    icon: (plan as { icon?: string | import("next/image").StaticImageData; title: string }).icon as string | StaticImageData,
+    title: (plan as { icon?: string | import("next/image").StaticImageData; title: string }).title,
   })
 );
 
@@ -79,11 +79,15 @@ const BusinessInsuranceComponent: React.FC = () => {
   return (
     <div className="px-12 sm:px-4 md:px-8 lg:px-28">
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
-        {servicesData.slice(0, visibleCount).map((service) => (
+        {/* Every card is rendered; the ones past the fold are hidden with a class
+            rather than sliced out, so all product links stay crawlable. */}
+        {servicesData.map((service, index) => (
           <Link
             href={`/${service.id}`}
             key={service.id}
-            className="cursor-pointer h-44 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 flex flex-col items-center justify-center transition-transform"
+            className={`cursor-pointer h-44 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1 flex flex-col items-center justify-center transition-transform ${
+              index < visibleCount ? "" : "hidden"
+            }`}
           >
             <div className="flex flex-col items-center justify-center w-full px-2 py-3">
               <Image
@@ -92,7 +96,6 @@ const BusinessInsuranceComponent: React.FC = () => {
                 width={96}
                 height={96}
                 className="w-24 h-24 object-contain mb-1"
-                priority
               />
               <h3 className="text-sm text-center font-medium text-gray-700 leading-tight">
                 {service.title}

@@ -1,8 +1,6 @@
 import { NextPage } from 'next'
 
-interface Props {}
-
-const ShopInsurance: NextPage<Props> = ({}) => {
+const ShopInsurance: NextPage = () => {
   return <div></div>
 }
 

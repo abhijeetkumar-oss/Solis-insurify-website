@@ -21,7 +21,7 @@ export default function RichTextEditor({
   height = '520px',
   minHeight = '260px',
 }: Props) {
-  const editorRef = useRef<any>(null);
+  const editorRef = useRef<{ getInstance: () => { setContents: (html: string) => void } } | null>(null);
 
   // Controlled hidden input value (this is what the form submits)
   const [value, setValue] = useState<string>(initialValue ?? '');
@@ -52,7 +52,7 @@ export default function RichTextEditor({
       <input type="hidden" name={name} value={value} readOnly />
 
       <SunEditor
-        // @ts-ignore - SunEditor types are incomplete
+        // @ts-expect-error - SunEditor types are incomplete
         ref={editorRef}
         defaultValue={initialValue}
         onChange={handleChange}

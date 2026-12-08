@@ -53,8 +53,8 @@ export default function InsuranceTabsSection() {
         </div>
 
         {/* Health Insurance Products */}
-        {activeTab === "health" && (
-          <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
+        {/* Rendered always, hidden by class, so every product link stays crawlable */}
+        <div className={`grid grid-cols-1 xl:grid-cols-2 gap-8 ${activeTab === "health" ? "" : "hidden"}`}>
             {/* Mediclaim Policy */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
               <div className="flex flex-col md:flex-row">
@@ -89,7 +89,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-left text-gray-700">No medical check-up up to a certain age</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+                  <Link href="/health-insurance" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Mediclaim Policies</Link>
                 </div>
               </div>
             </div>
@@ -127,16 +127,16 @@ export default function InsuranceTabsSection() {
                       <span className="text-gray-700">Family floater options available</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+                  <Link href="/health-insurance" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Super Top-Up Health Plans</Link>
                 </div>
               </div>
             </div>
           </div>
-        )}
+
 
         {/* Life Insurance Products */}
-        {activeTab === "life" && (
-          <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
+        {/* Rendered always, hidden by class, so every product link stays crawlable */}
+        <div className={`grid grid-cols-1 xl:grid-cols-2 gap-8 ${activeTab === "life" ? "" : "hidden"}`}>
             {/* Example Card */}
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
               <div className="flex flex-col md:flex-row">
@@ -149,7 +149,7 @@ export default function InsuranceTabsSection() {
                     <h3 className="text-2xl font-bold text-gray-700">Term Insurance</h3>
                   </div>
                   <p className="text-justify text-gray-600 mb-6">
-                    Offers affordable coverage to secure your family's financial future in case of an untimely demise. Term insurance provides high coverage at low premiums for a specified period.
+                    Offers affordable coverage to secure your family&apos;s financial future in case of an untimely demise. Term insurance provides high coverage at low premiums for a specified period.
                   </p>
                   <div className="text-left space-y-3 mb-6">
                     <div className="flex items-start">
@@ -165,7 +165,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-gray-700">Tax benefits under Section 80C</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+                  <Link href="/life-insurance/term-plan" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Term Insurance</Link>
                 </div>
               </div>
             </div>
@@ -197,7 +197,7 @@ export default function InsuranceTabsSection() {
           <span className="text-gray-700">Bonus accumulation options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+      <Link href="/life-insurance" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Endowment Plans</Link>
     </div>
   </div>
 </div>
@@ -230,7 +230,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Partial withdrawal options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+      <Link href="/life-insurance/ulip" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Unit Linked Insurance Plans</Link>
     </div>
   </div>
 </div>
@@ -263,7 +263,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Partial withdrawal options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+      <Link href="/life-insurance/child-plan" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Child Insurance Plans</Link>
     </div>
   </div>
 </div>
@@ -302,17 +302,17 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Option to receive lump sum or annuity</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+      <Link href="/life-insurance/retirement-plan" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Pension Plans</Link>
     </div>
   </div>
 </div>
 
           </div>
-        )}
+
 
         {/* Other Insurance Products */}
-        {activeTab === "other" && (
-          <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
+        {/* Rendered always, hidden by class, so every product link stays crawlable */}
+        <div className={`grid grid-cols-1 xl:grid-cols-2 gap-8 ${activeTab === "other" ? "" : "hidden"}`}>
             <div className="bg-white rounded-xl shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
               <div className="flex flex-col md:flex-row">
                 <div className="md:w-2/5 h-64 md:h-auto overflow-hidden relative">
@@ -340,7 +340,7 @@ export default function InsuranceTabsSection() {
                       <span className="text-left text-gray-700">Add-on covers for additional protection</span>
                     </div>
                   </div>
-                  <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+                  <Link href="/fire-insurance" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Fire Insurance</Link>
                 </div>
               </div>
             </div>
@@ -411,7 +411,7 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Coverage for all modes of transport</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+      <Link href="/marine-insurance" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Marine Insurance</Link>
     </div>
   </div>
 </div>
@@ -450,13 +450,13 @@ export default function InsuranceTabsSection() {
           <span className="text-left text-gray-700">Professional indemnity options</span>
         </div>
       </div>
-      <button className="bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Learn More</button>
+      <Link href="/public-liability-insurance" className="inline-block bg-[#2D3691] text-white px-6 py-2 rounded-lg font-medium hover:bg-[#232a70] transition-colors duration-300 !rounded-button lg:whitespace-nowrap cursor-pointer">Explore Liability Insurance</Link>
     </div>
   </div>
 </div>
 
           </div>
-        )}
+
       </div>
     </section>
   );

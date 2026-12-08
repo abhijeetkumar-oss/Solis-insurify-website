@@ -4,8 +4,6 @@ import { useState } from 'react';
 import Image, { StaticImageData } from 'next/image';
 import Partner from '../Home/OurPartner';
 import GetForm from '../Form';
-import Head from 'next/head';
-import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { personalAccidentialPlan } from '@/data/personalAccidentialData';
 import {
@@ -22,6 +20,7 @@ import {
 import Accident from '../../../public/images/Personal Accidental Insurance/Accident Coverage.png';
 import Income from '../../../public/images/Personal Accidental Insurance/Income-Support.png';
 import Affordable from '../../../public/images/Personal Accidental Insurance/Affordable-Premiums.png';
+import { personalAccidentFaqs } from "../../data/insuranceFaqs";
 
 
 const iconMap = {
@@ -88,11 +87,10 @@ const PersonalInsuranceDetail = () => {
   const [activeAccordion, setActiveAccordion] = useState<number | null>(null);
   const [showInsuranceForm, setShowInsuranceForm] = useState(false);
   const [showAll, setShowAll] = useState(false);
-  const router = useRouter();
 
   // Page content data
   const service: Service = {
-    title: 'Personal Insurance',
+    title: 'Personal Accident Insurance',
     description:
       'Protect your personal with our comprehensive insurance plans tailored for all sizes and industries.',
     hero: {
@@ -133,14 +131,7 @@ const PersonalInsuranceDetail = () => {
         premium: '₹2,999',
       },
     ],
-    faq: [
-      { question: "What is Personal Accident Insurance and why do I need it?", answer: "Personal Accident Insurance provides financial compensation in case of death or disability due to an accident. It acts as a crucial safety net for your family, ensuring financial stability during unexpected mishaps." },
-      { question: "What types of disabilities are covered under this policy?", answer: "Our policy covers Permanent Total Disability, Permanent Partial Disability and Temporary Total Disability caused solely by accidents. Each type of claim is paid based on the extent of impairment as per the terms and conditions." },
-      { question: "Does the insurance cover natural death or illness?", answer: "No, Personal Accident Insurance strictly covers injuries and outcomes resulting from accidents only. Natural death, illnesses or pre-existing conditions are not included." },
-      { question: "Can I buy this policy for my family or employees?", answer: "Yes, we offer both family and group policies. You can secure your spouse, children or employees under a single comprehensive plan with tailored benefits." },
-      { question: "Is hospitalization mandatory to claim the insurance benefit?", answer: "Not always. For death or permanent disabilities, hospitalization is not mandatory. However, in cases of temporary disability or medical reimbursement (if opted), hospital records may be required." },
-      { question: "What is the claim process for Personal Accident Insurance?", answer: "To file a claim, notify us immediately after the accident. Submit necessary documents such as FIR, medical reports, disability certificate and claim form. Our team will guide you throughout the process for a hassle-free settlement." }
-    ],
+    faq: personalAccidentFaqs,
 
     resources: [
       {
@@ -171,28 +162,20 @@ const PersonalInsuranceDetail = () => {
   // Build service card data from imported data
   const servicesData: PlanCard[] = Object.entries(personalAccidentialPlan).map(([id, plan]) => ({
     id,
-    icon: (plan as any).icon,
-    title: (plan as any).title as string,
+    icon: (plan as { icon: string | import("next/image").StaticImageData; title: string }).icon,
+    title: (plan as { icon?: string | import("next/image").StaticImageData; title: string }).title,
   }));
 
-  const handleCardClick = (id: string) => {
-    router.push(`/personal-accidental/${id}`);
-  };
 
   const toggleAccordion = (index: number) => {
     setActiveAccordion(activeAccordion === index ? null : index);
   };
 
   // Use the actual list we built (servicesData), not service.servicesData
-  const visibleServices = showAll ? servicesData : servicesData.slice(0, VISIBLE_COUNT);
+  const visibleCount = showAll ? servicesData.length : VISIBLE_COUNT;
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Head>
-        <title>{service.title} | Solis Insurance</title>
-        <meta name="description" content={service.description} />
-        <link rel="canonical" href="https://yourdomain.com/personal-accidental" />
-      </Head>
 
       {/* Breadcrumb + Hero */}
       <section className="relative">
@@ -215,9 +198,13 @@ const PersonalInsuranceDetail = () => {
 
             {/* Title + Subtitle now aligned exactly with breadcrumbs */}
             <div className="text-white">
-              <h1 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
-                {service.hero.title}
+              {/* The page keyword is the H1; the slogan below stays the visual headline. */}
+              <h1 className="text-[#2D3691] text-lg md:text-xl font-semibold mb-1 tracking-wide">
+                Personal Accident Insurance
               </h1>
+              <h2 className="text-[#2D3691] text-3xl md:text-4xl font-bold mb-4">
+                {service.hero.title}
+              </h2>
               <p className="text-black text-lg mb-6">
                 {service.hero.subtitle}
               </p>
@@ -285,11 +272,11 @@ const PersonalInsuranceDetail = () => {
 
           <div className="px-12 sm:px-4 md:px-8 lg:px-28">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 xl:grid-cols-6 gap-8">
-              {visibleServices.map((serviceItem) => (
-                <div
+              {servicesData.map((serviceItem, index) => (
+                <Link
                   key={serviceItem.id}
-                  onClick={() => handleCardClick(serviceItem.id)}
-                  className="cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1"
+                  href={`/personal-accidental/${serviceItem.id}`}
+                  className={`block cursor-pointer h-45 bg-white rounded-xl shadow-md hover:shadow-lg hover:-translate-y-1${index < visibleCount ? "" : " hidden"}`}
                 >
                   <div className="h-32 flex items-center justify-center">
                     <Image
@@ -303,7 +290,7 @@ const PersonalInsuranceDetail = () => {
                   <div className="p-2">
                     <h3 className="text-sm text-center font-medium text-gray-700">{serviceItem.title}</h3>
                   </div>
-                </div>
+                </Link>
               ))}
             </div>
 
@@ -382,12 +369,12 @@ const PersonalInsuranceDetail = () => {
           </div>
 
           <div className="mt-10 text-center">
-            <a
-              href="/blogs"
+            <Link
+              href="/blog"
               className="inline-block px-6 py-3 bg-[#F26422] text-white rounded-lg font-medium hover:bg-[#e05315] transition-colors duration-300"
             >
-              View All
-            </a>
+              View all insurance articles
+            </Link>
           </div>
         </div>
       </section> */}

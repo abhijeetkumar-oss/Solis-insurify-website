@@ -23,7 +23,7 @@ export type BannerSlide = {
 
 type BannerCarouselProps = {
   slidesData: BannerSlide[];
-  GetFormComponent?: ComponentType<any>;
+  GetFormComponent?: ComponentType;
 };
 
 const BannerCarousel: React.FC<BannerCarouselProps> = ({

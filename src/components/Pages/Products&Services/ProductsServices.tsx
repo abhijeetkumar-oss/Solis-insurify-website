@@ -1,6 +1,5 @@
 'use client';
 import { useState } from 'react';
-import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -13,9 +12,6 @@ export default function ProductsAndServices() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Head>
-        <title>Product-Services - solis</title>
-      </Head>
       {/* Hero Section */}
       <section
         className="relative pt-20 overflow-hidden"
@@ -29,9 +25,9 @@ export default function ProductsAndServices() {
 
       <div className="container mx-auto px-6 mt-12">
         <div className="text-center mb-2">
-          <h2 className="text-3xl font-bold text-[#2D3691] mb-4">
+          <h1 className="text-3xl font-bold text-[#2D3691] mb-4">
             Our Insurance Products
-          </h2>
+          </h1>
           <p className="text-gray-600 max-w-2xl mx-auto">
             At Solis Insurify IMF Pvt. Ltd., we offer a range of comprehensive insurance products designed to meet the diverse needs of individuals, families and businesses.
           </p>

@@ -96,7 +96,7 @@ const OurPartner: React.FC = () => {
             Trusted by Leading Insurance Partners
           </h2>
           <p className="text-gray-600 max-w-full mx-auto">
-            We work with the industry's most reputable insurance providers to
+            We work with the industry&apos;s most reputable insurance providers to
             bring you the best coverage options
           </p>
         </div>

@@ -220,7 +220,7 @@ export default function Grievance() {
                 <div className="bg-white rounded-lg shadow-md p-6">
                   <FaEnvelopeOpen className="text-[#2D3691] text-2xl mb-4" />
                   <p className="text-gray-600">
-                    You'll receive a confirmation email or SMS with a unique reference number for
+                    You&apos;ll receive a confirmation email or SMS with a unique reference number for
                     tracking your complaint.
                   </p>
                 </div>
@@ -262,7 +262,7 @@ export default function Grievance() {
                   Escalation (If Unsatisfied)
                 </h3>
                 <p className="text-gray-600">
-                  If you're not satisfied with the initial resolution, you may escalate the matter
+                  If you&apos;re not satisfied with the initial resolution, you may escalate the matter
                   to our Grievance Redressal Officer.
                 </p>
               </div>
@@ -288,13 +288,13 @@ export default function Grievance() {
           <div className="flex flex-col md:flex-row items-center">
             <div className="md:w-1/2 mb-6 md:mb-0 text-left">
               <p className="mb-6">
-                If you're not satisfied with our initial response, please contact our dedicated
+                If you&apos;re not satisfied with our initial response, please contact our dedicated
                 Grievance Redressal Officer who will personally review your case.
               </p>
               <div className="flex items-center mb-4">
                 <FaEnvelope className="mr-3 text-xl" />
                 <a
-                  href="mailto:grievanceofficer@solisinsurify.com"
+                  href="mailto:grievance@solisinsurify.com"
                   className="hover:underline"
                 >
                   grievance@solisinsurify.com

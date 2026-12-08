@@ -56,7 +56,7 @@ export interface HeroData {
 
 export interface PlanData {
   title: string;
-  icon: any;
+  icon: string | import("next/image").StaticImageData;
   description: string;
   hero: HeroData;
   plans: Plan[];

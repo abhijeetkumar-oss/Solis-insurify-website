@@ -1,65 +1,59 @@
-import Script from 'next/script';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import PlansSection from '../../../components/PlansSection';
-import { travelPlansData } from '@/data/travelPlanData';
 import Layout from '@/components/layouts/Layout';
+import PlansSection from '@/components/PlansSection';
+import JsonLd from '@/components/seo/JsonLd';
+import { buildMetadata, planDescription } from '@/lib/seo';
+import { breadcrumbSchema, serviceSchema, faqSchema, webPageSchema } from '@/lib/schema';
+import { travelPlansData } from '@/data/travelPlanData';
 
-// Explicitly define params as a Promise
 interface Props {
   params: Promise<{ id: string }>;
 }
-// 🔹 Fetch SEO data for a given slug
-async function getSeoData(slug: string) {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-    { cache: "no-store" }
-  );
-  if (!res.ok) return null;
-  const data = await res.json();
-  return data.data[0]?.seo?.[0] || null;
+
+// Pre-render every plan page for the static export.
+export function generateStaticParams() {
+  return Object.keys(travelPlansData).map((id) => ({ id }));
 }
 
-// 🔹 Next.js Metadata for SEO
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const seo = await getSeoData(id);
+  const plan = travelPlansData[id];
+  if (!plan) return {};
 
-  return {
-    title: seo?.metaTitle,
-    description: seo?.metaDescription,
-    openGraph: {
-      title: seo?.metaTitle,
-      description: seo?.metaDescription,
-    },
-    alternates: {
-      canonical:
-        seo?.canonicalUrl,
-    },
-    robots: seo?.metaRobots || "index, follow",
-  };
+  return buildMetadata({
+    title: `${plan.title} | Travel Insurance`,
+    description: planDescription(plan.title, plan.hero?.subtitle, plan.subheading),
+    path: `/travel-insurance/${id}`,
+  });
 }
+
 export default async function TravelPlanPage({ params }: Props) {
   const { id } = await params;
   const plan = travelPlansData[id];
   if (!plan) return notFound();
-  const seo = await getSeoData(id);
-  // (Optional) server logs for debugging
-  // console.log("params.id =", id);
-  // console.log("plansData keys =", Object.keys(plansData));
-  // console.log("Selected plan =", plan);
+
+  const path = `/travel-insurance/${id}`;
+  const description = planDescription(plan.title, plan.hero?.subtitle, plan.subheading);
 
   return (
     <>
-      {seo?.schemaTag && (
-        <Script
-          id={`schema-${id}`}
-          type="application/ld+json"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(seo.schemaTag),
-          }}
-        />
-      )}
+      <JsonLd
+        data={[
+          webPageSchema({ type: 'WebPage', name: plan.title, description, path }),
+          breadcrumbSchema([
+            { name: "Travel Insurance", path: "/travel-insurance" },
+            { name: plan.title, path: `/travel-insurance/${id}` },
+          ]),
+          serviceSchema({
+            name: plan.title,
+            description,
+            path,
+            serviceType: plan.title,
+          }),
+          faqSchema(plan.faq ?? [], path),
+        ]}
+      />
       <main className="mt-14">
         <Layout>
           <PlansSection

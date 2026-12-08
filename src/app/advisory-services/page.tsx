@@ -1,51 +1,32 @@
 // app/advisory-services/page.tsx
-import Script from "next/script";
+import type { Metadata } from "next";
 import Layout from "@/components/layouts/Layout";
 import AdvisoryServices from "@/components/Pages/AdvisoryServices";
+import JsonLd from "@/components/seo/JsonLd";
+import { buildMetadata, PAGE_SEO } from "@/lib/seo";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 
-// 🔹 Fetch SEO data from the API inside the component
-async function getSeoData(slug: string) {
-  const res = await fetch(
-    `${process.env.NEXT_PUBLIC_API_URL}solis-seos?filters[slug][$eq]=${slug}&populate=seo.shareImage`,
-    { cache: "no-store" }
-  );
-  if (!res.ok) {
-    return null;
-  }
-  const data = await res.json();
-  return data?.data?.[0]?.seo?.[0] || null;
-}
+const seo = PAGE_SEO.advisoryServices;
 
-export default async function AdvisoryPage() {
-   const seo = await getSeoData("advisory-services");
-  // Match the @id used by your Organization JSON-LD in app/layout.tsx
-  const ORG_ID = "https://www.solisinsurify.com/#organization";
+export const metadata: Metadata = buildMetadata(seo);
 
-  // Dynamic JSON-LD schema tag
-  const jsonLd = {
-    ...seo.schemaTag,
-    about: { "@id": ORG_ID },
-  };
-
-
+export default function Page() {
   return (
     <>
-    {/* ✅ Inject JSON-LD schema into <head> */}
-      <Script
-        id="about-schema"
-        type="application/ld+json"
-        strategy="beforeInteractive"  // Changed to 'afterInteractive' for correct injection
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      <JsonLd
+        data={[
+          webPageSchema({
+            type: "WebPage",
+            name: seo.title,
+            description: seo.description,
+            path: seo.path,
+          }),
+          breadcrumbSchema([{ name: "Advisory Services", path: seo.path }]),
+        ]}
       />
-       {/* SEO meta tags */}
-      <meta name="description" content={seo.metaDescription} />
-      <meta name="robots" content={seo.metaRobots} />
-      <link rel="canonical" href={seo.canonicalUrl} />
-      <title>{seo.metaTitle}</title>
-      
-    <Layout>
-      <AdvisoryServices />
-    </Layout>
+      <Layout>
+        <AdvisoryServices />
+      </Layout>
     </>
   );
 }

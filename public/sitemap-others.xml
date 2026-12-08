@@ -1,33 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- About & Contact Pages -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.solisinsurify.com/about-us</loc>
+    <loc>https://www.solisinsurify.com/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/contact-us</loc>
+    <loc>https://www.solisinsurify.com/about-us/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/key-people</loc>
+    <loc>https://www.solisinsurify.com/advisory-services/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/advisory-services</loc>
+    <loc>https://www.solisinsurify.com/blog/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/insurance-awareness</loc>
-  </url>
-
-  <!-- Policies -->
-  <url>
-    <loc>https://www.solisinsurify.com/privacy-policy</loc>
+    <loc>https://www.solisinsurify.com/contact-us/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/grievance-policy</loc>
+    <loc>https://www.solisinsurify.com/cookie-policy/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/terms-and-conditions</loc>
+    <loc>https://www.solisinsurify.com/grievance-policy/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
   <url>
-    <loc>https://www.solisinsurify.com/cookie-policy</loc>
+    <loc>https://www.solisinsurify.com/insurance-awareness/</loc>
+    <lastmod>2026-09-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/privacy-policy/</loc>
+    <lastmod>2026-09-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/products&amp;services/</loc>
+    <lastmod>2026-09-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.solisinsurify.com/terms-and-conditions/</loc>
+    <lastmod>2026-09-25</lastmod>
   </url>
 </urlset>

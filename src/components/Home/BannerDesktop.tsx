@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 type Props = {
   image: string;
@@ -29,7 +30,9 @@ const BannerDesktop: React.FC<Props> = ({
 
       {/* Content */}
       <div className="relative z-10 px-12 w-1/2 text-left">
-        <h1 className="font-[900] text-[50px] leading-tight mb-4">{heading}</h1>
+        {/* h2, not h1 — the carousel renders five slides (desktop + mobile), so the
+            page's single H1 lives on the page itself. Styling is unchanged. */}
+        <h2 className="font-[900] text-[50px] leading-tight mb-4">{heading}</h2>
         <p className="text-xl mb-3 whitespace-nowrap">{subheading}</p>
         <p className="text-2xl mb-6">{paraheading}</p>
         <div className="flex gap-4">
@@ -39,12 +42,12 @@ const BannerDesktop: React.FC<Props> = ({
           >
             {button1}
           </button>
-          <a
+          <Link
             href="/contact-us"
             className="border border-[#F26422] text-[#F26422] px-6 py-3 rounded-md text-sm font-semibold"
           >
             {button2}
-          </a>
+          </Link>
         </div>
       </div>
     </section>

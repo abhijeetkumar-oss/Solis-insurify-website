@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Head from "next/head";
 import Image from "next/image";
 import CTA from "../Home/CallToAction";
 import Sir from "../../../public/images/Sachin_Sir.jpg";
@@ -44,9 +43,9 @@ const Leadership = () => {
           <section className="flex items-center justify-center bg-white">
             <div className="text-center max-w-6xl px-6">
               <div className="p-8 lg:p-16">
-                <h1 className="text-3xl lg:text-4xl font-bold text-[#2D3691] mb-4">
+                <h2 className="text-3xl lg:text-4xl font-bold text-[#2D3691] mb-4">
                   Meet Our Leadership Team
-                </h1>
+                </h2>
                 <p className="w-full text-gray-700 text-lg">
                   At <span className="text-gray-900 font-bold">Solis Insurify IMF Pvt. Ltd.</span>, we are driven by a passionate team of leaders, each bringing a wealth of experience and knowledge to guide our mission of providing comprehensive insurance solutions.
                 </p>

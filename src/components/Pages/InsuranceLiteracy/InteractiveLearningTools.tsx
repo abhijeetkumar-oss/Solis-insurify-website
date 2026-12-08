@@ -206,7 +206,7 @@ export default function InteractiveLearningTools() {
             )}
             {/* --- Learn --- */}
             {activeTab === 'learn' && (
-              <h1 className="text-md font-regular mb-4 text-center text-gray-700">Stay tuned for updates</h1>
+              <p className="text-md font-regular mb-4 text-center text-gray-700">Stay tuned for updates</p>
               // <div className="px-4 py-4 sm:px-6 md:px-10 lg:px-20 bg-white rounded-lg max-w-full text-gray-700">
               //   <h2 className="text-base sm:text-lg font-semibold mb-4">Latest Updates</h2>
               //   <div className="border rounded-md p-4 bg-gray-50">
