@@ -14,6 +14,8 @@ export interface Blog {
   category?: string;
   coverImages?: string[];
   coverImageAlts?: string[];
+  /** Optional caption (HTML allowed) shown under the banner image on the post page. */
+  coverImageCaption?: string;
   publishedDate: string;
   /** Short teaser shown on cards / hero. */
   sortContent?: string;
@@ -26,6 +28,86 @@ export interface Blog {
   customSchema?: string | object;
   schema?: string | object;
 }
+
+// FAQ for "How much health insurance cover do I need in India?". Kept as data so
+// the on-page FAQ section and the FAQPage JSON-LD are generated from one source.
+const coverFaqs: { q: string; a: string }[] = [
+  {
+    q: 'How much health insurance cover do I need in India?',
+    a: 'Four of the five guides we checked set the starting point for a metro family between ₹15 lakh and ₹30 lakh*. To get your own figure, take the highest package estimate at the hospital you\'d use, multiply by 1.5 if a family shares the cover, then by 1.76 for five years of medical inflation at 12%.',
+  },
+  {
+    q: 'Is ₹5 lakh health insurance enough?',
+    a: 'For a young, healthy single person in a smaller city, it can be a starting point. For a family in a metro, it\'s thin. The average private hospital stay alone came to ₹50,508 in 2025 (NSS 80th round), and serious illnesses cost far more than the average stay.',
+  },
+  {
+    q: 'Is ₹10 lakh enough for a family of 4?',
+    a: 'It can be for a young, healthy family in a smaller city. In a metro, most of the guides we checked suggest more. Run the three questions; if your number comes out higher, a super top-up on a ₹10 lakh base is usually the cheaper route. For premium figures, see our guide to <a href="https://www.solisinsurify.com/blog/post/?slug=10-lakh-health-insurance-family-of-four">a ₹10 lakh health insurance plan for a family of four</a>.',
+  },
+  {
+    q: 'How much cover do parents above 60 need?',
+    a: 'More than younger members, and usually on a policy of their own rather than your floater. PolicyBazaar\'s guide suggests ₹20 lakh or more for a senior citizen in a tier 1 city, and Acko\'s family guide suggests separate plans once senior parents are involved*. In January 2025, IRDAI <a href="https://www.businesstoday.in/personal-finance/insurance/story/insurance-for-seniors-irdai-says-yearly-health-insurance-premium-for-elderly-cant-be-increased-by-more-than-10-462660-2025-01-30" target="_blank" rel="noopener noreferrer">told insurers to consult it</a> before raising senior citizens\' premiums by more than 10% a year.',
+  },
+  {
+    q: 'Should I use the 50% of income rule?',
+    a: 'We wouldn\'t. Hospital bills depend on the hospital, the treatment and the room, not on your salary. Even the guides that quote the rule recommend amounts that don\'t match it. Use the three questions instead.',
+  },
+  {
+    q: 'Does my employer\'s health cover count?',
+    a: 'Count it as extra, not as your core cover. It ends when the job ends, and its terms can change at renewal. Many super top-ups let group cover count towards the deductible, so check the wording if you\'re using it that way.',
+  },
+  {
+    q: 'Super top-up or a bigger base policy?',
+    a: 'A base plus super top-up usually costs less for the same total. A single bigger base policy is simpler at claim time. Whichever you choose, match the super top-up\'s deductible to your base cover and check its waiting periods.',
+  },
+  {
+    q: 'How often should I review my cover?',
+    a: 'At every renewal, and whenever life changes: marriage, a child, a move to a metro, a new diagnosis in the family, or a parent joining the policy. With medical costs rising around 12% a year, a cover amount that fitted five years ago is likely to be short now.',
+  },
+  {
+    q: 'Can I increase my sum insured later?',
+    a: 'Usually at renewal, though the insurer may underwrite the increase and apply waiting periods to the extra amount. It\'s easier while everyone is healthy, so don\'t leave it until after a diagnosis. Check your policy\'s terms.',
+  },
+  {
+    q: 'Is the premium tax-deductible?',
+    a: 'The Income Tax Department\'s text of <a href="https://www.incometaxindia.gov.in/w/section-126-96" target="_blank" rel="noopener noreferrer">Section 126 of the Income-tax Act, 2025</a> (the successor to Section 80D) allows a deduction of up to ₹25,000 in aggregate for health insurance for yourself and your family (₹50,000 in the senior-citizen case), for premiums paid by a non-cash mode. Whether you can use it depends on your tax regime; a <a href="https://upstox.com/news/personal-finance/tax/health-insurance-deduction-in-new-tax-regime-under-income-tax-act-2025-what-top-experts-expect/article-188340" target="_blank" rel="noopener noreferrer">January 2026 Upstox report</a> said it applies only under the old regime. Confirm the current position with a tax professional.',
+  },
+];
+
+const coverFaqHtml = coverFaqs.map((f) => `<h3>${f.q}</h3>\n<p>${f.a}</p>`).join('\n');
+
+const coverFaqSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'How Much Health Insurance Cover Do I Need in India? Work It Out in 3 Questions (2026)',
+      description:
+        'Most metro families need ₹15 lakh to ₹30 lakh of health cover. Work out your own number in 3 questions, with 2026 cost data and a worked example.',
+      datePublished: '2026-12-09',
+      dateModified: '2026-12-09',
+      image: 'https://www.solisinsurify.com/images/blog/how-much-health-insurance-cover-calculator.jpg',
+      author: { '@type': 'Organization', name: 'Solis Insurify' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Solis Insurify',
+        logo: { '@type': 'ImageObject', url: 'https://www.solisinsurify.com/logo.png' },
+      },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://www.solisinsurify.com/blog/post?slug=how-much-health-insurance-cover-do-i-need-india',
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: coverFaqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') },
+      })),
+    },
+  ],
+};
 
 // Content below mirrors the source document "Blog1 for Piller Page - Insurance
 // Broker vs Buying Direct.docx" one-to-one: same headings, paragraphs, bold
@@ -670,6 +752,181 @@ export const localBlogs: Blog[] = [
 <p><img src="/images/blog/10-lakh-family-floater-health-insurance-summary.jpg" alt="Summary infographic showing Rs.10 lakh family floater health insurance coverage, premium factors, estimated yearly cost, and ways to lower the premium" width="601" height="324" style="width:100%;height:auto;" /></p>
 <p>Getting a Rs.10 lakh health insurance plan for your family of four is absolutely doable, and the premium you pay will depend on factors like the ages of your family members, pre-existing conditions, the city you live in, and the add-ons you choose. While premiums can range anywhere from Rs.15,000 to Rs.35,000 or more per year, there are smart ways to bring that number down like opting for a higher deductible, skipping unnecessary riders, or going with a no-claim bonus benefit that rewards you for staying healthy.</p>
 <p>The bottom line is that a Rs.10 lakh family floater plan gives you solid coverage without burning a hole in your pocket, especially when you compare plans across top insurers before making a decision. Take some time to look at what each plan actually covers, read the fine print on exclusions, and pick something that genuinely fits your family's health needs and budget. A little homework now can save you a lot of stress and money later.</p>
+`,
+  },
+
+  // Mirrors "how-much-health-insurance-cover-do-i-need-india-2026.docx". The
+  // docx's "SEO FIELDS" block feeds the metadata / alt text / schema, and its
+  // "INTERNAL NOTES" block is deliberately not published.
+  {
+    id: 'local-how-much-health-insurance-cover-do-i-need-india',
+    slug: 'how-much-health-insurance-cover-do-i-need-india',
+    title: 'How Much Health Insurance Cover Do I Need in India? Work It Out in 3 Questions (2026)',
+    author: 'Solis Insurify',
+    category: 'Health Insurance',
+    coverImages: ['/images/blog/how-much-health-insurance-cover-calculator.jpg'],
+    coverImageAlts: [
+      'Indian couple at home working out their health insurance cover with a calculator, notebook and laptop',
+    ],
+    coverImageCaption:
+      'Sizing your cover is a calculator job, not a guess.',
+    publishedDate: '2026-12-09',
+    sortContent:
+      "How much health insurance cover do I need in India? For most families living in a metro, somewhere between ₹15 lakh and ₹30 lakh is a sensible place to start. Here's how to work out your own number in three questions.",
+    metaTitle: 'How Much Health Insurance Cover Do I Need in India? (2026)',
+    metaDescription:
+      'Most metro families need ₹15 lakh to ₹30 lakh of health cover. Work out your own number in 3 questions, with 2026 cost data and a worked example.',
+    enableCustomSchema: true,
+    customSchema: coverFaqSchema,
+    content: `
+<p style="font-size:14px;color:#4b5563;">Published: 9 December 2026 &nbsp;·&nbsp; Last updated: 9 December 2026 &nbsp;·&nbsp; Figures checked against the sources listed below on 9 December 2026</p>
+
+<p>How much health insurance cover do I need in India? For most families living in a metro, somewhere between ₹15 lakh and ₹30 lakh is a sensible place to start. That's where four of the five insurer and portal guides we checked set the starting point for a city family*.</p>
+<p>A young, healthy single person in a smaller city can manage with less. You'll need more once parents over 60, a pre-existing condition or a preference for big private hospitals come into it. And here's the awkward part: published advice for the same family of four runs all the way from ₹10 lakh to ₹1 crore. So instead of handing you one more number, we'll show you how to work out your own. Three questions, one phone call, some simple maths.</p>
+<p style="font-size:14px;color:#4b5563;"><em>*Published guidance as stated by the sources named in this article. Not advice for your situation. Cover needs vary with age, city, health and hospital choice. T&amp;Cs apply.</em></p>
+
+<div style="background:#FFF4EB;border-left:4px solid #ED7D31;border-radius:6px;padding:16px 20px;">
+  <p style="margin:0 0 8px;font-weight:700;letter-spacing:0.05em;color:#C55A11;">AT A GLANCE</p>
+  <p style="margin:0 0 8px;"><strong>Typical starting range for a metro family*:</strong> ₹15 lakh to ₹30 lakh</p>
+  <p style="margin:0 0 8px;"><strong>The three questions:</strong> what one big bill costs at the hospital you'd use, whether two claims could land in one year, and what that bill will cost in five years</p>
+  <p style="margin:0 0 8px;"><strong>Cheapest way to get there:</strong> usually a base policy plus a super top-up (compare quotes)</p>
+  <p style="margin:0 0 8px;"><strong>Employer cover:</strong> count it as a bonus, not your core cover</p>
+  <p style="margin:0;font-size:14px;color:#4b5563;"><em>*T&amp;Cs apply.</em></p>
+</div>
+
+<h2>Why the average hospital bill is the wrong number to plan with</h2>
+<p>Start with what people actually spend. In the National Sample Survey's 80th round (January to December 2025), an average hospital stay cost about ₹37,858, according to <a href="https://www.downtoearth.org.in/amp/story/health/private-hospitals-cost-up-to-10-times-more-than-government-facilities-for-same-illnesses-nso-survey-finds" target="_blank" rel="noopener noreferrer">Down To Earth's 5 May 2026 report on the survey</a>. In a private hospital the average was ₹50,508. In a government hospital, ₹6,631. Of that ₹37,858, roughly ₹34,064 came out of people's own pockets.</p>
+<p>Look at those numbers and ₹5 lakh of cover seems like plenty. It isn't.</p>
+<p>Averages are pulled down by short stays, fevers and small procedures. Insurance exists for the other end: the cancer treatment, the cardiac surgery, the week in an ICU. The same report notes that the gap between private and government care widens further for cancer, heart disease and kidney failure, where treatment can run past ₹1 lakh. Those are the bills that empty a savings account.</p>
+<p>People are still paying a lot of it themselves, too. India's National Health Accounts put out-of-pocket spending at 39.4% of total health expenditure in 2021-22, down from 62.6% in 2014-15 (<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2058791" target="_blank" rel="noopener noreferrer">Ministry of Health and Family Welfare, 25 September 2024</a>). Better than it was. Still roughly four rupees in every ten.</p>
+
+<h2>What the published guides recommend, and why they disagree</h2>
+<p>We read the cover guides that rank for this question, plus one insurer's family insurance page. Here is what each says for a family living in a big city, quoted as published and listed in no particular order.</p>
+<table>
+  <thead>
+    <tr><th>Source</th><th>Date shown</th><th>Recommendation for a metro family*</th><th>Rule it uses</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>PolicyBazaar</td><td>Undated</td><td>Family floater of ₹30 lakh or more in tier 1 cities (₹20 lakh+ in tier 2, ₹10 lakh+ in tier 3)</td><td>Cover of “at least 50% of your annual income”, and enough for a bypass at your preferred hospital</td></tr>
+    <tr><td>Ditto</td><td>Updated 22 Oct 2026</td><td>Base cover of ₹15 lakh to ₹25 lakh, with ₹15 lakh as the minimum in a metro</td><td>Start at ₹5 lakh, then add ₹5 lakh for each yes: metro, chain hospitals, above 45, pre-existing condition</td></tr>
+    <tr><td>Digit</td><td>Undated</td><td>₹20 lakh to ₹35 lakh for a family of 3 to 4; ₹25 lakh as its ideal figure</td><td>Rejects the 50%-of-income rule; suggests a ₹10 to 15 lakh base plus a super top-up</td></tr>
+    <tr><td>Bajaj General Insurance</td><td>4 Feb 2026</td><td>₹10 lakh to ₹20 lakh minimum for a family of four, ₹25 lakh or more in metros</td><td>“At least 50% or at least 2 to 3 times your annual income”</td></tr>
+    <tr><td>Acko</td><td>Undated</td><td>₹50 lakh to ₹1 crore for a couple with two children</td><td>Recommended amounts by family size</td></tr>
+  </tbody>
+</table>
+<p style="font-size:14px;color:#4b5563;"><em>*As published by each source, accessed December 2026. Not like for like and not a ranking. T&amp;Cs apply.</em></p>
+<p>Notice the spread. The same family could be told ₹10 lakh or ₹1 crore depending on which page it happens to open. Two of the guides lean on an income rule. One throws it out.</p>
+<p>Our take: drop the income rule. A bypass costs what the hospital charges, not a percentage of your salary. Someone earning ₹6 lakh a year and someone earning ₹60 lakh can end up in the same ward with much the same bill. Size the cover to the bill.</p>
+
+<h2>How much health insurance cover do I need in India? Work it out in 3 questions</h2>
+<p>This takes about ten minutes and one phone call.</p>
+
+<h3>Question 1: What would one big hospital bill cost where you'd actually be treated?</h3>
+<p>Not the national average. Your hospital. Call the one you'd go to in an emergency, or check its website, and ask for package estimates for two or three big procedures: a cardiac surgery, a joint replacement, a course of cancer treatment. Mention the room category you'd pick, because room rent drives many of the other charges.</p>
+<p>Take the highest estimate. That's your big bill.</p>
+
+<h3>Question 2: Could two claims land in the same year?</h3>
+<p>On a family floater, four people share one pot. If one person uses most of it in March, there's less left for everyone else until renewal. For a family of four, we'd plan for one big bill plus half of another, so multiply your big bill by 1.5. That 1.5 is our rule of thumb, not a regulation. A restoration benefit, which refills the cover after a claim (subject to its conditions), can do part of this job.</p>
+
+<h3>Question 3: What will that bill cost in five years?</h3>
+<p>Medical costs climb faster than most prices. <a href="https://www.milliman.com/en/insight/measuring-medical-inflation-in-india" target="_blank" rel="noopener noreferrer">Milliman</a>, citing market reports, puts India's medical cost trend at 12% in 2024 and projects 13% for 2025. Employers see the same pressure: <a href="https://www.businesstoday.in/magazine/deep-dive/story/what-ails-indias-non-life-insurance-segment-549880-2026-08-18" target="_blank" rel="noopener noreferrer">Business Today reported in August 2026</a> that Aon expects employee medical plan costs in India to rise 11.5% in 2026.</p>
+<p>At a steady 12% a year, a bill grows like this:</p>
+<table>
+  <thead>
+    <tr><th>Years from now</th><th>Multiply today's bill by</th><th>A ₹5 lakh bill today becomes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>3</td><td>1.40</td><td>about ₹7.0 lakh</td></tr>
+    <tr><td>5</td><td>1.76</td><td>about ₹8.8 lakh</td></tr>
+    <tr><td>10</td><td>3.11</td><td>about ₹15.5 lakh</td></tr>
+  </tbody>
+</table>
+<p style="font-size:14px;color:#4b5563;"><em>Simple compounding at 12% a year, our arithmetic. An illustration, not a forecast.</em></p>
+<p>We'd plan at least five years ahead. Cover is far easier to buy while everyone is healthy than after a diagnosis, when new waiting periods and underwriting come into play. So use the 1.76.</p>
+
+<h3>Putting it together: one family's numbers</h3>
+<p>Say Neha (36) and Arjun (38) live in Gurugram with two school-going kids. The big private hospital near them estimates about ₹6 lakh for a major cardiac procedure in a single room. That figure is an example input, not a real quote, so use your own hospital's number when you do this.</p>
+<table>
+  <thead>
+    <tr><th>Step</th><th>Amount</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Big bill at their hospital (example input)</td><td>₹6 lakh</td></tr>
+    <tr><td>Allow for two claims in a year (× 1.5)</td><td>₹9 lakh</td></tr>
+    <tr><td>Five years of medical inflation (× 1.76)</td><td>about ₹15.9 lakh</td></tr>
+  </tbody>
+</table>
+<p>So their number is about ₹16 lakh. They'd round it to ₹15 lakh or ₹20 lakh, depending on how much of a hospital bill they could pay from savings without strain.</p>
+<p>It lands inside the ₹15 lakh to ₹30 lakh range the guides suggest. The method just tells this family where inside it they belong.</p>
+
+<h2>What pushes your number up or down</h2>
+<p>Run the three questions and then sense-check the result against these.</p>
+<table>
+  <thead>
+    <tr><th>Factor</th><th>Your number goes up when...</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>City and hospital</td><td>You live in a metro or prefer large chain hospitals</td><td>Package prices and room rents are higher</td></tr>
+    <tr><td>Age</td><td>The eldest member is 45 or older</td><td>Big-ticket illnesses get more likely, and adding cover later gets harder</td></tr>
+    <tr><td>Health history</td><td>Someone has a pre-existing condition</td><td>IRDAI caps the waiting period for pre-existing diseases at 36 months; you want enough cover once it ends</td></tr>
+    <tr><td>Family size</td><td>More people share one floater</td><td>More chances of two claims in one year</td></tr>
+    <tr><td>Parents</td><td>Parents over 60 join your floater</td><td>Their claims can use up the shared pot; a separate policy is often the better fit</td></tr>
+    <tr><td>Savings</td><td>You have little emergency money</td><td>Insurance has to carry more of each bill</td></tr>
+    <tr><td>Plan features</td><td>Your plan has a room-rent cap or a co-payment</td><td>You pay part of every claim, so the cover you can actually use is smaller</td></tr>
+  </tbody>
+</table>
+<p>That last row catches a lot of people. A ₹20 lakh plan with a room-rent cap can pay out less on a claim than a ₹15 lakh plan without one, if you pick a room above the cap. Check the features before you compare sums insured. The 36-month cap comes from <a href="https://irdai.gov.in/health-dept" target="_blank" rel="noopener noreferrer">IRDAI's Master Circular on health insurance, dated 29 May 2024</a>.</p>
+<p style="text-align:center;"><img src="/images/blog/health-insurance-cover-for-parents-above-60.jpg" alt="Young doctor examining an elderly Sikh man with a stethoscope during a check-up" width="1200" height="674" style="display:block;margin:0 auto;width:100%;max-width:600px;height:auto;" /></p>
+<p style="text-align:center;font-size:14px;color:#4b5563;"><em>Parents over 60 often fit better on their own policy than on your floater.</em></p>
+
+<h2>Getting to your number without overpaying</h2>
+<p>You don't have to buy the whole amount as one big base policy. A <strong>super top-up</strong> pays only after your total claims in a policy year cross a threshold you choose, called the <strong>deductible</strong>. Because it pays out less often, it's usually priced lower per lakh than raising your base cover. Get quotes, though; this varies by insurer and age.</p>
+<p>For Neha and Arjun, that could mean a ₹10 lakh base floater plus a ₹10 lakh super top-up with a ₹10 lakh deductible. ₹20 lakh of protection in total. Or a single ₹20 lakh base policy. Both reach the same number. The first usually costs less; the second is simpler when you claim.</p>
+<p>No jugaad involved, either. Insurers build super top-ups to sit on a base policy. Two checks before you buy: the deductible should match your base cover so there's no gap, and the super top-up's own waiting periods shouldn't leave you exposed in the early years.</p>
+<p>What about the no-claim bonus? In many plans it adds to your sum insured after claim-free years. Treat it as a cushion, not part of your number, because a claim can reduce it.</p>
+
+<h2>Where your office health cover fits</h2>
+<p>Count it as a bonus. Group cover from work is useful, but it lasts only as long as the job, and its terms can change at every renewal. Leave the job, fall ill, then try to buy your own policy, and you face fresh underwriting and waiting periods at the worst possible time.</p>
+<p>So buy your own cover using the three questions, and treat the office policy as extra headroom. Money tight right now? Many super top-ups let group cover count towards the deductible, which can bridge the gap while you're employed. Check the policy wording, and buy a base policy before you leave.</p>
+
+<h2>Five common mistakes when choosing a cover amount</h2>
+<ul>
+  <li><strong>Copying a friend's number.</strong> Their city, hospital and family aren't yours.</li>
+  <li><strong>Using the 50%-of-income rule.</strong> Hospital bills don't scale with salary.</li>
+  <li><strong>Planning at today's prices.</strong> At 12% a year, a ₹5 lakh bill today is about ₹8.8 lakh in five years.</li>
+  <li><strong>Leaning on the office policy.</strong> It ends when the job does.</li>
+  <li><strong>Putting parents over 60 on a small floater.</strong> One big claim can use up the cover for everyone.</li>
+</ul>
+
+<h2>The short version</h2>
+<p>Most metro families land somewhere between ₹15 lakh and ₹30 lakh of cover*. Your own number comes from three questions: what one big bill costs at your hospital, whether two claims could hit in one year, and what that bill will cost in five years. Size it to the bill, not your salary. Then build it cheaply, with a base policy and a super top-up.</p>
+
+<h2>FAQs: how much health insurance cover do I need in India</h2>
+${coverFaqHtml}
+
+<h2>Disclosures</h2>
+<p style="font-size:14px;color:#4b5563;">Solis Insurify IMF Private Limited | IRDAI IMF Registration No. IMF09490920250842, valid till 07.09.2028. Insurance is the subject matter of solicitation. Products are solicited on behalf of our partner insurers. Please read the sales brochure and policy wording carefully before concluding a sale.</p>
+<p style="font-size:14px;color:#4b5563;">This article is for general informational purposes only and does not constitute financial, insurance, legal or tax advice. Cover recommendations quoted from third parties are as published and were last checked on 9 December 2026. The worked example uses illustrative inputs. Your cover needs depend on your age, health, city, hospital choice and finances, and every policy is subject to its terms and conditions.</p>
+<p style="font-size:14px;color:#4b5563;">Claims support is for the purpose of giving reasonable assistance. Settlement of claim is the responsibility of the insurer as per policy terms and conditions.</p>
+<p style="font-size:14px;color:#4b5563;">Third-party names and figures are used only to cite published information. Their mention is not an endorsement, ranking or comparison of insurers or products. *T&amp;Cs apply.</p>
+
+<h2>Sources and data notes</h2>
+<p>Figures in this article come from the pages below, accessed on 9 December 2026. Some pages show no date, and we say so.</p>
+<ol style="font-size:14px;">
+  <li>Down To Earth: <a href="https://www.downtoearth.org.in/amp/story/health/private-hospitals-cost-up-to-10-times-more-than-government-facilities-for-same-illnesses-nso-survey-finds" target="_blank" rel="noopener noreferrer">“Private hospitals cost up to 10 times more than government facilities for same illnesses, NSO survey finds”</a> (5 May 2026; reports NSS 80th round, January to December 2025)</li>
+  <li>Ministry of Health and Family Welfare (PIB): <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2058791" target="_blank" rel="noopener noreferrer">“Union Health Ministry releases National Health Accounts Estimates for India 2020-21 and 2021-22”</a> (25 Sep 2024)</li>
+  <li>Milliman: <a href="https://www.milliman.com/en/insight/measuring-medical-inflation-in-india" target="_blank" rel="noopener noreferrer">“Measuring medical inflation in India”</a> (8 Apr 2026)</li>
+  <li>Business Today: <a href="https://www.businesstoday.in/magazine/deep-dive/story/what-ails-indias-non-life-insurance-segment-549880-2026-08-18" target="_blank" rel="noopener noreferrer">“What ails India's non-life insurance segment?”</a> (18 Aug 2026; cites Aon)</li>
+  <li>PolicyBazaar: <a href="https://www.policybazaar.com/health-insurance/general-info/articles/how-much-health-insurance-do-you-need-in-india" target="_blank" rel="noopener noreferrer">“How Much Health Insurance Do You Need in India?”</a> (undated; accessed Dec 2026)</li>
+  <li>Ditto: <a href="https://joinditto.in/articles/health-insurance/how-much-health-insurance-do-i-need/" target="_blank" rel="noopener noreferrer">“How Much Health Insurance Do I Need?”</a> (updated 22 Oct 2026)</li>
+  <li>Digit Insurance: <a href="https://www.godigit.com/health-insurance/how-much-health-insurance-is-enough-in-india" target="_blank" rel="noopener noreferrer">“How Much Health Insurance is Enough in India?”</a> (undated; accessed Dec 2026)</li>
+  <li>Bajaj General Insurance: <a href="https://www.bajajgeneralinsurance.com/blog/health-insurance-articles/how-much-health-insurance-do-you-need-in-india.html" target="_blank" rel="noopener noreferrer">“How Much Health Insurance Do You Need in India?”</a> (4 Feb 2026)</li>
+  <li>Acko: <a href="https://www.acko.com/health-insurance/health-insurance-for-family-of-four" target="_blank" rel="noopener noreferrer">“Health insurance plans for family”</a> (undated; accessed Dec 2026)</li>
+  <li>IRDAI: <a href="https://irdai.gov.in/health-dept" target="_blank" rel="noopener noreferrer">Health insurance page, Master Circular on health insurance dated 29 May 2024</a> (accessed Dec 2026)</li>
+  <li>Business Today: <a href="https://www.businesstoday.in/personal-finance/insurance/story/insurance-for-seniors-irdai-says-yearly-health-insurance-premium-for-elderly-cant-be-increased-by-more-than-10-462660-2025-01-30" target="_blank" rel="noopener noreferrer">“IRDAI says yearly health insurance premium for elderly can't be increased by more than 10%”</a> (30 Jan 2025)</li>
+  <li>Income Tax Department: <a href="https://www.incometaxindia.gov.in/w/section-126-96" target="_blank" rel="noopener noreferrer">Section 126, Income-tax Act, 2025</a> (no date shown; accessed Dec 2026)</li>
+  <li>Upstox: <a href="https://upstox.com/news/personal-finance/tax/health-insurance-deduction-in-new-tax-regime-under-income-tax-act-2025-what-top-experts-expect/article-188340" target="_blank" rel="noopener noreferrer">“Health insurance deduction in new tax regime under Income Tax Act, 2025: What top experts expect”</a> (updated 27 Jan 2026)</li>
+</ol>
 `,
   },
 ];

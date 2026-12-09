@@ -150,6 +150,12 @@ export default function BlogPostClient() {
                                 className="w-full object-cover max-h-[400px] rounded-lg"
                                 priority
                             />
+                            {blog.coverImageCaption ? (
+                                <p
+                                    className="mt-2 text-center text-sm italic text-gray-600 [&_a]:underline [&_a]:text-blue-900"
+                                    dangerouslySetInnerHTML={{ __html: blog.coverImageCaption }}
+                                />
+                            ) : null}
                         </div>
                     ) : null}
 
